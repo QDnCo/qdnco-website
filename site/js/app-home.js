@@ -764,7 +764,7 @@ const HERO_LIGHT_STATS = [
    nobody can rely on — so neither hero carries copy of its own. */
 const HERO_LIGHT_WORDS = ['Priced', 'Per', 'Campaign'];
 const HERO_COPY = {
-  eyebrow: 'Real estate marketing for developers and channel partners',
+  eyebrow: 'Real estate marketing for property developers',
   headline: HERO_LIGHT_WORDS.join(' '),
   sub: 'Meta and Google campaigns for real estate, measured on the leads your sales team actually wants to call, not on form fills.',
   primary: 'Book a Phase 0 call',
@@ -1310,7 +1310,7 @@ function IntroCard() {
                 , React.createElement('span', { style: { color: 'rgba(var(--ink-rgb),0.55)' },}, "faster")
               )
 
-              , React.createElement('p', { className: "intro-card-sub", style: rise(ramp(0.08, 0.30)),}, "We're QDnCo. We build real estate marketing for developers and channel partners — research, positioning, creative testing and lead generation. India experience. Dubai engagements begin with market discovery. Your team handles sales."
+              , React.createElement('p', { className: "intro-card-sub", style: rise(ramp(0.08, 0.30)),}, "We're QDnCo. We build real estate marketing for property developers — research, positioning, creative testing and lead generation. India experience. Dubai engagements begin with market discovery. Your team handles sales."
 
 
               )
@@ -3865,9 +3865,9 @@ const FAQS = [
   { q: "Who pays for the ad spend — you or us?",
     a: "You do, directly to Meta and Google. The ad account stays in your name and the media invoice comes to you, never through us. Three reasons. It keeps you as the advertiser of record, which matters under RERA because the promoter — not the agency — is responsible for what a project advertisement claims. It means media inflation is visible to you rather than buried in a bundled unit price. And it makes the efficiency provable: when cost per lead falls, your own invoice shows it. Our fee is separate and covers the work, not the media." },
   { q: "How does this compare to what a channel partner costs?",
-    a: "QDnCo provides marketing and lead generation for developers and channel partners. Your sales team handles buyer conversations, site visits, negotiation and closing. Compare our fee plus media spend against the agreed marketing scope and accepted lead criteria. A brokerage commission pays for a different scope, so a cost-per-booking or cheaper-than-brokerage claim cannot be inferred from our agency fee." },
-  { q: "Do you work with channel partners and brokers as well as developers?",
-    a: "Yes. We work with channel partners and developers managing property portfolios. We research each project, buyer budget, catchment, USP and purchase timeline, then build creative tests and lead-generation campaigns. Buyer acquisition and broker recruitment use separate briefs. Your team remains responsible for sales and closing." },
+    a: "QDnCo provides marketing and lead generation for real estate developers, and for selected channel partners. Your sales team handles buyer conversations, site visits, negotiation and closing. Compare our fee plus media spend against the agreed marketing scope and accepted lead criteria. A brokerage commission pays for a different scope, so a cost-per-booking or cheaper-than-brokerage claim cannot be inferred from our agency fee." },
+  { q: "Do you work with channel partners and brokers, or only developers?",
+    a: "Developers come first; we also take selected channel partners and brokers who hold a clear mandate for the project. We research each project, buyer budget, catchment, USP and purchase timeline, then build creative tests and lead-generation campaigns. Buyer acquisition and broker recruitment use separate briefs. Your team remains responsible for sales and closing." },
   { q: "Which platforms work best for selling apartments and plots?",
     a: "Meta and Google carry most of the volume for Indian residential real estate — Meta for discovery and creative-led demand, Google for high-intent search around micro-market and project name queries. LinkedIn works for premium and NRI segments. X, Snapchat, ChatGPT Ads and Jio Ads are used selectively where the buyer profile justifies them. Platform choice comes out of the research, not out of habit." },
   { q: "How is plotted development marketing different from apartment marketing?",
@@ -4008,6 +4008,7 @@ const FOOTER_NAV = [
     h: 'Guides',
     links: [
       { l: 'All guides', h: 'guides/' },
+      { l: 'For developers: who we work with', h: 'about/who-we-work-with.html' },
       { l: 'For channel partners & brokers', h: 'guides/real-estate-leads-for-channel-partners.html' },
       { l: 'AI volume vs traditional agency', h: 'guides/ai-creative-volume-vs-traditional-agency.html' },
       { l: 'Performance marketing in Bangalore', h: 'guides/real-estate-performance-marketing-bangalore.html' },
