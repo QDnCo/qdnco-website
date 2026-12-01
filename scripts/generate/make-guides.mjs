@@ -64,7 +64,7 @@ document.documentElement.dataset.theme=t}catch(e){}})();
 </script>
 <style>${CSS}${GUIDE_CSS}</style>
 <script type="application/ld+json">${JSON.stringify(jsonld)}</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-GZE73M9Q4M"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-GZE73M9Q4M',{content_group:location.pathname.indexOf('/dubai/')===0?'Dubai':'India'});</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script async src="/js/analytics.js?v=1"></script>
 </head>
 <body>
 <div class="wall" aria-hidden="true"><video id="wall" muted playsinline loop preload="none"></video><div class="wash"></div></div>
