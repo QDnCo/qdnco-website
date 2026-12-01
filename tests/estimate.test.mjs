@@ -16,31 +16,46 @@ const plain = value => JSON.parse(JSON.stringify(value))
 const sel = (over = {}) => engine.normalise(catalog, { role: 'developer', service: 'ads', ...over })
 const price = over => engine.quote(catalog, sel(over))
 
-// Developer / mandate rates come from the original QDnCo New calculator.
-// Channel partner in India is a flat ₹45,000 per campaign (owner, 16 Oct 2026).
-// Dubai keeps the original AED figures for both roles.
-const cpLegacy = [54000, 48600, 45600, 45600, 43200], dev = [78000, 70200, 66000, 66000, 62400]
-const legacyInr = (role, n) => (role === 'channel-partner' ? 45000 : dev[Math.min(n, 5) - 1])
-const legacyAed = (role, n) => Math.round((role === 'channel-partner' ? cpLegacy : dev)[Math.min(n, 5) - 1] * 4650 / cpLegacy[0])
+// Owner, 1 Dec 2026: monthly fees per project, excl. GST, same for every client role.
+// Dubai: the same prices in AED (about ₹26 per AED, rounded).
+const fees = { ads: 250000, seo: 100000, social: 100000, website: 100000 }
 
-test('India rates: developer tiers as before, channel partner flat ₹45,000', () => {
-  for (const role of ['developer', 'mandate', 'channel-partner']) {
-    for (let n = 1; n <= 5; n++) {
-      const q = price({ role, count: n })
-      assert.equal(q.priced, true); assert.equal(q.currency, 'INR')
-      assert.equal(q.perUnit, legacyInr(role, n), `${role} x${n}`)
-      assert.equal(q.total, legacyInr(role, n) * n)
-      assert.equal(q.flat, role === 'channel-partner')
+test('India: developers and mandate firms get the flat per-project package fee', () => {
+  for (const role of ['developer', 'mandate']) {
+    for (const [service, fee] of Object.entries(fees)) {
+      for (let n = 1; n <= 5; n++) {
+        const q = price({ role, service, count: n })
+        assert.equal(q.priced, true); assert.equal(q.currency, 'INR'); assert.equal(q.unit, 'project')
+        assert.equal(q.perUnit, fee, `${role} ${service} x${n}`)
+        assert.equal(q.total, fee * n); assert.equal(q.flat, true)
+      }
     }
   }
 })
-test('Dubai rates are the INR rate x 4,650 / 54,000 in AED per project', () => {
-  for (const role of ['developer', 'channel-partner']) {
-    for (let n = 1; n <= 5; n++) {
-      const q = price({ role, count: n, market: 'dubai' })
-      assert.equal(q.currency, 'AED'); assert.equal(q.unit, 'project')
-      assert.equal(q.perUnit, legacyAed(role, n), `${role} x${n}`)
-    }
+test('the website build is a one-time fee; retainers are monthly', () => {
+  assert.equal(price({ service: 'website' }).oneTime, true)
+  assert.equal(price({ service: 'ads' }).oneTime, false)
+  const lead = engine.buildLead(catalog, sel({ service: 'website' }), { name: 'A', phone: '+91 90000 00000', project: 'Skyline' }, 'about')
+  assert.equal(lead.quote, '₹1,00,000/project one-time')
+})
+test('the catalog states the ₹5L (AED 19,000) monthly ad spend', () => {
+  assert.equal(catalog.minAdSpendInr, 500000); assert.equal(catalog.minAdSpendAed, 19000)
+})
+test('channel partners keep the earlier ad fees: ₹45,000 per campaign, AED tiers from 4,650', () => {
+  const tiers = [4650, 4185, 3927, 3927, 3720]
+  for (let n = 1; n <= 5; n++) {
+    const q = price({ role: 'channel-partner', count: n })
+    assert.equal(q.perUnit, 45000); assert.equal(q.unit, 'campaign'); assert.equal(q.currency, 'INR')
+    const d = price({ role: 'channel-partner', market: 'dubai', count: n })
+    assert.equal(d.perUnit, tiers[n - 1]); assert.equal(d.unit, 'project'); assert.equal(d.currency, 'AED')
+  }
+  assert.equal(catalog.cpMinAdSpendInr, 100000)
+})
+test('Dubai shows the developer package in AED', () => {
+  const aed = { ads: 9500, seo: 3800, social: 3800, website: 3800 }
+  for (const [service, fee] of Object.entries(aed)) {
+    const q = price({ role: 'developer', market: 'dubai', service })
+    assert.equal(q.priced, true); assert.equal(q.currency, 'AED'); assert.equal(q.perUnit, fee)
   }
   assert.equal(price({ role: 'channel-partner', market: 'dubai' }).roleLabel, 'Realtor / Channel partner')
 })
@@ -66,10 +81,10 @@ test('money formats per market', () => {
 test('lead carries the exact quote and every field the backend requires', () => {
   const lead = engine.buildLead(catalog, sel({ count: 2, addons: ['drone'] }), { name: 'A', phone: '+91 90000 00000', project: 'Skyline' }, 'about')
   for (const key of ['name', 'phone', 'project', 'catchment', 'budget']) assert.ok(lead[key], key)
-  assert.equal(lead.project, 'Skyline · Developer · Meta/Google Ad Campaigns · 2 campaigns · ₹70,200/campaign/mo · + Drone')
+  assert.equal(lead.project, 'Skyline · Developer · Facebook, Instagram & Google ads · 2 projects · ₹2,50,000/project/mo · + Drone')
   assert.equal(lead.catchment, 'India'); assert.equal(lead.budget, 'Discuss on call')
-  assert.equal(lead.role, 'Developer'); assert.equal(lead.service_name, 'Meta/Google Ad Campaigns')
-  assert.equal(lead.quote, '₹70,200/campaign/mo × 2 = ₹1,40,400/mo')
+  assert.equal(lead.role, 'Developer'); assert.equal(lead.service_name, 'Facebook, Instagram & Google ads')
+  assert.equal(lead.quote, '₹2,50,000/project/mo × 2 = ₹5,00,000/mo')
 })
 test('the quote field says so when no price was shown', () => {
   const lead = engine.buildLead(catalog, sel({ service: 'crm' }), { name: 'A', phone: '+91 90000 00000', project: '' }, 'about')

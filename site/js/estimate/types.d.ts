@@ -16,6 +16,16 @@ export interface Service {
   id: string;
   label: string;
   priced?: boolean;
+  /** Monthly fee in INR per project. When set, it replaces the role rate table. */
+  rate?: number;
+  /** Monthly fee in AED per project for Dubai. Without it the service is quoted on a call in Dubai. */
+  aedRate?: number;
+  /** Roles that keep their own rate table for this service instead of `rate`. */
+  roleRates?: RateKey[];
+  /** A one-time fee instead of a monthly retainer. */
+  oneTime?: boolean;
+  /** What the fee covers; falls back to the catalog list. */
+  includes?: string[];
 }
 
 export interface Addon {
@@ -39,6 +49,11 @@ export interface EstimateCatalog {
   rates: Record<RateKey, number[]>;
   dubai: { aedBase: number; inrBase: number; rates?: Partial<Record<RateKey, number[]>> };
   includes: string[];
+  /** Monthly ad spend we work with (paid by the client to the platforms), shown beside every price. */
+  minAdSpendInr: number;
+  minAdSpendAed: number;
+  /** Channel partners keep the earlier ad-spend guide (INR). */
+  cpMinAdSpendInr: number;
   addons: Addon[];
 }
 
@@ -64,6 +79,8 @@ export type Quote =
       isFloor: boolean;
       /** Same per-unit price at every count. */
       flat: boolean;
+      /** One-time fee rather than monthly. */
+      oneTime: boolean;
     }
   | { priced: false; isClient: boolean; roleLabel: string };
 
