@@ -60,9 +60,15 @@
    * @param {Catalog} catalog
    * @param {Selection} selection
    * @param {import('./types').RateKey} rateKey
-   * @returns {number[]}
+   * @param {import('./types').Service | undefined} service
+   * @returns {number[] | null} null when the service has no fee in this market
    */
-  function ratesFor(catalog, selection, rateKey) {
+  function ratesFor(catalog, selection, rateKey, service) {
+    if (service && service.rate && !(service.roleRates || []).includes(rateKey)) {
+      const fill = (/** @type {number} */ v) => Array.from({ length: catalog.maxCount }, () => v);
+      if (selection.market !== 'dubai') return fill(service.rate);
+      return service.aedRate ? fill(service.aedRate) : null;
+    }
     const inr = catalog.rates[rateKey];
     if (selection.market !== 'dubai') return inr;
     const aed = catalog.dubai.rates && catalog.dubai.rates[rateKey];
@@ -80,7 +86,8 @@
     const service = catalog.services.find((s) => s.id === selection.service);
     const isClient = role.group === 'client';
     if (!isClient || !role.rateKey || !service || !service.priced) return { priced: false, isClient, roleLabel: roleLabel(catalog, selection) };
-    const rates = ratesFor(catalog, selection, role.rateKey);
+    const rates = ratesFor(catalog, selection, role.rateKey, service);
+    if (!rates) return { priced: false, isClient, roleLabel: roleLabel(catalog, selection) };
     const n = selection.count;
     const perUnit = rates[Math.min(n, rates.length) - 1];
     return {
@@ -92,9 +99,10 @@
       total: perUnit * n,
       count: n,
       countLabel: n >= catalog.maxCount ? catalog.maxCount + '+' : String(n),
-      unit: selection.market === 'dubai' ? 'project' : 'campaign',
+      unit: selection.market === 'dubai' || (service.rate && !(service.roleRates || []).includes(role.rateKey)) ? 'project' : 'campaign',
       isFloor: n >= catalog.maxCount,
       flat: rates.every((r) => r === rates[0]),
+      oneTime: !!(service && service.oneTime),
     };
   }
 
@@ -117,7 +125,7 @@
     const q = quote(catalog, selection);
     const service = (catalog.services.find((s) => s.id === selection.service) || catalog.services[0]).label;
     const parts = [q.roleLabel, service];
-    if (q.priced) parts.push(q.countLabel + ' ' + q.unit + (q.count === 1 ? '' : 's'), formatMoney(q.currency, q.perUnit) + '/' + q.unit + '/mo');
+    if (q.priced) parts.push(q.countLabel + ' ' + q.unit + (q.count === 1 ? '' : 's'), formatMoney(q.currency, q.perUnit) + '/' + q.unit + (q.oneTime ? ' one-time' : '/mo'));
     const addons = catalog.addons.filter((a) => selection.addons.indexOf(a.id) >= 0).map((a) => a.short);
     if (addons.length) parts.push('+ ' + addons.join(', '));
     return parts.join(' · ');
@@ -171,9 +179,10 @@
   function quoteText(catalog, selection) {
     const q = quote(catalog, selection);
     if (!q.priced) return 'No price shown (Let’s connect)';
-    const each = formatMoney(q.currency, q.perUnit) + '/' + q.unit + '/mo';
+    const per = q.oneTime ? ' one-time' : '/mo';
+    const each = formatMoney(q.currency, q.perUnit) + '/' + q.unit + per;
     if (q.count === 1) return each;
-    return each + ' × ' + q.countLabel + ' = ' + formatMoney(q.currency, q.total) + '/mo' + (q.isFloor ? ' (from)' : '');
+    return each + ' × ' + q.countLabel + ' = ' + formatMoney(q.currency, q.total) + per + (q.isFloor ? ' (from)' : '');
   }
 
   /**

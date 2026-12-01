@@ -78,7 +78,7 @@ Source: https://qdnco.com/answers/what-is-good-cost-per-lead-bangalore.html
 
 ## What is the minimum budget to advertise a project?
 
-QDnCo’s published working media minimum is around ₹1,00,000 per month, separate from agency fees. This is an engagement-planning policy, not a universal Meta or Google requirement. The budget a project needs depends on the objective, expected event cost, test duration and number of comparisons. Agree the spending limit and success criteria before launch.
+QDnCo works with developers who spend ₹5 lakh a month or more on ads (about AED 19,000 in Dubai), and with channel partners who spend about ₹1 lakh a month or more, separate from our fee. That is our rule, not a Facebook or Google requirement. The budget a project needs depends on the objective, expected event cost, test duration and number of comparisons. Agree the spending limit and success criteria before launch.
 
 Source: https://qdnco.com/answers/minimum-budget-real-estate-marketing.html
 

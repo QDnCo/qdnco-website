@@ -17,7 +17,7 @@
 
   /** @type {import('./types').EstimateCatalog} */
   const catalog = {
-    version: '2026-10-16-4',
+    version: '2026-12-01-1',
     endpoint: 'https://script.google.com/macros/s/AKfycbzfTd1BieV-6g4OFB99RTufHTYxhFdS9J0w3qHik2IxxPDlJ2ss8Xkugcs10VINJBKb/exec',
     toolPath: '/tools/marketing-cost-calculator.html',
     /** Where the "Get my free estimate" starter sends visitors, per market. */
@@ -26,6 +26,11 @@
     whatsapp: '918861179992',
     budgetLabel: 'Discuss on call',
     maxCount: 5,
+    /* Owner, 1 Dec 2026: we work with clients spending ₹5L+ a month on ads (about AED 19,000), any role or market. */
+    minAdSpendInr: 500000,
+    minAdSpendAed: 19000,
+    /* Owner, 1 Dec 2026: channel partners stay on the earlier terms. */
+    cpMinAdSpendInr: 100000,
     markets: {
       india: { label: 'India' },
       dubai: { label: 'Dubai' },
@@ -39,24 +44,35 @@
       { id: 'press', label: 'Media / press', group: 'other' },
       { id: 'other', label: 'Other', group: 'other' },
     ],
+    /* Fees are monthly, per project, excluding GST; the website build is one-time (owner, 1 Dec 2026).
+       Dubai: the same prices converted at about ₹26 per AED and rounded (owner, 1 Dec 2026). */
     services: [
-      { id: 'ads', label: 'Meta/Google Ad Campaigns', priced: true },
-      { id: 'seo', label: 'Real Estate SEO & AI Search Optimization' },
+      { id: 'ads', label: 'Facebook, Instagram & Google ads', priced: true, rate: 250000, aedRate: 9500, roleRates: ['channelPartner'],
+        includes: [
+          'Market research before any money is spent on ads',
+          'The ads themselves (videos and images), as many as the campaign needs',
+          'Campaigns set up in your own ad account, switched on only when you say yes',
+          'A weekly report on the leads your sales team found useful',
+        ] },
+      { id: 'seo', label: 'Organic marketing (Google search, Maps & AI search)', priced: true, rate: 100000, aedRate: 3800,
+        includes: ['Showing up on Google search and Google Maps', 'Showing up in AI answers (ChatGPT, Gemini and others)', 'Business listings and a monthly report'] },
+      { id: 'social', label: 'Social media', priced: true, rate: 100000, aedRate: 3800,
+        includes: ['Posts and videos for Instagram, Facebook, LinkedIn and YouTube', 'A content calendar and a monthly report'] },
+      { id: 'website', label: 'Brand website + basic SEO (one-time)', priced: true, rate: 100000, aedRate: 3800, oneTime: true,
+        includes: ['A website for the developer or the project', 'Set up to be found on Google', 'Enquiry forms sent straight to your sales team'] },
       { id: 'crm', label: 'CRM Setup & Automation' },
-      { id: 'landing-pages', label: 'Landing Pages' },
       { id: 'whatsapp', label: 'AI Lead Follow-Up & WhatsApp Automation' },
-      { id: 'full', label: 'Full marketing & technology support' },
       { id: 'others', label: 'Others' },
     ],
+    /* Role rate tables are kept for services without their own rate. */
     rates: {
-      developer: [78000, 70200, 66000, 66000, 62400],
-      // Flat fee: the same per-campaign price at any campaign count (owner, 16 Oct 2026).
+      developer: [250000, 250000, 250000, 250000, 250000],
+      // Channel partners keep the earlier flat ₹45,000 per campaign (owner, 16 Oct 2026; kept 1 Dec 2026).
       channelPartner: [45000, 45000, 45000, 45000, 45000],
     },
-    /* Dubai realtor rates stay at the earlier AED figures: the India
-       channel-partner change does not move the Dubai price. */
+    /* Dubai realtors / channel partners keep the earlier AED tiers. */
     dubai: { aedBase: 4650, inrBase: 54000, rates: { channelPartner: [4650, 4185, 3927, 3927, 3720] } },
-    /** Shown beside the price: what the fee covers. */
+    /** Shown beside the price when a service has no list of its own. */
     includes: [
       'Ad creatives as the campaign needs, with no separate creative invoice',
       'Campaign setup, A/B testing and live deployment on Meta and Google',
