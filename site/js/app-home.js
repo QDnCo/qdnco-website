@@ -554,7 +554,7 @@ function Navbar() {
                boxShadow: 'inset 0 0 0 1.5px var(--accent)',
                animation: 'none',
              } : {}),
-           },}, "Book Phase 0 "
+           },}, "Get free plan "
              , React.createElement(ArrowUpRight, { className: "nav-cta-arrow h-4 w-4"  ,} )
         )
       )
@@ -690,7 +690,7 @@ const HERO_VIDEO = 'https://stream.mux.com/kimF2ha9zLrX64H00UgLGPflCzNtl1T0215Ml
 /* One proof line — no ₹37 Cr repeat of the headline. */
 const HERO_PROOF = [
   {
-    "v": "₹725 Cr",
+    "v": "₹1,223 Cr",
     "k": "Pipeline influence to date"
   },
   {
@@ -767,7 +767,7 @@ const HERO_COPY = {
   eyebrow: 'Real estate marketing for property developers',
   headline: HERO_LIGHT_WORDS.join(' '),
   sub: 'Facebook, Instagram and Google ads for real estate developers, measured on the leads your sales team actually wants to call, not on form fills.',
-  primary: 'Book a Phase 0 call',
+  primary: 'Get my free plan',
   secondary: 'See the work',
   secondaryHref: '#projects',
 };
@@ -1197,8 +1197,12 @@ const PLATFORM_STRIP = [
    mark only follows the theme when it is inline in the page. */
 const INTRO_STATS = [
   {
-    "v": "₹725 Cr",
+    "v": "₹1,223 Cr",
     "k": "Pipeline influence to date"
+  },
+  {
+    "v": "₹15 Cr+",
+    "k": "Ad spend managed every month"
   },
   {
     "v": "43+",
@@ -1271,6 +1275,30 @@ function IntroCard() {
 
   const p = phone ? Math.max(scrollP, playP) : scrollP;
 
+  /* Fit the card to the pinned frame (owner, 1 Dec 2026): with the ₹15 Cr+ tile the card ran taller
+     than short screens and its top slid under the menu. Measured at natural size and zoomed down only
+     as far as the frame needs. */
+  const cardRef = useRef(null);
+  useEffect(() => {
+    const el = cardRef.current; if (!el) return;
+    let raf = 0;
+    const fit = () => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        el.style.zoom = '1';
+        const frame = el.parentElement; const cs = getComputedStyle(frame);
+        const avail = frame.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom) - 12;
+        const need = el.offsetHeight;
+        el.style.zoom = need > avail && avail > 0 ? String(Math.max(phone ? 0.86 : 0.55, avail / need)) : '';
+      });
+    };
+    fit();
+    /* the typed sign-off grows the card after first paint, so watch the card's content too */
+    const ro = new ResizeObserver(fit); ro.observe(el.parentElement);
+    window.addEventListener('resize', fit);
+    return () => { cancelAnimationFrame(raf); ro.disconnect(); window.removeEventListener('resize', fit); };
+  }, [phone]);
+
   /* On a phone every cue is packed into the first three-quarters of the track
      and the last quarter is left empty on purpose. The card used to finish
      animating at 0.96, which meant the reader arrived at the settled composition
@@ -1296,10 +1324,10 @@ function IntroCard() {
                         ,
            style: { paddingTop: 'calc(var(--chrome-clear) + clamp(0.5rem, 2vh, 1.5rem))',
                     paddingBottom: 'clamp(1rem, 3vh, 2rem)',
-                    justifyContent: phone ? 'flex-start' : 'center' },}
+                    justifyContent: phone ? 'flex-start' : 'safe center' },}
 
         /* ── The card ── */
-        , React.createElement(motion.div, { ...fadeOnly(0.1), className: "intro-card relative mx-auto w-full overflow-hidden"    ,
+        , React.createElement(motion.div, { ...fadeOnly(0.1), ref: cardRef, className: "intro-card relative mx-auto w-full overflow-hidden"    ,
                     style: { maxWidth: 'var(--content-max)' },}
 
           , React.createElement('div', { className: "intro-card-grid",}
@@ -3187,6 +3215,28 @@ function RoadmapEvolution() {
      whole payoff of the sequence — was on screen for a moment and then the
      sticky released. A flat 1/6 each gives handover the same dwell as
      excavation. */
+  /* Fit the copy column to the pinned frame on every screen (owner, 1 Dec 2026): on short or
+     wide monitors the step cards ran past the bottom of the 100vh frame. The column is measured
+     at natural size and zoomed down only as much as the frame needs, never up. */
+  const copyRef = useRef(null);
+  useEffect(() => {
+    const el = copyRef.current; if (!el || phone) { if (el) el.style.zoom = ''; return; }
+    let raf = 0;
+    const fit = () => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        el.style.zoom = '1';
+        const cell = el.parentElement; const cs = getComputedStyle(cell);
+        const avail = cell.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom) - 8;
+        const need = el.scrollHeight;
+        el.style.zoom = need > avail && avail > 0 ? String(Math.max(0.6, avail / need)) : '';
+      });
+    };
+    fit();
+    const ro = new ResizeObserver(fit); ro.observe(el.parentElement);
+    window.addEventListener('resize', fit);
+    return () => { cancelAnimationFrame(raf); ro.disconnect(); window.removeEventListener('resize', fit); };
+  }, [phone]);
   const raw = Math.max(0, Math.min(1, p)) * SITE_STAGES.length;
   const stage = Math.min(SITE_STAGES.length - 1, Math.floor(raw));
   const within = Math.max(0, Math.min(1, raw - stage));
@@ -3240,7 +3290,7 @@ function RoadmapEvolution() {
             , React.createElement(SiteScene, { stage: stage, within: within,} )
           )
 
-          , React.createElement('div', { className: "min-w-0 roadmap-copy" ,}
+          , React.createElement('div', { ref: copyRef, className: "min-w-0 roadmap-copy" ,}
             , React.createElement('div', { className: "flex items-center gap-2.5 flex-wrap"   ,}
               , React.createElement('span', { className: "font-black tabular-nums" ,
                     style: { color: 'rgba(var(--ink-rgb),0.55)', fontSize: 'clamp(1.5rem, min(2.5vw, 3.4vh), 2.5rem)', lineHeight: 1 },}, String(stage + 1).padStart(2, '0'))
@@ -3325,21 +3375,49 @@ function FounderFilm() {
   const ref = useRef(null);
   const [needsSound, setNeedsSound] = useState(false);
   const playWithSound = () => { const v = ref.current; if (!v) return; v.muted = false; v.volume = 1; v.play().then(() => setNeedsSound(false)).catch(() => setNeedsSound(true)); };
+  /* Owner, 2 Dec 2026: the film starts by itself, with sound, once it is fully on screen. Browsers only allow
+     sound after the visitor has clicked, tapped or pressed a key on the page, so: play with sound when that is
+     allowed; otherwise play muted and switch the sound on at the visitor's first click, tap or key press. */
   useEffect(() => {
     const v = ref.current; if (!v) return;
     const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    let inView = false, disposed = false;
-    const sync = () => {
-      if (inView && !document.hidden && !still) {
-        if (v.ended) v.currentTime = 0;
-        const p = v.play();
-        if (p) p.then(() => { if (disposed || !inView || document.hidden) v.pause(); else setNeedsSound(v.muted || v.volume === 0); })
-               .catch((e) => { if (!disposed && inView && e.name === 'NotAllowedError') setNeedsSound(true); });
-      } else v.pause();
+    let inView = false, disposed = false, userPaused = false, autoPausing = false;
+    const unmute = () => {
+      if (disposed) return;
+      if (v.muted && !userPaused) { v.muted = false; v.volume = 1; if (inView && v.paused) v.play().catch(() => {}); }
+      setNeedsSound(v.muted);
+      ['pointerdown', 'keydown', 'touchstart'].forEach((t) => document.removeEventListener(t, unmute, true));
     };
-    const io = new IntersectionObserver(([en]) => { inView = en.isIntersecting && en.intersectionRatio >= 0.35; sync(); }, { threshold: [0, 0.35] });
+    ['pointerdown', 'keydown', 'touchstart'].forEach((t) => document.addEventListener(t, unmute, { capture: true, passive: true }));
+    const start = () => {
+      if (v.ended) v.currentTime = 0;
+      v.muted = false; v.volume = 1;
+      v.play().then(() => { if (disposed || !inView || document.hidden) { autoPausing = true; v.pause(); } else setNeedsSound(false); })
+        .catch((e) => {
+          if (disposed || !inView || e.name !== 'NotAllowedError') return;
+          v.muted = true;
+          v.play().then(() => setNeedsSound(true)).catch(() => setNeedsSound(true));
+        });
+    };
+    const sync = () => {
+      if (inView && !document.hidden && !still && !userPaused) start();
+      else if (!v.paused) { autoPausing = true; v.pause(); }
+    };
+    const onPause = () => { if (autoPausing) { autoPausing = false; return; } if (inView && !v.ended) userPaused = true; };
+    const onPlay = () => { userPaused = false; };
+    v.addEventListener('pause', onPause); v.addEventListener('play', onPlay);
+    /* "fully on screen": 90% of the film visible; it pauses again once it is mostly scrolled away */
+    const io = new IntersectionObserver(([en]) => {
+      const was = inView;
+      inView = en.intersectionRatio >= 0.9 || (was && en.intersectionRatio >= 0.25);
+      if (inView !== was) { if (!inView) userPaused = false; sync(); }
+    }, { threshold: [0, 0.25, 0.5, 0.9, 1] });
     io.observe(v); document.addEventListener('visibilitychange', sync);
-    return () => { disposed = true; io.disconnect(); document.removeEventListener('visibilitychange', sync); v.pause(); };
+    return () => {
+      disposed = true; io.disconnect(); document.removeEventListener('visibilitychange', sync);
+      ['pointerdown', 'keydown', 'touchstart'].forEach((t) => document.removeEventListener(t, unmute, true));
+      v.removeEventListener('pause', onPause); v.removeEventListener('play', onPlay); v.pause();
+    };
   }, []);
   return (
     React.createElement('section', { id: "founder-film", className: "qd-film relative px-4 sm:px-7 md:px-10", 'aria-labelledby': "film-heading",}
@@ -3360,10 +3438,14 @@ function FounderFilm() {
         )
         , React.createElement('div', { className: "qd-film-frame",}
           , React.createElement('video', { ref: ref, controls: true, playsInline: true, muted: true, preload: "metadata",
-              poster: "/assets/qd-ad-enhanced-cover.jpg", src: "/assets/qd-ad-web-720x1280.mp4", 'aria-label': "Adarsh: your buyer has changed",
-              onVolumeChange: () => { const v = ref.current; if (v) setNeedsSound(v.muted || v.volume === 0); },})
-          , needsSound ? React.createElement('button', { type: "button", className: "qd-film-sound", onClick: playWithSound,}, "▶ Play with sound") : null
-          , React.createElement('div', { className: "qd-film-label",}, "Adarsh Jee Pandey · CEO & co-founder", React.createElement('br', null), React.createElement('strong', null, "A better start for your sales team."))
+              poster: "/assets/qd-intro-cover.jpg?v=2026-12-02", src: "/assets/qd-intro-web-720x1280.mp4?v=2026-12-02", 'aria-label': "QDnCo intro: Meta and Google ads for real estate developers",
+              onVolumeChange: () => { const v = ref.current; if (v) setNeedsSound(v.muted || v.volume === 0); },
+              /* the label would cover the film's own subtitles, so it steps aside while the film plays */
+              onPlay: (e) => e.currentTarget.parentElement.classList.add('is-playing'),
+              onPause: (e) => e.currentTarget.parentElement.classList.remove('is-playing'),
+              onEnded: (e) => e.currentTarget.parentElement.classList.remove('is-playing'),})
+          , needsSound ? React.createElement('button', { type: "button", className: "qd-film-sound", onClick: playWithSound,}, "🔊 Tap for sound") : null
+          , React.createElement('div', { className: "qd-film-label",}, "QDnCo · Meta & Google ads for developers", React.createElement('br', null), React.createElement('strong', null, "Research first. A forecast you can hold us to."))
         )
       )
     )
@@ -3515,12 +3597,16 @@ function globeRoute(view, a, b, lift) {
   return globeLine(pts, true);
 }
 
-function MarketsGlobe({ geo, market }) {
-  const [view, setView] = useState(GLOBE_VIEWS[market]);
+function MarketsGlobe({ geo, market, scrollView }) {
+  const [view, setView] = useState(scrollView || GLOBE_VIEWS[market]);
   const viewRef = useRef(GLOBE_VIEWS[market]), raf = useRef(0), drag = useRef(null), svg = useRef(null);
   const apply = (v) => { viewRef.current = v; setView(v); };
   const nudge = (dl, dp) => { const [l, p] = viewRef.current; apply([l + dl, Math.max(-60, Math.min(75, p + dp))]); };
+  /* Scroll drives the globe (owner, 2 Dec 2026): the view follows the scroll position frame by frame,
+     forwards and backwards, so wheel, trackpad, side scroll and keys all behave the same. */
+  useEffect(() => { if (scrollView) { cancelAnimationFrame(raf.current); apply(scrollView); } }, [scrollView && scrollView[0], scrollView && scrollView[1]]);
   useEffect(() => {
+    if (scrollView) return;
     const [tl, tp] = GLOBE_VIEWS[market], [sl, sp] = viewRef.current, t0 = performance.now();
     const dl = (((tl - sl) % 360) + 540) % 360 - 180, dur = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 900;
     const step = (now) => {
@@ -3603,8 +3689,38 @@ function CloseupDots({ geo, place, active, pick }) {
   );
 }
 
+/* India → Dubai → United States → India, scrubbed by scroll (owner, 2 Dec 2026). Longitudes are unwrapped so
+   each leg turns the short way: west to Dubai, west to Chicago, east back home. */
+const TOUR = [[0, 78, 22], [0.1, 78, 22], [0.32, 52, 27], [0.42, 52, 27], [0.64, -88, 38], [0.74, -88, 38], [0.95, 78, 22], [1, 78, 22]];
+function tourView(p) {
+  let i = 0; while (i < TOUR.length - 2 && p > TOUR[i + 1][0]) i++;
+  const [a, la, pa] = TOUR[i], [b, lb, pb] = TOUR[i + 1];
+  const t = b > a ? Math.max(0, Math.min(1, (p - a) / (b - a))) : 1, e = t * t * (3 - 2 * t);
+  return [la + (lb - la) * e, pa + (pb - pa) * e];
+}
+const tourMarket = (p) => (p < 0.21 ? 0 : p < 0.53 ? 5 : p < 0.85 ? 6 : 0);
+const TOUR_AT = { 0: 0.05, 5: 0.37, 6: 0.69 };
+
+/* Dial position for the scroll tour: 0 India, 1 UAE, 2 USA, 3 closing card. Holds and moves on the same
+   beats as the globe (TOUR), so the market in the centre always matches what the globe shows. */
+const DIAL = [[0, 0], [0.1, 0], [0.32, 1], [0.42, 1], [0.64, 2], [0.74, 2], [0.95, 3], [1, 3]];
+function dialPos(p) {
+  let i = 0; while (i < DIAL.length - 2 && p > DIAL[i + 1][0]) i++;
+  const [a, va] = DIAL[i], [b, vb] = DIAL[i + 1];
+  const t = b > a ? Math.max(0, Math.min(1, (p - a) / (b - a))) : 1, e = t * t * (3 - 2 * t);
+  return va + (vb - va) * e;
+}
+
+/* Markets section (owner, 2 Dec 2026): globe on the left, a vertical market dial in the centre, the India
+   close-up on the right. Scroll turns the globe and rolls the dial: the current market fades up and out
+   while the next rises into the centre. */
 function MarketsMap() {
   const dubai = false;
+  const trackRef = useRef(null);
+  const tp = useSectionProgress(trackRef);
+  const scrollView = tourView(tp);
+  const tourIdx = tourMarket(tp);
+  const pos = dialPos(tp);
   const [geo, setGeo] = useState(null);
   const [active, setActive] = useState(dubai ? 5 : 0);
   const [indiaCity, setIndiaCity] = useState(0);
@@ -3622,48 +3738,70 @@ function MarketsMap() {
     if (i === 5 && dubai) setPlace('uae');
   };
   const pick = (i) => (e) => { if (!e.key || e.key === 'Enter' || e.key === ' ') { if (e.key) e.preventDefault(); select(i); } };
+  useEffect(() => { if (tourIdx !== 0 || active === 5 || active === 6) select(tourIdx === 0 ? indiaCity : tourIdx); }, [tourIdx]);
+  /* clicking a dial card scrolls the tour to that market */
+  const jumpTo = (at) => {
+    const el = trackRef.current; if (!el) return;
+    const usable = el.offsetHeight - window.innerHeight;
+    window.scrollTo({ top: Math.round(el.offsetTop + usable * at), behavior: 'smooth' });
+  };
   const market = active === 5 ? 'Dubai' : active === 6 ? 'Chicago' : 'India';
   const closeCity = place === 'uae' ? 5 : indiaCity, city = MAP_CITIES[closeCity];
-  /* [n, country, short country, cities, short cities, states, index]. The short
-     pair is what the three-up selector shows on phones (qd-map CSS). */
-  const regions = [['01', 'India', 'India', 'Bangalore · Chennai · Hyderabad · Pune · Mumbai · Delhi', '6 cities', 'Karnataka · Tamil Nadu · Telangana · Maharashtra · Delhi', 0], ['02', 'United Arab Emirates', 'UAE', 'Dubai', 'Dubai', 'Emirate of Dubai', 5], ['03', 'United States', 'USA', 'Chicago', 'Chicago', 'Illinois', 6]];
+  /* [n, title, cities, states, tour stop] */
+  const dial = [
+    ['01 / Market', 'India', 'Bangalore · Chennai · Hyderabad · Pune · Mumbai · Delhi', 'Karnataka · Tamil Nadu · Telangana · Maharashtra · Delhi', 0.05],
+    ['02 / Market', 'United Arab Emirates', 'Dubai', 'Emirate of Dubai', 0.37],
+    ['03 / Market', 'United States', 'Chicago', 'Illinois', 0.69],
+    ['One team', 'Three markets. One team.', 'Local market understanding, connected across borders.', null, 0.98],
+  ];
+  const near = Math.round(pos);
   return (
-    React.createElement('section', { id: "worldwide", className: "qd-map relative px-4 sm:px-7 md:px-10", 'aria-labelledby': "worldwide-heading",}
-      , React.createElement('div', { className: "qd-svc-inner",}
-        , React.createElement('div', { className: "qd-map-head",}
+    React.createElement('section', { id: "worldwide", ref: trackRef, className: "qd-map qd-map-tour qd-tour3 relative", 'aria-labelledby': "worldwide-heading", style: { height: '340vh' },}
+      , React.createElement('div', { className: "qd-map-pin sticky top-0 h-screen overflow-hidden flex flex-col justify-center px-4 sm:px-7 md:px-10",}
+        , React.createElement('div', { className: "qd-tour3-head",}
           , React.createElement('span', { className: "qd-map-eyebrow",}, "Connected across borders")
-          , React.createElement('h2', { id: "worldwide-heading",}, "India, Dubai and Chicago.", React.createElement('em', null, "One team, close to every market."))
-          , React.createElement('p', null, React.createElement('span', { className: "qd-beacon", 'aria-hidden': "true",}), "India · United Arab Emirates · United States")
+          , React.createElement('h2', { id: "worldwide-heading",}, "India, Dubai and Chicago. ", React.createElement('em', null, "One team, close to every market."))
         )
-        , React.createElement('div', { className: "qd-map-summary",}
-          , React.createElement('span', null, "Six Indian cities. Dubai. Chicago.", React.createElement('br', null), "Local market understanding. Connected across borders.")
-          , React.createElement('a', { href: "#contact",}, "Build demand in your market ", React.createElement('span', { 'aria-hidden': "true",}, "↗"))
-        )
-        , React.createElement('div', { className: "qd-atlas",}
-          , React.createElement('div', { className: "qd-atlas-card",}
+        , React.createElement('div', { className: "qd-tour3-grid",}
+          , React.createElement('figure', { className: "qd-tour3-panel qd-tour3-globe",}
             , React.createElement('div', { className: "qd-atlas-kicker",}, "Chicago → Dubai → India")
-            , React.createElement(MarketsGlobe, { geo: geo && geo.globe, market: market,})
-            , React.createElement('div', { className: "qd-atlas-caption", 'aria-live': "polite",}, React.createElement('strong', null, GLOBE_CAPTIONS[market][0]), React.createElement('br', null), GLOBE_CAPTIONS[market][1]
-              , React.createElement('span', { className: "qd-atlas-hint",}, "Drag to turn the globe"))
+            , React.createElement(MarketsGlobe, { geo: geo && geo.globe, market: market, scrollView: scrollView,})
+            , React.createElement('figcaption', { className: "qd-atlas-caption", 'aria-live': "polite",}, React.createElement('strong', null, GLOBE_CAPTIONS[market][0]), React.createElement('br', null), GLOBE_CAPTIONS[market][1])
           )
-          , React.createElement('div', { className: "qd-atlas-card",}
+          , React.createElement('div', { className: "qd-dial", role: "group", 'aria-label': "Markets",}
+            , React.createElement('div', { className: "qd-dial-rail", 'aria-hidden': "true",}
+              , React.createElement('i', { className: "qd-dial-fill", style: { height: (pos / 3 * 100).toFixed(2) + '%' },})
+              , dial.map((_, i) => React.createElement('b', { key: i, className: i <= pos + 0.02 ? 'on' : '', style: { top: (i / 3 * 100) + '%' },})))
+            , React.createElement('div', { className: "qd-dial-window",}
+              , dial.map(([n, title, cities, states, at], i) => {
+                const d = i - pos, ad = Math.abs(d);
+                const style = {
+                  transform: 'translateY(calc(-50% + ' + (d * 68).toFixed(2) + '%)) scale(' + (1 - Math.min(ad, 1) * 0.1).toFixed(3) + ')',
+                  opacity: Math.max(0, 1 - ad * 0.82).toFixed(3),
+                  filter: ad > 0.02 ? 'blur(' + Math.min(ad * 1.6, 3).toFixed(2) + 'px)' : 'none',
+                  zIndex: 10 - Math.round(ad * 3),
+                  pointerEvents: ad < 0.5 ? 'auto' : 'none',
+                };
+                const closing = i === 3;
+                return React.createElement('button', { key: title, type: "button", className: 'qd-dial-item' + (i === near ? ' on' : '') + (closing ? ' end' : ''), style: style,
+                    'aria-current': i === near ? 'step' : undefined, tabIndex: ad < 0.5 ? 0 : -1,
+                    onClick: () => { if (closing) { const c = document.getElementById('contact'); if (c) c.scrollIntoView({ behavior: 'smooth' }); } else jumpTo(at); },}
+                  , React.createElement('span', { className: "qd-dial-n",}, n)
+                  , React.createElement('strong', null, title)
+                  , React.createElement('p', null, cities)
+                  , states && React.createElement('small', null, states)
+                  , closing && React.createElement('span', { className: "qd-dial-cta",}, "Build demand in your market ", React.createElement('span', { 'aria-hidden': "true",}, "↗")));
+              }))
+            , React.createElement('p', { className: "qd-dial-hint",}, "Scroll to travel · India → Dubai → USA")
+          )
+          , React.createElement('figure', { className: "qd-tour3-panel qd-tour3-india",}
             , React.createElement('div', { className: "qd-atlas-kicker",}, CLOSEUPS[place].kicker)
             , React.createElement(CloseupDots, { key: place, geo: geo && geo[place], place: place, active: closeCity, pick: pick,})
-            , React.createElement('div', { className: "qd-atlas-caption", 'aria-live': "polite",}, React.createElement('strong', null, city[0]), React.createElement('br', null), MAP_REGIONS[closeCity])
+            , React.createElement('figcaption', { className: "qd-atlas-caption", 'aria-live': "polite",}, React.createElement('strong', null, city[0]), React.createElement('br', null), MAP_REGIONS[closeCity])
           )
         )
-        , React.createElement('div', { className: "qd-regions",}
-          , regions.map(([n, c, cShort, cities, citiesShort, states, i]) => (
-            React.createElement('button', { key: c, type: "button", className: (i === 0 ? (active < 5 || active === 7) : active === i) ? 'on' : '', 'aria-label': c + ': ' + cities, onClick: () => select(i),}
-              , React.createElement('span', { className: "qd-region-n",}, n + ' / MARKET')
-              , React.createElement('strong', null, React.createElement('span', { className: "qd-full",}, c), React.createElement('span', { className: "qd-short",}, cShort))
-              , React.createElement('p', null, React.createElement('span', { className: "qd-full",}, cities), React.createElement('span', { className: "qd-short",}, citiesShort))
-              , React.createElement('small', null, states))
-          ))
-        )
-        , React.createElement('div', { className: "qd-cities", role: "group", 'aria-label': "Cities",}
-          , MAP_CITIES.map((c, i) => React.createElement('button', { key: c[0], type: "button", 'aria-pressed': active === i, onClick: () => select(i),}, c[0])))
-        , React.createElement('p', { className: "qd-map-note",}, "Market coverage shown; pins do not represent office locations. Map: Natural Earth (India point of view).")
+        , React.createElement('p', { className: "qd-map-note qd-tour3-note",}, "Market coverage shown; pins do not represent office locations. Map: Natural Earth (India point of view).")
+        , React.createElement('div', { className: "qd-tour-bar", 'aria-hidden': "true",}, React.createElement('i', { style: { width: (tp * 100).toFixed(1) + '%' },}))
       )
     )
   );
@@ -3977,7 +4115,7 @@ const FOOTER_NAV = [
   {
     h: 'Offers',
     links: [
-      { l: 'Meta/Google Ad Campaigns — Custom quote', h: '#pricing' },
+      { l: 'Facebook, Instagram & Google ads — ₹2.5L a month', h: '#pricing' },
       { l: 'Monthly Retainer', h: '#pricing' },
       { l: 'Creative add-ons', h: '#pricing' },
     ],
@@ -4099,7 +4237,7 @@ function CtaFooter() {
             /* Was a bare mailto link that read as text and bypassed the form.
                 Now a button: oval, transparent, and it opens the lead dialog. */
             , React.createElement(motion.button, { ...fade(1), type: "button", onClick: openLead,
-                           className: "footer-cta",}, "Book a Phase 0 call"
+                           className: "footer-cta",}, "Get my free plan"
 
               , React.createElement(ArrowUpRight, { className: "h-[18px] w-[18px] sm:h-[22px] sm:w-[22px]"   ,} )
             )
@@ -4596,6 +4734,158 @@ function AdReelCarousel() {
   );
 }
 
+
+/* Video ads (owner, 1 Dec 2026): client video ads, web-encoded in /videoads/, shown inside the
+   placements they run in so a developer sees what their own ads will look like: Instagram Reels and
+   Facebook feed (Meta), YouTube Shorts (Google). Real-estate ads follow the house rule: headline
+   "Download Brochure", button "Download". Contact end cards are trimmed off. Posters load first; a
+   video loads only when played, and playing one pauses the others. */
+const VIDEO_ADS = [
+  { s: 'nambiar-bannerghatta-01', c: 'Nambiar Bannerghatta', t: 'Villa walkthrough', p: 'Walk through a villa at Nambiar Bannerghatta before you visit.' },
+  { s: 'nambiar-bannerghatta-02', c: 'Nambiar Bannerghatta', t: 'Inside a 4 BHK villa', p: 'Inside a 4 BHK villa, room by room.' },
+  { s: 'nikoo-homes-9-01', c: 'Nikoo Homes 9', t: 'Site-visit reel', p: 'What a site visit at Nikoo Homes 9 looks like.' },
+  { s: 'nikoo-homes-9-04', c: 'Nikoo Homes 9', t: 'Interiors', p: 'The interiors at Nikoo Homes 9, up close.' },
+  { s: 'nambiar-bannerghatta-03', c: 'Nambiar Bannerghatta', t: '298 villas', p: '298 villas off Bannerghatta Road. See the layout.' },
+  { s: 'nikoo-homes-9-02', c: 'Nikoo Homes 9', t: 'Show apartment tour', p: 'Tour the show apartment at Nikoo Homes 9.' },
+  { s: 'nikoo-homes-9-03', c: 'Nikoo Homes 9', t: '71% carpet area', p: '71% carpet area. Here is what that means in your home.' },
+  { s: 'urbanrise-poe-01', c: 'Urbanrise Paradise on Earth', t: 'Green living', p: 'Green living at Urbanrise Paradise on Earth.' },
+  { s: 'brigade-granada-01', c: 'Brigade Granada', t: 'Amenities from above', p: 'Every amenity at Brigade Granada, from above.' },
+  { s: 'netri-k3-01', c: 'Netri Academy', t: 'Word for word', p: 'Word for word: how students learn at Netri Academy.', edu: true },
+  { s: 'netri-k3-02', c: 'Netri Academy', t: 'Watcher to maker', p: 'From watcher to maker at Netri Academy.', edu: true },
+  { s: 'netri-k3-03', c: 'Netri Academy', t: 'Right here in Yelahanka', p: 'Right here in Yelahanka. Netri Academy.', edu: true },
+];
+const VAD_TABS = [
+  { k: 'mix', l: 'All placements' },
+  { k: 'ig', l: 'Instagram Reels' },
+  { k: 'fb', l: 'Facebook feed' },
+  { k: 'yt', l: 'YouTube Shorts' },
+];
+const VAD_CYCLE = ['ig', 'fb', 'yt'];
+const VAD_NET = { ig: 'Meta · Instagram Reels', fb: 'Meta · Facebook feed', yt: 'Google · YouTube Shorts' };
+
+const vadIcon = (d) => React.createElement('svg', { viewBox: '0 0 24 24', width: 22, height: 22, 'aria-hidden': true, fill: 'none', stroke: 'currentColor', strokeWidth: 1.8, strokeLinecap: 'round', strokeLinejoin: 'round' }, React.createElement('path', { d }));
+const VAD_ICONS = {
+  heart: 'M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z',
+  comment: 'M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.2A8 8 0 1 1 20 12z',
+  share: 'M21 4 10 14M21 4l-7 17-4-7-7-4 18-6z',
+  like: 'M7 10v10H4V10h3zm0 0 4-7a2 2 0 0 1 3 2l-1 5h6a2 2 0 0 1 2 2.3l-1.2 6A2 2 0 0 1 17.8 20H7',
+  dislike: 'M17 14V4h3v10h-3zm0 0-4 7a2 2 0 0 1-3-2l1-5H5a2 2 0 0 1-2-2.3l1.2-6A2 2 0 0 1 6.2 4H17',
+};
+
+function VadCard({ v, place }) {
+  const ref = useRef(null);
+  const [playing, setPlaying] = useState(false);
+  const [muted, setMuted] = useState(false);
+  const headline = v.edu ? v.c : 'Download Brochure';
+  const cta = v.edu ? 'Learn more' : 'Download';
+  const initials = v.c.split(' ').map((w) => w[0]).slice(0, 2).join('');
+  const toggle = () => {
+    const el = ref.current; if (!el) return;
+    if (el.paused) {
+      document.querySelectorAll('.qd-vads video').forEach((o) => { if (o !== el) o.pause(); });
+      el.muted = muted; el.play().catch(() => {});
+    } else el.pause();
+  };
+  const mute = (e) => { e.stopPropagation(); const el = ref.current; const m = !muted; setMuted(m); if (el) el.muted = m; };
+  const avatar = React.createElement('span', { className: 'qd-vad-av', 'aria-hidden': true }, initials);
+  const video = React.createElement('div', { className: 'qd-vad-media' }
+    , React.createElement('video', { ref, src: `/videoads/${v.s}.mp4`, poster: `/videoads/${v.s}.webp`, playsInline: true, loop: true,
+        preload: 'none', onPlay: () => setPlaying(true), onPause: () => setPlaying(false), 'aria-label': `${v.c} video ad: ${v.t}` })
+    , React.createElement('button', { type: 'button', className: 'qd-vad-play' + (playing ? ' is-on' : ''), onClick: toggle,
+        'aria-label': (playing ? 'Pause ' : 'Play ') + v.c + ' ad: ' + v.t }
+      , React.createElement('span', { className: 'qd-vad-playdot', 'aria-hidden': true }, playing ? '❚❚' : '▶'))
+    , React.createElement('button', { type: 'button', className: 'qd-vad-mute', onClick: mute, 'aria-label': muted ? 'Unmute' : 'Mute' }, muted ? '🔇' : '🔊')
+    , place === 'ig' && React.createElement(React.Fragment, null
+      , React.createElement('span', { className: 'qd-vad-top' }, 'Reels')
+      , React.createElement('div', { className: 'qd-vad-rail', 'aria-hidden': true }, vadIcon(VAD_ICONS.heart), vadIcon(VAD_ICONS.comment), vadIcon(VAD_ICONS.share))
+      , React.createElement('div', { className: 'qd-vad-over' }
+        , React.createElement('div', { className: 'qd-vad-who' }, avatar, React.createElement('b', null, v.c))
+        , React.createElement('span', { className: 'qd-vad-sp' }, 'Sponsored')
+        , React.createElement('p', null, v.p)
+        , React.createElement('span', { className: 'qd-vad-ctabar' }, cta, React.createElement('i', { 'aria-hidden': true }, '›'))))
+    , place === 'yt' && React.createElement(React.Fragment, null
+      , React.createElement('span', { className: 'qd-vad-top yt' }, React.createElement('i', { 'aria-hidden': true }, '▶'), 'Shorts')
+      , React.createElement('div', { className: 'qd-vad-rail', 'aria-hidden': true }, vadIcon(VAD_ICONS.like), vadIcon(VAD_ICONS.dislike), vadIcon(VAD_ICONS.comment), vadIcon(VAD_ICONS.share))
+      , React.createElement('div', { className: 'qd-vad-over' }
+        , React.createElement('p', null, v.p)
+        , React.createElement('div', { className: 'qd-vad-who' }, avatar, React.createElement('b', null, v.c), React.createElement('span', { className: 'qd-vad-badge' }, 'Sponsored'))
+        , React.createElement('span', { className: 'qd-vad-ytcta' }, cta)))
+  );
+  return React.createElement('figure', { className: 'qd-vad is-' + place, role: 'listitem' }
+    , place === 'fb' ? React.createElement('div', { className: 'qd-vad-fb' }
+        , React.createElement('div', { className: 'qd-vad-fbhead' }, avatar
+          , React.createElement('div', null, React.createElement('b', null, v.c), React.createElement('span', null, 'Sponsored · ', React.createElement('span', { 'aria-hidden': true }, '🌐'))))
+        , React.createElement('p', { className: 'qd-vad-fbtext' }, v.p)
+        , video
+        , React.createElement('div', { className: 'qd-vad-fbfoot' }
+          , React.createElement('div', null, React.createElement('small', null, 'FORM ON FACEBOOK'), React.createElement('b', null, headline))
+          , React.createElement('span', { className: 'qd-vad-fbbtn' }, cta)))
+      : React.createElement('div', { className: 'qd-vad-phone' }, video)
+    , React.createElement('figcaption', null, React.createElement('em', null, VAD_NET[place]), React.createElement('strong', null, v.c), React.createElement('span', null, v.t))
+  );
+}
+
+function VideoAdsStrip() {
+  const [tab, setTab] = useState('mix');
+  const trackRef = useRef(null);
+  const [edge, setEdge] = useState({ l: false, r: true });
+  /* More-to-the-right cue (owner, 1 Dec 2026): a slow drift to the right while the strip is in
+     view, which stops for good once the visitor touches, scrolls, hovers or plays a video; edge
+     fades and arrow buttons say the row continues. Off for prefers-reduced-motion. */
+  useEffect(() => {
+    const el = trackRef.current; if (!el) return;
+    const upd = () => setEdge({ l: el.scrollLeft > 8, r: el.scrollLeft + el.clientWidth < el.scrollWidth - 8 });
+    upd();
+    el.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd);
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let inView = false, stopped = still, hover = false, raf = 0, last = 0, acc = 0, dir = 1, idleUntil = 0;
+    /* snapping would pull each 1 px step back, so it is off while the strip drifts */
+    if (!still) el.style.scrollSnapType = 'none';
+    /* Owner, 2 Dec 2026: keep drifting. A touch, wheel or key only pauses it for a few seconds. */
+    const stop = () => { idleUntil = performance.now() + 4000; };
+    const step = (t) => {
+      raf = requestAnimationFrame(step);
+      const dt = last ? Math.min(250, t - last) : 0; last = t;
+      if (stopped || hover || !inView || document.hidden || t < idleUntil) return;
+      if ([...el.querySelectorAll('video')].some((v) => !v.paused)) return;
+      acc += dt * 0.018 * dir;                       // ~18 px a second: slow, but always moving
+      const whole = Math.trunc(acc);
+      if (whole) { el.scrollLeft += whole; acc -= whole; }
+      if (el.scrollLeft + el.clientWidth >= el.scrollWidth - 2) dir = -1;
+      else if (el.scrollLeft <= 0) dir = 1;
+    };
+    const io = new IntersectionObserver(([en]) => { inView = en.isIntersecting; }, { threshold: 0.4 });
+    io.observe(el);
+    const on = () => { hover = true; }, off = () => { hover = false; };
+    el.addEventListener('pointerenter', on); el.addEventListener('pointerleave', off);
+    ['pointerdown', 'wheel', 'touchstart', 'keydown'].forEach((e) => el.addEventListener(e, stop, { passive: true }));
+    raf = requestAnimationFrame(step);
+    return () => { cancelAnimationFrame(raf); io.disconnect(); el.removeEventListener('scroll', upd); window.removeEventListener('resize', upd);
+      el.removeEventListener('pointerenter', on); el.removeEventListener('pointerleave', off);
+      ['pointerdown', 'wheel', 'touchstart', 'keydown'].forEach((e) => el.removeEventListener(e, stop)); };
+  }, []);
+  const nudge = (d) => { const el = trackRef.current; if (!el) return; const card = el.querySelector('.qd-vad'); el.scrollBy({ left: d * ((card ? card.offsetWidth : 260) + 18) * 2, behavior: 'smooth' }); };
+  return (
+    React.createElement('div', { className: "qd-vads relative z-10", 'aria-labelledby': "qd-vads-title",}
+      , React.createElement('div', { className: "qd-vads-head",}
+        , React.createElement('div', null
+          , React.createElement('h3', { id: "qd-vads-title",}, "The video ads you'll get")
+          , React.createElement('p', null, "This is what your Meta and Google ads look like: on Instagram Reels, in the Facebook feed and on YouTube Shorts. Every one is a recent client ad. Tap to play with sound."))
+        , React.createElement('div', { className: 'qd-vads-tabs', role: 'group', 'aria-label': 'Ad placement' }
+          , VAD_TABS.map((t) => React.createElement('button', { key: t.k, type: 'button', 'aria-pressed': tab === t.k, className: tab === t.k ? 'is-on' : '', onClick: () => setTab(t.k) }, t.l)))
+      )
+      , React.createElement('div', { className: 'qd-vads-wrap' + (edge.l ? ' has-l' : '') + (edge.r ? ' has-r' : ''),}
+        , React.createElement('div', { ref: trackRef, className: "qd-vads-track", role: "list", tabIndex: 0, 'aria-label': "Video ads, scroll sideways for more",}
+          , VIDEO_ADS.map((v, i) => React.createElement(VadCard, { key: v.s + tab, v, place: tab === 'mix' ? VAD_CYCLE[i % 3] : tab }))
+        )
+        , React.createElement('button', { type: 'button', className: 'qd-vads-arrow is-l', onClick: () => nudge(-1), 'aria-label': 'Previous video ads', disabled: !edge.l,}, '‹')
+        , React.createElement('button', { type: 'button', className: 'qd-vads-arrow is-r', onClick: () => nudge(1), 'aria-label': 'More video ads', disabled: !edge.r,}, '›')
+      )
+      , React.createElement('p', { className: 'qd-vads-hint', 'aria-hidden': true,}, edge.r ? '12 ads · swipe or use the arrows for more →' : '12 ads · you’ve reached the end')
+    )
+  );
+}
+
 function AdReelSection() {
   return (
     React.createElement('section', { id: "adreel", className: "relative overflow-hidden px-4 sm:px-7 md:px-10 pb-20 sm:pb-24"      ,
@@ -4632,6 +4922,8 @@ function AdReelSection() {
       , React.createElement('div', { className: "adreel-stage relative mt-12 sm:mt-16"   ,}
         , React.createElement(AdReelCarousel, null )
       )
+
+      , React.createElement(VideoAdsStrip, null )
 
       , React.createElement('p', { className: "relative z-10 font-body text-center mx-auto mt-9 max-w-2xl"      ,
          style: { color: 'rgba(var(--ink-rgb),0.7)', fontSize: 'var(--fs-text)', lineHeight: 1.55 },}, "Selected AI pipeline creatives across Meta and Google — capacity, not a daily quota."
@@ -4693,6 +4985,19 @@ function PricingCalculator({ market }) {
     'data-qd-estimate': "", 'data-market': market, 'data-source': market === 'dubai' ? 'dubai:pricing' : 'home:pricing' });
 }
 
+/* Pricing (owner, 2 Dec 2026): no name/phone gate. The ad-spend forecast and the retainer sit side by side
+   (js/forecast/widget.js); the call is optional and opens the same enquiry dialog. */
+function PricingForecast({ market } = {}) {
+  const host = React.useRef(null);
+  React.useEffect(() => {
+    const mount = () => { if (window.QDForecastWidget && host.current && host.current.parentNode) window.QDForecastWidget.mountAll(host.current.parentNode); };
+    mount();
+    window.addEventListener('qd-forecast-ready', mount);
+    return () => window.removeEventListener('qd-forecast-ready', mount);
+  }, []);
+  return React.createElement('div', { ref: host, id: "calculator", className: "mt-10 sm:mt-12", 'data-qd-forecast': "", 'data-market': market || 'india' });
+}
+
 function PricingSection() {
   return (
     React.createElement('section', { id: "pricing", className: "relative px-4 sm:px-7 md:px-10 pb-20 sm:pb-24 md:pb-28"      ,
@@ -4710,16 +5015,16 @@ function PricingSection() {
           , React.createElement('h2', { className: "font-black uppercase" ,
               style: { color: 'var(--ink)', fontSize: 'clamp(2.3rem, 8.5vw, 118px)', lineHeight: 0.9 },}, "Pricing")
           , React.createElement('p', { className: "font-light max-w-2xl mx-auto mt-3"   ,
-             style: { color: 'rgba(var(--ink-rgb),0.92)', fontSize: 'var(--fs-text-lg)' },}, "Your fee depends on who you are and how many campaigns you run. Share your name and number and the calculator opens with your monthly price."
+             style: { color: 'rgba(var(--ink-rgb),0.92)', fontSize: 'var(--fs-text-lg)' },}, "Enter your monthly ad spend. See the leads, site visits and bookings it can deliver, and what we charge to deliver them. No form to fill."
 
 
           )
         )
 
-        , React.createElement(PricingCalculator, { market: "india",} )
+        , React.createElement(PricingForecast, null )
 
         , React.createElement('p', { className: "font-body text-center mx-auto mt-8 max-w-2xl"    ,
-           style: { color: 'rgba(var(--ink-rgb),0.74)', fontSize: 'var(--fs-text)', lineHeight: 1.55 },}, "Media spend is billed to you directly by Meta and Google, never through us. Every project is checked for RERA registration before a single ad goes live."
+           style: { color: 'rgba(var(--ink-rgb),0.74)', fontSize: 'var(--fs-text)', lineHeight: 1.55 },}, "Minimum engagement: 4 months. We work with you for at least four months, or we do not take the work on, because real results take that long. Media spend is billed to you directly by Meta and Google, never through us. Every project is checked for RERA registration before a single ad goes live."
 
 
         )
@@ -4750,14 +5055,25 @@ function PricingSection() {
  */
 const LEAD_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzfTd1BieV-6g4OFB99RTufHTYxhFdS9J0w3qHik2IxxPDlJ2ss8Xkugcs10VINJBKb/exec';
 
-/* Owner, 1 Dec 2026: we work with ₹5L+/month ad spend; the lowest band is kept so smaller enquiries show themselves. */
+/* Owner, 2 Dec 2026: no option below ₹5L/month ad spend in the form. */
 const BUDGET_BANDS = [
-  'Under ₹5L / month',
   '₹5L – ₹10L / month',
   '₹10L – ₹25L / month',
   '₹25L+ / month',
   'Not decided yet',
 ];
+
+
+/* One-tap WhatsApp to QDnCo, pre-filled with whatever the visitor already typed (owner CRO, 2 Dec 2026). */
+function waLink(lead) {
+  const bits = ['Hi QDnCo, I would like a marketing plan for my project.'];
+  if (lead) {
+    if (lead.name) bits.push('Name: ' + lead.name);
+    if (lead.project && lead.project !== 'Not given') bits.push('Project: ' + lead.project);
+    if (lead.budget) bits.push('Monthly ad spend: ' + lead.budget);
+  }
+  return 'https://wa.me/918861179992?text=' + encodeURIComponent(bits.join('\n'));
+}
 
 const LeadCtx = React.createContext({ open: () => {} });
 const useLead = () => React.useContext(LeadCtx);
@@ -4776,6 +5092,7 @@ function LeadFormCore({ onClose, embedded = false, firstRef }) {
   const first = firstRef || localFirst;
   const pending = useRef(null);
   const inFlight = useRef(false);
+  const lastLead = useRef(null);
 
   const submit = async (e) => {
     e.preventDefault();
@@ -4788,6 +5105,10 @@ function LeadFormCore({ onClose, embedded = false, firstRef }) {
       setState('error');
       return;
     }
+    /* Project and location are optional for the visitor (owner, 2 Dec 2026); the backends still expect a value. */
+    if (!String(lead.project || '').trim()) lead.project = 'Not given';
+    if (!String(lead.catchment || '').trim()) lead.catchment = 'Not given';
+    lastLead.current = { name: lead.name, phone: lead.phone, project: lead.project, budget: lead.budget };
     Object.assign(lead, QDLeadCapture.context(window.location.href, document.referrer));
     const signature = JSON.stringify(lead);
     if (!pending.current || pending.current.signature !== signature) {
@@ -4811,7 +5132,8 @@ function LeadFormCore({ onClose, embedded = false, firstRef }) {
       setState('done');
       if (window.gtag) window.gtag('event', 'generate_lead', { form_name: 'phase0', site_region: location.pathname.indexOf('/dubai/') === 0 ? 'dubai' : 'india' });
     } catch (error) {
-      setErr('We could not confirm receipt. Your details are still here; you can retry or email us.');
+      setErr('We could not confirm receipt. Your details are still here; you can retry, send them on WhatsApp or email us.');
+      if (window.gtag) window.gtag('event', 'lead_form_error', { form_name: 'phase0', site_region: location.pathname.indexOf('/dubai/') === 0 ? 'dubai' : 'india' });
       setState('error');
     } finally {
       inFlight.current = false;
@@ -4832,9 +5154,9 @@ function LeadFormCore({ onClose, embedded = false, firstRef }) {
           )
         ) : (
           React.createElement('form', { onSubmit: submit, noValidate: false,}
-            , React.createElement('p', { className: "lead-eyebrow",}, "Phase 0" )
+            , React.createElement('p', { className: "lead-eyebrow",}, "Free marketing plan" )
             , React.createElement('h3', { id: "lead-title", className: "lead-title",}, "Tell us about the project."    )
-            , React.createElement('p', { className: "lead-sub",}, "Tell us about the project so we can assess the right next step."
+            , React.createElement('p', { className: "lead-sub",}, "Within 24 hours you get a campaign plan, a pricing estimate and a call with our team."
 
             )
 
@@ -4850,13 +5172,13 @@ function LeadFormCore({ onClose, embedded = false, firstRef }) {
             )
 
             , React.createElement('label', { className: "lead-field",}
-              , React.createElement('span', null, "Project")
-              , React.createElement('input', { name: "project", required: true, maxLength: 200, placeholder: "Name of the project or company"     ,} )
+              , React.createElement('span', null, "Project (optional)")
+              , React.createElement('input', { name: "project", maxLength: 200, placeholder: "Name of the project or company"     ,} )
             )
 
             , React.createElement('label', { className: "lead-field",}
-              , React.createElement('span', null, "Catchment")
-              , React.createElement('input', { name: "catchment", required: true, maxLength: 200, placeholder: "Sarjapur, North Bangalore, Mysore…"   ,} )
+              , React.createElement('span', null, "Location (optional)")
+              , React.createElement('input', { name: "catchment", maxLength: 200, placeholder: "Sarjapur, North Bangalore, Mysore…"   ,} )
             )
 
             , React.createElement('label', { className: "lead-field",}
@@ -4867,12 +5189,14 @@ function LeadFormCore({ onClose, embedded = false, firstRef }) {
               )
             )
 
-            , state === 'error' && React.createElement('p', { className: "lead-error", role: "alert",}, err, " " , React.createElement('a', { href: "mailto:qdnco01@gmail.com",}, "Email qdnco01@gmail.com" ), ".")
+            , state === 'error' && React.createElement('p', { className: "lead-error", role: "alert",}, err, " " , React.createElement('a', { href: waLink(lastLead.current), target: "_blank", rel: "noreferrer noopener",}, "Send on WhatsApp"), " · ", React.createElement('a', { href: "mailto:qdnco01@gmail.com",}, "Email qdnco01@gmail.com" ), ".")
 
             , React.createElement('button', { type: "submit", className: "lead-submit", disabled: state === 'sending',}
-              , state === 'sending' ? 'Sending…' : 'Book a Phase 0 call'
+              , state === 'sending' ? 'Sending…' : 'Get my free plan'
               , state !== 'sending' && React.createElement(ArrowUpRight, { className: "h-4 w-4" ,} )
             )
+            , React.createElement('a', { className: "lead-wa", href: waLink(null), target: "_blank", rel: "noreferrer noopener",
+                onClick: () => { if (window.gtag) window.gtag('event', 'whatsapp_click', { location: 'lead_form', site_region: location.pathname.indexOf('/dubai/') === 0 ? 'dubai' : 'india' }); },}, "Prefer WhatsApp? Message us in one tap")
             , React.createElement('p', { className: "lead-fine",}, "Your details are used to respond to this enquiry. Campaign tags and the referring site, when available, help us understand where it came from. No newsletter signup."
 
             )
@@ -4889,6 +5213,7 @@ function LeadDialog({ open, onClose }) {
      scrolling — the three things a dialog has to get right. */
   useEffect(() => {
     if (!open) return;
+    if (window.gtag) window.gtag('event', 'lead_form_open', { form_name: 'phase0', site_region: location.pathname.indexOf('/dubai/') === 0 ? 'dubai' : 'india' });
     const onKey = (e) => { if (e.key === 'Escape') onClose(); };
     document.addEventListener('keydown', onKey);
     const prev = document.body.style.overflow;
@@ -4972,10 +5297,10 @@ function LeadFloatingCta() {
     React.createElement('button', { type: "button", onClick: open,
             className: `lead-fab${show ? ' is-in' : ''}${mini ? ' is-mini' : ''}`,
             'aria-hidden': !show, tabIndex: show ? 0 : -1,
-            'aria-label': "Book a Phase 0 call"    ,}
+            'aria-label': "Get my free plan"    ,}
       , React.createElement('span', { className: "lead-fab-dot",} )
-      , React.createElement('span', { className: "lead-fab-label",}, "Book a Phase 0 call"    )
-      , React.createElement('span', { className: "lead-fab-short", 'aria-hidden': "true",}, "P0")
+      , React.createElement('span', { className: "lead-fab-label",}, "Get my free plan"    )
+      , React.createElement('span', { className: "lead-fab-short", 'aria-hidden': "true",}, "Plan")
       , React.createElement(ArrowUpRight, { className: "lead-fab-arrow h-4 w-4"  ,} )
     )
   );
@@ -4985,6 +5310,8 @@ function LeadFloatingCta() {
 function LeadProvider({ children }) {
   const [open, setOpen] = useState(false);
   const api = React.useMemo(() => ({ open: () => setOpen(true) }), []);
+  /* Plain-JS widgets (the pricing forecast) open the same dialog with this event. */
+  useEffect(() => { const o = () => setOpen(true); window.addEventListener('qd-open-lead', o); return () => window.removeEventListener('qd-open-lead', o); }, []);
 
   /* Every in-page link that pointed at #contact becomes a form opener, so the
      CTAs already scattered through the page all funnel here without each one

@@ -88,6 +88,16 @@
     const vyostra = settings.vyostra === undefined ? VYOSTRA : settings.vyostra;
     const sends = [sendToSheet(fetcher, endpoint, lead, timeoutMs)];
     if (vyostra) sends.push(sendToVyostra(fetcher, vyostra, lead, timeoutMs));
+    // Report which destination took the lead (GA4 'lead_delivery'), so a broken sheet or CRM path is
+    // visible in analytics even while the visitor sees "received" from the other one (2 Dec 2026).
+    Promise.allSettled(sends).then((results) => {
+      const gtag = root.gtag;
+      if (typeof gtag !== 'function') return;
+      gtag('event', 'lead_delivery', {
+        sheet: results[0].status === 'fulfilled' ? 'ok' : 'failed',
+        crm: vyostra ? (results[1].status === 'fulfilled' ? 'ok' : 'failed') : 'off',
+      });
+    });
     try {
       return await Promise.any(sends);
     } catch (_) {

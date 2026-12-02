@@ -1,0 +1,245 @@
+// @ts-check
+/**
+ * Pricing section (owner, 2 Dec 2026): no gate. Two boxes side by side, India (₹) or Dubai (AED) from data-market.
+ *   Left:  "What your ad spend can deliver": Meta and Google monthly spend and the average price per unit in,
+ *          4-month projection out (leads, qualified leads, site visits, bookings), from js/forecast/engine.js.
+ *   Right: "What we charge to deliver it": the retainer from js/estimate/catalog.js (one source of truth for
+ *          prices), optional services, the 4-month revenue pipeline and ROAS on ad spend (retainer excluded),
+ *          and an optional "send me this forecast" capture (name + WhatsApp) that goes through QDLeadCapture.
+ * Mounts on every <div data-qd-forecast data-market="india|dubai">.
+ */
+(function () {
+  'use strict';
+  const G = /** @type {any} */ (globalThis);
+  const F = G.QDForecast;
+  if (!F) return;
+  const CAT = () => G.QDEstimateCatalog;
+
+  const MK = {
+    india: {
+      cur: '₹', tax: 'GST', taxPct: '18%', feeTax: '+ GST',
+      spend: { meta: 250000, google: 250000, max: 3000000, step: 50000 },
+      chips: [500000, 1000000, 1500000, 2500000],
+      price: { def: 15000000, min: 2000000, max: 1500000000, hint: 'What a home or plot sells for (up to ₹150 Cr)' },
+      visit: 'Site visits', book: 'Bookings', min: 500000, endpointMarket: 'India',
+      how: [
+        '18% of the ad spend you enter goes to GST. The rest is what actually reaches Meta and Google.',
+        'Cost per lead falls as campaigns learn, to about ₹550 (Meta and Google blended) by Month 4.',
+        'A lead is qualified only when location, configuration and budget all match: 40% in Month 1, rising to 60% by Month 4.',
+        '10% of qualified leads come for a site visit, and 10% of site visits book.',
+        'We add up each month’s bookings, then reduce the total by 20%. Revenue pipeline = that number × your average price per unit.',
+        'ROAS = revenue pipeline ÷ the ad spend you entered. Our fee is never counted. Month 1 is a part month: setup takes 10–14 days.',
+        'Example at ₹5 lakh a month: ₹4.1 lakh after GST → Month 4 ≈ 745 leads → 447 qualified → 44 site visits → 4 bookings. Months 1–4 give 1 + 2 + 3 + 4 = 10, so 8 after the 20% cut.',
+      ],
+      foot: 'Ad spend is paid by you directly to Meta and Google, never through us. Fees exclude 18% GST. No call needed to see these numbers.',
+    },
+    dubai: {
+      cur: 'AED ', tax: 'VAT', taxPct: '5%', feeTax: '+ VAT',
+      spend: { meta: 8000, google: 12000, max: 150000, step: 1000 },
+      chips: [20000, 40000, 60000, 100000],
+      price: { def: 2000000, min: 500000, max: 60000000, hint: 'What a home or unit sells for (up to AED 60M)' },
+      visit: 'Meetings / viewings', book: 'Deals', min: 19000, endpointMarket: 'Dubai',
+      how: [
+        '5% of the ad spend you enter goes to UAE VAT. The rest is what actually reaches Meta and Google.',
+        'Cost per enquiry, from our Dubai plans: Meta about AED 400 falling to AED 375, Google about AED 650 falling to AED 600.',
+        'A lead is qualified only when it matches the brief (owner or buyer, community, value, timeline, consent): 30% in Month 1, rising to 40%.',
+        'About 40% of qualified leads reach a meeting or viewing, and about one in three of those signs.',
+        'We add up each month’s deals, then reduce the total by 20%. Revenue pipeline = that number × your average price per unit.',
+        'ROAS = revenue pipeline ÷ the ad spend you entered. Our fee is never counted. Month 1 is a part month: setup takes 10–14 days.',
+      ],
+      foot: 'Ad spend is paid by you directly to Meta and Google, never through us. Fees exclude 5% VAT. No call needed to see these numbers.',
+    },
+  };
+
+  const h = (tag, attrs, kids) => {
+    const el = document.createElement(tag);
+    for (const k in attrs || {}) { if (k === 'text') el.textContent = attrs[k]; else el.setAttribute(k, attrs[k]); }
+    (kids || []).forEach((c) => c && el.append(c));
+    return el;
+  };
+  let uid = 0;
+
+  function fmt(market) {
+    if (market === 'dubai') {
+      const full = (n) => 'AED ' + Math.round(n).toLocaleString('en-US');
+      const short = (n) => n >= 1e6 ? 'AED ' + (n / 1e6).toFixed(n >= 1e7 ? 0 : 1).replace(/\.0$/, '') + 'M' : n >= 1e4 ? 'AED ' + Math.round(n / 1e3) + 'K' : full(n);
+      return { full, short, num: (n) => Math.round(n).toLocaleString('en-US') };
+    }
+    const full = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
+    const trim = (x) => (x.indexOf('.') >= 0 ? x.replace(/0+$/, '').replace(/\.$/, '') : x);   // only decimal zeros
+    const short = (n) => n >= 1e7 ? '₹' + Number(trim((n / 1e7).toFixed(n >= 1e8 ? 0 : 2))).toLocaleString('en-IN', { maximumFractionDigits: 2 }) + ' Cr'
+      : n >= 1e5 ? '₹' + trim((n / 1e5).toFixed(n >= 1e6 ? 1 : 2)) + ' L' : full(n);
+    return { full, short, num: (n) => Math.round(n).toLocaleString('en-IN') };
+  }
+
+  function field(id, label, hint, cur, per) {
+    const wrap = h('div', { class: 'qdf-field' });
+    const top = h('div', { class: 'qdf-field-top' }, [h('label', { for: id, text: label }), h('span', { class: 'qdf-hint', text: hint })]);
+    const input = /** @type {HTMLInputElement} */ (h('input', { id, type: 'text', inputmode: 'numeric', autocomplete: 'off' }));
+    const box = h('div', { class: 'qdf-money' }, [h('span', { text: cur.trim(), 'aria-hidden': 'true' }), input, h('span', { class: 'qdf-per', text: per })]);
+    const range = /** @type {HTMLInputElement} */ (h('input', { type: 'range', 'aria-label': label + ' slider' }));
+    wrap.append(top, box, range);
+    return { wrap, input, range };
+  }
+
+  function mount(host) {
+    if (host.dataset.qdfMounted) return;
+    const market = host.dataset.market === 'dubai' ? 'dubai' : 'india';
+    const C = MK[market], f = fmt(market);
+    const cat = CAT();
+    const svc = (id, fb) => { const s = cat && cat.services ? cat.services.find((x) => x.id === id) : null; return s ? { ...fb, ...s } : fb; };
+    const rate = (s) => (market === 'dubai' ? s.aedRate || Math.round(s.rate / 26) : s.rate);
+    const ADS = svc('ads', { label: 'Facebook, Instagram & Google ads', rate: 250000, aedRate: 9500, includes: [] });
+    const EXTRAS = [svc('seo', { id: 'seo', label: 'Organic marketing (Google search, Maps & AI search)', rate: 100000, aedRate: 3800 }),
+      svc('social', { id: 'social', label: 'Social media', rate: 100000, aedRate: 3800 }),
+      svc('website', { id: 'website', label: 'Brand website + basic SEO (one-time)', rate: 100000, aedRate: 3800, oneTime: true })];
+    const MIN = market === 'dubai' ? ((cat && cat.minAdSpendAed) || C.min) : ((cat && cat.minAdSpendInr) || C.min);
+    host.dataset.qdfMounted = '1';
+    const n = ++uid;
+    let meta = C.spend.meta, google = C.spend.google, price = C.price.def;
+    const extras = new Set();
+
+    // ---------- left: projection
+    const left = h('section', { class: 'qdf-card qdf-left', 'aria-labelledby': 'qdf-h1-' + n });
+    left.append(h('p', { class: 'qdf-eyebrow', text: 'Step 1 · your ad spend' }),
+      h('h3', { id: 'qdf-h1-' + n, text: 'What your ad spend can deliver' }),
+      h('p', { class: 'qdf-lede', text: 'Put in what you plan to spend on Meta and Google each month, and what a unit sells for. See the leads, qualified leads, ' + C.visit.toLowerCase() + ' and ' + C.book.toLowerCase() + ' it can produce over four months.' }));
+    const fm = field('qdf-meta-' + n, 'Meta ads', 'Facebook + Instagram', C.cur, 'a month');
+    const fg = field('qdf-google-' + n, 'Google ads', 'Search + YouTube', C.cur, 'a month');
+    const fp = field('qdf-price-' + n, 'Average price per unit', C.price.hint, C.cur, 'per unit');
+    fp.wrap.classList.add('qdf-pricefield');
+    for (const x of [fm, fg]) { x.range.min = '0'; x.range.max = String(C.spend.max); x.range.step = String(C.spend.step); }
+    // the price slider is logarithmic: fine control at everyday prices, still reaching the top of the range
+    const L0 = Math.log(C.price.min), L1 = Math.log(C.price.max);
+    fp.range.min = '0'; fp.range.max = '1000'; fp.range.step = '1';
+    const toPos = (p) => String(Math.round(1000 * (Math.log(Math.min(C.price.max, Math.max(C.price.min, p))) - L0) / (L1 - L0)));
+    const fromPos = (v) => { const raw = Math.exp(L0 + (Number(v) / 1000) * (L1 - L0)); const mag = Math.pow(10, Math.floor(Math.log10(raw)) - 1); return Math.round(raw / mag) * mag; };
+    const chips = h('div', { class: 'qdf-chips', role: 'group', 'aria-label': 'Quick monthly totals' });
+    C.chips.forEach((t) => {
+      const b = h('button', { type: 'button', text: f.short(t) + '/mo' });
+      b.addEventListener('click', () => { const share = market === 'dubai' ? 0.4 : 0.5; meta = Math.round(t * share); google = t - meta; sync(); track(); });
+      chips.append(b);
+    });
+    const warn = h('p', { class: 'qdf-warn', role: 'status' });
+    const tiles = h('div', { class: 'qdf-tiles' });
+    const table = h('div', { class: 'qdf-tablewrap' });
+    const det = h('details', { class: 'qdf-details' }, [h('summary', { text: 'Month by month' }), table]);
+    left.append(h('div', { class: 'qdf-fields' }, [fm.wrap, fg.wrap, fp.wrap]), chips, warn, tiles, det,
+      h('details', { class: 'qdf-details qdf-how' }, [h('summary', { text: 'How we calculate this' }), h('ul', {}, C.how.map((t) => h('li', { text: t })))]),
+      h('p', { class: 'qdf-foot', text: 'Planning projections, not guarantees.' }));
+
+    // ---------- right: retainer, revenue, optional capture
+    const right = h('section', { class: 'qdf-card qdf-right', 'aria-labelledby': 'qdf-h2-' + n });
+    right.append(h('p', { class: 'qdf-eyebrow', text: 'Step 2 · our fee' }), h('h3', { id: 'qdf-h2-' + n, text: 'What we charge to deliver it' }));
+    const base = h('div', { class: 'qdf-fee' }, [
+      h('div', {}, [h('strong', { text: ADS.label }), h('span', { text: 'Monthly retainer, per project' })]),
+      h('div', { class: 'qdf-price' }, [h('b', { text: f.full(rate(ADS)) }), h('span', { text: C.feeTax })]),
+    ]);
+    const inc = h('ul', { class: 'qdf-inc' }, (ADS.includes || []).map((t) => h('li', { text: t })));
+    const opt = h('fieldset', { class: 'qdf-opt' }, [h('legend', { text: 'Add if you need them' })]);
+    EXTRAS.forEach((x) => {
+      const id = 'qdf-x-' + x.id + '-' + n;
+      const cb = /** @type {HTMLInputElement} */ (h('input', { type: 'checkbox', id }));
+      cb.addEventListener('change', () => { if (cb.checked) extras.add(x.id); else extras.delete(x.id); render(); });
+      opt.append(h('label', { for: id, class: 'qdf-check' }, [cb, h('span', { text: x.label }), h('em', { text: f.full(rate(x)) + (x.oneTime ? ' one-time' : ' / month') })]));
+    });
+    const sums = h('dl', { class: 'qdf-sums' });
+    const rev = h('div', { class: 'qdf-rev', 'aria-live': 'polite' });
+
+    // optional capture: the forecast on WhatsApp (two fields; never required to see the numbers)
+    const cap = h('form', { class: 'qdf-capture', novalidate: 'true' });
+    const cName = /** @type {HTMLInputElement} */ (h('input', { name: 'name', placeholder: 'Your name', autocomplete: 'name', maxlength: '120', 'aria-label': 'Your name' }));
+    const cPhone = /** @type {HTMLInputElement} */ (h('input', { name: 'phone', type: 'tel', inputmode: 'tel', placeholder: market === 'dubai' ? '+971 50 000 0000' : '+91 98xxx xxxxx', autocomplete: 'tel', maxlength: '30', 'aria-label': 'WhatsApp number' }));
+    const cBtn = h('button', { type: 'submit', class: 'qdf-cta', text: 'Send me this forecast on WhatsApp ↗' });
+    const cMsg = h('p', { class: 'qdf-cap-msg', role: 'status' });
+    cap.append(h('p', { class: 'qdf-cap-k', text: 'Want this as a written forecast for your project?' }), h('div', { class: 'qdf-cap-row' }, [cName, cPhone]), cBtn, cMsg);
+    let sent = false;
+    cap.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (sent) return;
+      const name = cName.value.trim(), phone = cPhone.value.trim(), digits = phone.replace(/\D/g, '');
+      if (!name) { cMsg.textContent = 'Please add your name.'; cName.focus(); return; }
+      if (digits.length < 8 || digits.length > 15) { cMsg.textContent = 'Please add a WhatsApp number with country code.'; cPhone.focus(); return; }
+      const r = F.forecast(meta, google, price, market).total;
+      const summary = 'Meta ' + f.full(meta) + '/mo + Google ' + f.full(google) + '/mo; unit ' + f.full(price) + ' → ' + f.num(r.leads) + ' leads, ' + f.num(r.qualified) + ' qualified, ' + f.num(r.visits) + ' ' + C.visit.toLowerCase() + ', ' + f.num(r.bookings) + ' ' + C.book.toLowerCase() + ', pipeline ' + f.short(r.revenue) + ' (4 months)';
+      const LC = G.QDLeadCapture, endpoint = cat && cat.endpoint;
+      const lead = Object.assign({ name, phone, project: 'Pricing calculator forecast', catchment: C.endpointMarket, budget: f.short(meta + google) + ' / month', estimate: summary, source: market + ':pricing-forecast' },
+        LC ? LC.context(location.href, document.referrer) : {});
+      lead.request_id = LC ? LC.requestId() : String(Date.now()); lead.submitted = new Date().toISOString();
+      cBtn.setAttribute('disabled', 'true'); cMsg.textContent = 'Sending…';
+      try {
+        if (!LC || !endpoint) throw new Error('unavailable');
+        await LC.send(endpoint, lead);
+        sent = true; cMsg.textContent = 'Received. We’ll send your written forecast on WhatsApp.';
+        if (G.gtag) G.gtag('event', 'generate_lead', { form_name: 'pricing_forecast', site_region: market });
+      } catch (err) {
+        cBtn.removeAttribute('disabled');
+        const wa = 'https://wa.me/918861179992?text=' + encodeURIComponent('Hi QDnCo, please send my forecast: ' + summary + '. Name: ' + name);
+        cMsg.replaceChildren(document.createTextNode('We could not confirm receipt. '), h('a', { href: wa, target: '_blank', rel: 'noopener', text: 'Send it on WhatsApp instead' }), document.createTextNode('.'));
+      }
+    });
+    const call = h('button', { type: 'button', class: 'qdf-cta qdf-cta-ghost', text: 'Or book a call ↗' });
+    call.addEventListener('click', () => { window.dispatchEvent(new CustomEvent('qd-open-lead', { detail: { source: 'pricing-forecast', meta, google } })); });
+    right.append(base, inc, opt, sums, rev, cap, call, h('p', { class: 'qdf-foot', text: C.foot }));
+
+    host.replaceChildren(h('div', { class: 'qdf-grid' }, [left, right]));
+
+    // ---------- behaviour
+    const parse = (v, cap) => Math.max(0, Math.min(cap, Number(String(v).replace(/[^\d]/g, '')) || 0));
+    function sync() {
+      fm.input.value = f.num(meta); fg.input.value = f.num(google); fp.input.value = f.num(price);
+      fm.range.value = String(Math.min(meta, C.spend.max)); fg.range.value = String(Math.min(google, C.spend.max)); fp.range.value = toPos(price);
+      render();
+    }
+    const SPEND_CAP = C.spend.max * 20;
+    fm.input.addEventListener('input', () => { meta = parse(fm.input.value, SPEND_CAP); fm.range.value = String(Math.min(meta, C.spend.max)); render(); });
+    fg.input.addEventListener('input', () => { google = parse(fg.input.value, SPEND_CAP); fg.range.value = String(Math.min(google, C.spend.max)); render(); });
+    fp.input.addEventListener('input', () => { price = parse(fp.input.value, C.price.max); fp.range.value = toPos(price); render(); });
+    for (const x of [fm, fg, fp]) x.input.addEventListener('blur', () => { sync(); track(); });
+    fm.range.addEventListener('input', () => { meta = Number(fm.range.value); fm.input.value = f.num(meta); render(); });
+    fg.range.addEventListener('input', () => { google = Number(fg.range.value); fg.input.value = f.num(google); render(); });
+    fp.range.addEventListener('input', () => { price = fromPos(fp.range.value); fp.input.value = f.num(price); render(); });
+    for (const x of [fm, fg, fp]) x.range.addEventListener('change', track);
+    let tracked = '';
+    function track() {
+      const key = meta + '/' + google + '/' + price; if (key === tracked) return; tracked = key;
+      if (G.gtag) G.gtag('event', 'forecast_calculated', { meta_spend: meta, google_spend: google, total_spend: meta + google, unit_price: price, site_region: market });
+    }
+
+    function render() {
+      const r = F.forecast(meta, google, price, market), t = r.total, monthly = meta + google;
+      warn.textContent = monthly && monthly < MIN ? 'We take on projects spending ' + f.short(MIN) + ' a month or more. The numbers below still show what this budget can do.' : '';
+      tiles.replaceChildren(...[
+        [f.num(t.leads), 'Leads'], [f.num(t.qualified), 'Qualified leads'], [f.num(t.visits), C.visit], [f.num(t.bookings), C.book + ' (after 20% cut)'],
+      ].map(([v, k]) => h('div', { class: 'qdf-tile' }, [h('b', { text: v }), h('span', { text: k })])),
+      h('p', { class: 'qdf-tiles-note', text: 'Over 4 months on ' + f.short(t.spend) + ' of ad spend · ' + (t.visits ? 'about ' + f.full(Math.round(t.perVisit / 10) * 10) + ' of ad spend per ' + (market === 'dubai' ? 'meeting' : 'site visit') : 'enter a spend to see results') }));
+      const head = h('tr', {}, ['', 'Ad spend', 'Leads', 'Qualified', C.visit, C.book].map((x) => h('th', { scope: 'col', text: x })));
+      const body = r.rows.map((m) => h('tr', {}, [h('th', { scope: 'row' }, [document.createTextNode(m.label), m.note ? h('small', { text: m.note }) : null]),
+        h('td', { text: f.short(m.spend) }), h('td', { text: f.num(m.leads) }), h('td', { text: f.num(m.qualified) + ' · ' + Math.round(m.qualRate * 100) + '%' }),
+        h('td', { text: f.num(m.visits) }), h('td', { text: f.num(m.bookings) })]));
+      const foot = h('tr', { class: 'qdf-total' }, [h('th', { scope: 'row', text: '4 months' }), h('td', { text: f.short(t.spend) }), h('td', { text: f.num(t.leads) }), h('td', { text: f.num(t.qualified) }), h('td', { text: f.num(t.visits) }), h('td', { text: f.num(t.bookingsBefore) + ' → ' + f.num(t.bookings) + ' after 20%' })]);
+      table.replaceChildren(h('table', {}, [h('thead', {}, [head]), h('tbody', {}, [...body, foot])]));
+
+      const monthlyFee = rate(ADS) + EXTRAS.filter((x) => extras.has(x.id) && !x.oneTime).reduce((a, x) => a + rate(x), 0);
+      const oneTime = EXTRAS.filter((x) => extras.has(x.id) && x.oneTime).reduce((a, x) => a + rate(x), 0);
+      const row = (k, v, strong) => [h('dt', { class: strong ? 'is-strong' : '', text: k }), h('dd', { class: strong ? 'is-strong' : '', text: v })];
+      sums.replaceChildren(...row('Monthly retainer', f.full(monthlyFee) + ' ' + C.feeTax), ...(oneTime ? row('One-time', f.full(oneTime) + ' ' + C.feeTax) : []), ...row('Retainer, 4 months', f.short(monthlyFee * 4 + oneTime)));
+      rev.replaceChildren(
+        h('p', { class: 'qdf-rev-k', text: 'Projected revenue pipeline influenced in 4 months' }),
+        h('p', { class: 'qdf-rev-v', text: price && t.spend ? f.short(t.revenue) : 'Add your price per unit' }),
+        h('dl', { class: 'qdf-sums qdf-sums-tight' }, [
+          ...row('Ad spend, 4 months (' + C.tax + ' included)', f.short(t.spend)),
+          ...row('Of which ' + C.tax + ' (' + C.taxPct + ')', f.short(t.tax)),
+          ...row(C.book + ': ' + f.num(t.bookingsBefore) + ', less 20%', f.num(t.bookings)),
+          ...row('ROAS on ad spend', t.spend && price ? t.roas.toFixed(0) + '×' : '—', true),
+        ]),
+        h('p', { class: 'qdf-foot', text: 'Pipeline influenced, not booked sales. ROAS = pipeline ÷ ad spend; our retainer is not included.' }));
+    }
+    sync();
+  }
+
+  function mountAll(root) { (root || document).querySelectorAll('[data-qd-forecast]').forEach(mount); }
+  G.QDForecastWidget = { mountAll };
+  if (document.readyState !== 'loading') mountAll(); else document.addEventListener('DOMContentLoaded', () => mountAll());
+  window.dispatchEvent(new Event('qd-forecast-ready'));
+})();
