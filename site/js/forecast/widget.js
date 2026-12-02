@@ -27,9 +27,10 @@
         'Cost per lead falls as campaigns learn, to about ₹550 (Meta and Google blended) by Month 4.',
         'A lead is qualified only when location, configuration and budget all match: 40% in Month 1, rising to 60% by Month 4.',
         '10% of qualified leads come for a site visit, and 10% of site visits book.',
-        'We add up each month’s bookings, then reduce the total by 20%. Revenue pipeline = that number × your average price per unit.',
-        'ROAS = revenue pipeline ÷ the ad spend you entered. Our fee is never counted. Month 1 is a part month: setup takes 10–14 days.',
-        'Example at ₹5 lakh a month: ₹4.1 lakh after GST → Month 4 ≈ 745 leads → 447 qualified → 44 site visits → 4 bookings. Months 1–4 give 1 + 2 + 3 + 4 = 10, so 8 after the 20% cut.',
+        'Bookings follow site visits by about a month, so each month’s bookings come from the previous month’s site visits. Revenue pipeline = bookings × your average price per unit.',
+        'Month 1 is mostly setup: about two weeks for the market research report, governance, creatives and your approvals, access to your assets and the marketing-to-sales pipeline. Ads run for about the last two weeks, so Month 1 targets leads and site visits, not bookings.',
+        'ROAS = revenue pipeline ÷ the ad spend you entered. Our fee is never counted.',
+        'Example at ₹5 lakh a month: ₹4.1 lakh after GST → Month 4 ≈ 745 leads → 447 qualified → 44 site visits. Bookings: 0 in Month 1, then 1, 2 and 3 in Months 2–4, so 6 in 4 months. Month 4’s site visits book after the 4 months and are not counted.',
       ],
       foot: 'Ad spend is paid by you directly to Meta and Google, never through us. Fees exclude 18% GST. No call needed to see these numbers.',
     },
@@ -44,8 +45,9 @@
         'Cost per enquiry, from our Dubai plans: Meta about AED 400 falling to AED 375, Google about AED 650 falling to AED 600.',
         'A lead is qualified only when it matches the brief (owner or buyer, community, value, timeline, consent): 30% in Month 1, rising to 40%.',
         'About 40% of qualified leads reach a meeting or viewing, and about one in three of those signs.',
-        'We add up each month’s deals, then reduce the total by 20%. Revenue pipeline = that number × your average price per unit.',
-        'ROAS = revenue pipeline ÷ the ad spend you entered. Our fee is never counted. Month 1 is a part month: setup takes 10–14 days.',
+        'Deals follow meetings by about a month, so each month’s deals come from the previous month’s meetings. Revenue pipeline = deals × your average price per unit.',
+        'Month 1 is mostly setup: about two weeks for the market research report, governance, creatives and your approvals, access to your assets and the marketing-to-sales pipeline. Ads run for about the last two weeks, so Month 1 targets leads and meetings, not deals.',
+        'ROAS = revenue pipeline ÷ the ad spend you entered. Our fee is never counted.',
       ],
       foot: 'Ad spend is paid by you directly to Meta and Google, never through us. Fees exclude 5% VAT. No call needed to see these numbers.',
     },
@@ -123,7 +125,12 @@
     const warn = h('p', { class: 'qdf-warn', role: 'status' });
     const tiles = h('div', { class: 'qdf-tiles' });
     const table = h('div', { class: 'qdf-tablewrap' });
-    const det = h('details', { class: 'qdf-details' }, [h('summary', { text: 'Month by month' }), table]);
+    const setup = h('div', { class: 'qdf-setup' }, [
+      h('p', { text: 'Month 1: the first two weeks are setup, before any ad spend goes live:' }),
+      h('ul', {}, ['Market research and intelligence report', 'Governance: who approves what, and how fast', 'Creatives, written and designed, and your approvals', 'Access to your assets (ad accounts, pages, brochures, site photos) or creating them', 'The marketing-to-sales pipeline: forms, CRM, lead routing and follow-up']
+        .map((t) => h('li', { text: t }))),
+      h('p', { text: 'Ads run for about the last two weeks. Month 1 targets leads and ' + C.visit.toLowerCase() + ', not ' + C.book.toLowerCase() + '. ' + C.book + ' follow ' + C.visit.toLowerCase() + ' by about a month.' })]);
+    const det = h('details', { class: 'qdf-details' }, [h('summary', { text: 'Month by month' }), setup, table]);
     left.append(h('div', { class: 'qdf-fields' }, [fm.wrap, fg.wrap, fp.wrap]), chips, warn, tiles, det,
       h('details', { class: 'qdf-details qdf-how' }, [h('summary', { text: 'How we calculate this' }), h('ul', {}, C.how.map((t) => h('li', { text: t })))]),
       h('p', { class: 'qdf-foot', text: 'Planning projections, not guarantees.' }));
@@ -210,14 +217,14 @@
       const r = F.forecast(meta, google, price, market), t = r.total, monthly = meta + google;
       warn.textContent = monthly && monthly < MIN ? 'We take on projects spending ' + f.short(MIN) + ' a month or more. The numbers below still show what this budget can do.' : '';
       tiles.replaceChildren(...[
-        [f.num(t.leads), 'Leads'], [f.num(t.qualified), 'Qualified leads'], [f.num(t.visits), C.visit], [f.num(t.bookings), C.book + ' (after 20% cut)'],
+        [f.num(t.leads), 'Leads'], [f.num(t.qualified), 'Qualified leads'], [f.num(t.visits), C.visit], [f.num(t.bookings), C.book],
       ].map(([v, k]) => h('div', { class: 'qdf-tile' }, [h('b', { text: v }), h('span', { text: k })])),
       h('p', { class: 'qdf-tiles-note', text: 'Over 4 months on ' + f.short(t.spend) + ' of ad spend · ' + (t.visits ? 'about ' + f.full(Math.round(t.perVisit / 10) * 10) + ' of ad spend per ' + (market === 'dubai' ? 'meeting' : 'site visit') : 'enter a spend to see results') }));
       const head = h('tr', {}, ['', 'Ad spend', 'Leads', 'Qualified', C.visit, C.book].map((x) => h('th', { scope: 'col', text: x })));
       const body = r.rows.map((m) => h('tr', {}, [h('th', { scope: 'row' }, [document.createTextNode(m.label), m.note ? h('small', { text: m.note }) : null]),
         h('td', { text: f.short(m.spend) }), h('td', { text: f.num(m.leads) }), h('td', { text: f.num(m.qualified) + ' · ' + Math.round(m.qualRate * 100) + '%' }),
         h('td', { text: f.num(m.visits) }), h('td', { text: f.num(m.bookings) })]));
-      const foot = h('tr', { class: 'qdf-total' }, [h('th', { scope: 'row', text: '4 months' }), h('td', { text: f.short(t.spend) }), h('td', { text: f.num(t.leads) }), h('td', { text: f.num(t.qualified) }), h('td', { text: f.num(t.visits) }), h('td', { text: f.num(t.bookingsBefore) + ' → ' + f.num(t.bookings) + ' after 20%' })]);
+      const foot = h('tr', { class: 'qdf-total' }, [h('th', { scope: 'row', text: '4 months' }), h('td', { text: f.short(t.spend) }), h('td', { text: f.num(t.leads) }), h('td', { text: f.num(t.qualified) }), h('td', { text: f.num(t.visits) }), h('td', { text: f.num(t.bookings) })]);
       table.replaceChildren(h('table', {}, [h('thead', {}, [head]), h('tbody', {}, [...body, foot])]));
 
       const monthlyFee = rate(ADS) + EXTRAS.filter((x) => extras.has(x.id) && !x.oneTime).reduce((a, x) => a + rate(x), 0);
@@ -230,7 +237,7 @@
         h('dl', { class: 'qdf-sums qdf-sums-tight' }, [
           ...row('Ad spend, 4 months (' + C.tax + ' included)', f.short(t.spend)),
           ...row('Of which ' + C.tax + ' (' + C.taxPct + ')', f.short(t.tax)),
-          ...row(C.book + ': ' + f.num(t.bookingsBefore) + ', less 20%', f.num(t.bookings)),
+          ...row(C.book, f.num(t.bookings)),
           ...row('ROAS on ad spend', t.spend && price ? t.roas.toFixed(0) + '×' : '—', true),
         ]),
         h('p', { class: 'qdf-foot', text: 'Pipeline influenced, not booked sales. ROAS = pipeline ÷ ad spend; our retainer is not included.' }));
