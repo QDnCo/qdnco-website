@@ -53,6 +53,7 @@ html[data-theme="dark"] .qdf-details{border-color:rgba(255,255,255,.1)}
 .qdf-total th,.qdf-total td{font-weight:800;border-bottom:0}
 .qdf-how ul{margin:10px 0 0;padding-left:18px;font-size:.84rem;line-height:1.5;opacity:.8}
 .qdf-how li{margin:4px 0}
+.qdf-setup{margin:10px 0 4px;font-size:.84rem;line-height:1.5}.qdf-setup p{margin:6px 0}.qdf-setup ul{margin:4px 0;padding-left:18px;opacity:.85}.qdf-setup li{margin:2px 0}
 .qdf-foot{margin:14px 0 0;font-size:.78rem;opacity:.6;line-height:1.45}
 .qdf-fee{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:16px 18px;border-radius:18px;border:1px solid rgba(91,50,200,.35);background:rgba(91,50,200,.05);margin-top:12px}
 .qdf-fee strong{display:block;font-size:1rem}
