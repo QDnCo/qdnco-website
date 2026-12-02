@@ -362,7 +362,7 @@
         h('strong', {}, [c.deps.engine.formatMoney(q.currency, q.perUnit)]),
         h('small', {}, [unit]),
       ]),
-      h('p', { class: 'qde-terms' }, [(q.oneTime ? 'One-time fee. ' : 'Monthly fee, for at least three months. ') + (cp && dubai ? 'Ad spend is paid directly to Facebook and Google.' : 'We work with clients who spend ' + minSpend + ' a month or more on ads, paid directly to Facebook and Google.')]),
+      h('p', { class: 'qde-terms' }, [(q.oneTime ? 'One-time fee. ' : 'Monthly fee, minimum 4 months. ') + (cp && dubai ? 'Ad spend is paid directly to Facebook and Google.' : 'We work with clients who spend ' + minSpend + ' a month or more on ads, paid directly to Facebook and Google.')]),
       h('ul', { class: 'qde-includes', 'aria-label': 'Included in the fee' }, ((service && service.includes) || c.deps.catalog.includes).map((line) => h('li', {}, [line]))),
     ];
   }
