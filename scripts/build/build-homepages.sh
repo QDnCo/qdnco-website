@@ -11,7 +11,7 @@ node scripts/build/precompile-jsx.mjs
 node scripts/build/precompile-css.mjs
 python3 scripts/patches/patch-identity.py
 for f in dist/index.html dist/dubai/index.html; do
-  for must in "createElement(RegionSwitch, { compact: true," "InstagramIcon" "gtag/js?id=G-GZE73M9Q4M" "generate_lead" "Google reviews" "og:image:width"; do
+  for must in "createElement(RegionSwitch, { compact: true," "InstagramIcon" "/js/analytics.js" "generate_lead" "Google reviews" "og:image:width"; do
     grep -q "$must" "$f" || { echo "BUILD GUARD FAILED: '$must' missing in $f"; exit 1; }
   done
 done

@@ -428,7 +428,7 @@ if(t!=='light'&&t!=='dark')t='light';
 document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}})();
 </script>
 <style>${CSS}</style>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-GZE73M9Q4M"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-GZE73M9Q4M',{content_group:location.pathname.indexOf('/dubai/')===0?'Dubai':'India'});</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script async src="/js/analytics.js?v=1"></script>
 </head>
 <body>
 
