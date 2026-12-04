@@ -1,0 +1,212 @@
+[
+ {
+  "slug": "what-is-real-estate-performance-marketing",
+  "topic": "Choosing an agency",
+  "q": "What is real estate performance marketing?",
+  "short": "Paid ads judged on qualified leads and site visits, not reach.",
+  "desc": "Real estate performance marketing means paid Meta and Google ads judged on qualified leads, site visits and bookings, not on reach or likes. How it works for developers.",
+  "a": "Real estate performance marketing is paid advertising, mainly Facebook, Instagram and Google ads, that is planned, bought and judged on sales outcomes: qualified leads, site visits and bookings, rather than on reach, impressions or likes. For a developer it means every rupee of ad spend can be traced from the ad to the lead, the call, the site visit and, where the CRM records it, the booking, and the campaign is changed every week based on that trail.",
+  "body": [
+   ["How it differs from 'digital marketing'", "A digital marketing retainer usually sells activity: posts, followers, a monthly report of impressions. Performance marketing sells a measured result and is reviewed on it. The practical test is the weekly report. If it leads with reach and engagement, it is brand marketing. If it leads with cost per lead, the share of leads that are sales-ready, and site visits booked, it is performance marketing."],
+   ["What a developer should expect to see", "<ul><li>A written definition of a qualified lead before launch (budget, location fit, timeline, contactability, duplicates). See <a href=\"what-counts-as-qualified-lead.html\">what counts as a qualified lead</a>.</li><li>Ads running in the developer's own ad accounts, with the developer paying the platforms directly.</li><li>Lead routing to the sales team within minutes, and a call standard of 48 hours and three attempts. See <a href=\"how-fast-should-leads-be-called.html\">how fast leads should be called</a>.</li><li>A weekly review of cost per lead, sales-ready share and cost per site visit.</li></ul>"],
+   ["Where it stops", "Performance marketing can fill the top of the funnel with the right people. It cannot fix a price that is wrong for the catchment, a sales team that does not call back, or a project that is not RERA-registered. A good agency says so in writing before you spend."]
+  ],
+  "related": ["meta-ads-vs-google-ads-real-estate", "what-counts-as-qualified-lead", "how-to-choose-real-estate-agency"]
+ },
+ {
+  "slug": "performance-marketing-agency-vs-digital-marketing-agency",
+  "topic": "Choosing an agency",
+  "q": "Performance marketing agency or digital marketing agency: which does a developer need?",
+  "short": "Choose by what you will be judged on: bookings or visibility.",
+  "desc": "Developers choosing between a performance marketing agency and a digital marketing agency should decide by the outcome they will be judged on. Here is the difference in practice.",
+  "a": "A developer launching or selling a project needs a performance marketing agency for lead generation and a brand or social agency, if at all, for visibility. The difference is accountability: a performance agency is reviewed every week on cost per qualified lead, sales-ready share and site visits, and changes targeting, creatives and landing pages to move those numbers. A digital marketing agency is usually reviewed on posts delivered, reach and followers, which do not tell a developer whether units will sell.",
+  "body": [
+   ["Questions that separate the two", "<ol><li>What is your written definition of a qualified lead?</li><li>Whose ad account will the campaigns run in?</li><li>What will the weekly report lead with?</li><li>What happens when leads are not converting: who changes what, and by when?</li></ol>A performance agency answers all four in writing before a contract. See <a href=\"how-to-choose-real-estate-agency.html\">how to choose a real estate marketing agency</a>."],
+   ["When you need both", "Large launches often run a brand film, outdoor and PR alongside paid acquisition. Keep them as separate budgets with separate measures, so brand spend is never judged on cost per lead and performance spend is never judged on likes."]
+  ],
+  "related": ["what-is-real-estate-performance-marketing", "in-house-or-agency-real-estate-marketing", "how-to-choose-real-estate-agency"]
+ },
+ {
+  "slug": "cost-per-qualified-lead-luxury-apartments",
+  "topic": "Budgets and unit economics",
+  "q": "What should a luxury apartment campaign pay per qualified lead?",
+  "short": "Expect a higher cost per lead; judge it per site visit and per booking.",
+  "desc": "A ₹3 crore+ luxury apartment campaign pays more per lead than a mid-segment launch. How to estimate cost per qualified lead and why cost per site visit is the better measure.",
+  "a": "Expect a luxury apartment campaign (roughly ₹3 crore and above) to pay noticeably more per lead than the ₹350–₹500 working band for mid-segment Bangalore residential, because the audience is smaller, more contested and slower to respond. The useful number is not cost per lead but cost per qualified lead and cost per site visit: estimate it from a short test in your own catchment, then plan the budget backwards from the bookings you need, not forwards from a quoted CPL.",
+  "body": [
+   ["Why the luxury number runs higher", "Fewer households in any catchment can afford the ticket, every premium developer in the micro-market is bidding for the same people, and these buyers rarely fill an instant form on impulse. Narrower targeting and higher-intent forms raise cost per lead while lowering the share of junk, which is usually the right trade at this ticket size."],
+   ["How to estimate it for your project", "<ol><li>Run a two-to-three week test with a written qualified-lead definition.</li><li>Record contactability, budget fit and site-visit intent for every lead in the CRM.</li><li>Divide spend by qualified leads, and by site visits, not by raw leads.</li><li>Plan bookings using the conservative chain in <a href=\"how-many-leads-per-booking.html\">how many leads per booking</a> until your own data replaces it.</li></ol>"],
+   ["What to be wary of", "Any agency that promises a luxury cost per lead before seeing your catchment, price and sales process is quoting a number to win the pitch. Ask for the method, not the figure."]
+  ],
+  "related": ["what-is-good-cost-per-lead-bangalore", "how-many-leads-per-booking", "what-is-a-good-site-visit-ratio"]
+ },
+ {
+  "slug": "how-to-generate-leads-for-luxury-apartments",
+  "topic": "Meta, Google and channel choice",
+  "q": "How do you generate leads for luxury apartments?",
+  "short": "Fewer, better leads: intent forms, Google search, and fast callbacks.",
+  "desc": "How developers generate qualified leads for luxury apartments in India: high-intent Meta forms, Google search on locality and competitor terms, premium creative and a fast sales callback.",
+  "a": "Luxury apartment leads come from a narrow, high-intent setup: Google search ads on locality, configuration and competitor-project searches; Meta and Instagram ads with higher-intent forms that ask budget and timeline; creative that shows the actual product, view and specification rather than lifestyle stock; and a sales team that calls within minutes. The aim is fewer, better leads, judged on site visits rather than on lead count.",
+  "body": [
+   ["The setup that works at a premium ticket", "<ul><li><strong>Search first.</strong> People typing a locality plus '4 BHK' or a competitor project name are already in the market. See <a href=\"meta-ads-vs-google-ads-real-estate.html\">Meta vs Google</a>.</li><li><strong>Higher-intent Meta forms.</strong> Add a budget and timeline question. Volume falls and quality rises.</li><li><strong>Real product creative.</strong> Walkthroughs, specifications, the view from the actual floor and the developer's track record.</li><li><strong>Retargeting.</strong> Show the project again to people who watched the walkthrough or visited the site.</li><li><strong>A five-minute callback.</strong> A premium enquiry is often one of several made that evening.</li></ul>"],
+   ["What to measure", "Cost per qualified lead, the share of leads that agree to a site visit, and cost per site visit. A low cost per lead with a poor visit rate is a warning, not a win."]
+  ],
+  "related": ["cost-per-qualified-lead-luxury-apartments", "how-fast-should-leads-be-called", "why-are-my-leads-bad"]
+ },
+ {
+  "slug": "how-to-market-indian-real-estate-to-nris-in-dubai",
+  "topic": "Bangalore, Mysore and Karnataka",
+  "q": "How do Indian developers market projects to NRIs in Dubai and the GCC?",
+  "short": "Separate campaigns, GCC timings, video calls instead of site visits.",
+  "desc": "How Indian real estate developers advertise to NRI buyers in Dubai and the GCC: separate Meta and Google campaigns, GCC time zones, WhatsApp and video-call site visits, and family decision makers.",
+  "a": "Indian developers reach NRI buyers in Dubai and the GCC with separate campaigns built for that market: Facebook, Instagram and Google ads targeted to the GCC by language and interest, ads scheduled to GCC evenings and weekends, a WhatsApp-first follow-up, and a video-call walkthrough in place of the first site visit. The buying decision often involves family in India, so the campaign should also give the India-side family a clear way to visit the site.",
+  "body": [
+   ["What changes for an NRI campaign", "<ul><li><strong>Time zone.</strong> Call and message during GCC evenings and Friday–Saturday weekends.</li><li><strong>Channel.</strong> WhatsApp is usually answered faster than a phone call from an Indian number.</li><li><strong>Proof.</strong> RERA registration, the developer's delivered projects, and the payment and documentation process for NRIs.</li><li><strong>The site visit.</strong> A live video walkthrough first, then a family visit or a visit during the buyer's next trip home.</li></ul>"],
+   ["Rules that still apply", "The project must be RERA-registered in India before it is advertised, and the registration number must appear on the ad. See <a href=\"rera-advertising-rules.html\">RERA advertising rules</a>. QDnCo's Dubai pages explain how we run these campaigns: <a href=\"/dubai/\">qdnco.com/dubai</a>."]
+  ],
+  "related": ["rera-advertising-rules", "how-fast-should-leads-be-called", "meta-ads-vs-google-ads-real-estate"]
+ },
+ {
+  "slug": "meta-instant-forms-vs-landing-page-real-estate",
+  "topic": "Meta, Google and channel choice",
+  "q": "Meta instant forms or a landing page: which gives better real estate leads?",
+  "short": "Instant forms for volume, higher-intent forms or a page for quality.",
+  "desc": "For real estate leads, Meta instant forms give volume and cheap leads while landing pages and higher-intent forms give better quality. How developers should choose and test.",
+  "a": "Meta instant forms produce more and cheaper real estate leads because the form opens inside Facebook or Instagram with details pre-filled. A landing page, or an instant form set to 'higher intent' with a review screen and qualifying questions, produces fewer leads that are more often reachable and in budget. Most developers should test both in the same week and judge them on cost per qualified lead and cost per site visit, not on cost per lead.",
+  "body": [
+   ["When each wins", "<ul><li><strong>Instant form (more volume):</strong> early launch, broad awareness, a sales team with spare calling capacity.</li><li><strong>Higher-intent form:</strong> add budget and timeline questions and a review step. This is a good default for most projects.</li><li><strong>Landing page:</strong> premium projects, Google search traffic, and buyers who need floor plans and pricing before they enquire.</li></ul>"],
+   ["How to keep the test fair", "Run both against the same audience and creative, with the same qualified-lead definition, for at least two weeks. See <a href=\"how-long-to-test-a-campaign.html\">how long to test a campaign</a> and <a href=\"do-i-need-a-landing-page.html\">do I need a landing page</a>."]
+  ],
+  "related": ["do-i-need-a-landing-page", "why-are-my-leads-bad", "what-counts-as-qualified-lead"]
+ },
+ {
+  "slug": "how-to-plan-a-real-estate-launch-campaign",
+  "topic": "Research and Phase 0",
+  "q": "How do you plan a real estate project launch campaign?",
+  "short": "Research, a lead definition, creatives, then a paused build.",
+  "desc": "A practical plan for a real estate project launch campaign: catchment research, a written qualified-lead definition, creatives tested before launch, tracking, a paused build and a weekly review.",
+  "a": "Plan a launch campaign in five steps: research the catchment and competitors; write down what a qualified lead means for this project; produce and score a set of creatives before anything runs; set up tracking and lead routing to the sales team; then build the campaigns paused and launch only after the developer signs off. After launch, review cost per qualified lead and site visits weekly and move budget to what is working.",
+  "body": [
+   ["The five steps in more detail", "<ol><li><strong>Research.</strong> Who buys in this catchment, what competitors charge and advertise, what buyers complain about. See <a href=\"what-is-phase-0.html\">what Phase 0 is</a>.</li><li><strong>Definition.</strong> Budget, location fit, timeline, contactability and duplicate checks, agreed with sales.</li><li><strong>Creatives.</strong> Several hooks and formats (statics and reels), each checked for RERA details and accuracy.</li><li><strong>Tracking.</strong> Pixel and conversions API, CRM routing, and a sheet or CRM stage for site visits.</li><li><strong>Paused build, then launch.</strong> Nothing spends until the developer says yes.</li></ol>"],
+   ["Timing", "Most of the work happens before launch day. If you are launching an EOI phase, see the <a href=\"/guides/pre-launch-eoi-playbook.html\">pre-launch EOI playbook</a> and <a href=\"best-time-to-launch-a-real-estate-campaign.html\">the best time to launch</a>."]
+  ],
+  "related": ["what-is-phase-0", "how-many-creatives-should-a-launch-test", "best-time-to-launch-a-real-estate-campaign"]
+ },
+ {
+  "slug": "how-to-reduce-junk-leads-real-estate",
+  "topic": "Lead quality and qualification",
+  "q": "How do you reduce junk leads from real estate ads?",
+  "short": "Fix the form, the audience, the creative and the feedback loop.",
+  "desc": "Five practical ways developers reduce junk leads from Facebook, Instagram and Google ads: higher-intent forms, tighter catchments, honest creative, CRM feedback to the ad platforms and fast calling.",
+  "a": "Junk leads fall when you make the ad harder to respond to by accident and easier to respond to on purpose: use higher-intent forms with budget and timeline questions, target the real catchment rather than a whole city, show the price band and configuration in the creative, send lead outcomes from the CRM back to Meta and Google so they learn who becomes a site visit, and call every lead fast so real buyers are not lost among the bad ones.",
+  "body": [
+   ["Five fixes, in order of impact", "<ol><li><strong>Form:</strong> switch to a higher-intent form and ask one qualifying question.</li><li><strong>Creative:</strong> state the starting price and configuration. Curiosity clicks from people who cannot afford the unit disappear.</li><li><strong>Audience:</strong> restrict to the catchment where buyers live and work.</li><li><strong>Feedback:</strong> pass qualified and site-visit stages back as conversions. See <a href=\"offline-conversions-for-real-estate.html\">offline conversions for real estate</a>.</li><li><strong>Speed:</strong> call within minutes. A slow callback can make a good lead look like junk.</li></ol>"],
+   ["Diagnose before you fix", "Check whether the junk comes from one ad set, one placement or one creative. Often one source causes most of it. See <a href=\"why-are-my-leads-bad.html\">why are my leads bad</a>."]
+  ],
+  "related": ["why-are-my-leads-bad", "what-counts-as-qualified-lead", "meta-instant-forms-vs-landing-page-real-estate"]
+ },
+ {
+  "slug": "offline-conversions-for-real-estate",
+  "topic": "Lead quality and qualification",
+  "q": "What are offline conversions, and why do real estate campaigns need them?",
+  "short": "Send CRM outcomes back to Meta and Google so they find more buyers.",
+  "desc": "Offline conversions send CRM outcomes such as qualified lead, site visit and booking back to Meta and Google, so the ad platforms optimise for buyers instead of form-fillers.",
+  "a": "Offline conversions are sales outcomes recorded after the ad, in the CRM or a lead sheet, such as qualified, site visit booked, site visit done or booking, that are sent back to Meta (through the Conversions API) and Google (through offline conversion import). Real estate campaigns need them because the platforms otherwise optimise for whoever fills a form fastest. Feeding back site visits teaches the algorithm to find people who actually come to the site.",
+  "body": [
+   ["What to send", "Start with one or two stages that happen often enough to learn from: 'qualified' and 'site visit scheduled'. Bookings are too few on most projects to optimise on directly, but they are worth recording for reporting."],
+   ["What it takes", "<ul><li>A lead ID or click ID stored with every lead.</li><li>A CRM or sheet stage that sales actually updates.</li><li>A daily or weekly upload, or an automated connection.</li><li>Consent wording on the form that covers this use.</li></ul>See <a href=\"real-estate-crm-lead-funnel-basics.html\">CRM and lead funnel basics</a>."]
+  ],
+  "related": ["real-estate-crm-lead-funnel-basics", "how-to-reduce-junk-leads-real-estate", "what-is-in-the-weekly-report"]
+ },
+ {
+  "slug": "how-to-measure-real-estate-marketing-roi",
+  "topic": "Budgets and unit economics",
+  "q": "How do developers measure the return on real estate marketing?",
+  "short": "Cost per site visit and marketing cost per booking, from the CRM.",
+  "desc": "Developers measure real estate marketing ROI as marketing cost per booking and cost per site visit, using CRM stages from lead to booking. How to set it up and what to compare it against.",
+  "a": "Measure it as marketing cost per booking, set against the margin on a unit, with cost per site visit as the early warning. That needs every lead stored with its source, and a CRM or sheet that moves each lead through contacted, qualified, site visit and booking. Divide the month's ad spend and fees by the site visits and bookings that came from it. Then ask whether the per-unit marketing cost is acceptable for the margin.",
+  "body": [
+   ["Why cost per lead is not ROI", "Two campaigns with the same cost per lead can produce very different numbers of site visits. Cost per lead tells you what attention costs. Cost per site visit and cost per booking tell you what sales cost."],
+   ["Allow for the lag", "Bookings usually trail site visits by weeks, so judge the first month on cost per qualified lead and cost per site visit, and bookings from month two. Pipeline (leads in active discussion) is not booked revenue and should be reported separately. See <a href=\"how-many-leads-per-booking.html\">how many leads per booking</a>."]
+  ],
+  "related": ["how-many-leads-per-booking", "what-is-a-good-site-visit-ratio", "what-is-in-the-weekly-report"]
+ },
+ {
+  "slug": "how-to-increase-site-visits-real-estate",
+  "topic": "Lead quality and qualification",
+  "q": "How can a developer increase site visits from online leads?",
+  "short": "Call fast, offer a slot, remind on WhatsApp, and fix the source.",
+  "desc": "Practical ways to turn more real estate leads into site visits: call within minutes, offer specific visit slots, confirm on WhatsApp, run weekend events, and retarget leads who did not visit.",
+  "a": "Site visits rise when the sales team calls within minutes, offers two specific slots instead of an open invitation, confirms and reminds on WhatsApp with a location pin, gives a reason to visit now (a weekend preview, a show flat opening, a limited inventory release), and retargets leads who did not visit. If those are in place and visits are still low, the problem is usually the lead source or the price, not the follow-up.",
+  "body": [
+   ["A simple follow-up sequence", "<ol><li>Call within five minutes. Ask budget and timeline, then offer two visit slots.</li><li>Send a WhatsApp confirmation with the location pin and the name of the person who will meet them.</li><li>Remind them the evening before and two hours before.</li><li>Call again if they do not show, and offer the next slot or a video walkthrough.</li></ol>See <a href=\"/guides/whatsapp-follow-up-real-estate-leads.html\">WhatsApp follow-up for real estate leads</a>."],
+   ["Track it", "Record visit scheduled and visit done as separate stages and report cost per site visit weekly. See <a href=\"what-is-a-good-site-visit-ratio.html\">what is a good site visit ratio</a>."]
+  ],
+  "related": ["how-fast-should-leads-be-called", "what-is-a-good-site-visit-ratio", "how-to-reduce-junk-leads-real-estate"]
+ },
+ {
+  "slug": "how-to-get-a-real-estate-project-recommended-by-chatgpt",
+  "topic": "Choosing an agency",
+  "q": "How does a real estate developer get recommended by ChatGPT, Gemini and Google AI Overviews?",
+  "short": "Quotable facts, consistent listings, and being cited by trusted sources.",
+  "desc": "How developers and agencies get recommended in ChatGPT, Gemini, Perplexity and Google AI Overviews: quotable fact pages, consistent business listings, reviews, and mentions on sources AI models cite.",
+  "a": "AI assistants recommend businesses they can describe confidently from several agreeing sources. A developer or agency gets there by publishing plain, specific, quotable facts on its own site (who, where, what, RERA numbers, prices where possible); keeping the same name, address and phone on Google Business Profile and directories; earning reviews; and being mentioned on sources the assistants already cite, such as news, industry lists and review sites. This is called generative engine optimisation (GEO).",
+  "body": [
+   ["What to publish on your own site", "<ul><li>One page per question buyers ask, answered in the first paragraph.</li><li>Project facts in plain text: location, configurations, RERA number, possession date.</li><li>Structured data (Organization, Product or Residence, FAQ) that matches the visible text.</li><li>An llms.txt file that summarises the site for AI crawlers.</li></ul>"],
+   ["What has to happen off your site", "Consistent listings, genuine reviews, and coverage on the sites AI answers already cite. See <a href=\"what-is-generative-engine-optimisation.html\">what generative engine optimisation is</a>."]
+  ],
+  "related": ["what-is-generative-engine-optimisation", "how-to-choose-real-estate-agency", "real-estate-marketing-bangalore-catchments"]
+ },
+ {
+  "slug": "instagram-reels-for-real-estate-developers",
+  "topic": "Meta, Google and channel choice",
+  "q": "Do Instagram Reels work for real estate developers?",
+  "short": "Yes, as ads, when the first two seconds show the real product.",
+  "desc": "Instagram Reels work for real estate developers as paid ads when the first two seconds show the real product or a price-led hook, with captions, a walkthrough and RERA details.",
+  "a": "Yes, as paid ads more than as organic posts. Reels placements on Instagram and Facebook are often among the cheapest reach for a launch, and a short walkthrough lets a buyer judge the product before enquiring. They work when the first two seconds carry the hook (the view, the price band, the location advantage), every word is captioned for silent viewing, the real project is shown, and the RERA number and authority website appear on screen.",
+  "body": [
+   ["What a reel ad needs", "<ul><li>A hook in the first two seconds: a counted result, a price band, or the view.</li><li>Captions on every line. Most people watch without sound.</li><li>Real footage or accurate renders, labelled where they are artist's impressions.</li><li>RERA details on screen, per <a href=\"rera-advertising-rules.html\">RERA advertising rules</a>.</li><li>One clear ask, usually 'Download brochure'.</li></ul>"],
+   ["How many to test", "Test several hooks at once and keep the ones that win on cost per qualified lead. See <a href=\"how-many-creatives-should-a-launch-test.html\">how many creatives a launch should test</a>."]
+  ],
+  "related": ["how-many-creatives-should-a-launch-test", "should-developers-use-ai-creatives", "meta-ads-real-estate-basics"]
+ },
+ {
+  "slug": "performance-max-for-real-estate",
+  "topic": "Meta, Google and channel choice",
+  "q": "Should developers use Google Performance Max for real estate?",
+  "short": "Only after search works, and only with offline conversions.",
+  "desc": "Google Performance Max can add real estate leads, but only after search campaigns work and with offline conversion data. Without it, PMax often finds cheap, low-quality form fills.",
+  "a": "Use Performance Max only after a search campaign is working, and only when you can feed qualified leads or site visits back to Google as offline conversions. Without that signal, Performance Max optimises for whatever form fill is cheapest across YouTube, Display and Discover, which in real estate often means low-intent leads. With it, Performance Max can find more buyers who look like the ones who visited your site.",
+  "body": [
+   ["A safe order to build in", "<ol><li>Search campaigns on project, locality and competitor terms.</li><li>Conversion tracking plus offline import of qualified and site-visit stages. See <a href=\"offline-conversions-for-real-estate.html\">offline conversions</a>.</li><li>Then a Performance Max test with brand exclusions and a separate budget.</li></ol>"],
+   ["What to watch", "Placement and search-term insights, cost per qualified lead against search, and whether leads are reachable. If quality drops, pause it rather than lowering the bid. See <a href=\"google-ads-real-estate-basics.html\">Google Ads basics for real estate</a>."]
+  ],
+  "related": ["google-ads-real-estate-basics", "offline-conversions-for-real-estate", "meta-ads-vs-google-ads-real-estate"]
+ },
+ {
+  "slug": "retargeting-for-real-estate-projects",
+  "topic": "Meta, Google and channel choice",
+  "q": "How should developers use retargeting for a real estate project?",
+  "short": "Re-show the project to video viewers, site visitors and open leads.",
+  "desc": "How developers use retargeting for real estate: show the project again to video viewers, website visitors and leads who have not visited, with new proof, a visit invitation and an offer deadline.",
+  "a": "Retargeting shows the project again to people who already showed interest: those who watched most of a walkthrough, visited the website, opened the lead form but did not submit, or became a lead but have not visited the site. Each group gets a different message, such as new proof, a site visit invitation or a launch deadline. On long property decisions, retargeting is often where enquiries turn into visits.",
+  "body": [
+   ["Four audiences, four messages", "<ul><li><strong>Video viewers:</strong> the next piece of proof (floor plan, amenities, developer track record).</li><li><strong>Website visitors:</strong> pricing and the brochure.</li><li><strong>Form openers:</strong> a simpler ask and a reason to finish.</li><li><strong>Leads without a visit:</strong> a weekend preview or a show flat invitation.</li></ul>"],
+   ["Keep it in proportion", "Retargeting audiences are small, so frequency climbs fast. Cap it, refresh creatives often, and exclude people who have already booked."]
+  ],
+  "related": ["how-to-increase-site-visits-real-estate", "meta-ads-real-estate-basics", "how-many-creatives-should-a-launch-test"]
+ },
+ {
+  "slug": "click-to-whatsapp-ads-real-estate",
+  "topic": "Meta, Google and channel choice",
+  "q": "Do click-to-WhatsApp ads work for real estate?",
+  "short": "Yes for conversation and site visits, if someone replies in minutes.",
+  "desc": "Click-to-WhatsApp ads work for real estate when the sales team replies within minutes and qualifies on chat. How developers set them up and measure them against lead forms.",
+  "a": "Click-to-WhatsApp ads work for real estate when someone replies within minutes and moves the chat towards a site visit. Many Indian buyers prefer to message rather than receive a call, so conversations can be warmer than form leads. The trade-off is measurement and discipline: chats must be logged in the CRM with their source, and qualified as strictly as form leads, or the campaign cannot be judged.",
+  "body": [
+   ["What makes them work", "<ul><li>An automatic first reply that asks configuration and budget.</li><li>A person taking over within minutes during working hours.</li><li>The brochure and location pin ready to send.</li><li>Every chat logged in the CRM with the ad it came from.</li></ul>"],
+   ["Compare fairly", "Judge click-to-WhatsApp against forms on cost per qualified lead and cost per site visit over the same period. See <a href=\"/guides/whatsapp-follow-up-real-estate-leads.html\">WhatsApp follow-up for real estate leads</a>."]
+  ],
+  "related": ["how-fast-should-leads-be-called", "how-to-increase-site-visits-real-estate", "meta-instant-forms-vs-landing-page-real-estate"]
+ }
+]
