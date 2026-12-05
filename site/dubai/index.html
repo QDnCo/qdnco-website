@@ -715,6 +715,7 @@ html[data-theme="dark"] .qd-vad figcaption em{color:#8FB0FF}
    grows with its content, the copy always starts below the menu, and the H1 scales with height too. */
 @media (min-width:1024px){
   #top.hero-light{height:auto!important;max-height:none!important;min-height:100dvh}
+  #top.hero-light>div.relative.z-10{height:auto!important;flex:1 0 auto}
   #top.hero-light .hero-light-copy{justify-content:safe center!important;padding-top:calc(var(--chrome-clear) + clamp(4px,1.5vh,20px))!important;gap:clamp(10px,1.8vh,20px)!important}
   #top.hero-light .hero-light-copy .hero-light-h1{font-size:clamp(2.4rem,min(4.4vw,10.5vh),5.75rem)!important}
   #top.hero-light .hero-cta{min-height:clamp(44px,6vh,52px)}
