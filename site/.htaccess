@@ -14,6 +14,13 @@
   RewriteCond %{HTTP_HOST} ^www\. [NC,OR]
   RewriteCond %{HTTPS} !=on
   RewriteRule ^(.*)$ https://qdnco.com/$1 [R=301,L]
+  # Extensionless or slash-ended links to .html pages (shared links often lose
+  # ".html"): /work/brigade-eternia or /legal/privacy/ → the .html page.
+  # Only when the URL is not a real file or folder and the .html file exists.
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+  RewriteRule ^(.+?)/?$ https://qdnco.com/$1.html [R=301,L]
 </IfModule>
 <IfModule mod_headers.c>
   Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
@@ -76,4 +83,51 @@ AddType application/manifest+json .webmanifest
   RewriteRule ^(contact|contact-us|contactus|get-in-touch)(\.html?|\.php)?/?$ https://qdnco.com/#contact [R=301,NE,L]
   RewriteRule ^inner_pages/(services?|what-we-do|solutions)[^/]*$ https://qdnco.com/#services [R=301,NE,L]
   RewriteRule ^inner_pages(/.*)?$ / [R=301,L]
+</IfModule>
+
+# ── Old and guessed URLs that 404ed (sweep of 5 Dec 2026; GA showed 20 views of
+#    "Page not found" in 7 days). Each rule fires only when the URL is not a
+#    real file or folder, so a page added later at the same path wins. ──
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # /tools/estimate.html was a live sitemap page (Oct 2026) until it became the cost calculator.
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^tools/estimate(\.html)?/?$ https://qdnco.com/tools/marketing-cost-calculator.html [R=301,L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^(about|pricing)\.html?$ https://qdnco.com/$1/ [R=301,L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^(privacy|privacy-policy)(\.html?)?/?$ https://qdnco.com/legal/privacy.html [R=301,L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^(terms|terms-and-conditions|terms-of-service)(\.html?)?/?$ https://qdnco.com/legal/terms.html [R=301,L]
+  # /legal/ is a folder with no index page (it answered 403), so no folder guard here.
+  RewriteCond %{DOCUMENT_ROOT}/legal/index.html !-f
+  RewriteRule ^legal/?$ https://qdnco.com/legal/privacy.html [R=301,L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^(portfolio|case-studies|case-study|projects)(\.html?)?/?$ https://qdnco.com/work/ [R=301,L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^(faq|faqs)(\.html?)?/?$ https://qdnco.com/answers/ [R=301,L]
+  # /services/ and any service page not built yet → the services section of the homepage.
+  # The folder guard lets the Phase 2 /services/<page>/ pages through once they exist.
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^services?(/.*)?$ https://qdnco.com/#services [R=301,NE,L]
+  # Dubai sub-sections that never existed as pages.
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^dubai/(contact|contact-us|get-in-touch)(\.html?)?/?$ https://qdnco.com/dubai/#contact [R=301,NE,L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^dubai/(work|portfolio|case-studies)(\.html?)?/?$ https://qdnco.com/work/ [R=301,L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^dubai/(about|about-us|team)(\.html?)?/?$ https://qdnco.com/about/ [R=301,L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^dubai/pricing(\.html?)?/?$ https://qdnco.com/pricing/ [R=301,L]
 </IfModule>
