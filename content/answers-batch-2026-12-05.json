@@ -1,0 +1,102 @@
+[
+ {
+  "slug": "what-is-cpl-in-real-estate",
+  "topic": "Budgets and unit economics",
+  "q": "What is CPL in real estate, and what is a good one?",
+  "short": "Cost per lead: ad spend divided by enquiries. Only useful beside a quality rate.",
+  "desc": "CPL (cost per lead) in real estate is ad spend divided by the enquiries it produced. How to read it, why cost per qualified lead matters more, and how to set your own ceiling.",
+  "a": "CPL, or cost per lead, is the ad spend on a campaign divided by the number of leads (form fills, calls or WhatsApp enquiries) it produced. If ₹1,00,000 of Meta spend brings 250 leads, CPL is ₹400. On its own it says little about sales, because two campaigns with the same CPL can differ several times over in how many of those leads are real buyers. The more useful numbers are cost per qualified lead (spend divided by leads that pass a written qualification bar) and cost per site visit.",
+  "body": [
+   ["CPL, CPQL and cost per site visit", "<ul><li><b>CPL</b> = ad spend ÷ all leads. Easy to report, easy to game with broad targeting and one-tap forms.</li><li><b>CPQL</b> (cost per qualified lead) = ad spend ÷ leads that meet the written bar for budget, location, timeline and contactability. See <a href=\"what-counts-as-qualified-lead.html\">what counts as a qualified lead</a>.</li><li><b>Cost per site visit</b> = ad spend ÷ visits that actually happened. This is the closest number to sales that most teams can track every week.</li></ul>"],
+   ["What a good CPL looks like", "There is no single good number. It moves with ticket size, the catchment and how narrow the targeting is. For Bangalore residential, the working band QDnCo reports from its own campaigns is ₹350–₹500 per raw lead (owner-reported; detail in <a href=\"what-is-good-cost-per-lead-bangalore.html\">what is a good cost per lead in Bangalore</a> and the <a href=\"../guides/cost-per-qualified-lead-real-estate.html\">cost per qualified lead guide</a>). Treat any quoted CPL as half a number until it comes with the share of leads that qualified."],
+   ["Set your own ceiling instead", "Take your average unit value and gross margin per unit, then divide by how many leads it takes to sell one unit. Until your own data says otherwise, plan on about 100 raw leads per booking (see <a href=\"how-many-leads-per-booking.html\">how many leads per booking</a>). Anything below that ceiling is profitable volume, whatever an industry average says."],
+   ["Why CPL often rises when you spend more", "The cheapest leads come from the people closest to buying, and every catchment has a limited number of them. Scaling means paying more to reach the next group out. A CPL that stays flat while budget triples usually means the campaign is not really scaling or is buying weaker leads at the same price. See <a href=\"why-did-my-cost-per-lead-increase.html\">why did my cost per lead increase</a>."]
+  ],
+  "related": ["what-is-good-cost-per-lead-bangalore", "what-counts-as-qualified-lead", "why-did-my-cost-per-lead-increase"]
+ },
+ {
+  "slug": "can-i-advertise-in-india-from-dubai",
+  "topic": "Meta, Google and channel choice",
+  "q": "Can I run Meta and Google ads in India from Dubai?",
+  "short": "Yes. Location targeting is separate from where the ad account sits; Indian rules still apply.",
+  "desc": "Yes: Meta and Google ad accounts can target India from the UAE. What to decide first (account currency, who pays, lead routing) and why RERA rules still apply to Indian projects.",
+  "a": "Yes. Meta and Google both let an ad account based in the UAE target people in India, and an Indian account target the UAE; where the ads show is a targeting setting, not a property of where the account was opened. What changes is the paperwork around it: the account's currency and billing country are fixed when it is created, the invoices come from a different billing entity, and an Indian real estate project advertised from Dubai still has to follow Indian RERA advertising rules.",
+  "body": [
+   ["Decide these before the first campaign", "<ul><li><b>Whose account.</b> The developer or brand selling the project should own the ad account and pay the platforms directly, so the data and history stay with them.</li><li><b>Currency and billing country.</b> These are set when the account is created and are hard to change later. Pick the one your finance team will reconcile against.</li><li><b>Lead routing.</b> Leads from India need to reach a sales team that can call in Indian hours, in the right language, within minutes. See <a href=\"how-fast-should-leads-be-called.html\">how fast leads should be called</a>.</li></ul>"],
+   ["Indian rules still apply", "Advertising an Indian project does not move it out of Indian regulation because the ad was bought abroad. Under the Real Estate (Regulation and Development) Act, 2016, a project that needs registration should not be advertised before it is registered, and the ad should carry the RERA registration number. A Dubai-based firm marketing Indian projects should also check whether the state's RERA expects it to register as an agent. See <a href=\"rera-advertising-rules.html\">RERA advertising rules</a>."],
+   ["The other direction: selling Indian projects to NRIs in the UAE", "If the goal is to reach Non-Resident Indians living in Dubai, the campaign targets the UAE, not India, and the creative and call times change accordingly. That case is covered in <a href=\"how-to-market-indian-real-estate-to-nris-in-dubai.html\">how to market Indian real estate to NRIs in Dubai</a> and on the <a href=\"../dubai/meta-google-ads-dubai-property-india/\">Dubai to India page</a>."]
+  ],
+  "related": ["how-to-market-indian-real-estate-to-nris-in-dubai", "rera-advertising-rules", "meta-ads-vs-google-ads-real-estate"]
+ },
+ {
+  "slug": "what-questions-should-a-real-estate-lead-form-ask",
+  "topic": "Lead quality and qualification",
+  "q": "What questions should a real estate lead form ask?",
+  "short": "Two or three: budget, configuration and timeline. Each extra field costs volume.",
+  "desc": "The questions a real estate lead form should ask: budget band, configuration and purchase timeline, written so buyers answer honestly. What to leave off and how to test it.",
+  "a": "Ask two or three short multiple-choice questions on top of name and phone: a budget band that starts near the project's real entry price, the configuration wanted (for example 2 BHK or 3 BHK), and when the person plans to buy. Each question removes some leads, so ask only what the sales team will actually use to decide who to call first, and write the options so the honest answer is easy to pick.",
+  "body": [
+   ["Questions that earn their place", "<ul><li><b>Budget band.</b> Start the lowest option at or just below the real entry price. If the cheapest choice on the form is far below the project, people pick it and the sales team wastes calls.</li><li><b>Configuration.</b> 2 BHK, 3 BHK, villa, plot size. It tells the caller which pitch to open with.</li><li><b>Timeline.</b> Within 3 months, 3–6 months, just researching. This is the best single sort order for callbacks.</li><li><b>Optional: self-use or investment.</b> Useful when the project has a strong rental or resale story.</li></ul>"],
+   ["What to leave off", "Email (rarely used for follow-up and adds friction), free-text boxes, exact income, and anything the caller will ask anyway. Do not hide the price and then ask for budget; buyers see through it. Showing a from-price on the ad itself is often the cheapest filter. See <a href=\"should-real-estate-ads-show-the-price.html\">should real estate ads show the price</a>."],
+   ["Meta instant forms: the higher-intent setting", "On a Meta instant form, the higher-intent form type adds a review step before submit. It usually lowers volume and raises the share of contactable leads. Test it against the standard form for two to three weeks on the same audience and compare cost per qualified lead, not CPL. See <a href=\"meta-instant-forms-vs-landing-page-real-estate.html\">instant forms vs landing pages</a>."],
+   ["Use the answers", "Route leads into the CRM with the answers attached, and sort the call list by timeline and budget fit. A form question that nobody reads is pure cost."]
+  ],
+  "related": ["what-counts-as-qualified-lead", "how-to-reduce-junk-leads-real-estate", "meta-instant-forms-vs-landing-page-real-estate"]
+ },
+ {
+  "slug": "should-real-estate-ads-show-the-price",
+  "topic": "Lead quality and qualification",
+  "q": "Should real estate ads show the price?",
+  "short": "Usually yes: a from-price filters out buyers who cannot afford the project.",
+  "desc": "Should property ads show the price? Usually yes: a clear from-price filters out buyers who cannot afford the project, so leads cost more but calls convert better. When to hold it back.",
+  "a": "In most cases, yes. A clear from-price (for example 'from ₹1.2 Cr onwards, all-inclusive or plus charges, stated plainly') filters out people who cannot afford the project before they fill the form. Expect fewer, slightly costlier leads and a higher share of qualified ones, which is the trade most sales teams want. Hold it back only when the price is not final, or when the project is priced well above the area and the ad's job is to explain why before the number lands.",
+  "body": [
+   ["Why the price helps", "Without a price, the form becomes the price filter, and the sales team pays for it in wasted calls. With a price, the people who stay are the ones who have already said yes to the number. Judge the change on cost per qualified lead and cost per site visit, not on raw CPL. See <a href=\"what-is-cpl-in-real-estate.html\">what is CPL in real estate</a>."],
+   ["How to show it honestly", "<ul><li>Use the real entry price for a unit that is actually available.</li><li>Say whether it is all-inclusive or plus GST, registration and other charges.</li><li>Keep the on-ad price, the landing page and the sales script identical. A gap between them is the fastest way to lose trust on the first call.</li><li>Carry the RERA registration number on the ad. See <a href=\"rera-advertising-rules.html\">RERA advertising rules</a>.</li></ul>"],
+   ["When to hold it back", "When the price list is not final (for example before RERA registration, when the project should not be advertised at all), or when the project is priced above the local market and buyers need the reason first. In the second case, test a price-led ad against a value-led ad on the same audience and let qualified-lead cost decide."]
+  ],
+  "related": ["what-questions-should-a-real-estate-lead-form-ask", "how-to-reduce-junk-leads-real-estate", "why-are-my-leads-bad"]
+ },
+ {
+  "slug": "what-is-a-good-cost-per-site-visit",
+  "topic": "Budgets and unit economics",
+  "q": "What is a good cost per site visit for real estate ads?",
+  "short": "Work it out from your margin and visit-to-booking rate; published benchmarks are guesses.",
+  "desc": "How to work out a good cost per site visit for real estate ads from your own margin and visit-to-booking rate, how to track it each week, and what pushes it up.",
+  "a": "A good cost per site visit is one that leaves room for profit once you divide it by your visit-to-booking rate. If one in ten site visits books and you can afford to spend ₹3,00,000 of ad money to win one booking, you can pay up to ₹30,000 per visit. Published benchmarks are not reliable because ticket size, distance and how visits are scheduled change the number a lot, so calculate your own ceiling and track the real figure every week.",
+  "body": [
+   ["How to calculate it", "<ul><li><b>Cost per site visit</b> = ad spend in the period ÷ site visits that actually happened from those leads.</li><li><b>Ceiling</b> = the ad budget you can afford per booking × your visit-to-booking rate.</li><li>Example (illustrative figures, not a benchmark): ₹3,00,000 affordable per booking × 10% visit-to-booking = ₹30,000 per visit.</li></ul>"],
+   ["Track it from the first month", "Cost per site visit moves within weeks, so it shows lead-quality and sales-process problems long before bookings do. The sales team needs to mark each visit against the lead's source in the CRM; without that, the number cannot be calculated. See <a href=\"what-is-a-good-site-visit-ratio.html\">what is a good site visit ratio</a> and <a href=\"offline-conversions-for-real-estate.html\">offline conversions</a>."],
+   ["What pushes it up", "<ul><li>Slow first calls. Interest fades within hours. See <a href=\"how-fast-should-leads-be-called.html\">how fast leads should be called</a>.</li><li>Leads from too far away, or below the entry price.</li><li>No visit slot offered on the first call.</li><li>No reminder on the day of the visit.</li></ul>More on fixing these in <a href=\"how-to-increase-site-visits-real-estate.html\">how to increase site visits</a>."]
+  ],
+  "related": ["what-is-a-good-site-visit-ratio", "how-to-increase-site-visits-real-estate", "how-to-measure-real-estate-marketing-roi"]
+ },
+ {
+  "slug": "how-to-market-ready-to-move-inventory",
+  "topic": "Plots, commercial and other segments",
+  "q": "How do you market ready-to-move or unsold inventory?",
+  "short": "Sell what a launch can't: the finished home, the move-in date and the actual units left.",
+  "desc": "How developers market ready-to-move and unsold inventory with Meta and Google ads: real footage, specific units, move-in date, tighter catchments and retargeting of past enquiries.",
+  "a": "Sell the things an under-construction launch cannot offer: a finished home people can walk through this week, a move-in date, and the specific units still available. Use real footage of the actual building and sample flat, name the configurations and floors left, target a tighter catchment around the project, and re-contact past enquiries before buying new ones. Discounts work best when they are specific and time-bound rather than a general 'best price' message.",
+  "body": [
+   ["What changes from a launch campaign", "<ul><li><b>Creative.</b> Real walkthrough video and photos of the finished building, not renders. Buyers of ready homes want proof.</li><li><b>Offer.</b> The units left, by configuration and floor, and the earliest possession date. Specific beats generic.</li><li><b>Audience.</b> A tighter radius around the project, plus people who work nearby. Ready-to-move buyers often need to move soon.</li><li><b>Call to action.</b> Book a visit this week, not 'enquire now'.</li></ul>"],
+   ["Start with the people who already asked", "Most developers holding inventory have thousands of old enquiries in the CRM. Upload them as a custom audience on Meta, re-contact them on WhatsApp with the units left, and exclude existing buyers. See <a href=\"retargeting-for-real-estate-projects.html\">retargeting for real estate projects</a>."],
+   ["Keep it compliant", "Ready-to-move projects still carry their RERA registration number on every ad, and any price or offer on the ad must match what the sales team quotes. See <a href=\"rera-advertising-rules.html\">RERA advertising rules</a>."]
+  ],
+  "related": ["retargeting-for-real-estate-projects", "how-to-increase-site-visits-real-estate", "should-real-estate-ads-show-the-price"]
+ },
+ {
+  "slug": "how-to-brief-a-real-estate-marketing-agency",
+  "topic": "Working together",
+  "q": "How should a developer brief a real estate marketing agency?",
+  "short": "Project facts, price list, buyer, sales capacity and the definition of a good lead.",
+  "desc": "What a developer should put in a brief to a real estate marketing agency: project facts, RERA number, price list, target buyer, sales team capacity and what counts as a qualified lead.",
+  "a": "A useful brief fits on two pages and covers seven things: the project facts and RERA registration number, the current price list and offers, who the buyer is and where they live or work, what is selling and what is not, how many leads the sales team can call each day, what counts as a qualified lead, and the monthly ad budget and how long you will commit to it. With that, an agency can research and plan; without it, it can only guess.",
+  "body": [
+   ["The seven items", "<ol><li><b>Project facts.</b> Location, configurations, sizes, possession date, amenities that matter, RERA number.</li><li><b>Price list and offers.</b> Entry price, all-inclusive or not, payment plans, any offer and its end date.</li><li><b>Buyer.</b> Who has bought so far: self-use or investor, where they live or work, age band, NRI share.</li><li><b>What is selling.</b> Configurations and floors moving fast or slow. Ads should push the slow stock.</li><li><b>Sales capacity.</b> People calling, hours, whether there is a CRM, site-visit days.</li><li><b>Definition of a qualified lead.</b> Written down before launch. See <a href=\"what-counts-as-qualified-lead.html\">what counts as a qualified lead</a>.</li><li><b>Budget and commitment.</b> Monthly ad spend, who pays the platforms, and how many months you will run before judging.</li></ol>"],
+   ["Access to hand over", "Admin access to the Meta Business portfolio and Google Ads account (owned by the developer), the website or landing page, the CRM or lead sheet, and approved brand assets. See <a href=\"what-do-you-need-from-me-to-start.html\">what QDnCo needs to start</a>."],
+   ["What to ask back", "Ask the agency what research it will do before spending, how it will report each week, and what it will stop doing if the numbers are poor. A good agency will tell you in writing if the price, location or sales process is the problem rather than the ads. See <a href=\"how-to-choose-real-estate-agency.html\">how to choose a real estate agency</a>."]
+  ],
+  "related": ["what-do-you-need-from-me-to-start", "how-to-choose-real-estate-agency", "what-is-phase-0"]
+ }
+]
