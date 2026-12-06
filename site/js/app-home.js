@@ -3843,7 +3843,13 @@ function ProofSection() {
    QDnCo New design (DESIGN.md 6.10). Replaces the nine-card carousel. */
 const SVC_DUBAI = false;
 const SVC_BRANCHES = [
-  { name: 'Marketing', label: 'Generate leads', outcome: 'More enquiries from buyers who fit the project.', cta: 'Discuss your ad campaigns', items: [
+  { name: 'Marketing', label: 'Generate leads', outcome: 'More enquiries from buyers who fit the project.', cta: 'Discuss your ad campaigns',
+    links: [
+      { l: 'Meta ads in Bangalore', h: 'services/meta-ads-real-estate-bangalore/' },
+      { l: 'Google Ads for developers', h: 'services/google-ads-real-estate/' },
+      { l: 'Project launch marketing', h: 'services/real-estate-project-launch-marketing/' },
+    ],
+    items: [
     { title: 'Meta/Google Ad Campaigns', copy: 'Everything your campaign needs.', points: ['Market research & intelligence', 'Project positioning & strategy', SVC_DUBAI ? '15 static AI creatives/month + AI ad copy; fatigue refresh included' : 'Unlimited ad creatives — as required, no extra charge', 'Meta asset setup — as required, no extra charge', 'Campaign launch', 'Campaign management & optimization', 'Weekly reporting', 'Dedicated relationship manager', ...(SVC_DUBAI ? ['Studio shoots, drone, UGC and motion production quoted separately', 'Permit and QR-ready layouts using approved project materials'] : [])] },
     { title: 'Real Estate SEO & AI Search Optimization', copy: 'One service. Search visibility, brand presence and PR.', points: ['SEO — Google & Bing', 'AEO & GEO — AI search visibility', 'Google Business Profile', 'Brand citations & relevant backlinks', 'Digital PR & expert content'] },
   ] },
@@ -3883,6 +3889,13 @@ function ServicesV4() {
                   , React.createElement('ul', null, item.points.map((p) => React.createElement('li', { key: p,}, p)))
                 )
               ))
+              , b.links && React.createElement('p', { className: "qd-svc-links", style: { margin: '14px 0 0', fontSize: '.90625rem', lineHeight: 1.6 },}
+                , "Service pages: "
+                , b.links.map((l, k) => React.createElement(React.Fragment, { key: l.h,}
+                  , k ? ' · ' : null
+                  , React.createElement('a', { href: l.h, style: { color: 'var(--card-accent, #5b32c8)', fontWeight: 600, textDecoration: 'underline', textUnderlineOffset: '3px' },}, l.l)
+                ))
+              )
               , React.createElement('a', { className: "qd-svc-cta", href: "#contact",}, b.cta, React.createElement('span', { 'aria-hidden': "true",}, "↗"))
             )
           ))
@@ -4124,6 +4137,7 @@ const FOOTER_NAV = [
     h: 'The work',
     links: [
       { l: 'Services', h: '#services' },
+      { l: 'Service pages', h: 'services/' },
       { l: 'Projects', h: '#projects' },
       { l: 'Ad creative', h: '#adreel' },
       { l: 'How we work together', h: '#roadmap' },

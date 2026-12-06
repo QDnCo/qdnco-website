@@ -107,6 +107,12 @@ Source: https://qdnco.com/data/bangalore-developer-marketing-market-size.html
 Historical owner-reported examples, not independently reconciled results or an industry survey. ₹350–500 CPL is an illustrative planning band. Compare consistent qualified-lead and booking definitions.
 Source: https://qdnco.com/data/real-estate-cost-per-lead-benchmarks.html
 
+## Service pages (India)
+Commercial service pages for real estate developers. Hub: https://qdnco.com/services/ — all three are parts of one service, billed at ₹2,50,000 a month per project plus GST, minimum four months, with ad spend of ₹5 lakh a month or more paid by the developer directly to Meta and Google.
+- Meta ads agency for real estate developers in Bangalore (catchment research, creatives, campaign structure, weekly lead-quality report; Bangalore case studies with their evidence labels): https://qdnco.com/services/meta-ads-real-estate-bangalore/
+- Google Ads for real estate developers in India (brand-term defence, keyword tiers, negative lists, offline conversions, read with Meta as one funnel): https://qdnco.com/services/google-ads-real-estate/
+- Real estate project launch marketing (research, EOI campaigns only once RERA-registered, launch on Meta and Google, warm-rate checks): https://qdnco.com/services/real-estate-project-launch-marketing/
+
 ## Channel partners and brokers (India)
 Guides for real estate channel partners and brokers in India on getting and converting leads. Hub: https://qdnco.com/guides/real-estate-leads-for-channel-partners.html
 - How to get real estate leads without portals (database, own ads, referrals, Google Business Profile, landing pages): https://qdnco.com/guides/how-to-get-real-estate-leads-without-portals.html

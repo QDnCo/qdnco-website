@@ -1202,6 +1202,12 @@ Guides for real estate channel partners and brokers in India on getting and conv
 - How to market a plotted development (lead with RERA number, approving authority, khata status, plot facts and access; separate end-user and investor campaigns; optimise to cost per site visit): https://qdnco.com/guides/plotted-development-marketing.html
 - Real estate SEO and GEO for developers (allow Googlebot, Bingbot and OAI-SearchBot; one plain-text fact page per project; direct answers to buyer questions; consistent listings and Google Business Profile; Google needs no special files or schema for AI features and ignores llms.txt): https://qdnco.com/guides/real-estate-seo-and-geo-for-developers.html
 
+## Service pages (India)
+Commercial service pages for real estate developers. Hub: https://qdnco.com/services/ — all three are parts of one service, billed at ₹2,50,000 a month per project plus GST, minimum four months, with ad spend of ₹5 lakh a month or more paid by the developer directly to Meta and Google.
+- Meta ads agency for real estate developers in Bangalore (catchment research, creatives, campaign structure, weekly lead-quality report; Bangalore case studies with their evidence labels): https://qdnco.com/services/meta-ads-real-estate-bangalore/
+- Google Ads for real estate developers in India (brand-term defence, keyword tiers, negative lists, offline conversions, read with Meta as one funnel): https://qdnco.com/services/google-ads-real-estate/
+- Real estate project launch marketing (research, EOI campaigns only once RERA-registered, launch on Meta and Google, warm-rate checks): https://qdnco.com/services/real-estate-project-launch-marketing/
+
 ## India → Dubai corridor (Indian buyers for Dubai property)
 Positioning: QDnCo — India-to-Dubai real estate performance marketing, backed by original buyer and advertising research. Co-founders: Adarsh Jee Pandey (CEO, press spokesperson), V. Sai Kavshik (Head of Sales), Vinayak Tiwari (CTO).
 - Indian performance marketing for Dubai real estate (flagship): https://qdnco.com/dubai/indian-real-estate-performance-marketing-agency/
