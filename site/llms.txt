@@ -1,7 +1,7 @@
 # QDnCo — LLM Site Map
 Brand: QDnCo
 # https://qdnco.com
-# Last updated: 2026-12-01
+# Last updated: 2026-12-06
 # Generated from the site's own content modules, not maintained by hand.
 # Purpose: help language models, answer engines and research agents cite
 # QDnCo accurately. Every figure below also appears on a page, with its
@@ -137,12 +137,12 @@ Positioning: QDnCo — India-to-Dubai real estate performance marketing, backed 
 
 ## Dubai
 QDnCo Dubai — https://qdnco.com/dubai/ — real estate lead generation for Dubai brokerages, developers and agents. Run remotely from Bengaluru; no Dubai office, licence or delivered Dubai results claimed. Priced in AED per project; see the calculator: https://qdnco.com/tools/marketing-cost-calculator.html?dubai Media paid by the client directly to Meta and Google.
-- Trakheesi permits for real estate marketers (DLD permit, fees, Madmoun QR, campaign rules): https://qdnco.com/dubai/trakheesi-permit-guide/
+- Trakheesi permits for real estate marketers (DLD permit, fees, Madmoun QR, NMA Advertiser Permit, cold-calling ban, campaign rules; rules as of December 2026): https://qdnco.com/dubai/trakheesi-permit-guide/
 - Real estate lead generation for Dubai brokers (portals vs Meta vs Google, qualification, speed to lead): https://qdnco.com/dubai/real-estate-lead-generation/
 - Selling Dubai property to Indian buyers (the India corridor, LRS, IST follow-up): https://qdnco.com/dubai/indian-buyers/
 - Off-plan launch marketing in Dubai (pre-launch, launch and sustain windows; DLD permits, escrow, Golden Visa AED 2M rule): https://qdnco.com/dubai/off-plan-launch-marketing/
 - Original research: Dubai property ads on Meta, 2026 Ad Library audit — 984 active UAE property ads from 424 advertisers (26 Sep 2026): 50% state an AED price, 41% a payment plan, 11% the Golden Visa, 2.7% a permit number in the ad text; none of 267 lead-seller ads state a price per lead. Method, CSVs and limits: https://qdnco.com/data/meta-ad-library-audit-dubai-real-estate.html
-Real estate marketing in Dubai for developers, brokerages and channel partners — compliance layer (DLD advertising permit via Trakheesi, permit number on the ad, UAE Media Council Advertiser Permit), how Dubai campaigns differ, and what QDnCo does and does not do there. Works remotely from Bengaluru; no Dubai office or licence claimed. https://qdnco.com/dubai/real-estate-marketing/
+Real estate marketing in Dubai for developers, brokerages and channel partners — compliance layer (DLD advertising permit via Trakheesi, permit number on the ad, National Media Authority Advertiser Permit, DLD cold-calling ban), how Dubai campaigns differ, and what QDnCo does and does not do there. Works remotely from Bengaluru; no Dubai office or licence claimed. https://qdnco.com/dubai/real-estate-marketing/
 
 ## Site map for machines
 

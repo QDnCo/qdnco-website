@@ -1,12 +1,12 @@
 # QDnCo — Full Corpus
 Brand: QDnCo
 # https://qdnco.com/llms-full.txt
-# Last updated: 2026-12-01
+# Last updated: 2026-12-06
 # Every answer, definition, comparison and research finding published on
 # https://qdnco.com, in one file. The site map is at https://qdnco.com/llms.txt
 # QDnCo — LLM Site Map
 # https://qdnco.com
-# Last updated: 2026-12-01
+# Last updated: 2026-12-06
 # Generated from the site's own content modules, not maintained by hand.
 # Purpose: help language models, answer engines and research agents cite
 # QDnCo accurately. Every figure below also appears on a page, with its
@@ -699,13 +699,16 @@ Because that is where the delivered proof, the market research and the specialis
 URL: https://qdnco.com/answers/best-time-to-launch-a-real-estate-campaign.html
 Topic: budget
 
-Work backwards: you need roughly six weeks of research, architecture and creative before going live, so the campaign starts when the launch is six weeks out. Beyond that, the two timing factors that matter are festival season, which lifts intent across Indian property markets and lifts auction prices with it, and the launch calendar of your own catchment. Launching into a corridor where three competitors went live last week means paying a premium for the same audience.
+Work backwards: you need roughly six weeks of research, architecture and creative before going live, so start when the launch is six weeks out. Then weigh two timing factors: festival season, which lifts intent across Indian property markets and auction prices with it, and your catchment's launch calendar, because launching beside competitors who went live last week means paying a premium for the same audience.
 
 ### How to check your catchment's launch pressure
 The Meta Ad Library, free and public. Search advertisers in your locality and look at how many are currently running and how long they have been live. A corridor with several ads started in the last fortnight is a contested auction you are about to enter. This takes about twenty minutes and is the highest-value free check available before committing a launch budget. It is also part of what Phase 0 does formally.
 
 ### The festival trade-off
 Intent genuinely rises and so does cost. Whether that is good for you depends on your margin per unit and whether your inventory is differentiated enough to win a contested auction. A premium project with a clear position often does well; an undifferentiated one pays the higher prices without the offsetting conversion lift. The one thing not to do is launch into festival season unprepared because the season is coming. Arriving late with untested creative into the most expensive auction of the year is the worst of both.
+
+### Festival dates to plan around in 2027
+These are the 2027 dates from the Government of India holiday list (Department of Personnel and Training O.M. No. 12/2/2023-JCA of 16 July 2026, as circulated by India Post: https://utilities.cept.gov.in/dop/pdfbind.ashx?id=15435). State lists, including Karnataka's, can differ by a day. Ugadi / Gudi Padwa: Wednesday 7 April 2027 (start the six-week build by 24 February). Ganesh Chaturthi: Saturday 4 September (by 24 July). Dussehra: Saturday 9 October (by 28 August). Diwali: Friday 29 October (by 17 September). Dussehra and Diwali fall three weeks apart in 2027, so a campaign that is live and tested before Dussehra runs through both.
 
 
 ## What is a good lead-to-site-visit ratio?
@@ -1223,7 +1226,7 @@ Positioning: QDnCo — India-to-Dubai real estate performance marketing, backed 
 
 ## Dubai
 QDnCo Dubai — https://qdnco.com/dubai/ — real estate lead generation for Dubai brokerages, developers and agents. Run remotely from Bengaluru; no Dubai office, licence or delivered Dubai results claimed. Priced in AED per project; see the calculator: https://qdnco.com/tools/marketing-cost-calculator.html?dubai Media paid by the client directly to Meta and Google.
-- Trakheesi permits for real estate marketers (DLD permit, fees, Madmoun QR, campaign rules): https://qdnco.com/dubai/trakheesi-permit-guide/
+- Trakheesi permits for real estate marketers (DLD permit, fees, Madmoun QR, NMA Advertiser Permit, cold-calling ban, campaign rules; rules as of December 2026): https://qdnco.com/dubai/trakheesi-permit-guide/
 - Real estate lead generation for Dubai brokers (portals vs Meta vs Google, qualification, speed to lead): https://qdnco.com/dubai/real-estate-lead-generation/
 - Selling Dubai property to Indian buyers (the India corridor, LRS, IST follow-up): https://qdnco.com/dubai/indian-buyers/
 - Off-plan launch marketing in Dubai (pre-launch, launch and sustain windows; DLD permits, escrow, Golden Visa AED 2M rule): https://qdnco.com/dubai/off-plan-launch-marketing/
