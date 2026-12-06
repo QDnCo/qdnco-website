@@ -1,4 +1,4 @@
-# Handoff for Claude Cowork: request Google indexing for two new guides
+# Handoff for Claude Cowork: request Google indexing for six new pages
 
 Written 6 Dec 2026 by Claude Code. You work in the browser only. Code changes stay
 with Claude Code, so report back anything it needs (see "Report back" at the end).
@@ -17,16 +17,27 @@ with Claude Code, so report back anything it needs (see "Report back" at the end
   If neither appears for this account, **stop** and tell Vinayak. Don't add or verify a property yourself.
 
 ## Already done (don't redo)
-- Both guides are live (HTTP 200) since 6 Dec 2026, commit `2ed57ac` on `main`.
-- Both are in https://qdnco.com/sitemap.xml.
-- Both were submitted to IndexNow (Bing etc.) on 6 Dec 2026; it accepted them (200). Google doesn't use IndexNow,
+- All six pages are live (HTTP 200) since 6 Dec 2026: the two guides in commit `2ed57ac`, the four service pages
+  in commits `218f8c1`–`403d97a` on `main`.
+- All six are in https://qdnco.com/sitemap.xml.
+- All six were submitted to IndexNow (Bing etc.) on 6 Dec 2026; it accepted them (200). Google doesn't use IndexNow,
   which is why this handoff exists.
 
 ## URLs
+Guides:
 1. https://qdnco.com/guides/plotted-development-marketing.html
 2. https://qdnco.com/guides/real-estate-seo-and-geo-for-developers.html
 
-Use these exact URLs: `https`, no `www`, ending in `.html`.
+Service pages (do these first; they are the commercial pages):
+3. https://qdnco.com/services/meta-ads-real-estate-bangalore/
+4. https://qdnco.com/services/google-ads-real-estate/
+5. https://qdnco.com/services/real-estate-project-launch-marketing/
+6. https://qdnco.com/services/
+
+Use these exact URLs: `https`, no `www`. The guides end in `.html`; the service pages end in `/`.
+
+**Daily limit:** Google allows only a small number of indexing requests a day (often about 10 per property). If you hit
+"Quota exceeded", stop, note which URLs are left, and finish them the next day. Order of priority: 3, 4, 5, 1, 2, 6.
 
 ---
 
@@ -41,7 +52,7 @@ Use these exact URLs: `https`, no `www`, ending in `.html`.
 4. Optionally click **Test live URL** and confirm "URL is available to Google". If it isn't, stop and report the message.
 5. Show Vinayak → his yes → click **Request indexing**. Wait for "Indexing requested" (this can take about a minute).
    - If you see "Quota exceeded", stop and note it. The daily limit resets the next day.
-6. Repeat for the second URL.
+6. Repeat for the next URL, in the priority order above.
 
 ## Task 2: Sitemap status check (look only)
 Indexing → **Sitemaps**. Find `https://qdnco.com/sitemap.xml` and note its **Status** and **Last read** date.
@@ -58,14 +69,19 @@ and the made-up URL shows the "Page not found" page as it should. Tasks 1–8 th
 ## Report back (paste this filled in for Vinayak and Claude Code)
 ```
 Property used: ______
-URL 1 (plotted-development-marketing): status before ______ | live test ______ | indexing requested yes/no
-URL 2 (real-estate-seo-and-geo-for-developers): status before ______ | live test ______ | indexing requested yes/no
+URL 1 (guides/plotted-development-marketing): status before ______ | live test ______ | indexing requested yes/no
+URL 2 (guides/real-estate-seo-and-geo-for-developers): status before ______ | live test ______ | indexing requested yes/no
+URL 3 (services/meta-ads-real-estate-bangalore/): status before ______ | live test ______ | indexing requested yes/no
+URL 4 (services/google-ads-real-estate/): status before ______ | live test ______ | indexing requested yes/no
+URL 5 (services/real-estate-project-launch-marketing/): status before ______ | live test ______ | indexing requested yes/no
+URL 6 (services/): status before ______ | live test ______ | indexing requested yes/no
+URLs left for tomorrow (quota): ______
 Problems or exact error messages: ______
 Sitemap status: ______ | last read: ______
 Anything skipped or pending: ______
 ```
 
 ## Done when
-- [ ] Each URL is either already indexed or shows "Indexing requested"
+- [ ] Each of the six URLs is either already indexed or shows "Indexing requested" (or is listed as left for the next day because of the quota)
 - [ ] Any blocker (noindex, robots, canonical, quota) is copied into the report word for word
 - [ ] The sitemap status was noted
