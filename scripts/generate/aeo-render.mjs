@@ -654,7 +654,7 @@ for (const a of AREAS) {
     ? `<div class="answer"><p>${a.proof}</p></div>`
     : `<div class="srcnote"><p><b>No published benchmark for this catchment.</b> We have delivered work here but
        no metric we are willing to publish as a corridor benchmark, so this page does not carry one. The
-       Bangalore residential working band of ₹350–₹500 is the honest starting point until a project-specific
+       owner-reported Bangalore residential working band of ₹350–₹500 is the honest starting point until a project-specific
        read replaces it.</p></div>`
 
   const others = AREAS.filter((x) => x.slug !== a.slug).slice(0, 3)
@@ -1092,7 +1092,7 @@ for (const pr of PROJECTS) {
     : `<h2 id="result">On results</h2><div class="srcnote"><p>Campaign performance on this engagement is the
        client's commercial information and is not ours to publish. What is described below is the work and the
        method. Where figures appear elsewhere on this site — ₹266 cost per lead at 51% sales-ready, ₹350–₹500
-       as the Bangalore residential working band — they come from
+       as the owner-reported Bangalore residential working band — they come from
        <a href="../data/real-estate-cost-per-lead-benchmarks.html">engagements we are free to report</a>,
        with the method attached.</p></div>`
 

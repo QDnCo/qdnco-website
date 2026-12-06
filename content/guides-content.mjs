@@ -47,7 +47,7 @@ export const GUIDES = [
       { v: '24,400', k: 'Q1 2026 Bengaluru launches reported by ANAROCK; see the source below' },
       { v: '~325', k: 'project equivalents in a scenario; not an observed annual count' },
       { v: '51', k: 'unique sell-side ad links in the retained August snapshot' },
-      { v: '₹350–500', k: 'working cost-per-lead band for Bangalore residential' },
+      { v: '₹350–500', k: 'owner-reported working cost-per-lead band for Bangalore residential' },
     ],
     body: [
       {
@@ -136,13 +136,13 @@ export const GUIDES = [
       { v: '₹266', k: 'cost per lead, premium North Bangalore residential (Indium Group)' },
       { v: '51%', k: 'of those leads qualified as sales-ready' },
       { v: '~₹450', k: 'cost per lead at ~₹1 crore/month of media, enterprise portfolio' },
-      { v: '₹350–500', k: 'the working band for Bangalore residential' },
+      { v: '₹350–500', k: 'the owner-reported working band for Bangalore residential' },
     ],
     body: [
       {
         id: 'what-good', h2: 'What a good cost per lead looks like',
         html: ANSWER(P(
-          '<strong>For Bangalore residential the working band is ₹350–500 per raw lead, and roughly 60% of those should survive a reasonable qualification bar.</strong> On a premium North Bangalore project we ran leads at ₹266 with 51% qualifying as sales-ready. At the other end of the scale, on an enterprise portfolio running about ₹1 crore a month of media, cost per lead sat near ₹450 across roughly 22,000 leads a month.'
+          '<strong>For Bangalore residential the owner-reported working band is ₹350–500 per raw lead, and roughly 60% of those should survive a reasonable qualification bar.</strong> On a premium North Bangalore project we ran leads at ₹266 with 51% qualifying as sales-ready. At the other end of the scale, on an enterprise portfolio running about ₹1 crore a month of media, cost per lead sat near ₹450 across roughly 22,000 leads a month.'
         )) + P(
           'Those two figures are worth holding side by side, because they show the thing CPL benchmarks usually hide: <strong>the cheaper lead came from the smaller, more tightly targeted campaign.</strong> Scale pushes cost per lead up, not down, because you exhaust the highest-intent audience first and then pay progressively more for the next tier.'
         ),
@@ -186,7 +186,7 @@ export const GUIDES = [
       },
     ],
     faqs: [
-      { q: 'What is a good cost per lead for real estate in Bangalore?', a: 'The working band is ₹350–500 per raw lead for residential, but the figure is meaningless without the qualification rate beside it. On a premium North Bangalore project we ran leads at ₹266 with 51% qualifying as sales-ready. On an enterprise portfolio at roughly ₹1 crore a month of media, cost per lead sat near ₹450 across about 22,000 leads a month. Measure cost per qualified lead and cost per site visit, not cost per form fill.' },
+      { q: 'What is a good cost per lead for real estate in Bangalore?', a: 'The owner-reported working band is ₹350–500 per raw lead for residential, but the figure is meaningless without the qualification rate beside it. On a premium North Bangalore project we ran leads at ₹266 with 51% qualifying as sales-ready. On an enterprise portfolio at roughly ₹1 crore a month of media, cost per lead sat near ₹450 across about 22,000 leads a month. Measure cost per qualified lead and cost per site visit, not cost per form fill.' },
       { q: 'Why does cost per lead go up as I spend more?', a: 'Because you exhaust the highest-intent audience first. The cheapest leads come from the people closest to buying, and there are a finite number of them in any catchment. Scaling means paying progressively more to reach the next tier out. A campaign whose CPL stays flat as budget triples is usually either not actually scaling or is buying worse leads at the same price.' },
       { q: 'Is a ₹200 lead better than a ₹600 lead?', a: 'Not necessarily, and usually not. A ₹200 lead that never books a site visit costs infinitely more than a ₹600 lead that does. Cheap leads in this category typically come from broad targeting and low-friction forms, which is exactly the combination that produces uncontactable and out-of-budget enquiries. Judge on cost per site visit and cost per booking.' },
       { q: 'How many leads does it take to sell one unit?', a: 'Plan on 100 raw leads per closure until your own sales data proves better. Around 60% of raw leads should meet a reasonable qualification bar, and a strong sales team closes roughly 10% of those qualified leads — which would be a far better ratio. The 100:1 figure is deliberately the worst case, because a budget built on the optimistic number fails in exactly the month you cannot afford it to.' },

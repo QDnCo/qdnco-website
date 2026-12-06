@@ -133,7 +133,7 @@ export const COMPARISONS = [
     table: {
       head: ['', 'Resold leads', 'Own generation'],
       rows: [
-        ['Cost per lead', 'Low — often ₹100–₹300', '₹350–₹500 in Bangalore residential'],
+        ['Cost per lead', 'Low — often ₹100–₹300', '₹350–₹500 in Bangalore residential (owner-reported)'],
         ['Exclusive to you', 'Usually not', 'Yes'],
         ['Intent for your project', 'Generic category intent', 'Project-specific'],
         ['Contact rate', 'Poor — already called by others', 'Materially better'],

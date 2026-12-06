@@ -37,7 +37,7 @@ export const TERMS = [
     group: 'economics',
     term: 'CPL — Cost per lead',
     def: 'Total media spend divided by the number of leads generated. The most quoted number in real estate marketing and the least informative on its own, because it says nothing about whether the leads were reachable, in budget or in catchment.',
-    note: 'Working band for Bangalore residential is ₹350–₹500, moving with ticket size and catchment competitiveness.',
+    note: 'Owner-reported working band for Bangalore residential is ₹350–₹500, moving with ticket size and catchment competitiveness.',
   },
   {
     group: 'economics',

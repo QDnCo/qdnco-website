@@ -50,7 +50,7 @@ export const AREAS = [
       },
       {
         id: 'auction', h2: 'Why leads cost what they do here',
-        html: 'North Bangalore during launch season carries one of the more contested ad auctions in the city, because a large number of projects are addressing an overlapping investor audience with a similar message. Cost per lead sits at the upper half of the ₹350–₹500 Bangalore residential band in most months.|||The ₹266 we delivered is below that band and should be read as what a well-targeted premium launch achieved, not as what the corridor costs generally.',
+        html: 'North Bangalore during launch season carries one of the more contested ad auctions in the city, because a large number of projects are addressing an overlapping investor audience with a similar message. Cost per lead sits at the upper half of the owner-reported ₹350–₹500 Bangalore residential band in most months.|||The ₹266 we delivered is below that band and should be read as what a well-targeted premium launch achieved, not as what the corridor costs generally.',
       },
       {
         id: 'language', h2: 'Language and targeting notes',
@@ -58,7 +58,7 @@ export const AREAS = [
       },
     ],
     faqs: [
-      { q: 'What is the cost per lead for North Bangalore real estate?', a: 'Typically the upper half of the ₹350–₹500 Bangalore residential band, because the corridor carries a contested auction during launch season. We delivered ₹266 at 51% sales-ready on one premium residential launch, which is below band and should be read as a specific result rather than a corridor average.' },
+      { q: 'What is the cost per lead for North Bangalore real estate?', a: 'Typically the upper half of the owner-reported ₹350–₹500 Bangalore residential band, because the corridor carries a contested auction during launch season. We delivered ₹266 at 51% sales-ready on one premium residential launch, which is below band and should be read as a specific result rather than a corridor average.' },
       { q: 'Are North Bangalore buyers mostly investors?', a: 'A materially larger share than in other Bangalore catchments. Demand is weighted towards appreciation against the airport, metro and northern employment corridors, which lengthens intent windows and changes the qualification conversation.' },
       { q: 'Is NRI targeting worth it in North Bangalore?', a: 'More so than in any other Bangalore catchment, but it needs a separate campaign and a sales process that can close a buyer who will not visit the site first.' },
     ],

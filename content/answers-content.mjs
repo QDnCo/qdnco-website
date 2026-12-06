@@ -260,7 +260,7 @@ export const ANSWERS = [
     topic: 'budget',
     q: 'What is a good cost per lead for real estate in Bangalore?',
     short: 'The working band, and why the number alone tells you nothing.',
-    a: '₹350–₹500 is the working band for Bangalore residential, and it moves with ticket size, catchment competitiveness and how narrow the targeting is. Delivered benchmarks from our own engagements: ₹266 per lead at 51% sales-ready on a premium North Bangalore launch, and roughly ₹450 per lead at about 22,000 leads a month across an enterprise portfolio. Treat any quoted CPL as meaningless until it is paired with a quality rate.',
+    a: '₹350–₹500 is the owner-reported working band for Bangalore residential, and it moves with ticket size, catchment competitiveness and how narrow the targeting is. Delivered benchmarks from our own engagements: ₹266 per lead at 51% sales-ready on a premium North Bangalore launch, and roughly ₹450 per lead at about 22,000 leads a month across an enterprise portfolio. Treat any quoted CPL as meaningless until it is paired with a quality rate.',
     body: [
       {
         h2: 'What moves the number',

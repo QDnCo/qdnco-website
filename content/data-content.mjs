@@ -227,7 +227,7 @@ export const DATASETS = [
       },
       {
         "v": "₹350–500",
-        "k": "illustrative CPL planning band; not surveyed"
+        "k": "owner-reported CPL planning band; not surveyed or audited"
       }
     ],
     "method": {
@@ -240,7 +240,7 @@ export const DATASETS = [
       {
         "id": "numbers",
         "h2": "Read the source status with the number",
-        "html": "TABLE:Example|Reported figure|Source status and scope;;Premium North Bengaluru residential|₹266 CPL; 51% sales-ready|Owner-reported; export and CRM reconciliation pending;;Enterprise portfolio experience|Approximately 22,000 leads/month at ₹450 CPL|Owner-reported portfolio-level experience through agency accounts; not a result for one named development;;Budget illustration|₹350–500 CPL|Planning assumption; not an industry survey|||The first example gives about ₹522 per sales-ready lead by arithmetic. It does not establish the cost of a booking or collected revenue."
+        "html": "TABLE:Example|Reported figure|Source status and scope;;Premium North Bengaluru residential|₹266 CPL; 51% sales-ready|Owner-reported; export and CRM reconciliation pending;;Enterprise portfolio experience|Approximately 22,000 leads/month at ₹450 CPL|Owner-reported portfolio-level experience through agency accounts; not a result for one named development;;Planning band|₹350–500 CPL|Owner-reported from QDnCo's Bangalore campaigns; not an industry survey or audited benchmark|||The first example gives about ₹522 per sales-ready lead by arithmetic. It does not establish the cost of a booking or collected revenue."
       },
       {
         "id": "quality",
@@ -261,7 +261,7 @@ export const DATASETS = [
     "faqs": [
       {
         "q": "What is a good real estate CPL in Bengaluru?",
-        "a": "There is no universal threshold established by these examples. Evaluate useful-lead and booking costs against your project economics; the ₹350–500 range here is a planning assumption, not a surveyed benchmark."
+        "a": "There is no universal threshold established by these examples. Evaluate useful-lead and booking costs against your project economics; the ₹350–500 range here is an owner-reported planning band from QDnCo's Bangalore campaigns, not a surveyed or audited benchmark."
       },
       {
         "q": "Is the ₹266 CPL independently verified?",

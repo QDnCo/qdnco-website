@@ -65,7 +65,7 @@ export const RESEARCH = [
   ],
   [
     "Lead-cost examples and planning limits",
-    "Historical owner-reported examples, not independently reconciled results or an industry survey. ₹350–500 CPL is an illustrative planning band. Compare consistent qualified-lead and booking definitions.",
+    "Historical owner-reported examples, not independently reconciled results or an industry survey. ₹350–500 CPL is an owner-reported planning band from QDnCo's Bangalore campaigns, not an industry survey. Compare consistent qualified-lead and booking definitions.",
     "/data/real-estate-cost-per-lead-benchmarks.html"
   ]
 ]
