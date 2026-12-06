@@ -212,6 +212,8 @@ Real estate marketing in Dubai for developers, brokerages and channel partners �
 and CRM, commercial models, RERA compliance, and search/answer/generative engines.
 
 ### Guides — https://qdnco.com/guides/
+- https://qdnco.com/guides/plotted-development-marketing.html — How to market a plotted development (proof stack, end users vs investors, cost per site visit)
+- https://qdnco.com/guides/real-estate-seo-and-geo-for-developers.html — Real estate SEO and GEO for developers (crawler access, project fact pages, listings, measurement)
 
 ### Full corpus in one file
 https://qdnco.com/llms-full.txt — every answer, definition, comparison and finding, plain text.

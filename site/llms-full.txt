@@ -1198,6 +1198,10 @@ Guides for real estate channel partners and brokers in India on getting and conv
 - What a qualified lead costs a broker (cost per lead → cost per qualified lead → cost per booking vs commission): https://qdnco.com/guides/real-estate-lead-cost-for-brokers.html
 - WhatsApp follow-up for real estate leads (speed to lead, 48-hour sequence, Business Platform, TRAI DLT): https://qdnco.com/guides/whatsapp-follow-up-real-estate-leads.html
 
+## Developer guides (India)
+- How to market a plotted development (lead with RERA number, approving authority, khata status, plot facts and access; separate end-user and investor campaigns; optimise to cost per site visit): https://qdnco.com/guides/plotted-development-marketing.html
+- Real estate SEO and GEO for developers (allow Googlebot, Bingbot and OAI-SearchBot; one plain-text fact page per project; direct answers to buyer questions; consistent listings and Google Business Profile; Google needs no special files or schema for AI features and ignores llms.txt): https://qdnco.com/guides/real-estate-seo-and-geo-for-developers.html
+
 ## India → Dubai corridor (Indian buyers for Dubai property)
 Positioning: QDnCo — India-to-Dubai real estate performance marketing, backed by original buyer and advertising research. Co-founders: Adarsh Jee Pandey (CEO, press spokesperson), V. Sai Kavshik (Head of Sales), Vinayak Tiwari (CTO).
 - Indian performance marketing for Dubai real estate (flagship): https://qdnco.com/dubai/indian-real-estate-performance-marketing-agency/
