@@ -853,7 +853,7 @@ export const ANSWERS = [
     topic: 'budget',
     q: 'When is the best time to launch a real estate campaign?',
     short: 'Six weeks before you want leads, and not during your competitors\' peak.',
-    a: 'Work backwards: you need roughly six weeks of research, architecture and creative before going live, so the campaign starts when the launch is six weeks out. Beyond that, the two timing factors that matter are festival season, which lifts intent across Indian property markets and lifts auction prices with it, and the launch calendar of your own catchment. Launching into a corridor where three competitors went live last week means paying a premium for the same audience.',
+    a: 'Work backwards: you need roughly six weeks of research, architecture and creative before going live, so start when the launch is six weeks out. Then weigh two timing factors: festival season, which lifts intent across Indian property markets and auction prices with it, and your catchment\'s launch calendar, because launching beside competitors who went live last week means paying a premium for the same audience.',
     body: [
       {
         h2: 'How to check your catchment\'s launch pressure',
@@ -862,6 +862,10 @@ export const ANSWERS = [
       {
         h2: 'The festival trade-off',
         html: 'Intent genuinely rises and so does cost. Whether that is good for you depends on your margin per unit and whether your inventory is differentiated enough to win a contested auction. A premium project with a clear position often does well; an undifferentiated one pays the higher prices without the offsetting conversion lift.|||The one thing not to do is launch into festival season unprepared because the season is coming. Arriving late with untested creative into the most expensive auction of the year is the worst of both.',
+      },
+      {
+        h2: 'Festival dates to plan around in 2027',
+        html: 'These are the 2027 dates from the Government of India holiday list (Department of Personnel and Training O.M. No. 12/2/2023-JCA of 16 July 2026, <a href="https://utilities.cept.gov.in/dop/pdfbind.ashx?id=15435" rel="noopener">as circulated by India Post</a>). State lists, including Karnataka\'s, can differ by a day. The last column applies the six-week build above: the latest date to start research and creative if you want to be live by the festival.|||TABLE:Festival|2027 date|Start the six-week build by;;Ugadi / Gudi Padwa|Wednesday 7 April|24 February;;Ganesh Chaturthi|Saturday 4 September|24 July;;Dussehra (Vijaya Dashami)|Saturday 9 October|28 August;;Diwali (Deepavali)|Friday 29 October|17 September|||Dussehra and Diwali fall three weeks apart in 2027, so a campaign that is live and tested before Dussehra runs through both.',
       },
     ],
     related: ['how-long-before-leads-start', 'minimum-budget-real-estate-marketing', 'what-is-phase-0'],
