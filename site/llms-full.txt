@@ -107,7 +107,7 @@ ANAROCK reports 24,400 Q1 2026 launches. Four-quarter extrapolation, 300 assumed
 Source: https://qdnco.com/data/bangalore-developer-marketing-market-size.html
 
 ### Lead-cost examples and planning limits
-Historical owner-reported examples, not independently reconciled results or an industry survey. ₹350–500 CPL is an illustrative planning band. Compare consistent qualified-lead and booking definitions.
+Historical owner-reported examples, not independently reconciled results or an industry survey. ₹350–500 CPL is an owner-reported planning band from QDnCo's Bangalore campaigns, not an industry survey. Compare consistent qualified-lead and booking definitions.
 Source: https://qdnco.com/data/real-estate-cost-per-lead-benchmarks.html
 
 
@@ -278,7 +278,7 @@ Your sales team. The moment the agency scores its own lead quality, the metric s
 URL: https://qdnco.com/answers/what-is-good-cost-per-lead-bangalore.html
 Topic: budget
 
-₹350–₹500 is the working band for Bangalore residential, and it moves with ticket size, catchment competitiveness and how narrow the targeting is. Delivered benchmarks from our own engagements: ₹266 per lead at 51% sales-ready on a premium North Bangalore launch, and roughly ₹450 per lead at about 22,000 leads a month across an enterprise portfolio. Treat any quoted CPL as meaningless until it is paired with a quality rate.
+₹350–₹500 is the owner-reported working band for Bangalore residential, and it moves with ticket size, catchment competitiveness and how narrow the targeting is. Delivered benchmarks from our own engagements: ₹266 per lead at 51% sales-ready on a premium North Bangalore launch, and roughly ₹450 per lead at about 22,000 leads a month across an enterprise portfolio. Treat any quoted CPL as meaningless until it is paired with a quality rate.
 
 ### What moves the number
 Ticket size moves it most. A ₹45 lakh plot and a ₹3 crore villa are not competing for the same buyer or the same auction, and the villa will cost several times more per lead while being worth several times more per booking.Catchment competitiveness moves it next. North and East Bangalore corridors during launch season carry more advertisers bidding for the same audience than a Mysore plotted development does, and the auction prices accordingly. Tier-2 Karnataka has run at roughly half the Bangalore cost per lead in delivered work.
@@ -832,7 +832,7 @@ A materially larger share of investors than anywhere else in Bangalore, buying a
 Connectivity and appreciation, evidenced. This is the one catchment where infrastructure timelines are genuinely the product, and where specific, checkable claims about them outperform lifestyle imagery. The corresponding risk is the one to manage carefully: infrastructure claims are promises about things you do not control. An advertisement implying a metro date or a road completion that slips becomes a complaint later, and under RERA the promoter carries it. Cite what is sanctioned and dated; do not imply what is merely announced.
 
 ### Why leads cost what they do here
-North Bangalore during launch season carries one of the more contested ad auctions in the city, because a large number of projects are addressing an overlapping investor audience with a similar message. Cost per lead sits at the upper half of the ₹350–₹500 Bangalore residential band in most months. The ₹266 we delivered is below that band and should be read as what a well-targeted premium launch achieved, not as what the corridor costs generally.
+North Bangalore during launch season carries one of the more contested ad auctions in the city, because a large number of projects are addressing an overlapping investor audience with a similar message. Cost per lead sits at the upper half of the owner-reported ₹350–₹500 Bangalore residential band in most months. The ₹266 we delivered is below that band and should be read as what a well-targeted premium launch achieved, not as what the corridor costs generally.
 
 ### Language and targeting notes
 English-dominant with meaningful Kannada uplift in the outer stretches towards Bagalur and Devanahalli. Worth split-testing rather than assuming; the assumption that everyone in the corridor reads English advertising quietly costs reach at the edges. NRI targeting is more productive here than in any other Bangalore catchment, and it needs its own campaign — different time zones, different creative, and a sales process that can handle a buyer who will not visit the site before booking.
@@ -983,7 +983,7 @@ Sample: Selected examples, not a pooled or representative sample. The reported t
 Limits: The ₹266/51% example and enterprise portfolio report have different scopes. Enterprise experience may include execution through agency accounts and does not imply a direct developer appointment. Sales-ready is a historical label, not automatically the current contractual qualified-lead definition. No geography-wide or causal targeting conclusion follows from these examples.
 
 ### Read the source status with the number
-ExampleReported figureSource status and scopePremium North Bengaluru residential₹266 CPL; 51% sales-readyOwner-reported; export and CRM reconciliation pendingEnterprise portfolio experienceApproximately 22,000 leads/month at ₹450 CPLOwner-reported portfolio-level experience through agency accounts; not a result for one named developmentBudget illustration₹350–500 CPLPlanning assumption; not an industry survey The first example gives about ₹522 per sales-ready lead by arithmetic. It does not establish the cost of a booking or collected revenue.
+ExampleReported figureSource status and scopePremium North Bengaluru residential₹266 CPL; 51% sales-readyOwner-reported; export and CRM reconciliation pendingEnterprise portfolio experienceApproximately 22,000 leads/month at ₹450 CPLOwner-reported portfolio-level experience through agency accounts; not a result for one named developmentPlanning band₹350–500 CPLOwner-reported from QDnCo's Bangalore campaigns; not an industry survey or audited benchmark The first example gives about ₹522 per sales-ready lead by arithmetic. It does not establish the cost of a booking or collected revenue.
 
 ### Compare useful leads on consistent definitions
 Illustrative comparison: ₹200 CPL at a 15% useful-lead rate gives about ₹1,333 per useful lead. ₹600 CPL at 60% gives ₹1,000. The lower raw CPL has the higher useful-lead cost in this example. Define the qualification criteria, duplicate window, reporting period and attribution method before comparing campaigns. Report the raw count and qualified count alongside percentages so small or incomplete cohorts are visible.
@@ -1001,7 +1001,7 @@ For an illustration only, assume a 1% raw-lead-to-booking rate and ₹400 CPL. T
 
 ## CPL — Cost per lead
 Total media spend divided by the number of leads generated. The most quoted number in real estate marketing and the least informative on its own, because it says nothing about whether the leads were reachable, in budget or in catchment.
-At QDnCo: Working band for Bangalore residential is ₹350–₹500, moving with ticket size and catchment competitiveness.
+At QDnCo: Owner-reported working band for Bangalore residential is ₹350–₹500, moving with ticket size and catchment competitiveness.
 
 ## CPQL — Cost per qualified lead
 The cost of a lead that meets a written qualification standard, rather than of any form submission. Distinguished from CPL by the fact that the qualification test is defined in advance and applied by the buyer, not the seller.
