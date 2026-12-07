@@ -1,0 +1,142 @@
+[
+ {
+  "slug": "what-should-a-real-estate-presales-call-cover",
+  "topic": "Lead quality and qualification",
+  "q": "What should a real estate pre-sales call cover?",
+  "short": "Five checks in under five minutes: need, budget, location, timeline, decision-maker.",
+  "desc": "A real estate pre-sales first call should confirm need, budget, location, timeline and who decides, then book a site visit. The questions, the order and what to log in the CRM.",
+  "a": "A pre-sales first call has one job: decide whether this person should be offered a site visit, and if so, book it. It should confirm five things in a few minutes: what they are looking for (configuration and use), the budget band including how they will fund it, the location they will accept, when they want to buy or move, and who else decides. Everything the caller learns goes into the CRM as fixed fields, not free-text notes, so marketing can see which ads produce buyers.",
+  "body": [
+   ["The five checks, in order",
+    "<ol><li><b>Need.</b> Which configuration, and is it to live in or to invest? This decides which project or unit to pitch.</li><li><b>Budget and funding.</b> Ask for a band, not a number, and whether a home loan, sale of an existing property or own funds will pay for it. A buyer waiting on a sale has a different timeline.</li><li><b>Location fit.</b> Name the micro-market and ask whether they can travel to it. Many leads click on the picture and do not know where the project is.</li><li><b>Timeline.</b> Within three months, within a year, or just looking. Be honest in the CRM; a just-looking lead is not a failure, it goes into nurture.</li><li><b>Decision-makers.</b> Who else needs to see the project. A site visit without the spouse or parent who decides is often a wasted visit.</li></ol>"],
+   ["End every qualified call with a dated visit",
+    "If the five checks pass, offer two specific slots for a site visit and confirm one on the call, followed by a WhatsApp with the location pin and the name of the person meeting them. \"I will send you details\" without a date is where most qualified leads are lost. If the lead does not pass, say what would make the project right for them later and move them to a nurture list."],
+   ["What to log, and why it matters to marketing",
+    "Log the outcome as a fixed status (qualified, not qualified with a reason code, not reachable) plus the budget band and timeline. Those fields let you calculate cost per qualified lead by ad and by audience, and feed the result back to Meta and Google as <a href=\"offline-conversions-for-real-estate.html\">offline conversions</a>. A call script that does not produce structured data cannot improve the ads."],
+   ["Speed matters more than the script",
+    "The best questions do not help if the call happens the next day. Call within minutes during working hours and make more than one attempt; see <a href=\"how-fast-should-leads-be-called.html\">how fast leads should be called</a>."]
+  ],
+  "related": ["what-counts-as-qualified-lead", "how-fast-should-leads-be-called", "what-is-sales-ready-percentage"]
+ },
+ {
+  "slug": "what-is-lead-leakage-in-real-estate",
+  "topic": "Lead quality and qualification",
+  "q": "What is lead leakage in real estate, and how do you stop it?",
+  "short": "Leads paid for but never called, followed up or recorded. Fix it with a daily reconciliation.",
+  "desc": "Lead leakage is when real estate leads you paid for are never called, are followed up once and dropped, or never reach the CRM. Where it happens and a simple daily check to stop it.",
+  "a": "Lead leakage is the share of leads a developer paid for that never get a proper chance to become a buyer: they never reach the CRM, are never called, get one call attempt and are dropped, or are qualified but never offered a site visit. It is invisible in ad reports, because the ad platform counts the lead as delivered. The fix is a daily reconciliation between what the ad platforms say they delivered and what the CRM shows was worked, plus fixed rules for call attempts and follow-up.",
+  "body": [
+   ["Where leads leak",
+    "<ul><li><b>Before the CRM.</b> Meta instant-form leads sitting in the ad account because the integration broke, or website forms emailing an inbox nobody watches.</li><li><b>First contact.</b> Leads that arrive in the evening or on a weekend and are called the next working day, or never.</li><li><b>One attempt only.</b> A missed first call marked \"not reachable\" and closed.</li><li><b>After qualification.</b> A qualified buyer promised \"details\" but never given a dated site visit.</li><li><b>Duplicates and disputes.</b> A lead claimed by a channel partner or another team and not worked by anyone; see <a href=\"who-owns-a-lead-channel-partner-or-digital.html\">who owns a lead</a>.</li></ul>"],
+   ["The daily reconciliation",
+    "Every morning, compare yesterday's lead count in each ad platform and form with the number of new records in the CRM. Any gap is a leak to chase that day. Then check three numbers from the CRM: leads with no call attempt, leads with fewer than three attempts that are already closed, and qualified leads with no visit date. Each should be close to zero."],
+   ["Why it changes the ad numbers",
+    "Leakage makes campaigns look worse than they are. If a fifth of leads are never worked, cost per site visit rises and the ads get blamed. Fixing follow-up is usually cheaper than buying more leads, and it should come before any decision to cut a campaign; see <a href=\"why-are-my-leads-bad.html\">why are my leads bad</a>."]
+  ],
+  "related": ["how-fast-should-leads-be-called", "real-estate-crm-lead-funnel-basics", "why-are-my-leads-bad"]
+ },
+ {
+  "slug": "who-owns-a-lead-channel-partner-or-digital",
+  "topic": "Lead quality and qualification",
+  "q": "Who owns a lead when a channel partner and a digital ad both claim it?",
+  "short": "Decide the rule in writing before launch: first registered, time-stamped, with a validity window.",
+  "desc": "When a channel partner and your own Meta or Google ads both claim the same real estate buyer, who gets credit and brokerage? The rules developers write before launch to avoid disputes.",
+  "a": "There is no legal default; the developer decides, and the rule has to be written down and shared with every channel partner before the campaign starts. The common approach is first valid registration wins: whichever source registered the buyer first in the developer's CRM, with a time stamp and a phone number match, owns the lead for a fixed validity window such as 60 or 90 days. A channel partner who brings the buyer to a site visit inside that window gets credit; after it expires, the lead is open again.",
+  "body": [
+   ["Write the rule before launch",
+    "<ul><li><b>One system of record.</b> Every lead, from ads, the website, walk-ins and channel partners, is registered in the same CRM with a time stamp. Phone number is the matching key.</li><li><b>First valid registration wins.</b> Define \"valid\": a reachable number and, for partners, a registration made before the buyer's first visit.</li><li><b>A validity window.</b> State how long a registration holds without a site visit, and what happens after.</li><li><b>Visit tagging.</b> At the site, the visitor confirms who brought them, and that is recorded with the visit.</li></ul>"],
+   ["Why disputes hurt the campaign",
+    "When ownership is unclear, sales teams avoid calling leads a partner might claim, and partners stop working leads they think the developer's ads will take. Both are forms of <a href=\"what-is-lead-leakage-in-real-estate.html\">lead leakage</a>. A clear rule also lets the developer compare the true cost of a booking from each source, which is the real question in <a href=\"agency-vs-channel-partner.html\">agency vs channel partner</a>."],
+   ["Digital ads and partners can work together",
+    "Many developers run their own ads for demand and pay partners for site visits and closing support. That works when ad-generated leads are registered first and partners are paid for the work they actually add. More on the trade-off in the <a href=\"../guides/channel-partner-vs-direct-demand.html\">channel partner vs direct demand guide</a>."]
+  ],
+  "related": ["agency-vs-channel-partner", "what-is-lead-leakage-in-real-estate", "real-estate-crm-lead-funnel-basics"]
+ },
+ {
+  "slug": "how-to-nurture-real-estate-leads-not-ready-to-buy",
+  "topic": "Lead quality and qualification",
+  "q": "How do you follow up real estate leads who are not ready to buy yet?",
+  "short": "Keep them, tag the timeline, send something useful monthly, and re-call when the date comes up.",
+  "desc": "Most real estate leads are not ready to buy this month. How to nurture them on WhatsApp and email without spamming, when to call again, and how to bring them back with retargeting.",
+  "a": "Do not close them; tag them. A lead who says \"maybe next year\" is still a person who looked at your project, and they cost money to get. Record the timeline they gave, send them something useful about once a month (construction progress, a price or offer change, a new tower or inventory release), and set a CRM task to call again when their stated timeline comes up. Retarget them with ads at the same time, so the project stays in front of them between messages.",
+  "body": [
+   ["Sort by timeline, not by enthusiasm",
+    "<ul><li><b>Buying within 3 months:</b> active pipeline, worked by pre-sales every week.</li><li><b>3 to 12 months:</b> nurture, with a dated re-call task.</li><li><b>Just looking or no timeline:</b> nurture, lighter touch, re-qualify every few months.</li><li><b>Not a fit:</b> wrong budget or location; close with a reason code so marketing can learn from it.</li></ul>"],
+   ["What to send",
+    "Send updates a buyer would want: construction photos and milestones, possession date changes, a new inventory release, a price revision before it happens, an event at the site. Keep it short, from a named person, and with consent for WhatsApp business messages. Avoid generic \"Diwali offer\" blasts every few days; frequent, irrelevant messages get the number blocked. See the <a href=\"../guides/whatsapp-follow-up-real-estate-leads.html\">WhatsApp follow-up guide</a>."],
+   ["Use retargeting alongside",
+    "Upload nurture leads as a custom audience (with consent) or retarget website visitors, and show them progress and proof rather than the launch ad they already saw. See <a href=\"retargeting-for-real-estate-projects.html\">retargeting for real estate projects</a>."],
+   ["Measure it",
+    "Track how many site visits and bookings each month come from leads older than 60 days. If the number is near zero, nurture is not being done, not failing."]
+  ],
+  "related": ["retargeting-for-real-estate-projects", "real-estate-crm-lead-funnel-basics", "what-is-lead-leakage-in-real-estate"]
+ },
+ {
+  "slug": "how-to-track-real-estate-leads-with-utm-tags",
+  "topic": "Meta, Google and channel choice",
+  "q": "How do you track which ad a real estate lead came from?",
+  "short": "UTM tags on every link, the lead form saving them, and the CRM keeping them to the site visit.",
+  "desc": "How real estate developers track lead source: UTM tags on every ad link, hidden form fields that save them, click IDs, and carrying the source through the CRM to site visit and booking.",
+  "a": "Put UTM tags on every ad, post and partner link (source, medium, campaign and the ad or creative name), make the website lead form save those tags in hidden fields along with the landing page and referrer, and keep that source attached to the lead in the CRM all the way to site visit and booking. Meta instant-form leads already carry campaign, ad set and ad names, so they only need to be mapped into the same CRM fields. Without this, most leads end up as \"direct\" or \"unknown\" and nobody can say which ads produce buyers.",
+  "body": [
+   ["A simple tagging scheme",
+    "<ul><li><b>utm_source:</b> where the click came from (meta, google, instagram, partner name).</li><li><b>utm_medium:</b> paid, organic, social, referral, email.</li><li><b>utm_campaign:</b> the project and campaign name exactly as in the ad account.</li><li><b>utm_content:</b> the ad or creative name, so you can compare creatives on site visits, not just clicks.</li></ul>Use lower case and one naming sheet for everyone. Inconsistent tags split one source into five rows."],
+   ["Where tracking usually breaks",
+    "Tags are on the first page but the buyer fills the form on a second page, and the form only reads the current page's address. The fix is to store the first landing page, referrer and tags in the browser when the visit starts and send them with the form. Leads from WhatsApp, phone calls and walk-ins need a \"how did you hear about us\" field filled by the sales team, because no tag reaches them."],
+   ["Carry the source to the booking",
+    "The source field is only useful if it stays on the lead when it becomes a site visit and a booking. Then you can report cost per site visit and cost per booking by campaign, and send those outcomes back to the platforms as <a href=\"offline-conversions-for-real-estate.html\">offline conversions</a>. See also <a href=\"how-to-measure-real-estate-marketing-roi.html\">how to measure real estate marketing ROI</a>."]
+  ],
+  "related": ["offline-conversions-for-real-estate", "how-to-measure-real-estate-marketing-roi", "real-estate-crm-lead-funnel-basics"]
+ },
+ {
+  "slug": "which-google-ads-keywords-waste-money-real-estate",
+  "topic": "Meta, Google and channel choice",
+  "q": "Which Google Ads keywords waste money for real estate developers?",
+  "short": "Rent, jobs, PG, resale, free and competitor names you cannot win: add them as negatives on day one.",
+  "desc": "The Google Ads search terms that burn real estate budgets: rentals, PG, jobs, resale, loans, free and broad competitor names. A starter negative keyword list and how to review search terms weekly.",
+  "a": "The biggest waste in real estate Google Ads usually comes from searches that look relevant but are not buyers for a new project: rentals and PG, resale and \"owner\" listings, jobs and careers at the developer, home loan and EMI calculators, \"free\" and \"cheap\" searches, and very broad terms like \"flats\" or \"property\" with no location. Add these as negative keywords before launch, then read the search terms report every week and add new ones. Broad match without a negative list is the most common reason a search campaign's leads are poor.",
+  "body": [
+   ["A starter negative list",
+    "<ul><li><b>Renting:</b> rent, rental, lease, PG, hostel, co-living, for rent.</li><li><b>Resale and brokers:</b> resale, owner, second hand, olx, no brokerage (unless you sell resale).</li><li><b>Jobs:</b> jobs, careers, salary, vacancy, internship.</li><li><b>Research, not buying:</b> meaning, definition, map, wiki, news, case, complaint, review site names.</li><li><b>Wrong budget:</b> cheap, low cost, free, under 20 lakh (adjust to your price).</li><li><b>Wrong place:</b> other cities and micro-markets you do not cover.</li></ul>"],
+   ["Competitor names: use with care",
+    "Bidding on a competitor's project name can bring well-qualified searchers, but they are looking for that project, so click costs are high and conversion is low. Test it as its own small campaign with its own budget, never mixed into the main one, and stop it if cost per qualified lead is much worse. Do not use competitor trademarks in ad text."],
+   ["Review search terms every week",
+    "Open the search terms report, sort by spend, and add anything that is not a buyer as a negative. Watch for leads with the wrong location or budget in the CRM and trace them back to the search term. More on campaign structure in <a href=\"google-ads-real-estate-basics.html\">Google Ads for real estate basics</a> and the <a href=\"../guides/google-ads-for-real-estate.html\">Google Ads for real estate guide</a>."]
+  ],
+  "related": ["google-ads-real-estate-basics", "performance-max-for-real-estate", "meta-ads-vs-google-ads-real-estate"]
+ },
+ {
+  "slug": "do-youtube-ads-work-for-real-estate",
+  "topic": "Meta, Google and channel choice",
+  "q": "Do YouTube ads work for real estate developers?",
+  "short": "Good for building recall and retargeting; rarely the cheapest source of leads on their own.",
+  "desc": "Do YouTube ads produce real estate leads in India? Where YouTube fits beside Meta and Google Search, which formats to test, and how to judge it on site visits rather than views.",
+  "a": "YouTube ads can work for real estate, but usually as support rather than as the main lead source. They are good at showing a project properly (walkthroughs, location drives, developer track record) to a defined audience, and at retargeting people who already visited the site or engaged with Meta ads. As a direct lead source, they often produce fewer and costlier form fills than Meta and Google Search. Judge them on whether search volume, retargeting audiences and site visits rise, not on views.",
+  "body": [
+   ["Where YouTube fits",
+    "<ul><li><b>Launch and pre-launch awareness</b> in the target catchment, alongside Meta, once RERA registration is in place.</li><li><b>Retargeting</b> website visitors and video viewers with a longer walkthrough than fits on Instagram.</li><li><b>NRI audiences</b>, who often research on YouTube before shortlisting; see <a href=\"how-to-market-indian-real-estate-to-nris-in-dubai.html\">marketing to NRIs in Dubai</a>.</li></ul>"],
+   ["Formats to test",
+    "Short skippable in-stream ads (15 to 30 seconds) with the project, location and price band in the first five seconds, and YouTube Shorts built from the same vertical videos used on Instagram Reels. Video and Demand Gen campaigns in Google Ads can run these and send people to a landing page. Keep the RERA number and authority website on every video and landing page."],
+   ["How to judge it",
+    "Give it a separate budget and UTM tags, then watch branded searches, retargeting audience size, and site visits from leads that saw the video. If after a fair test it adds nothing measurable, move the budget back to Meta and Search. See <a href=\"meta-ads-vs-google-ads-real-estate.html\">Meta vs Google ads for real estate</a>."]
+  ],
+  "related": ["meta-ads-vs-google-ads-real-estate", "retargeting-for-real-estate-projects", "instagram-reels-for-real-estate-developers"]
+ },
+ {
+  "slug": "how-to-write-real-estate-ad-hooks",
+  "topic": "Meta, Google and channel choice",
+  "q": "How do you write a real estate ad hook that brings serious buyers?",
+  "short": "Lead with a specific fact a real buyer cares about: location, price band, possession or a real constraint.",
+  "desc": "How to write real estate ad hooks for Meta and Instagram that attract buyers, not browsers: specific facts, price and location up front, and testing several hooks against the same offer.",
+  "a": "A good real estate hook says something specific that matters to a real buyer in the first second or first line: the micro-market and commute, the price band, the possession date, the configuration, or an honest constraint like \"only 40 units\". Vague hooks such as \"luxury living redefined\" attract curious scrollers and raise the share of junk leads. Write several hooks for the same offer, test them as separate ads, and keep the ones that produce qualified leads and site visits, not just cheap clicks.",
+  "body": [
+   ["Hooks that filter as well as attract",
+    "<ul><li><b>Location and commute:</b> for example, \"12 minutes from the Outer Ring Road tech parks.\"</li><li><b>Price band:</b> \"3 BHK from ₹1.4 Cr\" (only if true and approved). Showing price filters out people who cannot afford it; see <a href=\"should-real-estate-ads-show-the-price.html\">should real estate ads show the price</a>.</li><li><b>Timeline:</b> \"Possession in 18 months\" or \"ready to move\".</li><li><b>Who it is for:</b> \"For families upgrading from a 2 BHK.\"</li><li><b>A real limit:</b> the number of units or towers, stated plainly. Do not invent urgency.</li></ul>"],
+   ["What to avoid",
+    "Claims you cannot prove (\"best\", \"guaranteed returns\", \"assured appreciation\"), anything the RERA registration does not support, and hooks that promise a discount to get the click and then hide it. They raise lead volume and lower lead quality. Check every hook against the <a href=\"rera-advertising-rules.html\">RERA advertising rules</a>."],
+   ["Test hooks, not just images",
+    "Keep the offer, landing page and audience the same and change only the hook, so the test says something. Judge on cost per qualified lead and site visits, not on click-through rate alone. See <a href=\"how-many-creatives-should-a-launch-test.html\">how many creatives a launch should test</a>."]
+  ],
+  "related": ["how-many-creatives-should-a-launch-test", "should-real-estate-ads-show-the-price", "how-to-reduce-junk-leads-real-estate"]
+ }
+]
