@@ -1,0 +1,1451 @@
+{
+ "_about": "Editorial backlog for the daily content engine. The planner picks one 'todo' India item and one 'todo' UAE item per day (priority 1 first, then in list order). After publishing, set status 'done' and append {date, url, angle, post_type} to published[]. Revisit a market only with a new angle (see docs/content-engine/RUNBOOK.md). Add markets freely; keep ids unique.",
+ "post_types": [
+  "market-deep-dive",
+  "problem-solution",
+  "informational",
+  "promotional"
+ ],
+ "items": [
+  {
+   "id": "india-whitefield",
+   "country": "india",
+   "region": "Bangalore",
+   "market": "Whitefield",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-sarjapur-road",
+   "country": "india",
+   "region": "Bangalore",
+   "market": "Sarjapur Road",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-hebbal",
+   "country": "india",
+   "region": "Bangalore",
+   "market": "Hebbal",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-devanahalli",
+   "country": "india",
+   "region": "Bangalore",
+   "market": "Devanahalli",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-north-bangalore-airport-corridor",
+   "country": "india",
+   "region": "Bangalore",
+   "market": "North Bangalore airport corridor",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-electronic-city",
+   "country": "india",
+   "region": "Bangalore",
+   "market": "Electronic City",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-kanakapura-road",
+   "country": "india",
+   "region": "Bangalore",
+   "market": "Kanakapura Road",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-hoskote",
+   "country": "india",
+   "region": "Bangalore",
+   "market": "Hoskote",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-yelahanka",
+   "country": "india",
+   "region": "Bangalore",
+   "market": "Yelahanka",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-bannerghatta-road",
+   "country": "india",
+   "region": "Bangalore",
+   "market": "Bannerghatta Road",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-hennur-road",
+   "country": "india",
+   "region": "Bangalore",
+   "market": "Hennur Road",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-thanisandra",
+   "country": "india",
+   "region": "Bangalore",
+   "market": "Thanisandra",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-old-madras-road",
+   "country": "india",
+   "region": "Bangalore",
+   "market": "Old Madras Road",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-mysore-road",
+   "country": "india",
+   "region": "Bangalore",
+   "market": "Mysore Road",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-bidadi",
+   "country": "india",
+   "region": "Bangalore",
+   "market": "Bidadi",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-tumkur-road",
+   "country": "india",
+   "region": "Bangalore",
+   "market": "Tumkur Road",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-hinjewadi",
+   "country": "india",
+   "region": "Pune",
+   "market": "Hinjewadi",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-wakad",
+   "country": "india",
+   "region": "Pune",
+   "market": "Wakad",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-baner",
+   "country": "india",
+   "region": "Pune",
+   "market": "Baner",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-kharadi",
+   "country": "india",
+   "region": "Pune",
+   "market": "Kharadi",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-wagholi",
+   "country": "india",
+   "region": "Pune",
+   "market": "Wagholi",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-hadapsar",
+   "country": "india",
+   "region": "Pune",
+   "market": "Hadapsar",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-undri",
+   "country": "india",
+   "region": "Pune",
+   "market": "Undri",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-pimpri-chinchwad",
+   "country": "india",
+   "region": "Pune",
+   "market": "Pimpri-Chinchwad",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-talegaon",
+   "country": "india",
+   "region": "Pune",
+   "market": "Talegaon",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-moshi",
+   "country": "india",
+   "region": "Pune",
+   "market": "Moshi",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-bavdhan",
+   "country": "india",
+   "region": "Pune",
+   "market": "Bavdhan",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-chakan",
+   "country": "india",
+   "region": "Pune",
+   "market": "Chakan",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-gachibowli",
+   "country": "india",
+   "region": "Hyderabad",
+   "market": "Gachibowli",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-kokapet",
+   "country": "india",
+   "region": "Hyderabad",
+   "market": "Kokapet",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-tellapur",
+   "country": "india",
+   "region": "Hyderabad",
+   "market": "Tellapur",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-kompally",
+   "country": "india",
+   "region": "Hyderabad",
+   "market": "Kompally",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-narsingi",
+   "country": "india",
+   "region": "Hyderabad",
+   "market": "Narsingi",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-shamshabad",
+   "country": "india",
+   "region": "Hyderabad",
+   "market": "Shamshabad",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-adibatla",
+   "country": "india",
+   "region": "Hyderabad",
+   "market": "Adibatla",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-bachupally",
+   "country": "india",
+   "region": "Hyderabad",
+   "market": "Bachupally",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-uppal",
+   "country": "india",
+   "region": "Hyderabad",
+   "market": "Uppal",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-financial-district",
+   "country": "india",
+   "region": "Hyderabad",
+   "market": "Financial District",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-thane",
+   "country": "india",
+   "region": "Mumbai MMR",
+   "market": "Thane",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-navi-mumbai-airport-influence-zone",
+   "country": "india",
+   "region": "Mumbai MMR",
+   "market": "Navi Mumbai airport influence zone",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-panvel",
+   "country": "india",
+   "region": "Mumbai MMR",
+   "market": "Panvel",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-dombivli",
+   "country": "india",
+   "region": "Mumbai MMR",
+   "market": "Dombivli",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-kalyan",
+   "country": "india",
+   "region": "Mumbai MMR",
+   "market": "Kalyan",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-khopoli",
+   "country": "india",
+   "region": "Mumbai MMR",
+   "market": "Khopoli",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-karjat",
+   "country": "india",
+   "region": "Mumbai MMR",
+   "market": "Karjat",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-mira-road",
+   "country": "india",
+   "region": "Mumbai MMR",
+   "market": "Mira Road",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-virar",
+   "country": "india",
+   "region": "Mumbai MMR",
+   "market": "Virar",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-chembur",
+   "country": "india",
+   "region": "Mumbai MMR",
+   "market": "Chembur",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-ulwe",
+   "country": "india",
+   "region": "Mumbai MMR",
+   "market": "Ulwe",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-omr",
+   "country": "india",
+   "region": "Chennai",
+   "market": "OMR",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-gst-road",
+   "country": "india",
+   "region": "Chennai",
+   "market": "GST Road",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-porur",
+   "country": "india",
+   "region": "Chennai",
+   "market": "Porur",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-sholinganallur",
+   "country": "india",
+   "region": "Chennai",
+   "market": "Sholinganallur",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-oragadam",
+   "country": "india",
+   "region": "Chennai",
+   "market": "Oragadam",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-tambaram",
+   "country": "india",
+   "region": "Chennai",
+   "market": "Tambaram",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-perungalathur",
+   "country": "india",
+   "region": "Chennai",
+   "market": "Perungalathur",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-dwarka-expressway",
+   "country": "india",
+   "region": "NCR",
+   "market": "Dwarka Expressway",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-golf-course-extension-road",
+   "country": "india",
+   "region": "NCR",
+   "market": "Golf Course Extension Road",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-noida-expressway",
+   "country": "india",
+   "region": "NCR",
+   "market": "Noida Expressway",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-greater-noida-west",
+   "country": "india",
+   "region": "NCR",
+   "market": "Greater Noida West",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-yamuna-expressway",
+   "country": "india",
+   "region": "NCR",
+   "market": "Yamuna Expressway",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-sohna",
+   "country": "india",
+   "region": "NCR",
+   "market": "Sohna",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-new-gurugram",
+   "country": "india",
+   "region": "NCR",
+   "market": "New Gurugram",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-ayodhya",
+   "country": "india",
+   "region": "Temple and pilgrimage towns",
+   "market": "Ayodhya",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-mathura-vrindavan",
+   "country": "india",
+   "region": "Temple and pilgrimage towns",
+   "market": "Mathura-Vrindavan",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-varanasi",
+   "country": "india",
+   "region": "Temple and pilgrimage towns",
+   "market": "Varanasi",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-haridwar-rishikesh",
+   "country": "india",
+   "region": "Temple and pilgrimage towns",
+   "market": "Haridwar-Rishikesh",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-ujjain",
+   "country": "india",
+   "region": "Temple and pilgrimage towns",
+   "market": "Ujjain",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-tirupati",
+   "country": "india",
+   "region": "Temple and pilgrimage towns",
+   "market": "Tirupati",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-shirdi",
+   "country": "india",
+   "region": "Temple and pilgrimage towns",
+   "market": "Shirdi",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-puri",
+   "country": "india",
+   "region": "Temple and pilgrimage towns",
+   "market": "Puri",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-madurai",
+   "country": "india",
+   "region": "Temple and pilgrimage towns",
+   "market": "Madurai",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-dwarka-gujarat",
+   "country": "india",
+   "region": "Temple and pilgrimage towns",
+   "market": "Dwarka (Gujarat)",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-somnath",
+   "country": "india",
+   "region": "Temple and pilgrimage towns",
+   "market": "Somnath",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-katra",
+   "country": "india",
+   "region": "Temple and pilgrimage towns",
+   "market": "Katra",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-mysore",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Mysore",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-mangalore",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Mangalore",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-hubli-dharwad",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Hubli-Dharwad",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-belgaum",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Belgaum",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-nagpur",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Nagpur",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-nashik",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Nashik",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-indore",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Indore",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-bhopal",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Bhopal",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-lucknow",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Lucknow",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-jaipur",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Jaipur",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-ahmedabad",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Ahmedabad",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-surat",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Surat",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-vadodara",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Vadodara",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-coimbatore",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Coimbatore",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-kochi",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Kochi",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-trivandrum",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Trivandrum",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-visakhapatnam",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Visakhapatnam",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-vijayawada",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Vijayawada",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-bhubaneswar",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Bhubaneswar",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-chandigarh-tricity",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Chandigarh tricity",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-dehradun",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Dehradun",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-agra",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Agra",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-goa",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Goa",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-raipur",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Raipur",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-guwahati",
+   "country": "india",
+   "region": "Tier-2 and Tier-3 cities",
+   "market": "Guwahati",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-senior-living-demand-in-india",
+   "country": "india",
+   "region": "Theme",
+   "market": "Senior living demand in India",
+   "kind": "theme",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-nri-buyers-from-the-gulf-buying-back-home",
+   "country": "india",
+   "region": "Theme",
+   "market": "NRI buyers from the Gulf buying back home",
+   "kind": "theme",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-plotted-developments-vs-apartments",
+   "country": "india",
+   "region": "Theme",
+   "market": "Plotted developments vs apartments",
+   "kind": "theme",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-temple-town-hospitality-and-second-homes",
+   "country": "india",
+   "region": "Theme",
+   "market": "Temple-town hospitality and second homes",
+   "kind": "theme",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-co-living-and-student-housing",
+   "country": "india",
+   "region": "Theme",
+   "market": "Co-living and student housing",
+   "kind": "theme",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-commercial-office-and-retail-in-tier-2",
+   "country": "india",
+   "region": "Theme",
+   "market": "Commercial office and retail in Tier-2",
+   "kind": "theme",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-holiday-homes-and-weekend-homes",
+   "country": "india",
+   "region": "Theme",
+   "market": "Holiday homes and weekend homes",
+   "kind": "theme",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "india-affordable-housing-and-pmay",
+   "country": "india",
+   "region": "Theme",
+   "market": "Affordable housing and PMAY",
+   "kind": "theme",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-dubai-marina",
+   "country": "uae",
+   "region": "Dubai",
+   "market": "Dubai Marina",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-downtown-dubai",
+   "country": "uae",
+   "region": "Dubai",
+   "market": "Downtown Dubai",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-business-bay",
+   "country": "uae",
+   "region": "Dubai",
+   "market": "Business Bay",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-jumeirah-village-circle",
+   "country": "uae",
+   "region": "Dubai",
+   "market": "Jumeirah Village Circle",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-dubai-hills-estate",
+   "country": "uae",
+   "region": "Dubai",
+   "market": "Dubai Hills Estate",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-dubai-south",
+   "country": "uae",
+   "region": "Dubai",
+   "market": "Dubai South",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-dubai-creek-harbour",
+   "country": "uae",
+   "region": "Dubai",
+   "market": "Dubai Creek Harbour",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-palm-jumeirah",
+   "country": "uae",
+   "region": "Dubai",
+   "market": "Palm Jumeirah",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-mohammed-bin-rashid-city",
+   "country": "uae",
+   "region": "Dubai",
+   "market": "Mohammed Bin Rashid City",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-arjan",
+   "country": "uae",
+   "region": "Dubai",
+   "market": "Arjan",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-dubailand",
+   "country": "uae",
+   "region": "Dubai",
+   "market": "Dubailand",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-town-square",
+   "country": "uae",
+   "region": "Dubai",
+   "market": "Town Square",
+   "kind": "market",
+   "priority": 1,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-damac-hills",
+   "country": "uae",
+   "region": "Dubai",
+   "market": "Damac Hills",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-dubai-islands",
+   "country": "uae",
+   "region": "Dubai",
+   "market": "Dubai Islands",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-al-furjan",
+   "country": "uae",
+   "region": "Dubai",
+   "market": "Al Furjan",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-jumeirah-lake-towers",
+   "country": "uae",
+   "region": "Dubai",
+   "market": "Jumeirah Lake Towers",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-meydan",
+   "country": "uae",
+   "region": "Dubai",
+   "market": "Meydan",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-expo-city",
+   "country": "uae",
+   "region": "Dubai",
+   "market": "Expo City",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-sobha-hartland",
+   "country": "uae",
+   "region": "Dubai",
+   "market": "Sobha Hartland",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-emaar-beachfront",
+   "country": "uae",
+   "region": "Dubai",
+   "market": "Emaar Beachfront",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-saadiyat-island",
+   "country": "uae",
+   "region": "Abu Dhabi",
+   "market": "Saadiyat Island",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-yas-island",
+   "country": "uae",
+   "region": "Abu Dhabi",
+   "market": "Yas Island",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-al-reem-island",
+   "country": "uae",
+   "region": "Abu Dhabi",
+   "market": "Al Reem Island",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-al-raha-beach",
+   "country": "uae",
+   "region": "Abu Dhabi",
+   "market": "Al Raha Beach",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-masdar-city",
+   "country": "uae",
+   "region": "Abu Dhabi",
+   "market": "Masdar City",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-al-marjan-island-ras-al-khaimah",
+   "country": "uae",
+   "region": "Northern Emirates",
+   "market": "Al Marjan Island (Ras Al Khaimah)",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-sharjah-aljada",
+   "country": "uae",
+   "region": "Northern Emirates",
+   "market": "Sharjah Aljada",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-ajman-downtown",
+   "country": "uae",
+   "region": "Northern Emirates",
+   "market": "Ajman Downtown",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-umm-al-quwain",
+   "country": "uae",
+   "region": "Northern Emirates",
+   "market": "Umm Al Quwain",
+   "kind": "market",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-indian-buyers-in-dubai-off-plan",
+   "country": "uae",
+   "region": "Theme",
+   "market": "Indian buyers in Dubai off-plan",
+   "kind": "theme",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-golden-visa-and-property",
+   "country": "uae",
+   "region": "Theme",
+   "market": "Golden Visa and property",
+   "kind": "theme",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-dubai-rental-yields-by-community",
+   "country": "uae",
+   "region": "Theme",
+   "market": "Dubai rental yields by community",
+   "kind": "theme",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-branded-residences",
+   "country": "uae",
+   "region": "Theme",
+   "market": "Branded residences",
+   "kind": "theme",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-off-plan-payment-plans",
+   "country": "uae",
+   "region": "Theme",
+   "market": "Off-plan payment plans",
+   "kind": "theme",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-holiday-homes-licensing-in-dubai",
+   "country": "uae",
+   "region": "Theme",
+   "market": "Holiday homes licensing in Dubai",
+   "kind": "theme",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  },
+  {
+   "id": "uae-dubai-secondary-market-vs-off-plan",
+   "country": "uae",
+   "region": "Theme",
+   "market": "Dubai secondary market vs off-plan",
+   "kind": "theme",
+   "priority": 2,
+   "status": "todo",
+   "published": []
+  }
+ ]
+}
