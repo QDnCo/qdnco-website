@@ -7,6 +7,18 @@ You write one post for qdnco.com from `docs/research/<country>/<item-id>.md`. Us
 in that file (with their links) plus facts already on qdnco.com. If you want a claim that is
 not in the research, drop it.
 
+## Skills and context (read before starting)
+
+Read `.agents/product-marketing.md` (QD & Co context: audience, voice, proof rules, learnings).
+Then read these skills from `.claude/skills/` and apply them; open their `references/` only when needed:
+- `copywriting/SKILL.md`: headline, lede, short answer and CTA (lead with the reader's question).
+- `ai-seo/SKILL.md`: structure for citation: answer-first sections, extractable lists and tables,
+  named entities, dated figures.
+- `schema/SKILL.md`: the renderer emits Article + BreadcrumbList + FAQPage; keep the FAQ visible and
+  identical to the markup. FAQPage no longer earns Google rich results; it stays for answer engines.
+- `site-architecture/SKILL.md`: choose related and internal links that build the market/theme cluster.
+- `copy-editing/SKILL.md`: run its AI-tell pass on your own draft before rendering.
+
 ## Shape (answer-first, built to be quoted by Google and AI assistants)
 
 - **Headline (H1):** the buyer's or developer's question or a specific promise, with the

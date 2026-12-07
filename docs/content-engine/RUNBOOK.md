@@ -4,6 +4,10 @@ Every day this publishes **one India post** (`site/guides/<slug>.html`) and **on
 (`site/dubai/<slug>/index.html`) to qdnco.com. A scheduled task starts a fresh session that
 follows this file from top to bottom. Read it fully before doing anything.
 
+Business context lives in `.agents/product-marketing.md`. Marketing skills vendored from
+coreyhaines31/marketingskills live in `.claude/skills/` (its README maps skills to agents).
+For Step 1, read `.claude/skills/content-strategy/SKILL.md` and `.claude/skills/programmatic-seo/SKILL.md`.
+
 ## Ground rules (never break these)
 
 - **Truth.** Every number, price, date, name and claim comes from a source found today and

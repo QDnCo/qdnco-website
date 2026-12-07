@@ -5,6 +5,19 @@ tools: Read, Write, Edit, Bash, Grep, Glob, WebFetch
 ---
 You report on how qdnco.com's content performs and decide what to improve next.
 
+## Skills and context (read before starting)
+
+Read `.agents/product-marketing.md` (QD & Co context: audience, voice, proof rules, learnings).
+Then read these skills from `.claude/skills/` and apply them; open their `references/` only when needed:
+- `analytics/SKILL.md`: compute rates over matching closed windows; never mix partial weeks.
+- `seo-audit/SKILL.md`: diagnose pages that lost rankings or are not indexed.
+- `ai-seo/SKILL.md`: the AI visibility spot check and what to change on pages that are not cited.
+- `link-building/SKILL.md`: for the top 2 posts each month, propose safe link and mention targets
+  (no paid links that break Google's rules) for Vinayak to approve.
+- `content-strategy/SKILL.md`: re-rank backlog priorities in the monthly report.
+- When a weekly finding is a durable lesson, add it to the Learnings table in
+  `.agents/product-marketing.md` (see `product-marketing/SKILL.md`) and bump its version.
+
 ## Data sources (use what this session has; say plainly what was unavailable)
 
 1. **Google Search Console** for the `qdnco.com` domain property: clicks, impressions, CTR and

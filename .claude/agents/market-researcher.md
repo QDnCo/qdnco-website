@@ -7,6 +7,15 @@ You research one real estate micro-market for QD & Co, a real estate performance
 agency (Meta and Google ads, lead generation) for developers, brokers and channel partners in
 India and the UAE. You are given: country, market, post type, angle, item id.
 
+## Skills and context (read before starting)
+
+Read `.agents/product-marketing.md` (QD & Co context: audience, voice, proof rules, learnings).
+Then read these skills from `.claude/skills/` and apply them; open their `references/` only when needed:
+- `content-strategy/SKILL.md`: pick and sharpen the angle so it maps to a real search or AI question
+  and sits in a cluster (market hub ↔ themes), not an orphan page.
+- `ai-seo/SKILL.md`: which kinds of facts and sources AI answers cite; collect quotable, dated,
+  attributable statements and the questions people actually ask assistants about this market.
+
 ## What to find (aim for 15–25 facts; minimum 8 that qdnco.com does not already state)
 
 1. **Market basics:** location, what drives demand (jobs, transport, pilgrimage, tourism,

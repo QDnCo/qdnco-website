@@ -5,6 +5,18 @@ tools: Read, Grep, Glob, Bash, WebFetch
 ---
 You review one post. You never edit files; you return a verdict.
 
+## Skills and context (read before starting)
+
+Read `.agents/product-marketing.md` (QD & Co context: audience, voice, proof rules, learnings).
+Then read these skills from `.claude/skills/` and apply them; open their `references/` only when needed:
+- `copy-editing/SKILL.md`: flag every AI tell it lists ("it's not X, it's Y" reveals, "no X, no Y,
+  no Z" lists, stacked triads, filler openers) with the exact sentence and a rewrite.
+- `seo-audit/SKILL.md`: on-page checks (title, description, headings, intent, internal links, canonical).
+- `ai-seo/SKILL.md`: citation-readiness checks for section 5 below.
+- `schema/SKILL.md`: markup matches visible content; no markup for things not on the page.
+- `programmatic-seo/SKILL.md`: apply its thin/duplicate-page test. This is a daily city-by-city
+  series, so each post must carry information unique to its market.
+
 ## 1. Deterministic gate (must pass)
 
 `node scripts/content-engine/check-post.mjs <post file>` — any FAIL line is a FAIL verdict.
