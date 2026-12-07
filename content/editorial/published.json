@@ -1,4 +1,25 @@
 {
  "_about": "One entry per published post, appended by the publisher.",
- "posts": []
+ "posts": [
+  {
+   "date": "2026-12-07",
+   "country": "india",
+   "item_id": "india-ayodhya",
+   "post_type": "market-deep-dive",
+   "angle": "What Ayodhya's post-Ram Mandir boom means for real estate: who is buying, what is being built, and how developers should market a project there.",
+   "url": "https://qdnco.com/guides/ayodhya-real-estate-market.html",
+   "file": "site/guides/ayodhya-real-estate-market.html",
+   "research": "docs/research/india/india-ayodhya.md"
+  },
+  {
+   "date": "2026-12-07",
+   "country": "uae",
+   "item_id": "uae-jumeirah-village-circle",
+   "post_type": "market-deep-dive",
+   "angle": "Why Jumeirah Village Circle is on Indian investors' Dubai shortlists: prices, yields, supply, and marketing off-plan there.",
+   "url": "https://qdnco.com/dubai/jumeirah-village-circle-indian-investors/",
+   "file": "site/dubai/jumeirah-village-circle-indian-investors/index.html",
+   "research": "docs/research/uae/uae-jumeirah-village-circle.md"
+  }
+ ]
 }

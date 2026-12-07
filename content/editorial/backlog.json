@@ -644,8 +644,15 @@
    "market": "Ayodhya",
    "kind": "market",
    "priority": 1,
-   "status": "todo",
-   "published": []
+   "status": "done",
+   "published": [
+    {
+     "date": "2026-12-07",
+     "url": "https://qdnco.com/guides/ayodhya-real-estate-market.html",
+     "angle": "What Ayodhya's post-Ram Mandir boom means for real estate: who is buying, what is being built, and how developers should market a project there.",
+     "post_type": "market-deep-dive"
+    }
+   ]
   },
   {
    "id": "india-mathura-vrindavan",
@@ -1124,8 +1131,15 @@
    "market": "Jumeirah Village Circle",
    "kind": "market",
    "priority": 1,
-   "status": "todo",
-   "published": []
+   "status": "done",
+   "published": [
+    {
+     "date": "2026-12-07",
+     "url": "https://qdnco.com/dubai/jumeirah-village-circle-indian-investors/",
+     "angle": "Why Jumeirah Village Circle is on Indian investors' Dubai shortlists: prices, yields, supply, and marketing off-plan there.",
+     "post_type": "market-deep-dive"
+    }
+   ]
   },
   {
    "id": "uae-dubai-hills-estate",
