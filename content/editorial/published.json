@@ -20,6 +20,26 @@
    "url": "https://qdnco.com/dubai/jumeirah-village-circle-indian-investors/",
    "file": "site/dubai/jumeirah-village-circle-indian-investors/index.html",
    "research": "docs/research/uae/uae-jumeirah-village-circle.md"
+  },
+  {
+   "date": "2026-12-08",
+   "country": "india",
+   "item_id": "india-hebbal",
+   "post_type": "problem-solution",
+   "angle": "Hebbal sits between the city centre and the airport, and premium launches there chase the same buyer pools: why leads get expensive and what makes a Hebbal project stand out.",
+   "url": "https://qdnco.com/guides/hebbal-real-estate-marketing.html",
+   "file": "site/guides/hebbal-real-estate-marketing.html",
+   "research": "docs/research/india/india-hebbal.md"
+  },
+  {
+   "date": "2026-12-08",
+   "country": "uae",
+   "item_id": "uae-dubai-marina",
+   "post_type": "problem-solution",
+   "angle": "Dubai Marina is an established, mostly resale market: how a seller reaches Indian buyers comparing it with newer off-plan communities.",
+   "url": "https://qdnco.com/dubai/dubai-marina-resale-indian-buyers/",
+   "file": "site/dubai/dubai-marina-resale-indian-buyers/index.html",
+   "research": "docs/research/uae/uae-dubai-marina.md"
   }
  ]
 }

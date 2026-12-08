@@ -15,7 +15,8 @@
    "kind": "market",
    "priority": 1,
    "status": "todo",
-   "published": []
+   "published": [],
+   "note": "2026-12-08: deferred, Whitefield already appears on ~25 qdnco.com pages; needs a distinct angle (e.g. a specific sub-market or buyer segment) before it can pass the novelty test."
   },
   {
    "id": "india-sarjapur-road",
@@ -34,8 +35,15 @@
    "market": "Hebbal",
    "kind": "market",
    "priority": 1,
-   "status": "todo",
-   "published": []
+   "status": "done",
+   "published": [
+    {
+     "date": "2026-12-08",
+     "url": "https://qdnco.com/guides/hebbal-real-estate-marketing.html",
+     "angle": "Hebbal sits between the city centre and the airport, and premium launches there chase the same buyer pools: why leads get expensive and what makes a Hebbal project stand out.",
+     "post_type": "problem-solution"
+    }
+   ]
   },
   {
    "id": "india-devanahalli",
@@ -1101,8 +1109,15 @@
    "market": "Dubai Marina",
    "kind": "market",
    "priority": 1,
-   "status": "todo",
-   "published": []
+   "status": "done",
+   "published": [
+    {
+     "date": "2026-12-08",
+     "url": "https://qdnco.com/dubai/dubai-marina-resale-indian-buyers/",
+     "angle": "Dubai Marina is an established, mostly resale market: how a seller reaches Indian buyers comparing it with newer off-plan communities.",
+     "post_type": "problem-solution"
+    }
+   ]
   },
   {
    "id": "uae-downtown-dubai",

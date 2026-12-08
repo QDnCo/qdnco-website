@@ -93,7 +93,7 @@ ${related}
   </div>
   <div class="cta-band">
     <h2>${esc(spec.cta)}</h2>
-    <p>A Phase 0 call is a questionnaire, not a pitch. ${contact}</p>
+    <p>A Phase 0 call is a questionnaire about your project and market. ${contact}</p>
     <a href="${up}#contact">Book a Phase 0 call &nearr;</a>
   </div>
 ${isIndia ? '' : '</main>\n'}`

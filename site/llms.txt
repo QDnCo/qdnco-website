@@ -218,6 +218,7 @@ Real estate marketing in Dubai for developers, brokerages and channel partners �
 and CRM, commercial models, RERA compliance, and search/answer/generative engines.
 
 ### Guides — https://qdnco.com/guides/
+- https://qdnco.com/guides/hebbal-real-estate-marketing.html — Hebbal, Bengaluru: why premium launches pay more per lead, and how a project stands out (Hebbal launches compete for Manyata, airport and NRI buyers; asking-price gap, dated metro and tunnel status, launch checklist)
 - https://qdnco.com/guides/ayodhya-real-estate-market.html — Ayodhya real estate after the Ram Mandir: who is buying, what is being built and how to market a project (Ayodhya market after the Ram Mandir: official footfall to H1 2025, circle rates, plot supply, NRI demand and marketing advice.)
 - https://qdnco.com/guides/plotted-development-marketing.html — How to market a plotted development (proof stack, end users vs investors, cost per site visit)
 - https://qdnco.com/guides/real-estate-seo-and-geo-for-developers.html — Real estate SEO and GEO for developers (crawler access, project fact pages, listings, measurement)
@@ -287,5 +288,6 @@ Every public QDnCo page grouped by type (work, guides, answers, data, comparison
 - [How do you write a real estate ad hook that brings serious buyers?](https://qdnco.com/answers/how-to-write-real-estate-ad-hooks.html): A good real estate hook says something specific that matters to a real buyer in the first second or first line: the micro-market and commute, the price band, the possession date, the configuration, or an honest constraint like "only 40 units".
 
 ## Dubai insights
+- https://qdnco.com/dubai/dubai-marina-resale-indian-buyers/ — How do you sell Dubai Marina resale homes to Indian buyers weighing off-plan? (Dubai Marina resale vs off-plan: prices by source, falling 2026 rents, service charges, DET and DLD permit rules, Indian buyer funnel.)
 - https://qdnco.com/dubai/jumeirah-village-circle-indian-investors/ — Jumeirah Village Circle for Indian investors: prices, yields, supply and how to market off-plan there (Sourced JVC prices, gross yields, supply pipeline, roads and Gold Line status, and how to market JVC off-plan to Indian buyers.)
 - https://qdnco.com/dubai/insights/ — Daily researched reads on Dubai and UAE property micro-markets
