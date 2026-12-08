@@ -37,7 +37,7 @@ export const AREAS = [
     mins: 5,
     corridors: 'Devanahalli · Yelahanka · Hebbal · Thanisandra · Jakkur · Bagalur · the airport corridor along NH-44',
     keywords: ['North Bangalore real estate marketing', 'Devanahalli property marketing', 'airport corridor real estate ads'],
-    lede: 'North Bangalore is the most investor-weighted catchment in the city, and that single fact changes the advertising argument more than any demographic detail does.',
+    lede: 'North Bangalore is the most investor-weighted catchment in the city, and that single fact changes the advertising argument more than any demographic detail does. New to this? Start with our guide to <a href="../answers/what-is-real-estate-performance-marketing.html">performance marketing for real estate developers</a>: the funnel it is judged on, the channels, costs and a month-by-month launch plan.',
     proof: 'This is the catchment behind our published benchmark: <strong>₹266 cost per lead at a 51% sales-ready rate</strong> on a premium residential launch, with the quality rate scored by the client\'s own sales team.',
     body: [
       {
@@ -73,7 +73,7 @@ export const AREAS = [
     mins: 5,
     corridors: 'Whitefield · Budigere Cross · Varthur · Sarjapur Road · Marathahalli · the Outer Ring Road tech belt',
     keywords: ['East Bangalore real estate marketing', 'Whitefield property ads', 'Sarjapur Road real estate marketing'],
-    lede: 'East Bangalore is the most end-user-driven catchment in the city and the one where a single variable — commute time — decides more sales than price does.',
+    lede: 'East Bangalore is the most end-user-driven catchment in the city and the one where a single variable — commute time — decides more sales than price does. New to this? Start with our guide to <a href="../answers/what-is-real-estate-performance-marketing.html">performance marketing for real estate developers</a>: the funnel it is judged on, the channels, costs and a month-by-month launch plan.',
     proof: null,
     body: [
       {
@@ -109,7 +109,7 @@ export const AREAS = [
     mins: 5,
     corridors: 'Yeshwanthpur · Nagasandra · Peenya · Rajajinagar · Malleshwaram fringe · Tumkur Road along the metro',
     keywords: ['West Bangalore real estate marketing', 'Yeshwanthpur property marketing', 'Tumkur Road real estate ads'],
-    lede: 'West Bangalore has the most locally rooted buyer in the city, and campaigns written for the transient East Bangalore audience consistently underperform here for that reason.',
+    lede: 'West Bangalore has the most locally rooted buyer in the city, and campaigns written for the transient East Bangalore audience consistently underperform here for that reason. New to this? Start with our guide to <a href="../answers/what-is-real-estate-performance-marketing.html">performance marketing for real estate developers</a>: the funnel it is judged on, the channels, costs and a month-by-month launch plan.',
     proof: null,
     body: [
       {
@@ -145,7 +145,7 @@ export const AREAS = [
     mins: 5,
     corridors: 'Kanakapura Road · JP Nagar · Bannerghatta Road · Jayanagar · Electronic City fringe · Uttarahalli',
     keywords: ['South Bangalore real estate marketing', 'Kanakapura Road property ads', 'Bannerghatta Road real estate'],
-    lede: 'South Bangalore is the hardest catchment in the city to run a single campaign for, because it is not one market — established premium and outward-expanding mid-market sit inside the same geography and buy nothing alike.',
+    lede: 'South Bangalore is the hardest catchment in the city to run a single campaign for, because it is not one market — established premium and outward-expanding mid-market sit inside the same geography and buy nothing alike. New to this? Start with our guide to <a href="../answers/what-is-real-estate-performance-marketing.html">performance marketing for real estate developers</a>: the funnel it is judged on, the channels, costs and a month-by-month launch plan.',
     proof: null,
     body: [
       {
