@@ -42,7 +42,7 @@ export const GUIDES = [
     eyebrow: 'Pillar guide',
     mins: 9,
     keywords: ['real estate performance marketing', 'Bangalore real estate marketing', 'real estate lead generation', 'Meta Ads real estate', 'Google Ads real estate'],
-    lede: 'Performance marketing for a property launch is not a media plan with a property attached. The order of operations is what decides the outcome, and most launches get it backwards — buying media first and researching the market afterwards, when the budget is already committed.',
+    lede: 'Performance marketing for a property launch is not a media plan with a property attached. The order of operations is what decides the outcome, and most launches get it backwards — buying media first and researching the market afterwards, when the budget is already committed. New to this? Start with our guide to <a href="../answers/what-is-real-estate-performance-marketing.html">performance marketing for real estate developers</a>: the funnel it is judged on, the channels, costs and a month-by-month launch plan.',
     facts: [
       { v: '24,400', k: 'Q1 2026 Bengaluru launches reported by ANAROCK; see the source below' },
       { v: '~325', k: 'project equivalents in a scenario; not an observed annual count' },
@@ -131,7 +131,7 @@ export const GUIDES = [
     eyebrow: 'Benchmarks',
     mins: 7,
     keywords: ['cost per lead real estate', 'cost per qualified lead', 'real estate CPL India', 'Bangalore real estate leads'],
-    lede: 'Cost per lead is the most quoted number in this industry and the least useful one. A ₹200 lead that never books a site visit is more expensive than a ₹600 lead that does, and any agency quoting you a CPL without telling you its qualification rate is quoting you half a number.',
+    lede: 'Cost per lead is the most quoted number in this industry and the least useful one. A ₹200 lead that never books a site visit is more expensive than a ₹600 lead that does, and any agency quoting you a CPL without telling you its qualification rate is quoting you half a number. New to this? Start with our guide to <a href="../answers/what-is-real-estate-performance-marketing.html">performance marketing for real estate developers</a>: the funnel it is judged on, the channels, costs and a month-by-month launch plan.',
     facts: [
       { v: '₹266', k: 'cost per lead, premium North Bangalore residential (Indium Group)' },
       { v: '51%', k: 'of those leads qualified as sales-ready' },
@@ -263,7 +263,7 @@ export const GUIDES = [
     eyebrow: 'Channel',
     mins: 8,
     keywords: ['Meta Ads real estate', 'Facebook Ads property', 'Instagram Ads real estate', 'real estate campaign structure'],
-    lede: '91% of Indian real estate already runs AI-generated creative, so producing more variants stopped being an advantage some time ago. What still separates campaigns is structure: which pools you build, what you test against what, and what you do when a number moves.',
+    lede: '91% of Indian real estate already runs AI-generated creative, so producing more variants stopped being an advantage some time ago. What still separates campaigns is structure: which pools you build, what you test against what, and what you do when a number moves. New to this? Start with our guide to <a href="../answers/what-is-real-estate-performance-marketing.html">performance marketing for real estate developers</a>: the funnel it is judged on, the channels, costs and a month-by-month launch plan.',
     facts: [
       { v: '91%', k: 'of Indian real estate advertisers already run AI creative' },
       { v: '4', k: 'funnel layers — top, middle, bottom, retargeting' },
@@ -328,7 +328,7 @@ export const GUIDES = [
     eyebrow: 'Channel',
     mins: 7,
     keywords: ['Google Ads real estate', 'real estate search ads', 'property PPC India'],
-    lede: 'Google does something Meta cannot: it reaches people who have already decided to look. That pool is smaller and more expensive per click, and it is also the closest thing to a booking you can buy.',
+    lede: 'Google does something Meta cannot: it reaches people who have already decided to look. That pool is smaller and more expensive per click, and it is also the closest thing to a booking you can buy. New to this? Start with our guide to <a href="../answers/what-is-real-estate-performance-marketing.html">performance marketing for real estate developers</a>: the funnel it is judged on, the channels, costs and a month-by-month launch plan.',
     facts: [
       { v: 'Higher', k: 'intent than social, at a higher cost per click' },
       { v: '3', k: 'intent tiers worth separating' },
@@ -442,7 +442,7 @@ export const GUIDES = [
     eyebrow: 'Budgeting',
     mins: 7,
     keywords: ['real estate marketing budget', 'property launch marketing cost', 'real estate agency fees India'],
-    lede: 'The common approach is to take a percentage of projected revenue and call it the marketing budget. It produces a number quickly and it is almost always the wrong one, because it is disconnected from how many leads you actually need.',
+    lede: 'The common approach is to take a percentage of projected revenue and call it the marketing budget. It produces a number quickly and it is almost always the wrong one, because it is disconnected from how many leads you actually need. New to this? Start with our guide to <a href="../answers/what-is-real-estate-performance-marketing.html">performance marketing for real estate developers</a>: the funnel it is judged on, the channels, costs and a month-by-month launch plan.',
     facts: [
       { v: '₹3.5L', k: 'media to sell 10 units at ₹350 CPL, conservative funnel' },
       { v: '₹1–3L', k: 'monthly range for specialist real-estate retainers' },
@@ -623,7 +623,7 @@ export const GUIDES = [
     eyebrow: 'Strategy',
     mins: 6,
     keywords: ['channel partner marketing', 'real estate broker acquisition', 'direct buyer demand'],
-    lede: 'Most developer campaigns run one funnel and hope it serves both audiences. It cannot. A channel partner and an end buyer want opposite things from the same building, and an ad that speaks to one is close to noise for the other.',
+    lede: 'Most developer campaigns run one funnel and hope it serves both audiences. It cannot. A channel partner and an end buyer want opposite things from the same building, and an ad that speaks to one is close to noise for the other. New to this? Start with our guide to <a href="../answers/what-is-real-estate-performance-marketing.html">performance marketing for real estate developers</a>: the funnel it is judged on, the channels, costs and a month-by-month launch plan.',
     facts: [
       { v: '2', k: 'separate pools, separate budgets, separate reporting' },
       { v: 'Margin', k: 'what a partner is buying' },
