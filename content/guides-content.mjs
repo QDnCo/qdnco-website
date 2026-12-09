@@ -109,7 +109,7 @@ export const GUIDES = [
           '<strong>Who owns the ad account?</strong> If the agency owns it, you cannot audit spend and you cannot leave with your data.',
           '<strong>Is media billed through you or direct to the platform?</strong> Media billed through an agency is the easiest place in this business to hide a margin.',
           '<strong>What would make you tell me not to run this campaign?</strong> An agency that has no answer has never said no, which means the research is decorative.',
-        ]),
+        ]) + P('Two related decisions come up at this point: <a href="../compare/cpql-vs-retainer-agency.html">whether to pay per lead or a retainer</a>, and <a href="../compare/in-house-vs-agency-real-estate.html">whether to build an in-house team instead</a>.'),
       },
     ],
     faqs: [
@@ -170,6 +170,8 @@ export const GUIDES = [
           '<strong>Sales-ready percentage, weekly.</strong> Not as a report card, as an early-warning system. When it falls, creative or targeting is drifting and you have about a week to catch it before the budget follows.',
         ]) + P(
           'Note what is missing: impressions, reach, click-through rate, cost per click. Those are diagnostics for the person running the account. They are not results, and an agency that leads a monthly report with them is managing your attention rather than your budget.'
+        ) + P(
+          'If an agency proposes billing you per lead, our <a href="../compare/cpql-vs-retainer-agency.html">per-lead vs retainer comparison</a> shows in rupees how two months with the same cost per lead can differ threefold in cost per site visit.'
         ),
       },
       {
@@ -258,10 +260,10 @@ export const GUIDES = [
     slug: 'meta-ads-for-real-estate-launches',
     h1: 'Meta Ads for real estate launches: structure that holds',
     blurb: 'Funnel architecture, creative testing and what breaks at scale.',
-    title: 'Meta Ads For Real Estate Launches | QDnCo',
-    desc: 'How to structure Meta Ads for a property launch: four funnel layers, angle-first creative testing, and the failure modes that appear at scale.',
+    title: 'Meta Ads for Real Estate Launches: Structure, Budget, Forms | QDnCo',
+    desc: 'How to run Meta Ads for a property launch in India: four funnel layers, budget phasing from EOI to sustain, instant forms vs landing pages, and what to check in the first 14 days.',
     eyebrow: 'Channel',
-    mins: 8,
+    mins: 12,
     keywords: ['Meta Ads real estate', 'Facebook Ads property', 'Instagram Ads real estate', 'real estate campaign structure'],
     lede: '91% of Indian real estate already runs AI-generated creative, so producing more variants stopped being an advantage some time ago. What still separates campaigns is structure: which pools you build, what you test against what, and what you do when a number moves. New to this? Start with our guide to <a href="../answers/what-is-real-estate-performance-marketing.html">performance marketing for real estate developers</a>: the funnel it is judged on, the channels, costs and a month-by-month launch plan.',
     facts: [
@@ -308,12 +310,37 @@ export const GUIDES = [
           'The third row is the one that catches people. A cost per lead that halves overnight is far more likely to be duplicate conversion events than a breakthrough, and the campaign will happily scale into the error while the dashboard looks excellent.'
         ),
       },
+      {
+        id: 'phasing', h2: 'Phasing the budget across a launch',
+        html: P('A launch is three different jobs, and one flat daily budget does none of them well.') + UL([
+          '<strong>Pre-launch and EOI.</strong> Build the audiences you will need later: video viewers, page engagers, people who opened a form. Advertise only what the project\'s <a href=\"rera-compliant-advertising.html\">RERA status</a> allows. The <a href=\"pre-launch-eoi-playbook.html\">pre-launch EOI playbook</a> covers this stage in detail.',
+          '<strong>Launch window.</strong> The heaviest spend, on the angles that won in pre-launch, with retargeting switched on from day one.',
+          '<strong>Sustain.</strong> Lower, steady spend, a fresh angle every two to three weeks, and retargeting running against everyone who engaged during the launch.',
+        ]) + P('Meta\'s own guidance is that an ad set leaves the learning phase after about 50 optimisation events in a week (Meta Business Help Centre, \"About the learning phase\"). With a lead objective that means about 50 leads per ad set per week. Split a small budget across many ad sets and none of them gets there, so run fewer, larger ad sets.'),
+      },
+      {
+        id: 'forms', h2: 'Instant forms or a landing page',
+        html: P('Meta instant forms produce cheaper leads. A landing page produces fewer, better ones. Which is right depends mostly on how fast your sales team calls.') + UL([
+          '<strong>Instant form.</strong> Use the higher-intent form type, which adds a review screen before submit, and one or two qualifying questions such as budget band and timeline. Keep it short.',
+          '<strong>Landing page.</strong> Better when the project needs explaining (a <a href=\"plotted-development-marketing.html\">plotted development</a>, an early pre-launch), and it puts the pixel and Conversions API on your own domain.',
+        ]) + P('Whichever you choose, send each lead to the CRM the moment it arrives, not in a daily spreadsheet. The full trade-off is in <a href=\"../answers/meta-instant-forms-vs-landing-page-real-estate.html\">instant forms vs landing pages</a>.'),
+      },
+      {
+        id: 'first-14-days', h2: 'What to check in the first 14 days',
+        html: UL([
+          '<strong>Days 1 to 3: delivery and tracking only.</strong> Is every ad set spending? Are leads arriving in the CRM with source fields? Does the pixel fire once per lead? Do not judge creative yet.',
+          '<strong>Days 4 to 7: cut on two numbers, not one.</strong> Pause an angle only if it has both the worst cost per lead and the worst contact rate. Cheap leads nobody answers are not cheap.',
+          '<strong>Days 8 to 14: read the sales data.</strong> Get qualified-lead and site-visit counts from the sales team, and move budget to the angle with the lowest cost per site visit, not the lowest cost per lead.',
+        ]) + P('Our <a href=\"cost-per-qualified-lead-real-estate.html\">cost per qualified lead guide</a> explains how to set the ceiling that decides when an angle is cut.'),
+      },
     ],
     faqs: [
       { q: 'How should Meta Ads be structured for a real estate launch?', a: 'Four layers — top, middle, bottom of funnel and a separate retargeting layer — with channel-partner demand kept in a different pool from end-buyer demand. Retargeting is deliberately separated rather than folded into the other layers, because mixed in it flatters every metric it touches and you lose the ability to read what prospecting is actually doing.' },
       { q: 'Does AI-generated ad creative still work for real estate?', a: 'It works, but it is no longer an advantage — around 91% of Indian real estate advertisers already run it, so volume of variants is table stakes. What differentiates is the angle: the specific, research-backed claim about why the project is worth a site visit. Test angles against each other before you test formats.' },
       { q: 'Why did my cost per lead suddenly drop?', a: 'Check tracking before celebrating. A sudden halving of cost per lead is far more often duplicate conversion events, a misfiring pixel or a Conversions API deduplication failure than a genuine improvement. The dangerous part is that the campaign will scale into the error while the dashboard looks excellent.' },
       { q: 'Should channel partners and end buyers be targeted together?', a: 'No. They want opposite things from the same project — partners want inventory, margin and speed; end buyers want a home, a commute and a price. Running them in one pool corrupts both the creative and the reporting, and you lose the ability to tell which audience is actually producing the bookings.' },
+      { q: 'How much budget does a Meta Ads real estate launch need?', a: 'Enough for each ad set to reach about 50 leads a week, the point at which Meta\'s own guidance says an ad set leaves the learning phase. Work backwards: your expected cost per lead, times 50, times the number of ad sets, is the weekly floor. If that is more than you can spend, run fewer ad sets rather than starving several.' },
+      { q: 'Should a property launch use Meta instant forms or a landing page?', a: 'Instant forms give cheaper, lower-intent leads and suit a sales team that calls within minutes. A landing page gives fewer, better leads and suits projects that need explaining. If you use instant forms, choose the higher-intent form type and add one or two qualifying questions.' },
     ],
     related: ['google-ads-for-real-estate', 'real-estate-performance-marketing-bangalore', 'what-counts-as-a-qualified-lead', 'rera-compliant-advertising'],
   },
