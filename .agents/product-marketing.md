@@ -1,7 +1,7 @@
 # Product Marketing Context
 
-**Document version:** v1
-**Last updated:** 2026-12-07
+**Document version:** v1.1
+**Last updated:** 2026-12-09
 
 > Drafted from qdnco.com (pricing, who-we-work-with, llms.txt) on 7 Dec 2026. Every figure here is
 > already published on qdnco.com with its label. Do not add numbers, clients or quotes that are not
@@ -130,6 +130,8 @@ premium North Bengaluru example (reconciliation pending). Always keep the label.
 |------|----------|----------|------------|--------|
 | 2026-12-07 | Bayut sales-report prices are asking (listing) prices, not ready or transaction prices | Bayut disclaimer; verifier review of the JVC post | UAE posts | Active |
 | 2026-12-07 | Google no longer shows FAQ rich results (since May 2026); keep FAQPage only as markup for visible FAQs and for answer engines | schema skill, Google documentation updates | All posts | Active |
+| 2026-12-09 | Metropolitan area PDFs label only the per-sq-ft block with the area name; count, bedroom-price, off-plan and rental/yield blocks carry no area label. Use only blocks under an explicit area heading unless Metropolitan confirms in writing | Verifier fetch of the Downtown H1 and Q3 2026 PDFs | UAE posts | Active |
 
 ## Changelog
 - v1 (2026-12-07) — Initial context drafted from qdnco.com for the content engine.
+- v1.1 (2026-12-09) — Learning: Metropolitan report area labels.

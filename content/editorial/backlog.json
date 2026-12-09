@@ -1029,8 +1029,15 @@
    "market": "Senior living demand in India",
    "kind": "theme",
    "priority": 2,
-   "status": "todo",
-   "published": []
+   "status": "done",
+   "published": [
+    {
+     "date": "2026-12-09",
+     "url": "https://qdnco.com/guides/senior-living-in-india.html",
+     "angle": "Senior living in India explained: who buys it, where it is being built, what it costs, and what developers and families should know.",
+     "post_type": "informational"
+    }
+   ]
   },
   {
    "id": "india-nri-buyers-from-the-gulf-buying-back-home",
@@ -1126,8 +1133,15 @@
    "market": "Downtown Dubai",
    "kind": "market",
    "priority": 1,
-   "status": "todo",
-   "published": []
+   "status": "done",
+   "published": [
+    {
+     "date": "2026-12-09",
+     "url": "https://qdnco.com/dubai/downtown-dubai-indian-buyers/",
+     "angle": "Downtown Dubai explained for Indian buyers: what owning there costs and earns in 2026.",
+     "post_type": "informational"
+    }
+   ]
   },
   {
    "id": "uae-business-bay",

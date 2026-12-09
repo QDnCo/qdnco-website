@@ -40,6 +40,26 @@
    "url": "https://qdnco.com/dubai/dubai-marina-resale-indian-buyers/",
    "file": "site/dubai/dubai-marina-resale-indian-buyers/index.html",
    "research": "docs/research/uae/uae-dubai-marina.md"
+  },
+  {
+   "date": "2026-12-09",
+   "country": "india",
+   "item_id": "india-senior-living-demand-in-india",
+   "post_type": "informational",
+   "angle": "Senior living in India explained: who buys it, where it is being built, what it costs, and what developers and families should know.",
+   "url": "https://qdnco.com/guides/senior-living-in-india.html",
+   "file": "site/guides/senior-living-in-india.html",
+   "research": "docs/research/india/india-senior-living-demand-in-india.md"
+  },
+  {
+   "date": "2026-12-09",
+   "country": "uae",
+   "item_id": "uae-downtown-dubai",
+   "post_type": "informational",
+   "angle": "Downtown Dubai explained for Indian buyers: what owning there costs and earns in 2026.",
+   "url": "https://qdnco.com/dubai/downtown-dubai-indian-buyers/",
+   "file": "site/dubai/downtown-dubai-indian-buyers/index.html",
+   "research": "docs/research/uae/uae-downtown-dubai.md"
   }
  ]
 }
