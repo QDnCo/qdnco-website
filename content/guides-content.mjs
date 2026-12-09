@@ -37,12 +37,12 @@ export const GUIDES = [
     slug: 'real-estate-performance-marketing-bangalore',
     h1: 'Real estate performance marketing in Bangalore: how it actually works',
     blurb: 'The full sequence, from market read to locked scaling rules.',
-    title: 'Real Estate Performance Marketing in Bangalore: Meta & Google Ads for Developers | QDnCo',
-    desc: 'How Bangalore developers run Meta and Google ads that produce site visits: market research before spend, campaign structure, cost per qualified lead and when to scale.',
+    title: 'Real Estate Performance Marketing in Bangalore | QDnCo',
+    desc: 'Bangalore developers: 1,000 leads at ₹350 is ₹4.13 lakh of ads incl. GST for 10 sales. The 6-phase Meta and Google method and 4 questions for any agency.',
     eyebrow: 'Pillar guide',
     mins: 9,
     keywords: ['real estate performance marketing', 'Bangalore real estate marketing', 'real estate lead generation', 'Meta Ads real estate', 'Google Ads real estate'],
-    lede: 'Performance marketing for a property launch is not a media plan with a property attached. The order of operations is what decides the outcome, and most launches get it backwards — buying media first and researching the market afterwards, when the budget is already committed. New to this? Start with our guide to <a href="../answers/what-is-real-estate-performance-marketing.html">performance marketing for real estate developers</a>: the funnel it is judged on, the channels, costs and a month-by-month launch plan.',
+    lede: 'Real estate performance marketing in Bangalore means paid Meta and Google ads judged on qualified leads and site visits, run in a fixed order: read the market, build the campaign, then buy media. Plan on 100 leads per sale at the owner-reported ₹350–500 per lead, and scale only after a test window holds.</p><p>Most launches get the order backwards, buying media first and researching the market once the budget is committed. New to this? Start with our guide to <a href="../answers/what-is-real-estate-performance-marketing.html">performance marketing for real estate developers</a>: the funnel it is judged on, the channels, costs and a month-by-month launch plan. If you want it run for you, QDnCo is a <a href="/">real estate performance marketing agency</a> working with Bangalore developers.',
     facts: [
       { v: '24,400', k: 'Q1 2026 Bengaluru launches reported by ANAROCK; see the source below' },
       { v: '~325', k: 'project equivalents in a scenario; not an observed annual count' },
@@ -51,15 +51,15 @@ export const GUIDES = [
     ],
     body: [
       {
-        id: 'what-it-is', h2: 'What performance marketing means for a property launch',
+        id: 'what-it-is', h2: 'What it means for a Bangalore property launch',
         html: ANSWER(P(
-          '<strong>Performance marketing for real estate is paid acquisition where every rupee is traceable to a lead, every lead is measured against a written definition of "qualified", and budget only scales after the numbers hold for a full test window.</strong> It is distinguished from brand advertising by the fact that the campaign can be switched off on evidence.'
+          '<strong>Real estate performance marketing in Bangalore is paid acquisition where every rupee is traceable to a lead, every lead is measured against a written definition of "qualified", and budget only scales after the numbers hold for a full test window.</strong> It is distinguished from brand advertising by the fact that the campaign can be switched off on evidence.'
         )) + P(
           'That definition sounds obvious and is rare in practice. The dominant complaint from developers in this market is being sold volume they cannot use — leads that are uncontactable, out of budget, out of catchment, or already in the CRM from a previous campaign. The response is not more leads. It is a definition, applied before the invoice.'
         ),
       },
       {
-        id: 'sequence', h2: 'The sequence that decides the outcome',
+        id: 'sequence', h2: 'The six-phase sequence for a Bangalore launch',
         html: P(
           'Six phases, and the ordering is the method. Nothing is bought before the market is read, and nothing scales before a controlled test says it can.'
         ) + OL([
@@ -74,7 +74,7 @@ export const GUIDES = [
         ),
       },
       {
-        id: 'economics', h2: 'The economics you should plan against',
+        id: 'economics', h2: 'Bangalore launch economics: ₹350 a lead, 100 leads a sale',
         html: P(
           'Plan on <strong>100 leads per closure</strong> until your sales team proves better. That is deliberately the worst case, with market and sales reality included, and it is the number to build a budget on. Roughly 60% of raw leads will meet a reasonable qualification bar; a strong sales team closes around 10% of those.'
         ) + TABLE(
@@ -126,12 +126,12 @@ export const GUIDES = [
     slug: 'cost-per-qualified-lead-real-estate',
     h1: 'Cost per qualified lead for Indian real estate: real benchmarks',
     blurb: 'Why cost per lead misleads, and what to measure instead.',
-    title: 'Cost Per Lead in Real Estate India: Bangalore Benchmarks (₹350–500) | QDnCo',
-    desc: 'What a real estate lead costs in Bangalore (₹350–500 working band, from our own campaigns), why cost per qualified lead matters more than CPL, and how to set your own ceiling.',
+    title: 'Real Estate Cost per Lead: ₹350–500 in Bangalore | QDnCo',
+    desc: 'Bangalore CPL: ₹350–500 per lead (owner-reported). One premium project: ₹266 leads, 51% sales-ready, ~₹520 per qualified lead. Work out your ceiling.',
     eyebrow: 'Benchmarks',
     mins: 7,
     keywords: ['cost per lead real estate', 'cost per qualified lead', 'real estate CPL India', 'Bangalore real estate leads'],
-    lede: 'Cost per lead is the most quoted number in this industry and the least useful one. A ₹200 lead that never books a site visit is more expensive than a ₹600 lead that does, and any agency quoting you a CPL without telling you its qualification rate is quoting you half a number. New to this? Start with our guide to <a href="../answers/what-is-real-estate-performance-marketing.html">performance marketing for real estate developers</a>: the funnel it is judged on, the channels, costs and a month-by-month launch plan.',
+    lede: 'A real estate lead in Bangalore costs ₹350–500 in our owner-reported working band, but cost per lead on its own misleads. A ₹200 lead that never books a site visit costs more than a ₹600 lead that does. Judge campaigns on cost per qualified lead: on one premium project, ₹266 leads with 51% sales-ready meant about ₹520 each.</p><p>Any agency quoting you a CPL without telling you its qualification rate is quoting you half a number. New to this? Start with our guide to <a href="../answers/what-is-real-estate-performance-marketing.html">performance marketing for real estate developers</a>: the funnel it is judged on, the channels, costs and a month-by-month launch plan.',
     facts: [
       { v: '₹266', k: 'cost per lead, premium North Bangalore residential (Indium Group)' },
       { v: '51%', k: 'of those leads qualified as sales-ready' },
@@ -404,12 +404,12 @@ export const GUIDES = [
     slug: 'rera-compliant-advertising',
     h1: 'RERA-compliant real estate advertising: what the ad must carry',
     blurb: 'Where the obligation sits and what to check before a campaign runs.',
-    title: 'RERA Rules for Property Ads: What Every Real Estate Ad Must Show | QDnCo',
-    desc: 'Under RERA, every ad for a registered project must carry its RERA registration number and the state authority website. What else the 2016 Act asks of ads, who is liable, and a pre-campaign checklist.',
+    title: 'RERA Ad Rules: 2 Things Every Property Ad Must Show | QDnCo',
+    desc: 'Every ad for a RERA-registered project must show its registration number and the state RERA website (K-RERA in Karnataka). Who is liable + checklist.',
     eyebrow: 'Compliance',
     mins: 6,
     keywords: ['RERA advertising', 'RERA compliant ads', 'real estate advertising rules India'],
-    lede: 'Real estate advertising in India is regulated under the Real Estate (Regulation and Development) Act, 2016. The obligation to hold a valid registration and to advertise accurately sits with the promoter — not with the agency — which is exactly why an agency should check it before running anything.',
+    lede: 'Under the Real Estate (Regulation and Development) Act, 2016, every ad for a registered project must show its RERA registration number and the state RERA authority\'s website, and must not misrepresent the project. The legal duty sits with the promoter, not the agency, which is why an agency should check it before any money is spent.',
     facts: [
       { v: '2016', k: 'Real Estate (Regulation and Development) Act' },
       { v: 'Promoter', k: 'where the legal obligation sits' },
