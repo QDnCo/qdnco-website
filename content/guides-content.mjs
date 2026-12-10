@@ -95,6 +95,8 @@ export const GUIDES = [
         html: P(
           "Our <a href=\"/data/bangalore-developer-marketing-market-size.html\">Bengaluru sizing scenario</a> uses ANAROCK’s reported 24,400 Q1 2026 launches. Repeating that quarter four times and assuming 300 units per project gives about 325 project equivalents. These are planning assumptions, not measured annual launches or verified agency demand."
         ) + P(
+          "Bangalore is not one market. Ticket sizes, buyer profiles and commute logic change by zone, so targeting radii and creative should change with them. Our zone pages cover each one: <a href=\"/areas/north-bangalore.html\">North Bangalore</a> (airport corridor, Hebbal, Yelahanka), <a href=\"/areas/east-bangalore.html\">East Bangalore</a> (Whitefield and the IT corridor), <a href=\"/areas/south-bangalore.html\">South Bangalore</a> and <a href=\"/areas/west-bangalore.html\">West Bangalore</a>, plus <a href=\"/areas/mysore.html\">Mysore</a> and <a href=\"/areas/karnataka-tier-2.html\">Karnataka tier-2 cities</a>."
+        ) + P(
           "The retained August ad snapshot has 51 unique sell-side links across 41 advertiser names, including CRM vendors. It does not prove an absence of pricing or qualification terms. These are practical checks to make in any proposal:"
         ) + UL([
           "<strong>Commercial clarity.</strong> Ask for the fee basis, scope, exclusions and media billing arrangement.",
@@ -164,7 +166,7 @@ export const GUIDES = [
       {
         id: 'what-to-measure', h2: 'What to measure instead',
         html: OL([
-          '<strong>Cost per qualified lead.</strong> Media spend divided by leads meeting the written definition. This is the number that should appear on the invoice.',
+          '<strong>Cost per qualified lead.</strong> Media spend divided by leads meeting the written definition, not by every enquiry that arrives (see <a href="../answers/difference-between-lead-and-enquiry.html">lead vs enquiry</a>). This is the number that should appear on the invoice.',
           '<strong>Cost per site visit.</strong> The first point at which a lead has spent something of their own — time — and the strongest single predictor of a booking.',
           '<strong>Cost per booking.</strong> The only number the finance team cares about. Lagging, but it is the one that closes the loop.',
           '<strong>Sales-ready percentage, weekly.</strong> Not as a report card, as an early-warning system. When it falls, creative or targeting is drifting and you have about a week to catch it before the budget follows.',
@@ -405,9 +407,9 @@ export const GUIDES = [
     h1: 'RERA-compliant real estate advertising: what the ad must carry',
     blurb: 'Where the obligation sits and what to check before a campaign runs.',
     title: 'RERA Ad Rules: 2 Things Every Property Ad Must Show | QDnCo',
-    desc: 'Every ad for a RERA-registered project must show its registration number and the state RERA website (K-RERA in Karnataka). Who is liable + checklist.',
+    desc: 'Every RERA-registered project ad must show its registration number and the state RERA website. Where both go in Meta and Google ads, plus a checklist.',
     eyebrow: 'Compliance',
-    mins: 6,
+    mins: 7,
     keywords: ['RERA advertising', 'RERA compliant ads', 'real estate advertising rules India'],
     lede: 'Under the Real Estate (Regulation and Development) Act, 2016, every ad for a registered project must show its RERA registration number and the state RERA authority\'s website, and must not misrepresent the project. The legal duty sits with the promoter, not the agency, which is why an agency should check it before any money is spent.',
     facts: [
@@ -437,6 +439,25 @@ export const GUIDES = [
         ]),
       },
       {
+        id: 'placement', h2: 'Where the RERA details go in Meta and Google campaigns',
+        html: P(
+          'Section 11(2) of the Act asks for the registration number and the authority\'s website address in every advertisement. In a digital campaign that means every surface a buyer can see before they give you their number:'
+        ) + UL([
+          '<strong>The image or video itself.</strong> A legible line on the static or the video end card. Ads are screenshotted and forwarded without their captions.',
+          '<strong>Primary text or description.</strong> The number and the authority URL, for example the K-RERA portal for a Karnataka project.',
+          '<strong>The lead form intro screen and the landing page.</strong> The buyer meets the project again here; the details should match the ad exactly.',
+          '<strong>Search ads.</strong> Character limits rarely allow it in the headline, so carry it in a description line or asset and on the landing page the ad sends people to.',
+        ]) + P(
+          'Some states add their own requirements. Maharashtra\'s authority, for example, has required a QR code linking to the project\'s registration page on advertisements since 2023. Check your state authority\'s current orders before the creative is finalised, not after it has been approved.'
+        ),
+      },
+      {
+        id: 'brokers', h2: 'When channel partners advertise your project',
+        html: P(
+          'Real estate agents register separately under Section 9 of the Act, and several state authorities expect a broker\'s own registration number to appear on the ads they run, next to the project\'s. The simplest control is to hand partners the approved creative and copy, ask for their registration number up front, and spot-check what actually goes live. Our <a href="real-estate-leads-for-channel-partners.html">channel partner guide</a> covers how those campaigns are usually set up.'
+        ),
+      },
+      {
         id: 'checklist', h2: 'Pre-campaign checklist',
         html: OL([
           'Confirm the project is registered and the registration is current.',
@@ -455,6 +476,8 @@ export const GUIDES = [
       { q: 'Who is responsible for RERA compliance — the developer or the agency?', a: 'The legal obligation sits with the promoter, meaning the developer. The agency is not the regulated party. In practice a competent agency verifies registration before running anything, because a campaign built on an unregistered or misdescribed project harms both sides regardless of where the statutory duty formally sits.' },
       { q: 'Can you advertise a project before RERA registration?', a: 'Marketing a registrable project before it is registered is precisely what the Act was written to prevent. Whether a specific pre-launch activity is registrable is a question for the developer\'s legal counsel, not for a marketing agency — and an agency that waves it away is not one to trust with the rest of the campaign either.' },
       { q: 'Should carpet area or super built-up area be advertised?', a: 'Carpet area is the term defined under the Act and it is the figure buyers are entitled to compare on. Advertising super built-up area as though it were the comparable number is the source of a large share of buyer disputes in this category. Where both are shown, label them unambiguously.' },
+      { q: 'Where should the RERA number appear in a Facebook or Instagram ad?', a: 'On the image or video itself, in the primary text, on the lead form intro screen and on the landing page. Ads are often screenshotted and shared without their text, so the creative should carry the number and the authority website on its own.' },
+      { q: 'Do channel partners need to show RERA details in their ads?', a: 'Brokers register as real estate agents under Section 9 of the Act, and several states expect their own registration number on their ads alongside the project\'s. Give partners approved creative, collect their registration number before they advertise, and check what they publish.' },
     ],
     related: ['real-estate-performance-marketing-bangalore', 'meta-ads-for-real-estate-launches', 'pre-launch-eoi-playbook'],
   },
