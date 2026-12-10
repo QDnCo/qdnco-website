@@ -903,7 +903,27 @@ export const ANSWERS = [
         h2: 'A note on vocabulary as a warning sign',
         html: 'If a proposal uses "leads", "enquiries", "prospects" and "opportunities" apparently interchangeably, it usually means no definition sits behind any of them. Ask which one is being sold and how it is tested. The quality of the answer tells you most of what you need to know.',
       },
+      {
+        h2: 'Lead, enquiry, prospect, booking: how the words are used',
+        html: 'The words overlap, so the table below is the usage most Indian developers and CRMs settle on. What matters is that your team and your agency use the same one, in writing.|||TABLE:Term|What it usually means|What it tells you;;Enquiry (inquiry)|Someone asked about the project: a form, a call, a WhatsApp message, a portal response.|Interest at one moment. Nothing more.;;Lead|The record that enquiry creates in your CRM or lead sheet.|A contact exists. Not that it is real, reachable or new.;;Qualified lead|A lead tested against written criteria agreed before spend.|Reachable, in budget, in catchment, not a duplicate.;;Prospect or opportunity|A qualified lead the sales team is actively working, usually with a site visit booked or done.|Pipeline you can forecast from.;;Booking|A token or booking amount paid.|Revenue.',
+      },
+      {
+        h2: 'What "lead enquiry" means inside a CRM',
+        html: 'Most real estate CRMs create a record the moment a form or call comes in. Some label it an enquiry until the first conversation and a lead after; others call everything a lead and use stages such as <em>new</em>, <em>contacted</em>, <em>qualified</em> and <em>site visit</em>. The label is not the point. The point is which stage you count when you judge a campaign.|||If your reports count records at the <em>new</em> stage, you are counting enquiries, whatever the column is called. Count at the stage after the first real conversation and the numbers usually drop, and become comparable across campaigns and agencies.',
+      },
+      {
+        h2: 'A five-step check you can run on your own leads',
+        html: 'LIST:Export the last 30 days of form fills and calls, with source and timestamp.;;Remove duplicates: the same phone number already in the CRM in the past 90 days.;;Mark which records were reached within 48 hours across three call attempts.;;Of those, mark which fit the price band and the catchment you sell to.;;Divide the campaign spend by what is left. That is your cost per qualified lead.|||The difference between step 1 and step 5 is the real gap between an enquiry and a lead worth paying for. Our <a href="../guides/cost-per-qualified-lead-real-estate.html">cost per qualified lead guide</a> shows how to set a ceiling for that number, and <a href="what-counts-as-qualified-lead.html">what counts as a qualified lead</a> lists the checks in detail.',
+      },
     ],
+    faqs: [
+      { q: 'Is an enquiry the same as a lead?', a: 'Usually, yes. Both words describe a person who sent their details through a form, call, WhatsApp message or portal. Some CRMs call the first record an enquiry and rename it a lead after the first call; others do the reverse. Neither word says whether the person is reachable, in budget or already in your database.' },
+      { q: 'What does "lead enquiry" mean?', a: 'A lead enquiry is the incoming request itself: the form fill, missed call or message that creates a new record in your CRM or lead sheet. It becomes useful only after it is tested: reached, matched to the price band and catchment, and checked for duplicates.' },
+      { q: 'Is it "enquiry" or "inquiry"?', a: 'Both are correct and mean the same thing here. "Enquiry" is the British spelling common in Indian business English; "inquiry" is the American spelling. Search engines treat the two as the same question.' },
+      { q: 'Should a developer pay an agency per lead or per enquiry?', a: 'Pay for neither unless the unit is written down. Ask the agency for its qualified-lead definition, how each criterion is tested and over what time window, then compare cost per qualified lead rather than cost per enquiry.' },
+    ],
+    title: 'Lead vs Enquiry: Difference and Lead Enquiry Meaning in Real Estate | QDnCo',
+    desc: 'Lead vs enquiry in real estate: what each word means, what a "lead enquiry" is in a CRM, the raw vs qualified split that matters, and a 5-step check to run on your own leads.',
     related: ['what-counts-as-qualified-lead', 'how-to-choose-real-estate-agency', 'what-is-sales-ready-percentage'],
   },
 ]
