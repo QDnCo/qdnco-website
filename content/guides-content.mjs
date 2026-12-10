@@ -164,7 +164,7 @@ export const GUIDES = [
       {
         id: 'what-to-measure', h2: 'What to measure instead',
         html: OL([
-          '<strong>Cost per qualified lead.</strong> Media spend divided by leads meeting the written definition. This is the number that should appear on the invoice.',
+          '<strong>Cost per qualified lead.</strong> Media spend divided by leads meeting the written definition, not by every enquiry that arrives (see <a href="../answers/difference-between-lead-and-enquiry.html">lead vs enquiry</a>). This is the number that should appear on the invoice.',
           '<strong>Cost per site visit.</strong> The first point at which a lead has spent something of their own — time — and the strongest single predictor of a booking.',
           '<strong>Cost per booking.</strong> The only number the finance team cares about. Lagging, but it is the one that closes the loop.',
           '<strong>Sales-ready percentage, weekly.</strong> Not as a report card, as an early-warning system. When it falls, creative or targeting is drifting and you have about a week to catch it before the budget follows.',
@@ -404,10 +404,10 @@ export const GUIDES = [
     slug: 'rera-compliant-advertising',
     h1: 'RERA-compliant real estate advertising: what the ad must carry',
     blurb: 'Where the obligation sits and what to check before a campaign runs.',
-    title: 'RERA Rules for Property Ads: What Every Real Estate Ad Must Show | QDnCo',
-    desc: 'Under RERA, every ad for a registered project must carry its RERA registration number and the state authority website. What else the 2016 Act asks of ads, who is liable, and a pre-campaign checklist.',
+    title: 'RERA Advertising Rules: What a Real Estate Ad Must Show (Meta & Google) | QDnCo',
+    desc: 'RERA ad rules in plain terms: the registration number and authority website on every ad, where they go in Meta and Google ads, broker ads, accuracy traps and a pre-launch checklist.',
     eyebrow: 'Compliance',
-    mins: 6,
+    mins: 7,
     keywords: ['RERA advertising', 'RERA compliant ads', 'real estate advertising rules India'],
     lede: 'Real estate advertising in India is regulated under the Real Estate (Regulation and Development) Act, 2016. The obligation to hold a valid registration and to advertise accurately sits with the promoter — not with the agency — which is exactly why an agency should check it before running anything.',
     facts: [
@@ -437,6 +437,25 @@ export const GUIDES = [
         ]),
       },
       {
+        id: 'placement', h2: 'Where the RERA details go in Meta and Google campaigns',
+        html: P(
+          'Section 11(2) of the Act asks for the registration number and the authority\'s website address in every advertisement. In a digital campaign that means every surface a buyer can see before they give you their number:'
+        ) + UL([
+          '<strong>The image or video itself.</strong> A legible line on the static or the video end card. Ads are screenshotted and forwarded without their captions.',
+          '<strong>Primary text or description.</strong> The number and the authority URL, for example the K-RERA portal for a Karnataka project.',
+          '<strong>The lead form intro screen and the landing page.</strong> The buyer meets the project again here; the details should match the ad exactly.',
+          '<strong>Search ads.</strong> Character limits rarely allow it in the headline, so carry it in a description line or asset and on the landing page the ad sends people to.',
+        ]) + P(
+          'Some states add their own requirements. Maharashtra\'s authority, for example, has required a QR code linking to the project\'s registration page on advertisements since 2023. Check your state authority\'s current orders before the creative is finalised, not after it has been approved.'
+        ),
+      },
+      {
+        id: 'brokers', h2: 'When channel partners advertise your project',
+        html: P(
+          'Real estate agents register separately under Section 9 of the Act, and several state authorities expect a broker\'s own registration number to appear on the ads they run, next to the project\'s. The simplest control is to hand partners the approved creative and copy, ask for their registration number up front, and spot-check what actually goes live. Our <a href="real-estate-leads-for-channel-partners.html">channel partner guide</a> covers how those campaigns are usually set up.'
+        ),
+      },
+      {
         id: 'checklist', h2: 'Pre-campaign checklist',
         html: OL([
           'Confirm the project is registered and the registration is current.',
@@ -455,6 +474,8 @@ export const GUIDES = [
       { q: 'Who is responsible for RERA compliance — the developer or the agency?', a: 'The legal obligation sits with the promoter, meaning the developer. The agency is not the regulated party. In practice a competent agency verifies registration before running anything, because a campaign built on an unregistered or misdescribed project harms both sides regardless of where the statutory duty formally sits.' },
       { q: 'Can you advertise a project before RERA registration?', a: 'Marketing a registrable project before it is registered is precisely what the Act was written to prevent. Whether a specific pre-launch activity is registrable is a question for the developer\'s legal counsel, not for a marketing agency — and an agency that waves it away is not one to trust with the rest of the campaign either.' },
       { q: 'Should carpet area or super built-up area be advertised?', a: 'Carpet area is the term defined under the Act and it is the figure buyers are entitled to compare on. Advertising super built-up area as though it were the comparable number is the source of a large share of buyer disputes in this category. Where both are shown, label them unambiguously.' },
+      { q: 'Where should the RERA number appear in a Facebook or Instagram ad?', a: 'On the image or video itself, in the primary text, on the lead form intro screen and on the landing page. Ads are often screenshotted and shared without their text, so the creative should carry the number and the authority website on its own.' },
+      { q: 'Do channel partners need to show RERA details in their ads?', a: 'Brokers register as real estate agents under Section 9 of the Act, and several states expect their own registration number on their ads alongside the project\'s. Give partners approved creative, collect their registration number before they advertise, and check what they publish.' },
     ],
     related: ['real-estate-performance-marketing-bangalore', 'meta-ads-for-real-estate-launches', 'pre-launch-eoi-playbook'],
   },
