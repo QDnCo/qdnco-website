@@ -95,6 +95,8 @@ export const GUIDES = [
         html: P(
           "Our <a href=\"/data/bangalore-developer-marketing-market-size.html\">Bengaluru sizing scenario</a> uses ANAROCK’s reported 24,400 Q1 2026 launches. Repeating that quarter four times and assuming 300 units per project gives about 325 project equivalents. These are planning assumptions, not measured annual launches or verified agency demand."
         ) + P(
+          "Bangalore is not one market. Ticket sizes, buyer profiles and commute logic change by zone, so targeting radii and creative should change with them. Our zone pages cover each one: <a href=\"/areas/north-bangalore.html\">North Bangalore</a> (airport corridor, Hebbal, Yelahanka), <a href=\"/areas/east-bangalore.html\">East Bangalore</a> (Whitefield and the IT corridor), <a href=\"/areas/south-bangalore.html\">South Bangalore</a> and <a href=\"/areas/west-bangalore.html\">West Bangalore</a>, plus <a href=\"/areas/mysore.html\">Mysore</a> and <a href=\"/areas/karnataka-tier-2.html\">Karnataka tier-2 cities</a>."
+        ) + P(
           "The retained August ad snapshot has 51 unique sell-side links across 41 advertiser names, including CRM vendors. It does not prove an absence of pricing or qualification terms. These are practical checks to make in any proposal:"
         ) + UL([
           "<strong>Commercial clarity.</strong> Ask for the fee basis, scope, exclusions and media billing arrangement.",
