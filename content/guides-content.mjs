@@ -151,7 +151,7 @@ export const GUIDES = [
       },
       {
         id: 'why-misleading', h2: 'Why cost per lead on its own misleads',
-        html: P('A lead is a form fill. It is not a buyer, and it is not evidence of anything until it has been qualified. Three campaigns can report the same ₹300 CPL and be worth wildly different amounts:') +
+        html: P('A lead is a form fill. It is not a buyer, and it is not evidence of anything until it has been qualified. Three campaigns can report the same ₹300 <a href="../answers/what-is-cpl-in-real-estate.html">CPL</a> and be worth wildly different amounts:') +
           TABLE(
             ['Campaign', 'CPL', 'Qualified', 'Cost per qualified lead'],
             [
@@ -567,7 +567,7 @@ export const GUIDES = [
       {
         id: 'where-leads-die', h2: 'Where leads die',
         html: ANSWER(P(
-          '<strong>Leads are lost at four points: the handoff from platform to CRM, the delay before first contact, the absence of an owner, and the absence of a follow-up sequence.</strong> All four are operational, and none of them is fixed by better targeting.'
+          '<strong>Leads are lost at four points: the handoff from platform to CRM, the delay before first contact, the absence of an owner, and the absence of a follow-up sequence.</strong> All four are operational, and none of them is fixed by better targeting. Together they are what is meant by <a href="../answers/what-is-lead-leakage-in-real-estate.html">lead leakage</a>.'
         )) + UL([
           '<strong>The handoff.</strong> Leads arriving by email, or in a spreadsheet pulled once a day, are already stale. Route them into the CRM in real time.',
           '<strong>Response time.</strong> In a category where the buyer is enquiring on several projects the same evening, the first credible caller has a structural advantage. Minutes, not hours.',
