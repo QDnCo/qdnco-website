@@ -23,11 +23,76 @@
     ['request_id', 'Request ID'],
   ];
 
+  /*
+   * First-touch attribution (owner yes, 6 Dec 2026): 24 of 27 website leads arrived with no source
+   * because UTM tags were read only from the page the form was sent from. On the first page of a
+   * visit we now keep the landing path, the outside referrer and any tags/click ids in localStorage
+   * (30 days), and fill them into the lead when the submit page has none. No query data beyond the
+   * named tags is stored.
+   */
+  const FIRST_TOUCH_KEY = 'qd_first_touch';
+  const AI_HOSTS = /(^|\.)(chatgpt\.com|openai\.com|perplexity\.ai|gemini\.google\.com|copilot\.microsoft\.com|claude\.ai)$/i;
+  const SEARCH_HOSTS = /(^|\.)(google\.[a-z.]+|bing\.com|duckduckgo\.com|yahoo\.com|yandex\.[a-z]+|ecosia\.org)$/i;
+  const SOCIAL_HOSTS = /(^|\.)(facebook\.com|instagram\.com|linkedin\.com|lnkd\.in|t\.co|x\.com|twitter\.com|youtube\.com|whatsapp\.com|wa\.me)$/i;
+
+  function channelFor(tags, refHost, clickIds) {
+    if (tags.utm_source) return { utm_source: tags.utm_source, utm_medium: tags.utm_medium || '' };
+    if (clickIds.gclid) return { utm_source: 'google', utm_medium: 'cpc (gclid)' };
+    if (clickIds.fbclid) return { utm_source: 'meta', utm_medium: 'social (fbclid)' };
+    if (!refHost) return { utm_source: '(direct)', utm_medium: '(none)' };
+    const host = refHost.replace(/^www\./, '');
+    if (AI_HOSTS.test(host)) return { utm_source: host, utm_medium: 'ai-assistant' };
+    if (SEARCH_HOSTS.test(host)) return { utm_source: host.split('.')[0] === 'google' ? 'google' : host, utm_medium: 'organic' };
+    if (SOCIAL_HOSTS.test(host)) return { utm_source: host, utm_medium: 'social' };
+    return { utm_source: host, utm_medium: 'referral' };
+  }
+
+  function readFirstTouch() {
+    try {
+      const saved = JSON.parse(root.localStorage.getItem(FIRST_TOUCH_KEY) || 'null');
+      if (saved && Date.now() - saved.at < 30 * 864e5) return saved;
+    } catch (_) {}
+    return null;
+  }
+
+  function recordFirstTouch(pageUrl, referrer) {
+    try {
+      const page = new URL(pageUrl);
+      let refHost = '';
+      try { refHost = referrer ? new URL(referrer).host : ''; } catch (_) {}
+      const internal = refHost && refHost.replace(/^www\./, '') === page.host.replace(/^www\./, '');
+      const tags = {};
+      for (const field of fields) tags[field] = (page.searchParams.get(field) || '').trim().slice(0, 200);
+      const clickIds = { gclid: page.searchParams.get('gclid') || '', fbclid: page.searchParams.get('fbclid') || '' };
+      const hasNewSignal = tags.utm_source || clickIds.gclid || clickIds.fbclid || (refHost && !internal);
+      if (readFirstTouch() && !hasNewSignal) return; // keep the original first touch on internal clicks
+      const touch = { at: Date.now(), landing: page.origin + page.pathname, referrer: internal ? '' : (refHost ? 'https://' + refHost : ''), tags, clickIds };
+      Object.assign(touch, { channel: channelFor(tags, internal ? '' : refHost, clickIds) });
+      root.localStorage.setItem(FIRST_TOUCH_KEY, JSON.stringify(touch));
+    } catch (_) {}
+  }
+
+  if (root.location && root.document) recordFirstTouch(root.location.href, root.document.referrer);
+
   function context(pageUrl, referrer) {
     const page = new URL(pageUrl);
     const result = { page: page.origin + page.pathname, referrer: '' };
     for (const field of fields) result[field] = (page.searchParams.get(field) || '').trim().slice(0, 200);
     try { result.referrer = referrer ? new URL(referrer).origin : ''; } catch (_) {}
+    const touch = readFirstTouch();
+    if (touch) {
+      if (!result.utm_source) {
+        for (const field of fields) if (touch.tags && touch.tags[field]) result[field] = touch.tags[field];
+        if (!result.utm_source && touch.channel) Object.assign(result, touch.channel);
+      }
+      if (touch.referrer && (!result.referrer || result.referrer === page.origin)) result.referrer = touch.referrer;
+      if (touch.landing && !result.utm_content) result.utm_content = 'landing:' + touch.landing.replace(/^https?:\/\/[^/]+/, '');
+    } else if (!result.utm_source) {
+      let refHost = '';
+      try { refHost = referrer ? new URL(referrer).host : ''; } catch (_) {}
+      if (refHost && refHost.replace(/^www\./, '') === page.host.replace(/^www\./, '')) refHost = '';
+      Object.assign(result, channelFor({}, refHost, { gclid: page.searchParams.get('gclid') || '', fbclid: page.searchParams.get('fbclid') || '' }));
+    }
     return result;
   }
 
