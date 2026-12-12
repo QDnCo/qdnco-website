@@ -46,7 +46,7 @@ export const ANSWERS = [
     topic: 'pricing',
     q: 'What does QDnCo charge?',
     short: 'Published pricing across all three commercial doors.',
-    a: 'QDnCo prices Meta/Google ad campaigns by the number of campaigns or projects and the agreed service scope. Media spend is separate and paid directly to the ad platforms. SEO, AI search visibility, landing pages and CRM automation are quoted separately. See your monthly fee in the marketing cost calculator: https://qdnco.com/tools/marketing-cost-calculator.html',
+    a: 'QDnCo prices Meta/Google ad campaigns by the number of campaigns or projects and the agreed service scope. Media spend is separate and paid directly to the ad platforms. SEO, AI search visibility, landing pages and CRM automation are quoted separately. For US service businesses, Google and Meta ads retainers start at $5,000 a month: https://qdnco.com/us/ See your monthly fee in the marketing cost calculator: https://qdnco.com/tools/marketing-cost-calculator.html',
     body: [
       {
         h2: 'Why the price is published at all',
