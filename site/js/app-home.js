@@ -4425,7 +4425,7 @@ function CtaFooter() {
             , React.createElement('div', { className: "flex flex-wrap items-center justify-center gap-x-6 gap-y-2"     ,}
               , [['Privacy', 'legal/privacy.html'], ['Terms', 'legal/terms.html'],
                 ['Cookies', 'legal/cookies.html'], ['Disclaimer', 'legal/disclaimer.html'],
-                ['Back to top', '#top']].map(([l, h]) => (
+                ['United States', '/us/'], ['Back to top', '#top']].map(([l, h]) => (
                 React.createElement('a', { key: l, href: h, className: "font-body font-light transition-opacity hover:opacity-100"   ,
                    style: { color: 'rgba(var(--ink-rgb),0.66)', textDecoration: 'none', fontSize: 'var(--fs-micro)', minHeight: 28, display: 'inline-flex', alignItems: 'center' },}
                   , l
