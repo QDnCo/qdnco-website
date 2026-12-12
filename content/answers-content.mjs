@@ -843,7 +843,7 @@ export const ANSWERS = [
       },
       {
         h2: 'Why the site is real-estate-first anyway',
-        html: 'Because that is where the delivered proof, the market research and the specialisation genuinely are, and a practice that claims every category equally is claiming none of them.|||If you are outside real estate and the process above is what you want, the conversation is worth having. Just do not buy it on the strength of a ₹266 cost per lead that came from a Bangalore apartment launch.|||In the United States we work for service businesses such as pest control, electrical, plumbing, HVAC and roofing companies. That offer has its own prices and pages at <a href="/us/">QDnCo US</a>.',
+        html: 'Because that is where the delivered proof, the market research and the specialisation genuinely are, and a practice that claims every category equally is claiming none of them.|||If you are outside real estate and the process above is what you want, the conversation is worth having. Just do not buy it on the strength of a ₹266 cost per lead that came from a Bangalore apartment launch.|||In the United States we have worked for electrical and pest control companies, and we offer the same to plumbing, HVAC and roofing companies. That offer has its own prices and pages at <a href="/us/">QDnCo US</a>.',
       },
     ],
     related: ['who-is-v-sai-kavshik', 'what-is-phase-0', 'how-to-choose-real-estate-agency'],
