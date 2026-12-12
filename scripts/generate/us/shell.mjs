@@ -2,7 +2,7 @@
 
 export const ORIGIN = 'https://qdnco.com'
 export const EMAIL = 'qdnco01@gmail.com'
-const ASSET_VERSION = '2026-12-12-1'
+const ASSET_VERSION = '2026-12-12-2'
 const LEAD_VERSION = '2026-12-12-1'
 
 const NAV = [
@@ -24,6 +24,8 @@ const COMPANY_LINKS = [
 ]
 const HREFLANG = [['en-US', '/us/'], ['en-IN', '/'], ['en-AE', '/dubai/'], ['x-default', '/']]
 
+const SHARE_IMAGE = { src: '/og/og-us.jpg', alt: 'A US street with an electrician’s van, and the line: See every lead, what it cost, and whether it was any good.' }
+
 /** @param {unknown} value @returns {string} */
 export function esc(value) {
   return String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
@@ -37,6 +39,7 @@ function jsonLd(graph) {
 /** @param {{title:string, description:string, path:string, schema:object[], ogType?:string}} page @returns {string} */
 function head(page) {
   const url = ORIGIN + page.path
+  const image = page.image ?? SHARE_IMAGE
   const alternates = page.path === '/us/'
     ? HREFLANG.map(([lang, path]) => `<link rel="alternate" hreflang="${lang}" href="${ORIGIN}${path}">`).join('\n') + '\n' : ''
   return `<meta charset="utf-8">
@@ -52,9 +55,12 @@ ${alternates}<meta name="robots" content="index, follow, max-snippet:-1, max-ima
 <meta property="og:url" content="${url}">
 <meta property="og:site_name" content="QDnCo">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="${ORIGIN}/og/og-us.jpg">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image" content="${ORIGIN}${image.src}">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(image.alt)}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(page.title)}">
+<meta name="twitter:description" content="${esc(page.description)}">
+<meta name="twitter:image" content="${ORIGIN}${image.src}">
 <link rel="icon" href="/favicon.ico?v=qd2" sizes="48x48"><link rel="icon" href="/favicon.svg?v=qd2" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=qd2"><link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/us.css?v=${ASSET_VERSION}">
@@ -74,7 +80,7 @@ function header() {
 <a class="logo" href="/us/" aria-label="QDnCo US home"><img src="/brands/qdco.png" width="432" height="89" alt="QDnCo"></a>
 <nav class="wide" aria-label="Main">${linkList(NAV)}</nav>
 <a class="btn btn-main" href="#plan">Get a plan</a>
-<details class="menu"><summary aria-label="Menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></summary><nav aria-label="Mobile">${linkList(NAV)}</nav></details>
+<details class="menu"><summary aria-label="Menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path class="bars" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6L6 18"/></svg></summary><nav aria-label="Mobile">${linkList(NAV)}</nav></details>
 </div></header>`
 }
 
@@ -107,10 +113,10 @@ ${field('phone', 'Phone', input('phone', 'tel', 'tel'))}
 ${field('trade', 'Trade', `<select id="f-trade" name="trade" aria-describedby="e-trade" required><option value="">Choose one</option>${tradeOptions}<option>Another service business</option></select>`)}
 ${field('city', 'City and state you serve', input('city', 'text', 'address-level2'))}
 ${field('spend', 'Monthly ad spend today', `<select id="f-spend" name="spend" aria-describedby="e-spend" required><option value="">Choose one</option>${spendOptions}</select>`, true)}
-<div class="full"><button class="btn btn-main" type="submit" disabled>Get my written plan</button><p class="small" style="margin-top:12px">We use these details to reply to you about your plan, by email or phone. <a href="/legal/privacy.html">Privacy</a></p><p class="err" id="form-status" role="status" aria-live="polite"></p></div>
+<div class="full"><button class="btn btn-main" type="submit" disabled>Get my written plan</button><p class="small" style="margin-top:12px">We use these details to email or call you about your plan. <a href="/legal/privacy.html">Privacy</a></p><p class="err" id="form-status" role="status" aria-live="polite"></p></div>
 </form>
-<div id="lead-done" hidden tabindex="-1"><h3>We have your details.</h3><p style="margin-top:8px">We will email you to set up a time. If you need to add anything, write to <a href="mailto:${EMAIL}">${EMAIL}</a>.</p></div>
-<noscript><p>This form needs JavaScript. Email us at <a href="mailto:${EMAIL}">${EMAIL}</a> and we will reply.</p></noscript>`
+<div id="lead-done" hidden tabindex="-1"><h3>We have your details.</h3><p style="margin-top:8px">Within 24 hours we’ll email your plan and price, and a time for a call to go through them. If you need to add anything, write to <a href="mailto:${EMAIL}">${EMAIL}</a>.</p></div>
+<noscript><p>This form needs JavaScript. Email us at <a href="mailto:${EMAIL}">${EMAIL}</a> and we’ll reply.</p></noscript>`
 }
 
 /**
@@ -130,6 +136,7 @@ ${page.body}
 </main>
 ${footer()}
 <script defer src="/js/lead-capture.js?v=${LEAD_VERSION}"></script>
+<script defer src="/js/us-select.js?v=${ASSET_VERSION}"></script>
 <script defer src="/js/us.js?v=${ASSET_VERSION}"></script>
 </body>
 </html>

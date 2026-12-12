@@ -124,21 +124,32 @@ function cloud(x, y, scale) {
   return `<path transform="translate(${x} ${y}) scale(${scale})" d="M0 40c-26 0 -34 -34 -6 -40c2 -30 46 -36 58 -12c24 -16 54 4 46 28c26 2 24 24 2 24z" fill="#fff"/>`
 }
 
+/** Rolling ground drawn once and mirrored on both sides, so the street runs past the picture on wide screens. @param {string} id @param {string} d @param {string} fill @returns {string} */
+function ground(id, d, fill) {
+  return `<path id="${id}" d="${d}" fill="${fill}"/><use href="#${id}" transform="scale(-1 1)"/><use href="#${id}" transform="translate(3200) scale(-1 1)"/>`
+}
+
+/** Houses and trees past the right edge, seen only on wide screens. @returns {string} */
+function farStreet() {
+  return tree(1725, 730, 0.62, '#4f9f69') + gableHouse(1790, 724, '#fbe9c6', '#8a5a44') + tree(2090, 730, 0.8, '#3f8f5b') + ranchHouse(2170, 724, '#ffffff', '#4a3a8c') + tree(2590, 730, 0.7, '#4f9f69') +
+    tree(-190, 730, 0.5, '#3f8f5b') + tree(-420, 730, 0.36, '#4f9f69') + tree(-760, 730, 0.54, '#3f8f5b')
+}
+
 /** @returns {string} sky, hills, wires and street trees */
 function backdrop() {
   const wires = [0, 26, 70, 96].map((dx, i) => `M${844 + dx} 318Q${1170 + dx / 2} ${392 + i} ${1492 + dx} 318`).join('')
   return '<circle cx="1195" cy="560" r="620" fill="#e4dcfd"/><circle cx="1195" cy="560" r="440" fill="#d3c6fa"/><circle cx="1195" cy="560" r="270" fill="#bfadf5"/>' +
     cloud(840, 190, 1.25) + cloud(1420, 130, 1) +
-    '<path d="M0 668q150 -52 300 -22t280 -22t300 8t330 -22t390 24v266h-1600z" fill="#b3dcb9"/>' + waterTower(778, 672) +
-    '<path d="M0 700q80 -44 180 -22q60 -50 150 -16q80 -38 150 6q110 -44 220 2q90 -50 190 -4q100 -44 190 2q120 -48 240 0q120 -40 280 6v226h-1600z" fill="#7fc08c"/>' +
+    ground('hills', 'M0 668q150 -52 300 -22t280 -22t300 8t330 -22t390 24v266h-1600z', '#b3dcb9') + waterTower(778, 672) +
+    ground('field', 'M0 700q80 -44 180 -22q60 -50 150 -16q80 -38 150 6q110 -44 220 2q90 -50 190 -4q100 -44 190 2q120 -48 240 0q120 -40 280 6v226h-1600z', '#7fc08c') +
     `<path d="${wires}" fill="none" stroke="#5f5480" stroke-width="2.5"/>` + pole(892, 722) + pole(1540, 722) +
-    tree(60, 732, 0.9, '#3f8f5b') + tree(250, 730, 0.68, '#4f9f69') + tree(1068, 726, 0.8, '#3f8f5b') + tree(1350, 726, 0.72, '#4f9f69')
+    tree(70, 731, 0.42, '#3f8f5b') + tree(215, 730, 0.32, '#4f9f69') + tree(1068, 726, 0.8, '#3f8f5b') + tree(1350, 726, 0.72, '#4f9f69')
 }
 
 /** @returns {string} lawns, pavement, road, mailbox, hydrant */
 function street() {
-  const dashes = Array.from({ length: 12 }, (_, i) => `M${i * 140 + 20} 884h70`).join('')
-  return '<path d="M0 722h1600v60h-1600z" fill="#5dac70"/><path d="M0 722h1600v7h-1600z" fill="#4a965d"/><path d="M0 774h1600v22h-1600z" fill="#e6e1f2"/><path d="M0 796h1600v104h-1600z" fill="#453c66"/>' +
+  const dashes = Array.from({ length: 36 }, (_, i) => `M${i * 140 - 1660} 884h70`).join('')
+  return '<path d="M-1600 722h4800v60h-4800z" fill="#5dac70"/><path d="M-1600 722h4800v7h-4800z" fill="#4a965d"/><path d="M-1600 774h4800v22h-4800z" fill="#e6e1f2"/><path d="M-1600 796h4800v104h-4800z" fill="#453c66"/>' +
     `<path d="${dashes}" stroke="#fff" stroke-opacity=".8" stroke-width="5"/>` +
     '<g><rect x="716" y="728" width="7" height="52" fill="#7a6a5c"/><path d="M696 734v-16q0 -13 13 -13h24q13 0 13 13v16z" fill="#fff"/><rect x="738" y="692" width="5" height="24" fill="#d9534a"/><rect x="738" y="692" width="16" height="9" fill="#d9534a"/></g>' +
     '<g fill="#d9534a"><rect x="452" y="746" width="22" height="34" rx="3"/><path d="M450 748q13 -20 26 0z"/><rect x="445" y="756" width="36" height="9" rx="4"/><rect x="448" y="776" width="30" height="6"/></g>'
@@ -152,7 +163,7 @@ export function renderScene(trades) {
   const spots = [{ x: 945, y: 496 }, { x: 1195, y: 336, main: true }, { x: 1440, y: 470 }]
   const layers = trades.map((trade) => `<g class="t t-${trade.id}">` +
     trade.searches.map((text, i) => searchPin({ ...spots[i], text })).join('') + front(trade) + '</g>').join('')
-  return `<svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMaxYMax slice" aria-hidden="true" focusable="false">${trades.some((trade) => !trade.sign) ? `<defs>${van()}</defs>` : ''}${backdrop()}` +
-    ranchHouse(790, 724, '#fbe9c6', '#8a5a44') + gableHouse(1080, 724, '#ffffff', '#4a3a8c') + ranchHouse(1330, 724, '#cfe0f7', '#4d4468') +
+  return `<svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" focusable="false">${trades.some((trade) => !trade.sign) ? `<defs>${van()}</defs>` : ''}${backdrop()}` +
+    ranchHouse(790, 724, '#fbe9c6', '#8a5a44') + gableHouse(1080, 724, '#ffffff', '#4a3a8c') + ranchHouse(1330, 724, '#cfe0f7', '#4d4468') + farStreet() +
     street() + layers + '</svg>'
 }

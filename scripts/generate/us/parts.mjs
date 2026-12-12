@@ -17,12 +17,13 @@ function verdict(reason) {
 /** One week of sample leads for a trade. @param {object} trade @param {boolean} [switchable] @returns {string} */
 export function leadSheet(trade, switchable = false) {
   const passed = trade.rows.filter((row) => !row[4]).length
+  const each = (count) => '$' + Math.round(trade.spent / count).toLocaleString('en-US')
   const rows = trade.rows.map(([day, ask, source, town, reason]) =>
     `<tr${reason ? ' class="is-junk"' : ''}><td data-l="Day">${day}</td><td data-l="Asked for">${ask}</td><td data-l="Came from">${source}</td><td data-l="Town">${town}</td><td data-l="Verdict">${verdict(reason)}</td></tr>`).join('')
   return `<div class="sheet${switchable ? ` t t-${trade.id}` : ''}">
 <div class="sheet-top"><b>Weekly lead sheet: ${trade.label.toLowerCase()}, ${trade.area}</b><span class="stamp">Sample, not client data</span></div>
 <table><thead><tr><th>Day</th><th>Asked for</th><th>Came from</th><th>Town</th><th>Verdict</th></tr></thead><tbody>${rows}</tbody></table>
-<div class="sheet-end"><span>${trade.rows.length} leads in, ${passed} good, ${trade.rows.length - passed} junk</span><span>You pay for all of them, so you see all of them.</span></div>
+<div class="sheet-end"><span>${trade.rows.length} leads in, ${passed} good, ${trade.rows.length - passed} junk</span>${trade.mix ? `<span class="mix">${trade.mix}</span>` : ''}<span>${each(1)} spent: ${each(trade.rows.length)} a lead, ${each(passed)} a good lead</span></div>
 </div>`
 }
 

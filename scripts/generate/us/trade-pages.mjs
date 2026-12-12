@@ -31,7 +31,7 @@ ${leadSheet(trade)}
 /** @returns {string} */
 function priceSection() {
   return `<section class="band price price-slim"><div class="in split"><div><h2>From ${money(MONTHLY_FEE)} a month</h2></div>
-<div><p class="lead">That covers Google and Meta ads from research to the weekly lead sheet. Ad spend goes on your own card. The first agreement is four months, then 30 days’ notice from either side.</p><div class="acts"><a class="btn btn-line" href="/us/#pricing">See everything it covers</a><a class="btn btn-line" href="/us/work/">See our work</a></div></div></div></section>`
+<div><p class="lead">That covers Google and Meta ads from research to the weekly lead sheet. Landing pages, websites, local search and LinkedIn ads cost extra. Ad spend goes on your own card. The first agreement is four months, then 30 days’ notice from either side.</p><div class="acts"><a class="btn btn-line" href="/us/#pricing">See everything it covers</a><a class="btn btn-line" href="/us/work/">See our work</a></div></div></div></section>`
 }
 
 /** @param {[string,string][]} faq @param {string} heading @returns {string} */
@@ -51,7 +51,7 @@ function seasonChart() {
 <figure><ol class="months" aria-hidden="true">${bars}</ol>
 <figcaption class="small src">${pest.CHART.source}</figcaption></figure>
 <details class="sources small"><summary>Show every month as a table</summary><table class="plain-table"><thead><tr><th scope="col">Month</th><th scope="col">Cost per lead</th></tr></thead><tbody>${cells}</tbody></table></details>
-<div class="split checks-row"><div><h3 class="h-md">How we would spread the year</h3><p class="muted">A starting point. Your climate and your own records change it.</p></div>${rowList(pest.SEASONS)}</div>
+<div class="split checks-row"><div><h3 class="h-md">How we’d spread the year</h3><p class="muted">A starting point. Your climate and your own records change it.</p></div>${rowList(pest.SEASONS)}</div>
 </div></section>`
 }
 
@@ -68,7 +68,7 @@ const MIDDLE = {
     seasonChart(),
     tableSection(pest.JOBS, 'mist'),
     blockedSection(pest.BLOCKED),
-    sheetSection(trade, 'Your week, one lead per line', 'One-time jobs and plan sign-ups are counted apart, and the junk stays on the page where you can see it.'),
+    sheetSection(trade, 'Your week, one lead per line', 'Plan sign-ups and one-time jobs are counted apart, and the junk stays on the page where you can see it.'),
   ],
   electrical: (trade) => [
     tableSection(electrician.JOBS),
@@ -91,7 +91,7 @@ const FAQ_HEADINGS = { pest: 'Questions from pest control owners', electrical: '
 function tradePage({ PAGE: page, FAQ: faq }) {
   const trade = TRADES.find(({ id }) => id === page.id)
   const body = [hero(page, trade), ...MIDDLE[page.id](trade), priceSection(), faqSection(faq, FAQ_HEADINGS[page.id]), planSection(leadForm(TRADES, page.id))].join('\n')
-  return { path: page.path, title: page.title, description: page.description, schema: [...pageSchema(page), faqSchema(faq, ORIGIN + page.path)], body }
+  return { path: page.path, title: page.title, description: page.description, image: page.image, schema: [...pageSchema(page), faqSchema(faq, ORIGIN + page.path)], body }
 }
 
 /** @returns {object[]} */

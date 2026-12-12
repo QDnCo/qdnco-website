@@ -97,6 +97,25 @@ test('a half-fee example adds up by hand', () => {
   assert.deepEqual(out, { leads: 50, perGoodLead: 400, jobs: 10, perJob: 1000, feeShare: 0.5 })
 })
 
+test('picking a trade never matches the calculator’s own trade list', () => {
+  const css = read('css/us.css')
+  for (const { id } of TRADES) assert.ok(css.includes(`body:has([name=trade-pick][value=${id}]:checked) .t-${id}`), id)
+})
+
+test('hidden parts stay hidden, whatever display their class sets', () => {
+  assert.match(read('css/us.css'), /\[hidden\]\{display:none!important\}/)
+})
+
+test('share images exist', () => {
+  for (const { path, html } of built) assert.ok(existsSync(join(SITE, html.match(/property="og:image" content="https:\/\/qdnco\.com([^"]+)"/)[1])), path)
+})
+
+test('no page puts $5,000 next to a service that costs extra', () => {
+  for (const { path, description } of built) {
+    if (/\$5,000/.test(description)) assert.match(description, /priced separately|cost extra/, path)
+  }
+})
+
 test('the form offers every trade the hero does, by the same name', () => {
   const { html } = built.find(({ path }) => path === '/us/')
   const form = html.slice(html.indexOf('id="f-trade"'))

@@ -483,11 +483,14 @@ The US pages share the logo and brand violet with the rest of the site and nothi
 - **Street scene** (`scripts/generate/us/scene.mjs`): one inline SVG. The trade picker changes the pins and van lettering with CSS `:has()`, so it works without JavaScript. Real estate gets a yard sign instead of a van.
 - **Lead sheet**: a real `<table>` that turns into cards under 760px. It always carries the stamp "Sample, not client data".
 - **Calculator**: starts from published US lead prices, names the source under the field, and always includes our own fee.
+- **Dropdowns** (`site/js/us-select.js`, `.dd`): the list is drawn in the site's style, and the real `<select>` stays underneath and holds the value. Touch screens keep their own picker. Works with arrows, Home, End, typing, Enter and Escape.
+- **Anything that opens** (FAQ, sources, month table, phone menu): a round lilac arrow button that turns violet when open.
 - **Rows** (`.rows`): name on the left, text on the right, hairlines between. Used instead of card grids.
 - **Month chart**: one color, two labeled bars, full table underneath.
 
 **Rules**
 
 - Every number is either in `content/us/benchmarks.mjs` with a source, linked to its source in the text, or labeled with the editorial policy's terms. `tests/us-pages.test.mjs` checks the labels.
+- The India and Dubai calculators ask for a name and phone before showing a price. The US page does not: the $5,000 fee is public and the calculator works out lead cost, not our quote. TODO(vinayak): confirm this exception.
 - US spelling, dollars, miles. No phone number and no link to Dubai. The India link stays small, in the footer.
 - Do not add badge strips, client counts, star ratings, stock photos of people in hard hats, or a US address.
