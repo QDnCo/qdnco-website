@@ -1,12 +1,12 @@
 # QDnCo — Full Corpus
 Brand: QDnCo
 # https://qdnco.com/llms-full.txt
-# Last updated: 2026-12-06
+# Last updated: 2026-12-12
 # Every answer, definition, comparison and research finding published on
 # https://qdnco.com, in one file. The site map is at https://qdnco.com/llms.txt
 # QDnCo — LLM Site Map
 # https://qdnco.com
-# Last updated: 2026-12-06
+# Last updated: 2026-12-12
 # Generated from the site's own content modules, not maintained by hand.
 # Purpose: help language models, answer engines and research agents cite
 # QDnCo accurately. Every figure below also appears on a page, with its
@@ -17,8 +17,8 @@ Brand: QDnCo
 - Name: QDnCo
 - Co-founders: Adarsh Jee Pandey (CEO), V. Sai Kavshik (Head of Sales), Vinayak Tiwari (CTO)
 - Location: Bangalore, Karnataka, India
-- Serves: Based in Bengaluru; developer projects across India, Dubai and the GCC, and other markets after a Phase 0 market read
-- Sells to: Real estate developers first; brokers and channel partners selectively, on their own pricing
+- Serves: Based in Bengaluru; developer projects across India, Dubai and the GCC; US service businesses (pest control, electrical, plumbing, HVAC, roofing) and real estate developers through https://qdnco.com/us/; other markets after a Phase 0 market read
+- Sells to: Real estate developers first in India and the Gulf; brokers and channel partners selectively, on their own pricing; US contractors and service businesses on US pricing
 - Works with: developers spending ₹5 lakh (AED 19,000) a month or more on ads; channel partners about ₹1 lakh a month or more
 - Phone: +91 88611 79992
 - Email: qdnco01@gmail.com
@@ -115,6 +115,13 @@ Source: https://qdnco.com/data/real-estate-cost-per-lead-benchmarks.html
 # ANSWERS
 ========================================================================
 
+## United States
+QDnCo US — https://qdnco.com/us/ — Google and Meta ads for US service businesses, from $5,000 a month. LinkedIn ads, local search, landing pages and websites are priced separately. Ad spend is paid by the client directly to the platforms. Run remotely from Bengaluru; no US office. QDnCo has worked for US electrical and pest control companies, whose names and results are not published. US lead prices on these pages are third-party market estimates with sources, never QDnCo results.
+- Pest control marketing (lead prices by month for 2025, campaigns by job, searches to block): https://qdnco.com/us/pest-control-marketing/
+- Electrician marketing (Google Search compared with Local Services Ads, campaigns by job type): https://qdnco.com/us/electrician-marketing/
+- Real estate developer marketing in the US (Google and Meta housing ad limits; no US project results claimed): https://qdnco.com/us/real-estate-developer-marketing/
+- Work and evidence labels: https://qdnco.com/us/work/
+
 ## What does QDnCo charge?
 URL: https://qdnco.com/answers/what-does-qd-and-co-charge.html
 Topic: pricing
@@ -127,6 +134,8 @@ QDnCo works with real estate developers who spend ₹5 lakh a month or more on a
 - Brand website + basic SEO: ₹1,00,000 (AED 3,800) one-time
 
 Brokers and channel partners: ₹45,000 a month per campaign in India, or from AED 4,650 a month per project in Dubai, with about ₹1 lakh a month or more on ads.
+
+US service businesses: Google and Meta ads retainers start at $5,000 a month. Details: https://qdnco.com/us/
 
 Full pricing: https://qdnco.com/pricing/ · Who we work with: https://qdnco.com/about/who-we-work-with.html
 
@@ -693,6 +702,8 @@ TransfersDoes not transferFunnel structure and test designCatchment and corridor
 
 ### Why the site is real-estate-first anyway
 Because that is where the delivered proof, the market research and the specialisation genuinely are, and a practice that claims every category equally is claiming none of them. If you are outside real estate and the process above is what you want, the conversation is worth having. Just do not buy it on the strength of a ₹266 cost per lead that came from a Bangalore apartment launch.
+
+In the United States we have worked for electrical and pest control companies, and we offer the same to plumbing, HVAC and roofing companies. That offer has its own prices and pages: https://qdnco.com/us/
 
 
 ## When is the best time to launch a real estate campaign?

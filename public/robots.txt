@@ -12,12 +12,14 @@ Allow: /areas/
 Allow: /glossary/
 Allow: /guides/
 Allow: /legal/
+Allow: /us/
+Allow: /dubai/
 
 # Answer engines & AI crawlers — explicitly welcomed for AEO/GEO visibility.
 # LLM-facing site map:  https://qdnco.com/llms.txt
 # Full corpus, one file: https://qdnco.com/llms-full.txt
 # Original research:     https://qdnco.com/data/
-# Last updated: 2026-11-28
+# Last updated: 2026-12-12
 
 User-agent: GPTBot
 Allow: /
@@ -31,10 +33,22 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
 User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
 Allow: /
 
 User-agent: Applebot-Extended
@@ -47,6 +61,12 @@ User-agent: Amazonbot
 Allow: /
 
 User-agent: meta-externalagent
+Allow: /
+
+User-agent: meta-webindexer
+Allow: /
+
+User-agent: meta-externalfetcher
 Allow: /
 
 Sitemap: https://qdnco.com/sitemap.xml
