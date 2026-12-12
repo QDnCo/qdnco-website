@@ -126,3 +126,37 @@ test('the form cannot be sent before its script is ready', () => {
   for (const { path, html } of built) assert.match(html, /<button class="btn btn-main" type="submit" disabled>/, path)
   assert.match(read('js/us.js'), /button\.disabled = false/)
 })
+
+test('every US page shows the same date people and machines read, and links llms.txt', () => {
+  for (const { path, html } of built) {
+    const shown = html.match(/Page updated <time datetime="(\d{4}-\d{2}-\d{2})">[A-Z][a-z]+ \d{1,2}, \d{4}<\/time>/)
+    assert.ok(shown, path)
+    assert.ok(html.includes(`"dateModified":"${shown[1]}"`), path)
+    assert.ok(html.includes('type="text/plain" title="QDnCo summary for AI assistants" href="/llms.txt"'), path)
+  }
+})
+
+test('the schema price is the price on the page, and only on services the retainer covers', () => {
+  const landing = built.find(({ path }) => path === '/us/')
+  const [, json] = landing.html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)
+  const priced = JSON.parse(json)['@graph'].filter((node) => node.offers)
+  assert.deepEqual(priced.map((node) => node.serviceType), ['Google Ads', 'Meta ads'])
+  for (const { offers } of priced) assert.equal(offers.priceSpecification.minPrice, MONTHLY_FEE)
+  assert.ok(visibleText(landing.html).includes('$5,000'))
+})
+
+test('robots.txt blocks nobody, names the AI search crawlers and matches the generator copy', () => {
+  const robots = read('robots.txt')
+  assert.doesNotMatch(robots, /^Disallow: \S/m)
+  for (const agent of ['OAI-SearchBot', 'Claude-SearchBot', 'PerplexityBot', 'Bingbot', 'meta-webindexer']) assert.ok(robots.includes(`User-agent: ${agent}\nAllow: /`), agent)
+  assert.match(robots, /^Sitemap: https:\/\/qdnco\.com\/sitemap\.xml$/m)
+  assert.equal(robots, readFileSync(join(SITE, '../public/robots.txt'), 'utf8'))
+})
+
+test('sitemap and llms.txt list every US page', () => {
+  for (const { path } of built) {
+    assert.ok(read('sitemap.xml').includes(`<loc>https://qdnco.com${path}</loc>`), path)
+    assert.ok(read('llms.txt').includes(`https://qdnco.com${path}`), path)
+    assert.ok(read('llms-full.txt').includes(`https://qdnco.com${path}`), path)
+  }
+})

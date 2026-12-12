@@ -22,6 +22,9 @@ const COMPANY_LINKS = [
   ['/us/work/', 'Our work'], ['/about/', 'About the team'], ['/legal/privacy.html', 'Privacy'],
   ['/legal/terms.html', 'Terms'], ['/legal/disclaimer.html', 'Disclaimer'],
 ]
+/* Set to the day the words or numbers on the US pages last really changed. */
+export const PUBLISHED = '2026-12-12'
+export const UPDATED = '2026-12-12'
 const HREFLANG = [['en-US', '/us/'], ['en-IN', '/'], ['en-AE', '/dubai/'], ['x-default', '/']]
 
 const SHARE_IMAGE = { src: '/og/og-us.jpg', alt: 'A US street with an electrician’s van, and the line: See every lead, what it cost, and whether it was any good.' }
@@ -29,6 +32,11 @@ const SHARE_IMAGE = { src: '/og/og-us.jpg', alt: 'A US street with an electricia
 /** @param {unknown} value @returns {string} */
 export function esc(value) {
   return String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+}
+
+/** @param {string} isoDate @returns {string} such as December 12, 2026 */
+function longDate(isoDate) {
+  return new Date(`${isoDate}T00:00:00Z`).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric' })
 }
 
 /** @param {object} graph @returns {string} */
@@ -63,6 +71,7 @@ ${alternates}<meta name="robots" content="index, follow, max-snippet:-1, max-ima
 <meta name="twitter:image" content="${ORIGIN}${image.src}">
 <link rel="icon" href="/favicon.ico?v=qd2" sizes="48x48"><link rel="icon" href="/favicon.svg?v=qd2" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=qd2"><link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="alternate" type="text/plain" title="QDnCo summary for AI assistants" href="/llms.txt">
 <link rel="stylesheet" href="/css/us.css?v=${ASSET_VERSION}">
 ${jsonLd(page.schema)}
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script async src="/js/analytics.js?v=${ASSET_VERSION}"></script>`
@@ -93,7 +102,7 @@ function footer() {
 <div><h2>Services</h2>${linkList(SERVICE_LINKS)}</div>
 <div><h2>Company</h2>${linkList(COMPANY_LINKS)}</div>
 </div>
-<div class="end"><span>© 2026 QDnCo. Results vary by market, budget and follow-up.</span><a href="/" data-region="in" hreflang="en-IN">QDnCo India</a></div>
+<div class="end"><span>© 2026 QDnCo. Results vary by market, budget and follow-up. Page updated <time datetime="${UPDATED}">${longDate(UPDATED)}</time>.</span><a href="/" data-region="in" hreflang="en-IN">QDnCo India</a></div>
 </div></footer>`
 }
 

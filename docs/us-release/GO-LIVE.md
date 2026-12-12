@@ -117,5 +117,6 @@ node scripts/preview/us-preview.mjs --country=IN   # as an Indian visitor: http:
 - Words: `content/us/*.mjs`. Layout: `scripts/generate/us/*.mjs`. Styles: `site/css/us.css`. Behavior: `site/js/us.js`.
 - After a change, run `node scripts/generate/us/make-us.mjs`, then `node scripts/build/make-sitemap.mjs`, then `npm test`.
 - If you change `us.css`, `us.js` or `lead-capture.js`, raise the `?v=` values at the top of `scripts/generate/us/shell.mjs`. The CDN keeps scripts for seven days.
+- When words or numbers really change, set `UPDATED` in `scripts/generate/us/shell.mjs`. It feeds the visible date and the schema date.
 - Real US results go in `US_CASES` in `content/us/work.mjs`. The section appears once the list has an entry.
 - Lead prices are in `content/us/benchmarks.mjs`. Refresh the Local Services ones every quarter.

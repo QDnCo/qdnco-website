@@ -5,6 +5,7 @@ import { MONTHLY_FEE } from '../../../content/us/benchmarks.mjs'
 import { ORIGIN, EMAIL, leadForm } from './shell.mjs'
 import { renderScene } from './scene.mjs'
 import { calculatorSection, money } from './calculator.mjs'
+import { DATES, RETAINER_OFFER } from './blocks.mjs'
 import { tradePicker, leadSheet, checkList, faqList, faqSchema, planSection } from './parts.mjs'
 
 const DEFAULT_TRADE = 'electrical'
@@ -77,12 +78,15 @@ function tradesSection() {
 </div></section>`
 }
 
+/** Services the $5,000 retainer covers. The others are priced separately. */
+const IN_RETAINER = new Set(['Google Ads', 'Meta ads'])
+
 /** @returns {object[]} */
 function schema() {
   return [
-    { '@type': 'WebPage', '@id': `${URL}#webpage`, url: URL, name: 'Home services marketing agency for US contractors', inLanguage: 'en-US', about: { '@id': ORG } },
+    { '@type': 'WebPage', '@id': `${URL}#webpage`, url: URL, name: 'Home services marketing agency for US contractors', inLanguage: 'en-US', ...DATES, about: { '@id': ORG }, publisher: { '@id': ORG } },
     { '@type': 'Organization', '@id': ORG, name: 'QDnCo', url: `${ORIGIN}/`, logo: `${ORIGIN}/brands/qdco-logo.jpg`, email: 'qdnco01@gmail.com', address: { '@type': 'PostalAddress', addressLocality: 'Bengaluru', addressRegion: 'Karnataka', addressCountry: 'IN' } },
-    ...SERVICES.map(([name, text]) => ({ '@type': 'Service', name: `${name} for US service businesses`, serviceType: name, description: text, provider: { '@id': ORG }, areaServed: { '@type': 'Country', name: 'United States' } })),
+    ...SERVICES.map(([name, text]) => ({ '@type': 'Service', name: `${name} for US service businesses`, serviceType: name, description: text, provider: { '@id': ORG }, areaServed: { '@type': 'Country', name: 'United States' }, ...(IN_RETAINER.has(name) ? { offers: RETAINER_OFFER } : {}) })),
     faqSchema(FAQ, URL),
   ]
 }

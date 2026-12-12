@@ -1,7 +1,16 @@
 /* Section layouts shared by the trade pages and the work page. */
-import { ORIGIN } from './shell.mjs'
+import { MONTHLY_FEE } from '../../../content/us/benchmarks.mjs'
+import { ORIGIN, PUBLISHED, UPDATED } from './shell.mjs'
 
 export const ORG = `${ORIGIN}/#organization`
+
+export const DATES = { datePublished: PUBLISHED, dateModified: UPDATED }
+
+/** The starting retainer for Google and Meta ads, as shown in the price section. */
+export const RETAINER_OFFER = {
+  '@type': 'Offer', name: 'Google and Meta ads retainer', url: `${ORIGIN}/us/#pricing`, priceCurrency: 'USD',
+  priceSpecification: { '@type': 'UnitPriceSpecification', minPrice: MONTHLY_FEE, priceCurrency: 'USD', unitCode: 'MON', unitText: 'month' },
+}
 
 /** @param {[string,string][]} rows @returns {string} */
 export function rowList(rows) {
@@ -39,13 +48,13 @@ export function breadcrumb({ crumb }) {
 export function pageSchema(page) {
   const url = ORIGIN + page.path
   const nodes = [
-    { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: page.title, description: page.description, inLanguage: 'en-US', publisher: { '@id': ORG }, breadcrumb: { '@id': `${url}#breadcrumb` } },
+    { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: page.title, description: page.description, inLanguage: 'en-US', ...DATES, publisher: { '@id': ORG }, breadcrumb: { '@id': `${url}#breadcrumb` } },
     { '@type': 'Organization', '@id': ORG, name: 'QDnCo', url: `${ORIGIN}/`, logo: `${ORIGIN}/brands/qdco-logo.jpg` },
     { '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'QDnCo US', item: `${ORIGIN}/us/` },
       { '@type': 'ListItem', position: 2, name: page.crumb, item: url },
     ] },
   ]
-  if (page.service) nodes.push({ '@type': 'Service', '@id': `${url}#service`, name: page.service, description: page.description, provider: { '@id': ORG }, areaServed: { '@type': 'Country', name: 'United States' } })
+  if (page.service) nodes.push({ '@type': 'Service', '@id': `${url}#service`, name: page.service, description: page.description, provider: { '@id': ORG }, areaServed: { '@type': 'Country', name: 'United States' }, offers: RETAINER_OFFER })
   return nodes
 }
