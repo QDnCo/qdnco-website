@@ -16,7 +16,7 @@ const ORG = `${ORIGIN}/#organization`
 function hero() {
   return `<section class="hero"><div class="hero-in"><div class="copy">
 <h1><span class="kicker">Home services marketing agency for US contractors</span> See every lead, what it cost, and whether it was any good.</h1>
-<p class="lead">QDnCo runs Google and Meta ads for US service businesses, from Bengaluru, India. Every week you get a sheet that lists your leads, what they cost and which ones were good. Retainers start at $5,000 a month.</p>
+<p class="lead">QDnCo runs Google and Meta ads for US pest control, electrical, plumbing, HVAC and roofing companies, from Bengaluru, India. Every week you get a sheet that lists your leads, what they cost and which ones were good. Retainers start at $5,000 a month.</p>
 ${tradePicker(TRADES, 'trade-pick', DEFAULT_TRADE, 'What do you do?')}
 <div class="acts"><a class="btn btn-main" href="#plan">Get a written plan for my area</a><a class="btn btn-line" href="#pricing">See what $5,000 covers</a></div>
 </div></div>
@@ -85,7 +85,7 @@ const IN_RETAINER = new Set(['Google Ads', 'Meta ads'])
 function schema() {
   return [
     { '@type': 'WebPage', '@id': `${URL}#webpage`, url: URL, name: 'Home services marketing agency for US contractors', inLanguage: 'en-US', ...DATES, about: { '@id': ORG }, publisher: { '@id': ORG } },
-    { '@type': 'Organization', '@id': ORG, name: 'QDnCo', url: `${ORIGIN}/`, logo: `${ORIGIN}/brands/qdco-logo.jpg`, email: 'qdnco01@gmail.com', address: { '@type': 'PostalAddress', addressLocality: 'Bengaluru', addressRegion: 'Karnataka', addressCountry: 'IN' } },
+    { '@type': 'Organization', '@id': ORG, name: 'QDnCo', url: `${ORIGIN}/`, logo: `${ORIGIN}/brands/qdco-logo.jpg`, email: 'qdnco01@gmail.com', address: { '@type': 'PostalAddress', addressLocality: 'Bengaluru', addressCountry: 'IN' } },
     ...SERVICES.map(([name, text]) => ({ '@type': 'Service', name: `${name} for US service businesses`, serviceType: name, description: text, provider: { '@id': ORG }, areaServed: { '@type': 'Country', name: 'United States' }, ...(IN_RETAINER.has(name) ? { offers: RETAINER_OFFER } : {}) })),
     faqSchema(FAQ, URL),
   ]

@@ -12,7 +12,7 @@ export const CALCULATOR_DEFAULTS = { trade: 'electrical', source: 'search', spen
 /** cpl in US dollars. Real estate is left out on purpose: no home builder figure is published. */
 export const BENCHMARKS = {
   pest: {
-    search: { cpl: 148, note: 'Coalmarch’s average for its US pest control clients in 2025. By month, it ran from $126 in August to $173 in February.' },
+    search: { cpl: 148, note: 'Coalmarch’s average for its US pest control clients in 2025. From January to November, months ran from $126 in August to $173 in February.' },
     lsa: { cpl: 96, note: 'Coalmarch’s average for its US pest control clients in 2025.' },
   },
   electrical: {

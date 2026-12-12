@@ -72,7 +72,7 @@ export const STAGES = {
 
 export const FAQ = [
   ['Have you marketed a housing project in the US?', 'No. Our housing work is in India, and our US work has been for service businesses. If you need an agency with US closings to show, hire one that has them. If you want the launch method and full access to the numbers, talk to us.'],
-  ['Do you work with individual real estate agents?', 'Usually not. Our retainer is $60,000 a year, and the median REALTOR® <a href="https://www.nar.realtor/newsroom/experienced-realtors-anchor-the-industry-as-housing-affordability-remains-top-hurdle-new-nar-report" rel="noopener">grossed $59,200 in 2025</a>. It can make sense for a brokerage or a large team.'],
+  ['Do you work with individual real estate agents?', 'Usually not. Our retainers start at $5,000 a month, or $60,000 a year, and the median REALTOR® <a href="https://www.nar.realtor/newsroom/experienced-realtors-anchor-the-industry-as-housing-affordability-remains-top-hurdle-new-nar-report" rel="noopener">grossed $59,200 in 2025</a>. It can make sense for a brokerage or a large team.'],
   ['What does a real estate lead cost in the US?', 'On search ads, the US median is <a href="https://localiq.com/blog/real-estate-search-advertising-benchmarks/" rel="noopener">$157.59 for residential agents and $162.39 for brokerages</a>, from April 2025 to March 2026. We haven’t found a reliable figure for home builders, so we’d set your target from your own first weeks of data.'],
   ['Can you target home buyers by ZIP code or age?', 'No. Google and Meta both block ZIP code, age and gender targeting for US housing ads. We use city and radius targeting, the words people search, and a price in the ad.'],
 ]
