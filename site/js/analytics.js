@@ -63,12 +63,19 @@
     });
   }
 
+  /** @param {string} pathname @returns {'Dubai' | 'US' | 'India'} */
+  function contentGroup(pathname) {
+    if (pathname.indexOf('/dubai/') === 0) return 'Dubai';
+    if (pathname.indexOf('/us/') === 0) return 'US';
+    return 'India';
+  }
+
   /** @param {(...args: unknown[]) => void} gtag @returns {void} */
   function startGoogleAnalytics(gtag) {
     setConsentDefaults(gtag);
     gtag('js', new Date());
     gtag('config', GA_MEASUREMENT_ID, {
-      content_group: location.pathname.indexOf('/dubai/') === 0 ? 'Dubai' : 'India',
+      content_group: contentGroup(location.pathname),
     });
     loadScript('https://www.googletagmanager.com/gtag/js?id=' + GA_MEASUREMENT_ID);
   }
