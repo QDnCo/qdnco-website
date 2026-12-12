@@ -163,3 +163,19 @@ test('vyostra: null sends to the Sheet only', async () => {
   await api.send('https://sheet.test/', base, { vyostra: null, fetch: router({ ok: true }, { success: true }, calls) })
   assert.deepEqual(calls.map(c => c.url), ['https://sheet.test/'])
 })
+
+test('an email address reaches the CRM as Email and the sheet and alert inside catchment', async () => {
+  const lead = { ...base, catchment: 'United States, Austin TX', email: 'owner@example.com' }
+  const bodies = {}
+  await api.send('https://sheet.test/', lead, { fetch: async (url, request) => {
+    bodies[url] = JSON.parse(request.body)
+    return { ok: true, json: async () => ({ ok: true, success: true }) }
+  } })
+  const crm = Object.entries(bodies).find(([url]) => url !== 'https://sheet.test/')[1]
+  assert.equal(crm.customFields.Email, 'owner@example.com')
+  assert.equal(crm.customFields.Market, 'United States, Austin TX')
+  const h = harness()
+  assert.equal(h.submit(bodies['https://sheet.test/']).ok, true)
+  assert.equal(h.rows[1][4], 'United States, Austin TX | Email: owner@example.com')
+  assert.ok(h.emails[0].body.includes('owner@example.com'))
+})
