@@ -1,0 +1,137 @@
+/* Head, header, footer and enquiry form shared by every /us/ page. */
+
+export const ORIGIN = 'https://qdnco.com'
+export const EMAIL = 'qdnco01@gmail.com'
+const ASSET_VERSION = '2026-12-12-1'
+const LEAD_VERSION = '2026-12-12-1'
+
+const NAV = [
+  ['/us/#services', 'Services'], ['/us/#trades', 'Trades'], ['/us/#pricing', 'Pricing'],
+  ['/us/work/', 'Work'], ['/us/#faq', 'FAQ'],
+]
+const TRADE_LINKS = [
+  ['/us/pest-control-marketing/', 'Pest control'], ['/us/electrician-marketing/', 'Electrical'],
+  ['/us/#trades', 'Plumbing and HVAC'], ['/us/#trades', 'Roofing'],
+  ['/us/real-estate-developer-marketing/', 'Real estate developers'],
+]
+const SERVICE_LINKS = [
+  ['/us/#services', 'What we run'], ['/us/#pricing', 'What $5,000 covers'], ['/us/#cost', 'Lead cost calculator'],
+  ['/us/#sheet', 'The weekly lead sheet'], ['/us/#faq', 'FAQ'],
+]
+const COMPANY_LINKS = [
+  ['/us/work/', 'Our work'], ['/about/', 'About the team'], ['/legal/privacy.html', 'Privacy'],
+  ['/legal/terms.html', 'Terms'], ['/legal/disclaimer.html', 'Disclaimer'],
+]
+const HREFLANG = [['en-US', '/us/'], ['en-IN', '/'], ['en-AE', '/dubai/'], ['x-default', '/']]
+
+/** @param {unknown} value @returns {string} */
+export function esc(value) {
+  return String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+}
+
+/** @param {object} graph @returns {string} */
+function jsonLd(graph) {
+  return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')}</script>`
+}
+
+/** @param {{title:string, description:string, path:string, schema:object[], ogType?:string}} page @returns {string} */
+function head(page) {
+  const url = ORIGIN + page.path
+  const alternates = page.path === '/us/'
+    ? HREFLANG.map(([lang, path]) => `<link rel="alternate" hreflang="${lang}" href="${ORIGIN}${path}">`).join('\n') + '\n' : ''
+  return `<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(page.title)}</title>
+<meta name="description" content="${esc(page.description)}">
+<link rel="canonical" href="${url}">
+${alternates}<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="${page.ogType ?? 'website'}">
+<meta property="og:title" content="${esc(page.title)}">
+<meta property="og:description" content="${esc(page.description)}">
+<meta property="og:url" content="${url}">
+<meta property="og:site_name" content="QDnCo">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="${ORIGIN}/og/og-us.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico?v=qd2" sizes="48x48"><link rel="icon" href="/favicon.svg?v=qd2" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=qd2"><link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/us.css?v=${ASSET_VERSION}">
+${jsonLd(page.schema)}
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script async src="/js/analytics.js?v=${ASSET_VERSION}"></script>`
+}
+
+/** @param {[string,string][]} links @returns {string} */
+function linkList(links) {
+  return `<ul>${links.map(([href, label]) => `<li><a href="${href}">${label}</a></li>`).join('')}</ul>`
+}
+
+/** @returns {string} */
+function header() {
+  return `<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="in">
+<a class="logo" href="/us/" aria-label="QDnCo US home"><img src="/brands/qdco.png" width="432" height="89" alt="QDnCo"></a>
+<nav class="wide" aria-label="Main">${linkList(NAV)}</nav>
+<a class="btn btn-main" href="#plan">Get a plan</a>
+<details class="menu"><summary aria-label="Menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></summary><nav aria-label="Mobile">${linkList(NAV)}</nav></details>
+</div></header>`
+}
+
+/** @returns {string} */
+function footer() {
+  return `<footer class="foot night"><div class="in">
+<div class="cols">
+<div class="plain"><img src="/brands/qdco.png" width="144" height="30" alt="QDnCo" loading="lazy"><p>Paid ads, local search and websites for US service businesses. Run from Bengaluru, India.</p><p><a href="mailto:${EMAIL}">${EMAIL}</a></p></div>
+<div><h2>Trades</h2>${linkList(TRADE_LINKS)}</div>
+<div><h2>Services</h2>${linkList(SERVICE_LINKS)}</div>
+<div><h2>Company</h2>${linkList(COMPANY_LINKS)}</div>
+</div>
+<div class="end"><span>© 2026 QDnCo. Results vary by market, budget and follow-up.</span><a href="/" data-region="in" hreflang="en-IN">QDnCo India</a></div>
+</div></footer>`
+}
+
+const SPEND_BANDS = ['Under $3,000', '$3,000 to $10,000', '$10,000 to $25,000', '$25,000 to $50,000', 'Over $50,000', 'Not running ads yet']
+
+/** @param {{id:string,label:string}[]} trades @param {string} [selected] trade id @returns {string} */
+export function leadForm(trades, selected = '') {
+  const tradeOptions = trades.map((trade) => `<option${trade.id === selected ? ' selected' : ''}>${trade.label}</option>`).join('')
+  const spendOptions = SPEND_BANDS.map((band) => `<option>${band}</option>`).join('')
+  const field = (id, label, control, full = false) => `<div${full ? ' class="full"' : ''}><label for="f-${id}">${label}</label>${control}<p class="err" id="e-${id}"></p></div>`
+  const input = (id, type, autocomplete, required = true) => `<input id="f-${id}" name="${id}" type="${type}" autocomplete="${autocomplete}" maxlength="90" aria-describedby="e-${id}"${required ? ' required' : ''}>`
+  return `<form class="form" id="lead-form" novalidate>
+${field('name', 'Your name', input('name', 'text', 'name'))}
+${field('company', 'Business name', input('company', 'text', 'organization'))}
+${field('email', 'Work email', input('email', 'email', 'email'))}
+${field('phone', 'Phone', input('phone', 'tel', 'tel'))}
+${field('trade', 'Trade', `<select id="f-trade" name="trade" aria-describedby="e-trade" required><option value="">Choose one</option>${tradeOptions}<option>Another service business</option></select>`)}
+${field('city', 'City and state you serve', input('city', 'text', 'address-level2'))}
+${field('spend', 'Monthly ad spend today', `<select id="f-spend" name="spend" aria-describedby="e-spend" required><option value="">Choose one</option>${spendOptions}</select>`, true)}
+<div class="full"><button class="btn btn-main" type="submit">Get my written plan</button><p class="small" style="margin-top:12px">We use these details to reply to you about your plan, by email or phone. <a href="/legal/privacy.html">Privacy</a></p><p class="err" id="form-status" role="status" aria-live="polite"></p></div>
+</form>
+<div id="lead-done" hidden tabindex="-1"><h3>We have your details.</h3><p style="margin-top:8px">We will email you to set up a time. If you need to add anything, write to <a href="mailto:${EMAIL}">${EMAIL}</a>.</p></div>
+<noscript><p>This form needs JavaScript. Email us at <a href="mailto:${EMAIL}">${EMAIL}</a> and we will reply.</p></noscript>`
+}
+
+/**
+ * @param {{title:string, description:string, path:string, schema:object[], body:string, ogType?:string}} page
+ * @returns {string} full HTML document
+ */
+export function renderPage(page) {
+  return `<!doctype html>
+<html lang="en-US">
+<head>
+${head(page)}
+</head>
+<body>
+${header()}
+<main id="main">
+${page.body}
+</main>
+${footer()}
+<script defer src="/js/lead-capture.js?v=${LEAD_VERSION}"></script>
+<script defer src="/js/us.js?v=${ASSET_VERSION}"></script>
+</body>
+</html>
+`
+}
