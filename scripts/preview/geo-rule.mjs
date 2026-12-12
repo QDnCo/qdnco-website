@@ -1,7 +1,7 @@
 /* Decides whether a request for qdnco.com should open the US page. This is the reference
-   for the Apache and Cloudflare rules in docs/us-release/GO-LIVE.md: change all three together. */
+   for the Apache and Cloudflare rules in docs/us-release/GO-LIVE.md, which lists where they differ. Change all three together. */
 
-const CRAWLER = /bot|crawl|spider|slurp|preview|Google-|GoogleOther|facebookexternalhit|meta-external|WhatsApp\/|ChatGPT-User|Claude-User|Perplexity-User/i
+const CRAWLER = /bot|crawl|spider|slurp|preview|lighthouse|Google-|-Google|GoogleOther|facebookexternalhit|meta-external|WhatsApp\/|ChatGPT-User|Claude-User|Perplexity-User/i
 
 /**
  * @param {{method:string, path:string, country:string, headers:Record<string, string|undefined>, ownOrigin:string}} request

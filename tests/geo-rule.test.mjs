@@ -28,7 +28,7 @@ test('someone who chose India, or is already on the site, is left alone', () => 
 
 test('crawlers keep seeing the India home page', () => {
   assert.equal(ask({ headers: { 'accept-language': undefined } }), false)
-  for (const agent of ['Googlebot/2.1', 'Google-InspectionTool/1.0', 'GoogleOther', 'bingbot/2.0', 'facebookexternalhit/1.1', 'ChatGPT-User/1.0']) {
+  for (const agent of ['Googlebot/2.1', 'Google-InspectionTool/1.0', 'GoogleOther', 'bingbot/2.0', 'facebookexternalhit/1.1', 'ChatGPT-User/1.0', 'Chrome-Lighthouse', 'Mediapartners-Google', 'APIs-Google']) {
     assert.equal(ask({ headers: { 'user-agent': `Mozilla/5.0 (compatible; ${agent})` } }), false, agent)
   }
 })

@@ -16,7 +16,9 @@ Google crawls mostly from US addresses. A rule that sends every US visitor to `/
 
 ## What the rule does
 
-A visitor in the US who opens exactly `qdnco.com/` gets `/us/`, with any campaign tags kept. Everyone else sees what they see today. It skips people who clicked "QDnCo India" (cookie `qd_region=in`), people already browsing the site, crawlers, and visitors whose country is unknown. The same logic is in `scripts/preview/geo-rule.mjs` with tests in `tests/geo-rule.test.mjs`. If you change one, change all three.
+A visitor in the US who opens exactly `qdnco.com/` gets `/us/`, with any campaign tags kept. Everyone else sees what they see today. It skips people who clicked "QDnCo India" (cookie `qd_region=in`), people already browsing the site, crawlers, and visitors whose country is unknown. The reference is `scripts/preview/geo-rule.mjs`, with tests in `tests/geo-rule.test.mjs`. If you change one, change all three.
+
+The three give normal visitors the same answer. They differ in rare cases only: Cloudflare matches parts of words, so a cookie such as `qd_region=india` or a referrer such as `qdnco.com.example` also skips the redirect, and it redirects a request whose `Accept-Language` header is present but empty. Apache and Cloudflare also treat `www.qdnco.com` as our own site.
 
 ## Option 1: Cloudflare (best if you move DNS there)
 
@@ -33,9 +35,20 @@ Rules > Redirect Rules > Create rule > Custom filter expression:
  and not http.referer contains "://www.qdnco.com"
  and not cf.client.bot
  and not lower(http.user_agent) contains "bot"
- and not http.user_agent contains "Google-"
- and not http.user_agent contains "GoogleOther"
- and not http.user_agent contains "facebookexternalhit")
+ and not lower(http.user_agent) contains "crawl"
+ and not lower(http.user_agent) contains "spider"
+ and not lower(http.user_agent) contains "slurp"
+ and not lower(http.user_agent) contains "preview"
+ and not lower(http.user_agent) contains "lighthouse"
+ and not lower(http.user_agent) contains "google-"
+ and not lower(http.user_agent) contains "-google"
+ and not lower(http.user_agent) contains "googleother"
+ and not lower(http.user_agent) contains "facebookexternalhit"
+ and not lower(http.user_agent) contains "meta-external"
+ and not lower(http.user_agent) contains "whatsapp/"
+ and not lower(http.user_agent) contains "chatgpt-user"
+ and not lower(http.user_agent) contains "claude-user"
+ and not lower(http.user_agent) contains "perplexity-user")
 ```
 
 - Type: Static. URL: `https://qdnco.com/us/`. Status code: **302**, not 301. Preserve query string: **on**.
@@ -61,7 +74,7 @@ Paste into `site/.htaccess` after the canonical-host block and before "Legacy UR
   RewriteCond %{HTTP:Accept-Language} .
   RewriteCond %{HTTP_COOKIE} !(^|;\s*)qd_region=in(;|$)
   RewriteCond %{HTTP_REFERER} !^https://(www\.)?qdnco\.com(/|$) [NC]
-  RewriteCond %{HTTP_USER_AGENT} !(bot|crawl|spider|slurp|preview|Google-|GoogleOther|facebookexternalhit|meta-external|WhatsApp/|ChatGPT-User|Claude-User|Perplexity-User) [NC]
+  RewriteCond %{HTTP_USER_AGENT} !(bot|crawl|spider|slurp|preview|lighthouse|Google-|-Google|GoogleOther|facebookexternalhit|meta-external|WhatsApp/|ChatGPT-User|Claude-User|Perplexity-User) [NC]
   RewriteRule ^$ https://qdnco.com/us/ [R=302,L,E=QD_GEO:1]
 </IfModule>
 <IfModule mod_headers.c>
