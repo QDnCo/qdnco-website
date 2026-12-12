@@ -6,13 +6,13 @@
 
 export const MONTHLY_FEE = 5000
 
-/** Starting positions of the calculator. 60% x 30% = 18 paid jobs per 100 leads (see CALCULATOR_NOTE). */
-export const CALCULATOR_DEFAULTS = { trade: 'electrical', source: 'search', spend: 10000, good: 60, booked: 30 }
+/** Starting positions of the calculator. 55% x 30% = 16 to 17 paid jobs per 100 leads (see CALCULATOR_NOTE). */
+export const CALCULATOR_DEFAULTS = { trade: 'electrical', source: 'search', spend: 10000, good: 55, booked: 30 }
 
 /** cpl in US dollars. Real estate is left out on purpose: no home builder figure is published. */
 export const BENCHMARKS = {
   pest: {
-    search: { cpl: 148, note: 'Coalmarch’s average for its US pest control clients in 2025. August was lowest at $126, December highest at $241.' },
+    search: { cpl: 148, note: 'Coalmarch’s average for its US pest control clients in 2025. By month, it ran from $126 in August to $173 in February.' },
     lsa: { cpl: 96, note: 'Coalmarch’s average for its US pest control clients in 2025.' },
   },
   electrical: {
@@ -29,7 +29,7 @@ export const BENCHMARKS = {
   },
 }
 
-export const CALCULATOR_NOTE = 'The last two sliders start at 60% and 30%, which makes 18 paid jobs from 100 leads. That is close to SearchLight’s January 2026 average for HVAC and plumbing search ads: $149 a lead and $804 a paying customer. This is arithmetic on published averages, not a forecast of your results. Real estate is left out because nobody publishes a lead price for home builders.'
+export const CALCULATOR_NOTE = 'Lead prices here are market estimates published by other companies, not QDnCo results. The last two sliders start at 55% and 30%, which makes 16 or 17 paid jobs from 100 leads. SearchLight puts HVAC and plumbing search ads at roughly 16 in January 2026. This is arithmetic, not a forecast. Real estate is left out because we found no published lead price for home builders.'
 
 export const SOURCES = [
   ['Pest control', 'Coalmarch, 2026 Marketing Benchmark Report (PDF)', 'https://coalmarch.com/public_files/coalmarch-2025-dev/2025-12/2026-Marketing-Benchmark-Report.pdf'],

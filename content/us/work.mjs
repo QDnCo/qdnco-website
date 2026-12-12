@@ -8,14 +8,14 @@ export const PAGE = {
   title: 'Our Work: US Contractors and India Case Studies | QDnCo',
   description: 'What QDnCo has done for US electrical and pest control companies, three case studies from India, and how every number on the page is labeled.',
   kicker: 'QDnCo work',
-  headline: 'What we have done, and how far you can trust each number.',
-  lead: `A case study should say where its numbers came from. Ours carry a label that tells you. The full list of labels is in our <a href="${POLICY}">editorial policy</a>.`,
+  headline: 'Our work, and where every number comes from.',
+  lead: `QDnCo is a marketing agency in Bengaluru, India. We have worked for electrical and pest control companies in the US, and mostly for property developers at home. Each result has a label that says who counted it. The full list is in our <a href="${POLICY}">editorial policy</a>.`,
 }
 
 /** What can be said about the US work today. Scope was confirmed by Vinayak on 12 December 2026. */
 export const US_WORK = {
   heading: 'In the US: electrical and pest control companies',
-  lead: 'We do not name these clients or print results for them here. Ask us about this work on the call.',
+  lead: 'Ask us about this work on the call.',
   rows: [
     ['Clients', 'Electrical contractors and pest control companies in the United States. Names withheld.'],
     ['What we ran', 'Google Ads, Meta ads, websites and landing pages, and local search with Google Business Profile.'],
@@ -43,7 +43,7 @@ export const INDIA_CASES = [
   },
   {
     figure: '27+', label: 'Owner-reported',
-    title: 'A learning center that did not need ads',
+    title: 'A learning center that didn’t need ads',
     text: 'A children’s learning center got more than 27 enrollments from its Google Business Profile and local search work. It spent nothing on ads.',
     carries: 'Contractors live on the same map results. If your profile is half empty, fixing that can be a better first step than a bigger ad budget.',
     href: '/work/roboprenr.html', link: 'Read the local search case',
@@ -59,7 +59,7 @@ export const INDIA_CASES = [
 
 export const LABELS = {
   heading: 'What the labels mean',
-  lead: 'If a number has no label, do not trust it, whoever is showing it to you.',
+  lead: 'These sit next to our own results. Prices from other companies link to where they were published.',
   rows: [
     ['Observed', 'We read it from an ad account or a public source, and we give the dates.'],
     ['Client-reported', 'The client’s own team counted it.'],
