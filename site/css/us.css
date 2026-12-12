@@ -274,7 +274,8 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
 .form .full{grid-column:1/-1}
 .form label{display:block;font-weight:600;margin-bottom:6px}
-.form input,.form select:not(.vh),.form textarea{width:100%;min-height:50px;padding:11px 14px;border:1.5px solid rgba(29,21,71,.42);border-radius:10px;background:#fff;color:var(--ink);font:inherit}
+.form select:not(.vh){width:100%}
+.form input,.form textarea{width:100%;min-height:50px;padding:11px 14px;border:1.5px solid rgba(29,21,71,.42);border-radius:10px;background:#fff;color:var(--ink);font:inherit}
 .form input:focus,.form select:focus,.form textarea:focus{outline:3px solid var(--lilac);border-color:var(--violet)}
 .form [aria-invalid=true]{border-color:var(--error)}
 .form .dd-btn[aria-invalid=true]{border-color:var(--error)}
