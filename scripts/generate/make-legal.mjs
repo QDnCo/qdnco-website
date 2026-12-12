@@ -236,8 +236,9 @@ exclusive jurisdiction over any dispute arising from them.</p>
       <td>Remembers whether you chose the light or dark version so it does not reset on every visit</td>
       <td>Until you clear site data</td></tr>
 </table>
-<p>This is stored by your browser on your own device. It is not a cookie, it is not sent to our server, and
-it identifies nothing about you.</p>
+<p>Both are stored by your browser on your own device, and neither identifies you. The region choice is a
+cookie, so your browser sends it to our server with each request. The theme preference is not a cookie and is
+not sent to our server.</p>
 
 <h2>3. Third-party services that load on this page</h2>
 <p>Some assets are served by third parties, and those requests necessarily reveal your IP address and browser
@@ -251,14 +252,14 @@ to them, as any web request does:</p>
 <p>Apart from Google Analytics 4, none of these is used by us to measure or profile visitors.</p>
 
 <h2>4. When you submit the enquiry form</h2>
-<p>Submitting the form sends the details you typed to our Google Apps Script endpoint. That is a deliberate
+<p>Submitting the form sends the details you typed to our Google Apps Script endpoint and to Vyostra, our CRM. That is a deliberate
 action by you, not passive tracking. What happens to that data is covered in the
 <a href="privacy.html">Privacy Policy</a>.</p>
 
 <h2>5. Controlling local storage</h2>
-<p>You can clear the stored theme preference at any time through your browser's "clear site data" or
+<p>You can clear the stored theme and region preferences at any time through your browser's "clear site data" or
 "clear browsing data" controls. The site will still work; it will simply follow your operating system's
-light or dark setting again.</p>
+light or dark setting again and forget the region you chose.</p>
 ` },
 
   { file: 'disclaimer.html', nav: 'Disclaimer', title: 'Disclaimer',
