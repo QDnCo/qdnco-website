@@ -107,7 +107,7 @@ ${field('phone', 'Phone', input('phone', 'tel', 'tel'))}
 ${field('trade', 'Trade', `<select id="f-trade" name="trade" aria-describedby="e-trade" required><option value="">Choose one</option>${tradeOptions}<option>Another service business</option></select>`)}
 ${field('city', 'City and state you serve', input('city', 'text', 'address-level2'))}
 ${field('spend', 'Monthly ad spend today', `<select id="f-spend" name="spend" aria-describedby="e-spend" required><option value="">Choose one</option>${spendOptions}</select>`, true)}
-<div class="full"><button class="btn btn-main" type="submit">Get my written plan</button><p class="small" style="margin-top:12px">We use these details to reply to you about your plan, by email or phone. <a href="/legal/privacy.html">Privacy</a></p><p class="err" id="form-status" role="status" aria-live="polite"></p></div>
+<div class="full"><button class="btn btn-main" type="submit" disabled>Get my written plan</button><p class="small" style="margin-top:12px">We use these details to reply to you about your plan, by email or phone. <a href="/legal/privacy.html">Privacy</a></p><p class="err" id="form-status" role="status" aria-live="polite"></p></div>
 </form>
 <div id="lead-done" hidden tabindex="-1"><h3>We have your details.</h3><p style="margin-top:8px">We will email you to set up a time. If you need to add anything, write to <a href="mailto:${EMAIL}">${EMAIL}</a>.</p></div>
 <noscript><p>This form needs JavaScript. Email us at <a href="mailto:${EMAIL}">${EMAIL}</a> and we will reply.</p></noscript>`

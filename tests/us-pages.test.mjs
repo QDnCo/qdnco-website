@@ -102,3 +102,8 @@ test('the form offers every trade the hero does, by the same name', () => {
   const form = html.slice(html.indexOf('id="f-trade"'))
   for (const { label } of TRADES) assert.ok(form.includes(`<option>${label}</option>`), label)
 })
+
+test('the form cannot be sent before its script is ready', () => {
+  for (const { path, html } of built) assert.match(html, /<button class="btn btn-main" type="submit" disabled>/, path)
+  assert.match(read('js/us.js'), /button\.disabled = false/)
+})

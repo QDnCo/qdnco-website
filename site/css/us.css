@@ -41,7 +41,7 @@ a:hover{color:var(--violet-deep)}
 .btn-main{background:var(--violet);color:#fff}.btn-main:hover{background:var(--violet-deep);color:#fff}
 .btn-line{border-color:var(--ink);background:#fff;color:var(--ink)}.btn-line:hover{border-color:var(--violet);color:var(--violet)}
 .night .btn-line{border-color:var(--line-night);background:none;color:#fff}.night .btn-line:hover{border-color:#fff;color:#fff}
-.btn[disabled]{opacity:.65;cursor:progress}
+.btn[disabled]{opacity:.65;cursor:not-allowed}.btn[aria-busy=true]{cursor:progress}
 .acts{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s4)}
 
 /* Header */
@@ -184,7 +184,7 @@ body:has([value=pest]:checked) .t-pest,body:has([value=electrical]:checked) .t-e
 .grid.even{table-layout:fixed}.grid tbody th{font-weight:700;width:24%}.grid td{color:var(--ink-2)}
 @media(max-width:760px){
   .grid thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-  .grid,.grid tbody,.grid tr,.grid th,.grid td{display:block;width:auto}
+  .grid,.grid tbody,.grid tr,.grid tbody th,.grid td{display:block;width:auto}
   .grid tbody th,.grid td{border:0;padding:0}.grid tbody th{font-size:1.125rem;margin-bottom:8px}
   .grid tr{padding:18px 0;border-bottom:1px solid var(--line)}
   .grid td{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:5px 0}.grid td::before{content:attr(data-l);font-size:.9375rem;font-weight:600;color:var(--ink)}
@@ -202,7 +202,7 @@ body:has([value=pest]:checked) .t-pest,body:has([value=electrical]:checked) .t-e
 .months b{font-variant-numeric:tabular-nums;margin-bottom:6px;opacity:0;transition:opacity .15s}
 .months .on i,.months li:hover i{background:var(--violet)}.months .on b,.months li:hover b{opacity:1}.months .on b{font-size:clamp(1rem,2vw,1.6rem)}
 .months span{position:absolute;top:100%;margin-top:8px;font-size:.9375rem;color:var(--ink-2)}
-@media(max-width:560px){.months{height:240px}.months span{font-size:.75rem}.months li:not(.on) b{display:none}}
+@media(max-width:560px){.months{height:240px}.months span{font-size:.75rem}.months li:not(.on) b{display:none}.months .on b{font-size:.8125rem}}
 
 /* Two lists side by side, and case studies */
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,80px)}

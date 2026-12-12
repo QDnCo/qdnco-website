@@ -76,6 +76,8 @@
     var button = form.querySelector('button[type=submit]');
     var label = button.textContent;
     var pending = { signature: '', id: '' };
+    // Rendered disabled, so that without this script the browser cannot put the answers in the address bar.
+    button.disabled = false;
 
     form.addEventListener('focusout', function (event) {
       var control = event.target;
@@ -91,6 +93,7 @@
       if (pending.signature !== signature) pending = { signature: signature, id: window.QDLeadCapture.requestId() };
       lead.request_id = pending.id;
       button.disabled = true;
+      button.setAttribute('aria-busy', 'true');
       button.textContent = 'Sending';
       status.textContent = '';
       try {
@@ -103,6 +106,7 @@
         status.textContent = 'We could not confirm that your details arrived. They are still in the form, so please try again, or email qdnco01@gmail.com.';
       } finally {
         button.disabled = false;
+        button.removeAttribute('aria-busy');
         button.textContent = label;
       }
     });
