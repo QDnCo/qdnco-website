@@ -12,20 +12,20 @@ export const CALCULATOR_DEFAULTS = { trade: 'electrical', source: 'search', spen
 /** cpl in US dollars. Real estate is left out on purpose: no home builder figure is published. */
 export const BENCHMARKS = {
   pest: {
-    search: { cpl: 148, note: 'Coalmarch’s average for its US pest control clients in 2025. From January to November, months ran from $126 in August to $173 in February.' },
-    lsa: { cpl: 96, note: 'Coalmarch’s average for its US pest control clients in 2025.' },
+    search: { cpl: 148, note: 'Coalmarch’s average for its pest control clients in the USA in 2025. From January to November, months ran from $126 in August to $173 in February.' },
+    lsa: { cpl: 96, note: 'Coalmarch’s average for its pest control clients in the USA in 2025.' },
   },
   electrical: {
-    search: { cpl: 163, note: 'SearchLight, 173 US accounts, January 2026. Leaves out searches for the company’s own name.' },
+    search: { cpl: 163, note: 'SearchLight, 173 accounts in the USA, January 2026. Leaves out searches for the company’s own name.' },
     lsa: { cpl: 48.75, note: 'SearchLight, October 2026. Only 27 electrical companies, so treat it as a rough guide.' },
   },
   plumbing: {
-    search: { cpl: 167, note: 'SearchLight, 404 US plumbing accounts, January 2026. General HVAC campaigns averaged $198.' },
-    lsa: { cpl: 69.05, note: 'SearchLight, US plumbing companies, October 2026. HVAC companies paid about $58.' },
+    search: { cpl: 167, note: 'SearchLight, 404 plumbing accounts in the USA, January 2026. General HVAC campaigns averaged $198.' },
+    lsa: { cpl: 69.05, note: 'SearchLight, plumbing companies in the USA, October 2026. HVAC companies paid about $58.' },
   },
   roofing: {
-    search: { cpl: 253, note: '99 Calls, US roofing campaigns it manages, January to June 2026.' },
-    lsa: { cpl: 91.16, note: 'SearchLight, 26 US roofing companies, June 2026.' },
+    search: { cpl: 253, note: '99 Calls, roofing campaigns it manages in the USA, January to June 2026.' },
+    lsa: { cpl: 91.16, note: 'SearchLight, 26 roofing companies in the USA, June 2026.' },
   },
 }
 

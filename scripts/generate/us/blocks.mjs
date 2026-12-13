@@ -39,7 +39,7 @@ export function blockedSection({ heading, lead, items }, tone = '') {
 
 /** @param {{path:string, crumb:string}} page @returns {string} */
 export function breadcrumb({ crumb }) {
-  return `<nav aria-label="Breadcrumb"><ol class="crumb"><li><a href="/us/">QDnCo US</a></li><li aria-current="page">${crumb}</li></ol></nav>`
+  return `<nav aria-label="Breadcrumb"><ol class="crumb"><li><a href="/us/">QDnCo USA</a></li><li aria-current="page">${crumb}</li></ol></nav>`
 }
 
 /** @param {{path:string, crumb:string, headline:string, title:string, description:string, service?:string}} page @returns {object[]} */
@@ -49,7 +49,7 @@ export function pageSchema(page) {
     { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: page.title, description: page.description, inLanguage: 'en-US', ...datesFor(page.path), publisher: { '@id': ORG }, breadcrumb: { '@id': `${url}#breadcrumb` } },
     { '@type': 'Organization', '@id': ORG, name: 'QDnCo', url: `${ORIGIN}/`, logo: `${ORIGIN}/brands/qdco-logo.jpg` },
     { '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'QDnCo US', item: `${ORIGIN}/us/` },
+      { '@type': 'ListItem', position: 1, name: 'QDnCo USA', item: `${ORIGIN}/us/` },
       { '@type': 'ListItem', position: 2, name: page.crumb, item: url },
     ] },
   ]

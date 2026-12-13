@@ -121,6 +121,13 @@ test('no US page or llms file offers LinkedIn ads', () => {
   for (const file of ['llms.txt', 'llms-full.txt']) assert.doesNotMatch(read(file).split('\n').filter((line) => line.includes('QDnCo US')).join('\n'), /linkedin/i, file)
 })
 
+test('US pages write the country as USA', () => {
+  for (const { path, title, description, html } of built) {
+    for (const text of [title, description, visibleText(html)]) assert.doesNotMatch(text, /\bUS\b(?!-)/, path)
+    assert.doesNotMatch(html.replace(/en[-_]US/g, ''), /\bUS\b/, path)
+  }
+})
+
 test('the form offers every trade the hero does, by the same name', () => {
   const { html } = built.find(({ path }) => path === '/us/')
   const form = html.slice(html.indexOf('id="f-trade"'))

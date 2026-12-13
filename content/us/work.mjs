@@ -5,16 +5,16 @@ const POLICY = '/about/editorial-policy.html'
 export const PAGE = {
   path: '/us/work/',
   crumb: 'Work',
-  title: 'Our Work: US Contractors and India Case Studies | QDnCo',
-  description: 'What QDnCo has done for US electrical and pest control companies, three case studies from India, and how every number on the page is labeled.',
+  title: 'Our Work: USA Contractors and India Case Studies | QDnCo',
+  description: 'What QDnCo has done for electrical and pest control companies in the USA, three case studies from India, and how every number on the page is labeled.',
   kicker: 'QDnCo work',
   headline: 'Our work, and where every number comes from.',
-  lead: `QDnCo is a marketing agency in Bengaluru, India. We have worked for electrical and pest control companies in the US, and mostly for property developers at home. Each result has a label that says who counted it. The full list is in our <a href="${POLICY}">editorial policy</a>.`,
+  lead: `QDnCo is a marketing agency in Bengaluru, India. We have worked for electrical and pest control companies in the USA, and mostly for property developers at home. Each result has a label that says who counted it. The full list is in our <a href="${POLICY}">editorial policy</a>.`,
 }
 
 /** What can be said about the US work today. Scope was confirmed by Vinayak on 12 December 2026. */
 export const US_WORK = {
-  heading: 'In the US: electrical and pest control companies',
+  heading: 'In the USA: electrical and pest control companies',
   lead: 'Ask us about this work on the call.',
   rows: [
     ['Clients', 'Electrical contractors and pest control companies in the United States. Names withheld.'],
@@ -38,7 +38,7 @@ export const INDIA_CASES = [
     figure: '51%', label: 'Owner-reported',
     title: 'A home developer whose sales team called half the leads ready',
     text: 'A 14-day campaign for new homes in North Bengaluru brought in more than 150 leads. The client’s sales team scored 51% of them ready for a sales conversation.',
-    carries: 'We agreed what a good lead was before launch, so nobody argued about it afterward. The five checks on the US lead sheet come from the same habit.',
+    carries: 'We agreed what a good lead was before launch, so nobody argued about it afterward. The five checks on the USA lead sheet come from the same habit.',
     href: '/work/indium-north-bangalore.html', link: 'Read the home developer case',
   },
   {
@@ -64,6 +64,6 @@ export const LABELS = {
     ['Observed', 'We read it from an ad account or a public source, and we give the dates.'],
     ['Client-reported', 'The client’s own team counted it.'],
     ['Owner-reported', 'It comes from QDnCo’s own past reports and has not been matched to the ad platform’s records yet.'],
-    ['Market estimate', 'Someone else published it, and we link to them. Every US lead price on these pages is one of these.'],
+    ['Market estimate', 'Someone else published it, and we link to them. Every USA lead price on these pages is one of these.'],
   ],
 }
