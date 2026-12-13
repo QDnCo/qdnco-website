@@ -4,7 +4,7 @@ The single reference for every UI change on qdnco.com. If a change needs somethi
 
 - Applies to: `site/` (production). Homepage and `/dubai/` (React, prerendered), the ~125 static secondary pages, and `/work/`.
 - Background research: [`docs/UI-AUDIT.md`](docs/UI-AUDIT.md), [`docs/SCROLLSTOP-DEEP-RESEARCH.md`](docs/SCROLLSTOP-DEEP-RESEARCH.md).
-- The US pages (`/us/...`) have their own look: see section 12.
+- The US pages (`/usa/...`) have their own look: see section 12.
 - Last updated: 12 Dec 2026.
 
 ---
@@ -460,7 +460,7 @@ The page mounts with `createRoot`, so React replaces the static HTML on load, bu
 
 ---
 
-## 12. US pages (`/us/...`)
+## 12. US pages (`/usa/...`)
 
 The US pages share the logo and brand violet with the rest of the site and nothing else. They are light only, static, and need no React. Tokens and components live in `site/css/us.css`.
 

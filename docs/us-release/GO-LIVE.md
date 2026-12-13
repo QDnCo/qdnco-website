@@ -1,22 +1,22 @@
 # Going live with the US pages
 
-Status on 13 December 2026: the pages are live at `https://qdnco.com/us/` (PR #21, 12 December), so step 1 is done. The automatic switch that opens `/us/` for US visitors is **off**, and neither redirect rule has been run on the live site.
+Status on 13 December 2026: the pages are live at `https://qdnco.com/usa/` (published at `/us/` on 12 December in PR #21, moved to `/usa/` on 13 December), so step 1 is done. Old `/us/` links answer 301 to the same page under `/usa/`. The automatic switch that opens `/usa/` for US visitors is **off**, and neither redirect rule has been run on the live site.
 
 ## Order of steps
 
-1. **Merge and deploy the pages.** They work on their own at `https://qdnco.com/us/`. US searchers can find them through the sitemap, hreflang and the footer link on the India home page.
-2. **Request indexing** for `/us/` in Search Console, then wait until URL Inspection shows `/us/` indexed with itself as the canonical, and `/` still canonical to itself.
+1. **Merge and deploy the pages.** They work on their own at `https://qdnco.com/usa/`. US searchers can find them through the sitemap, hreflang and the footer link on the India home page.
+2. **Request indexing** for `/usa/` in Search Console, then wait until URL Inspection shows `/usa/` indexed with itself as the canonical, and `/` still canonical to itself.
 3. **Switch on the US redirect** with one of the two rules below. Use one, never both.
 4. **Run the checks** right away, and roll back if any of them fails.
 5. **Look at `/` in URL Inspection** twice a week for four weeks.
 
 ## Why the redirect waits
 
-Google crawls mostly from US addresses. A rule that sends every US visitor to `/us/` would also send Google there, and the India home page could drop out of search. Both rules below skip crawlers, but Google has not approved that design, so it should go on only after `/us/` is indexed. Hostinger's CDN also keeps redirects for up to 20 minutes unless told not to, which could send Indian visitors to the US page. The rules switch that off.
+Google crawls mostly from US addresses. A rule that sends every US visitor to `/usa/` would also send Google there, and the India home page could drop out of search. Both rules below skip crawlers, but Google has not approved that design, so it should go on only after `/usa/` is indexed. Hostinger's CDN also keeps redirects for up to 20 minutes unless told not to, which could send Indian visitors to the US page. The rules switch that off.
 
 ## What the rule does
 
-A visitor in the US who opens exactly `qdnco.com/` gets `/us/`, with any campaign tags kept. Everyone else sees what they see today. It skips people who clicked "QDnCo India" (cookie `qd_region=in`), people already browsing the site, crawlers, and visitors whose country is unknown. The reference is `scripts/preview/geo-rule.mjs`, with tests in `tests/geo-rule.test.mjs`. If you change one, change all three.
+A visitor in the US who opens exactly `qdnco.com/` gets `/usa/`, with any campaign tags kept. Everyone else sees what they see today. It skips people who clicked "QDnCo India" (cookie `qd_region=in`), people already browsing the site, crawlers, and visitors whose country is unknown. The reference is `scripts/preview/geo-rule.mjs`, with tests in `tests/geo-rule.test.mjs`. If you change one, change all three.
 
 The three give normal visitors the same answer. They differ in rare cases only: Cloudflare matches parts of words, so a cookie such as `qd_region=india` or a referrer such as `qdnco.com.example` also skips the redirect, and it redirects a request whose `Accept-Language` header is present but empty. Apache and Cloudflare also treat `www.qdnco.com` as our own site.
 
@@ -51,7 +51,7 @@ Rules > Redirect Rules > Create rule > Custom filter expression:
  and not lower(http.user_agent) contains "perplexity-user")
 ```
 
-- Type: Static. URL: `https://qdnco.com/us/`. Status code: **302**, not 301. Preserve query string: **on**.
+- Type: Static. URL: `https://qdnco.com/usa/`. Status code: **302**, not 301. Preserve query string: **on**.
 - Turn Hostinger's CDN off first. Hostinger does not support running both.
 - SSL mode: Full (strict). "Flexible" causes redirect loops here.
 - Not run in a Cloudflare account yet. Test it with Cloudflare's rule simulator before you deploy it.
@@ -61,7 +61,7 @@ Rules > Redirect Rules > Create rule > Custom filter expression:
 Paste into `site/.htaccess` after the canonical-host block and before "Legacy URLs":
 
 ```apache
-# ── US visitors opening the bare home page → /us/ (302, never 301) ──
+# ── US visitors opening the bare home page → /usa/ (302, never 301) ──
 # Skips: anyone who chose India, anyone already on the site, crawlers,
 # requests without Accept-Language, and unknown countries.
 <IfModule LiteSpeed>
@@ -75,7 +75,7 @@ Paste into `site/.htaccess` after the canonical-host block and before "Legacy UR
   RewriteCond %{HTTP_COOKIE} !(^|;\s*)qd_region=in(;|$)
   RewriteCond %{HTTP_REFERER} !^https://(www\.)?qdnco\.com(/|$) [NC]
   RewriteCond %{HTTP_USER_AGENT} !(bot|crawl|spider|slurp|preview|lighthouse|Google-|-Google|GoogleOther|facebookexternalhit|meta-external|WhatsApp/|ChatGPT-User|Claude-User|Perplexity-User) [NC]
-  RewriteRule ^$ https://qdnco.com/us/ [R=302,L,E=QD_GEO:1]
+  RewriteRule ^$ https://qdnco.com/usa/ [R=302,L,E=QD_GEO:1]
 </IfModule>
 <IfModule mod_headers.c>
   # Required: Hostinger CDN caches 302s for up to 20 minutes otherwise.
@@ -99,11 +99,11 @@ First confirm that Hostinger knows the visitor's country. Add this, open `/qd-ge
 - Repeated US requests never show `x-hcdn-cache-status: HIT`.
 - From India straight afterwards, `/` answers 200 with the India page.
 - Search Console's live test of `/` shows the India page.
-- On `/us/`, "QDnCo India" in the footer opens `/` and stays there.
+- On `/usa/`, "QDnCo India" in the footer opens `/` and stays there.
 
 ## Rolling back
 
-Delete the rule and flush the CDN cache. Do it at once if Google picks `/us/` as the canonical for `/`, reports a redirect on `/`, or shows the US title for searches in India.
+Delete the rule and flush the CDN cache. Do it at once if Google picks `/usa/` as the canonical for `/`, reports a redirect on `/`, or shows the US title for searches in India.
 
 ## See it locally
 
