@@ -1,4 +1,4 @@
-/* Cost calculator on /us/. The browser copy of calculate() is in site/js/us.js; tests/us-pages.test.mjs keeps them equal. */
+/* Cost calculator on /usa/. The browser copy of calculate() is in site/js/us.js; tests/us-pages.test.mjs keeps them equal. */
 import { TRADES } from '../../../content/us/trades.mjs'
 import { esc } from './shell.mjs'
 import { BENCHMARKS, CALCULATOR_DEFAULTS, CALCULATOR_NOTE, MONTHLY_FEE, SOURCES } from '../../../content/us/benchmarks.mjs'

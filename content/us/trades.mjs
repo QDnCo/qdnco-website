@@ -4,7 +4,7 @@
 
 export const TRADES = [
   {
-    id: 'pest', label: 'Pest control', van: ['PEST', 'CONTROL'], page: '/us/pest-control-marketing/',
+    id: 'pest', label: 'Pest control', van: ['PEST', 'CONTROL'], page: '/usa/pest-control-marketing/',
     searches: ['ants in kitchen', 'exterminator near me', 'termite inspection'],
     area: 'Tampa, FL', spent: 900, mix: '1 quarterly plan, 3 one-time jobs',
     rows: [
@@ -17,7 +17,7 @@ export const TRADES = [
     ],
   },
   {
-    id: 'electrical', label: 'Electrical', van: ['ELECTRICAL'], page: '/us/electrician-marketing/',
+    id: 'electrical', label: 'Electrical', van: ['ELECTRICAL'], page: '/usa/electrician-marketing/',
     searches: ['breaker keeps tripping', 'electrician near me', 'ev charger install'],
     area: 'Austin, TX', spent: 960,
     rows: [
@@ -30,7 +30,7 @@ export const TRADES = [
     ],
   },
   {
-    id: 'plumbing', label: 'Plumbing and HVAC', van: ['PLUMBING', '&amp; HVAC'], page: '/us/#trades',
+    id: 'plumbing', label: 'Plumbing and HVAC', van: ['PLUMBING', '&amp; HVAC'], page: '/usa/#trades',
     searches: ['water heater leaking', 'ac not cooling', 'plumber open now'],
     area: 'Phoenix, AZ', spent: 1020,
     rows: [
@@ -43,7 +43,7 @@ export const TRADES = [
     ],
   },
   {
-    id: 'roofing', label: 'Roofing', van: ['ROOFING'], page: '/us/#trades',
+    id: 'roofing', label: 'Roofing', van: ['ROOFING'], page: '/usa/#trades',
     searches: ['roof leak repair', 'roofers near me', 'hail damage roof'],
     area: 'Dallas, TX', spent: 1500,
     rows: [
@@ -56,7 +56,7 @@ export const TRADES = [
     ],
   },
   {
-    id: 'realestate', label: 'Real estate', sign: { top: 'NEW HOMES', main: ['OPEN', 'HOUSE'], rider: 'SATURDAY' }, page: '/us/real-estate-developer-marketing/',
+    id: 'realestate', label: 'Real estate', sign: { top: 'NEW HOMES', main: ['OPEN', 'HOUSE'], rider: 'SATURDAY' }, page: '/usa/real-estate-developer-marketing/',
     searches: ['new homes with a yard', 'new construction homes', 'townhomes for sale'],
     area: 'Charlotte, NC', spent: 960,
     rows: [

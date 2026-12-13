@@ -1,4 +1,4 @@
-/* https://qdnco.com/us/ */
+/* https://qdnco.com/usa/ */
 import { TRADES } from '../../../content/us/trades.mjs'
 import { SERVICES, COVERS, EXTRAS, KEEP, PEOPLE, PROOF, FAQ, TRADE_NOTES } from '../../../content/us/home.mjs'
 import { MONTHLY_FEE } from '../../../content/us/benchmarks.mjs'
@@ -9,7 +9,7 @@ import { RETAINER_OFFER } from './blocks.mjs'
 import { tradePicker, leadSheet, checkList, faqList, faqSchema, planSection } from './parts.mjs'
 
 const DEFAULT_TRADE = 'electrical'
-const URL = `${ORIGIN}/us/`
+const URL = `${ORIGIN}/usa/`
 const ORG = `${ORIGIN}/#organization`
 
 /** @returns {string} */
@@ -57,7 +57,7 @@ function workSection() {
   const results = PROOF.map(([figure, what, where, href, label]) => `<li><p class="big">${figure}</p><p><b>${what}</b></p><p class="small">${where}</p><a href="${href}">${label}</a></li>`).join('')
   return `<section class="band mist" id="work"><div class="in">
 <div class="split head"><h2>What we have done, and what we can show</h2><p class="lead">The two results here are from India, where most of our work is. Read them for how we work, because lead prices in the USA are much higher.</p></div>
-<ul class="proof"><li><p class="big big-word">USA trades</p><p><b>Google Ads, Meta ads, websites and local search for electrical and pest control companies</b></p><p class="small">Client names and results withheld. Ask us about this work on the call.</p><a href="/us/work/">See what we did and how we label results</a></li>${results}</ul>
+<ul class="proof"><li><p class="big big-word">USA trades</p><p><b>Google Ads, Meta ads, websites and local search for electrical and pest control companies</b></p><p class="small">Client names and results withheld. Ask us about this work on the call.</p><a href="/usa/work/">See what we did and how we label results</a></li>${results}</ul>
 </div></section>`
 }
 
@@ -84,7 +84,7 @@ const IN_RETAINER = new Set(['Google Ads', 'Google Local Services Ads (LSA)', 'M
 /** @returns {object[]} */
 function schema() {
   return [
-    { '@type': 'WebPage', '@id': `${URL}#webpage`, url: URL, name: 'Home services marketing agency for contractors in the USA', inLanguage: 'en-US', ...datesFor('/us/'), about: { '@id': ORG }, publisher: { '@id': ORG } },
+    { '@type': 'WebPage', '@id': `${URL}#webpage`, url: URL, name: 'Home services marketing agency for contractors in the USA', inLanguage: 'en-US', ...datesFor('/usa/'), about: { '@id': ORG }, publisher: { '@id': ORG } },
     { '@type': 'Organization', '@id': ORG, name: 'QDnCo', url: `${ORIGIN}/`, logo: `${ORIGIN}/brands/qdco-logo.jpg`, email: 'qdnco01@gmail.com', address: { '@type': 'PostalAddress', addressLocality: 'Bengaluru', addressCountry: 'IN' } },
     ...SERVICES.map(([name, text]) => ({ '@type': 'Service', name: `${name} for service businesses in the USA`, serviceType: name, description: text, provider: { '@id': ORG }, areaServed: { '@type': 'Country', name: 'United States' }, ...(IN_RETAINER.has(name) ? { offers: RETAINER_OFFER } : {}) })),
     faqSchema(FAQ, URL),
@@ -97,7 +97,7 @@ export function landingPage() {
     `<section class="band mist" id="faq"><div class="in split"><div class="stick"><h2>Questions contractors ask</h2><p class="lead">Yours isn’t here? Email <a href="mailto:${EMAIL}">${EMAIL}</a>.</p></div>${faqList(FAQ)}</div></section>`,
     planSection(leadForm(TRADES)).replace('band mist', 'band')].join('\n')
   return {
-    path: '/us/',
+    path: '/usa/',
     title: 'Home Services Marketing Agency for USA Contractors | QDnCo',
     description: 'Google, Local Services (LSA) and Meta ads for USA pest control, electrical, plumbing, HVAC and roofing firms from $5,000 a month. SEO and websites cost extra.',
     schema: schema(), body,

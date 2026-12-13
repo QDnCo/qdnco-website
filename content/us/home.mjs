@@ -1,4 +1,4 @@
-/* Copy for https://qdnco.com/us/ */
+/* Copy for https://qdnco.com/usa/ */
 
 export const SERVICES = [
   ['Google Ads', 'Search ads for people who need you today, and Performance Max once there is enough good-lead data to steer it. We track calls and forms back to the search that caused them.'],
@@ -46,11 +46,11 @@ export const PROOF = [
 
 /** [name, text, page?] */
 export const TRADE_NOTES = [
-  ['Pest control', 'Recurring work brings in 85% of residential pest revenue in the USA, so a quarterly plan beats a one-time spray. We count the two separately. In 2025 data from one agency in the USA, a search lead cost 37% more in February than in August, so the budget should move with the season.', '/us/pest-control-marketing/'],
-  ['Electrical', 'A panel upgrade and a dead outlet can start with the same search. We keep panels, EV chargers and generators in their own campaigns, away from small repair calls, and block searches from apprentices and people wiring it themselves.', '/us/electrician-marketing/'],
+  ['Pest control', 'Recurring work brings in 85% of residential pest revenue in the USA, so a quarterly plan beats a one-time spray. We count the two separately. In 2025 data from one agency in the USA, a search lead cost 37% more in February than in August, so the budget should move with the season.', '/usa/pest-control-marketing/'],
+  ['Electrical', 'A panel upgrade and a dead outlet can start with the same search. We keep panels, EV chargers and generators in their own campaigns, away from small repair calls, and block searches from apprentices and people wiring it themselves.', '/usa/electrician-marketing/'],
   ['Plumbing and HVAC', 'A burst pipe needs someone on the phone in minutes. A system replacement means a homeowner comparing quotes for a week. Each gets its own budget, ads and page. We also report searches for your company name separately, because those cheap leads flatter the average.'],
   ['Roofing', 'Roofing search leads cost the most of the trades here. Across 28 roofers in the USA, <a href="https://roofingdata.substack.com/p/branded-vs-non-brand-google-ads-a" rel="noopener">monthly averages ran from $182 to $315</a> in the first half of 2026. We track them through to the inspection and the signed contract, and run Local Services Ads next to them. Across 26 roofers, those averaged <a href="https://roofingdata.substack.com/p/it-cost-91-per-unique-roofing-lead" rel="noopener">about $91 a lead</a> in June 2026.'],
-  ['Real estate', 'For developers, home builders and brokerages. On Google, housing ads in the USA can’t target people by age, gender or ZIP code, so the ad and the page have to do the sorting.', '/us/real-estate-developer-marketing/'],
+  ['Real estate', 'For developers, home builders and brokerages. On Google, housing ads in the USA can’t target people by age, gender or ZIP code, so the ad and the page have to do the sorting.', '/usa/real-estate-developer-marketing/'],
 ]
 
 /** [question, answer html] */

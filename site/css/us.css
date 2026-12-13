@@ -1,4 +1,4 @@
-/* QDnCo US pages (/us/...). Tokens and components are described in DESIGN.md, section "US pages". */
+/* QDnCo US pages (/usa/...). Tokens and components are described in DESIGN.md, section "US pages". */
 @font-face{font-family:"Archivo";src:url("/assets/fonts/archivo-latin.woff2") format("woff2");font-weight:400 900;font-stretch:62% 125%;font-display:swap}
 :root{
   color-scheme:light;

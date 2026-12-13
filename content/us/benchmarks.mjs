@@ -1,4 +1,4 @@
-/* Published US cost-per-lead figures for the calculator on /us/.
+/* Published US cost-per-lead figures for the calculator on /usa/.
    Every value was read on its source page on 12 December 2026. Full notes and the
    figures we rejected are in docs/research/us/market.md and benchmarks.json.
    Refresh the Local Services values every quarter: Google is moving that product
