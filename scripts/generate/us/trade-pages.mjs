@@ -28,10 +28,15 @@ ${leadSheet(trade)}
 <div class="split checks-row"><div><h3 class="h-md">A good lead passes five checks</h3><p class="muted">We agree the details with you in writing before launch.</p></div>${checkList()}</div></div></section>`
 }
 
-/** @returns {string} */
-function priceSection() {
+/** Ads the retainer covers. We offer Local Services Ads to home service trades only, so not to developers. @param {string} tradeId @returns {string} */
+function coveredAds(tradeId) {
+  return tradeId === 'realestate' ? 'Google and Meta ads' : 'Google Ads, Local Services Ads and Meta ads'
+}
+
+/** @param {string} tradeId @returns {string} */
+function priceSection(tradeId) {
   return `<section class="band price price-slim"><div class="in split"><div><h2>From ${money(MONTHLY_FEE)} a month</h2></div>
-<div><p class="lead">That covers Google and Meta ads from research to the weekly lead sheet. Landing pages, websites, local search and LinkedIn ads cost extra. Ad spend goes on your own card. The first agreement is four months, then 30 days’ notice from either side.</p><div class="acts"><a class="btn btn-line" href="/us/#pricing">See everything it covers</a><a class="btn btn-line" href="/us/work/">See our work</a></div></div></div></section>`
+<div><p class="lead">That covers ${coveredAds(tradeId)}, from research to the weekly lead sheet. Landing pages, websites and local search cost extra. Ad spend goes on your own card. The first agreement is four months, then 30 days’ notice from either side.</p><div class="acts"><a class="btn btn-line" href="/us/#pricing">See everything it covers</a><a class="btn btn-line" href="/us/work/">See our work</a></div></div></div></section>`
 }
 
 /** @param {[string,string][]} faq @param {string} heading @returns {string} */
@@ -90,7 +95,7 @@ const FAQ_HEADINGS = { pest: 'Questions from pest control owners', electrical: '
 /** @param {{PAGE:object, FAQ:[string,string][]}} content @returns {object} page input for renderPage */
 function tradePage({ PAGE: page, FAQ: faq }) {
   const trade = TRADES.find(({ id }) => id === page.id)
-  const body = [hero(page, trade), ...MIDDLE[page.id](trade), priceSection(), faqSection(faq, FAQ_HEADINGS[page.id]), planSection(leadForm(TRADES, page.id))].join('\n')
+  const body = [hero(page, trade), ...MIDDLE[page.id](trade), priceSection(page.id), faqSection(faq, FAQ_HEADINGS[page.id]), planSection(leadForm(TRADES, page.id))].join('\n')
   return { path: page.path, title: page.title, description: page.description, image: page.image, schema: [...pageSchema(page), faqSchema(faq, ORIGIN + page.path)], body }
 }
 

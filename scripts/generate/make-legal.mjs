@@ -84,7 +84,7 @@ LLP is the entity that holds the registrations and enters into contracts.</p>
   <tr><th>Data</th><th>Where it comes from</th><th>Why</th></tr>
   <tr><td>Name</td><td>The enquiry form</td><td>To address you and to identify the enquiry</td></tr>
   <tr><td>Phone number</td><td>The enquiry form</td><td>To respond — this is the primary channel we reply on</td></tr>
-  <tr><td>Email address, business name and trade</td><td>The enquiry form on our US pages</td><td>To respond to US enquiries, which we do by email first</td></tr>
+  <tr><td>Email address, business name and trade</td><td>The enquiry form on our USA pages</td><td>To respond to enquiries from the USA, which we do by email first</td></tr>
   <tr><td>Project name</td><td>The enquiry form</td><td>To research the project before the first call</td></tr>
   <tr><td>Catchment / location</td><td>The enquiry form</td><td>To assess the market before quoting</td></tr>
   <tr><td>Indicative budget or current ad spend</td><td>The enquiry form</td><td>To judge whether we are the right fit</td></tr>
@@ -231,7 +231,7 @@ exclusive jurisdiction over any dispute arising from them.</p>
 <table>
   <tr><th>What</th><th>Type</th><th>Purpose</th><th>Lifetime</th></tr>
   <tr><td>Region choice (<code>qd_region</code>)</td><td>First-party cookie</td>
-      <td>Remembers that you chose the India site from a US page, so you are not sent back</td><td>1 year</td></tr>
+      <td>Remembers that you chose the India site from one of our USA pages, so you are not sent back</td><td>1 year</td></tr>
   <tr><td>Theme preference</td><td>Browser local storage</td>
       <td>Remembers whether you chose the light or dark version so it does not reset on every visit</td>
       <td>Until you clear site data</td></tr>

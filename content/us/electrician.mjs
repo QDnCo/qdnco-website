@@ -8,10 +8,10 @@ export const PAGE = {
   path: '/us/electrician-marketing/',
   crumb: 'Electrical',
   title: 'Electrician Marketing Agency: Google Ads & SEO | QDnCo',
-  description: 'Google and Meta ads for US electrical contractors from $5,000 a month, built around panels, EV chargers and generators. Local SEO and websites cost extra.',
-  kicker: 'Electrician marketing agency for US electrical contractors',
+  description: 'Google, Local Services (LSA) and Meta ads for USA electrical contractors from $5,000 a month: panels, EV chargers, generators. SEO and websites cost extra.',
+  kicker: 'Electrician marketing agency for electrical contractors in the USA',
   headline: 'Fewer ceiling fans. More panels, chargers and generators.',
-  lead: 'QDnCo runs Google and Meta ads for US electrical contractors, from Bengaluru, India. We list every lead by job, so you see which work your money brings in, and we move the budget toward the jobs you want. Retainers start at $5,000 a month.',
+  lead: 'QDnCo runs Google Ads, Local Services Ads and Meta ads for electrical contractors in the USA, from Bengaluru, India. We list every lead by job, so you see which work your money brings in, and we move the budget toward the jobs you want. Retainers start at $5,000 a month.',
   service: 'Electrician marketing',
 }
 
@@ -25,13 +25,13 @@ export const JOBS = {
     ['Standby generator', 'After an outage, or before storm season', 'Facebook before the season, Google Search during it', 'Size, fuel, service plan'],
     ['Troubleshooting', 'Same day', 'Google Search, Local Services Ads', 'How soon you can come, and the service call fee'],
     ['Fans, outlets, fixtures', 'Whenever they get to it', 'Nowhere, unless you want fill-in work', 'Your minimum charge'],
-    ['Commercial and tenant work', 'By bid, over weeks or months', 'LinkedIn, Google Search', 'License, insurance, jobs of the same size'],
+    ['Commercial and tenant work', 'By bid, over weeks or months', 'Google Search', 'License, insurance, jobs of the same size'],
   ],
 }
 
 export const CHANNELS = {
   heading: 'Local Services leads are cheaper. The jobs are smaller too.',
-  lead: 'One US data company tracked both for electrical contractors in early 2026. Local Services leads booked about as often and brought back more per ad dollar, but the average ticket was about $1,000 lower. We’d usually run both.',
+  lead: 'One data company in the USA tracked both for electrical contractors in early 2026. Local Services leads booked about as often and brought back more per ad dollar, but the average ticket was about $1,000 lower. We’d usually run both.',
   columns: ['Electrical contractors', 'Google Search ads', 'Local Services Ads'],
   rows: [
     ['Cost per lead', '$163', '$39'],
@@ -63,8 +63,8 @@ export const BLOCKED = {
 }
 
 export const FAQ = [
-  ['How much do Google Ads cost for electricians?', `Plan on about $163 a lead for people who have never heard of you, based on <a href="${SEARCH_DATA}" rel="noopener">173 US accounts in January 2026</a>. An older study that covers Google and Microsoft ads puts the median at <a href="https://localiq.com/blog/home-services-search-advertising-benchmarks/" rel="noopener">$93.69 a lead and $12.18 a click</a>. Big-city prices run higher.`],
+  ['How much do Google Ads cost for electricians?', `Plan on about $163 a lead for people who have never heard of you, based on <a href="${SEARCH_DATA}" rel="noopener">173 accounts in the USA in January 2026</a>. An older study that covers Google and Microsoft ads puts the median at <a href="https://localiq.com/blog/home-services-search-advertising-benchmarks/" rel="noopener">$93.69 a lead and $12.18 a click</a>. Big-city prices run higher.`],
   ['Are Local Services Ads worth it for electricians?', 'Usually yes, as part of the mix. You pay per valid lead instead of per click, and early 2026 data shows them booking about as often as search leads. A smaller October sample was weaker, at 38.9%. The limits are size and control: the average ticket is smaller, and Google decides a lot of the targeting. Google also runs background checks on electricians before it lets you advertise there.'],
   ['How do we stop paying for DIY and job-seeker clicks?', 'Three things do most of the work: a block list that grows every week, separate campaigns for each job type, and marking junk calls as junk so Google stops looking for more of them. You’ll never get to zero, which is why the sheet shows what is left.'],
-  ['Can you bring in commercial electrical work?', 'We can put you in front of property managers, facility managers and general contractors on LinkedIn and Google. It’s slower than residential. Expect conversations and bid invitations first, then jobs. If you need work next month, start with residential.'],
+  ['Can you bring in commercial electrical work?', 'Yes, through Google Search, when property managers, facility managers and general contractors look for an electrician. It’s slower than residential. Expect conversations and bid invitations first, then jobs. If you need work next month, start with residential.'],
 ]

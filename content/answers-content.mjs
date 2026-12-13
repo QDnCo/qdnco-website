@@ -46,7 +46,7 @@ export const ANSWERS = [
     topic: 'pricing',
     q: 'What does QDnCo charge?',
     short: 'Published pricing across all three commercial doors.',
-    a: 'QDnCo prices Meta/Google ad campaigns by the number of campaigns or projects and the agreed service scope. Media spend is separate and paid directly to the ad platforms. SEO, AI search visibility, landing pages and CRM automation are quoted separately. For US service businesses, Google and Meta ads retainers start at $5,000 a month: https://qdnco.com/us/ See your monthly fee in the marketing cost calculator: https://qdnco.com/tools/marketing-cost-calculator.html',
+    a: 'QDnCo prices Meta/Google ad campaigns by the number of campaigns or projects and the agreed service scope. Media spend is separate and paid directly to the ad platforms. SEO, AI search visibility, landing pages and CRM automation are quoted separately. For service businesses in the USA, Google and Meta ads retainers start at $5,000 a month: https://qdnco.com/us/ See your monthly fee in the marketing cost calculator: https://qdnco.com/tools/marketing-cost-calculator.html',
     body: [
       {
         h2: 'Why the price is published at all',
@@ -843,7 +843,7 @@ export const ANSWERS = [
       },
       {
         h2: 'Why the site is real-estate-first anyway',
-        html: 'Because that is where the delivered proof, the market research and the specialisation genuinely are, and a practice that claims every category equally is claiming none of them.|||If you are outside real estate and the process above is what you want, the conversation is worth having. Just do not buy it on the strength of a ₹266 cost per lead that came from a Bangalore apartment launch.|||In the United States we have worked for electrical and pest control companies, and we offer the same to plumbing, HVAC and roofing companies. That offer has its own prices and pages at <a href="/us/">QDnCo US</a>.',
+        html: 'Because that is where the delivered proof, the market research and the specialisation genuinely are, and a practice that claims every category equally is claiming none of them.|||If you are outside real estate and the process above is what you want, the conversation is worth having. Just do not buy it on the strength of a ₹266 cost per lead that came from a Bangalore apartment launch.|||In the United States we have worked for electrical and pest control companies, and we offer the same to plumbing, HVAC and roofing companies. That offer has its own prices and pages at <a href="/us/">QDnCo USA</a>.',
       },
     ],
     related: ['who-is-v-sai-kavshik', 'what-is-phase-0', 'how-to-choose-real-estate-agency'],

@@ -1,6 +1,6 @@
 # Going live with the US pages
 
-Status on 12 December 2026: the pages are built on the branch `us-release`. The automatic switch that opens `/us/` for US visitors is **off**. Nothing here has been run on the live site.
+Status on 13 December 2026: the pages are live at `https://qdnco.com/us/` (PR #21, 12 December), so step 1 is done. The automatic switch that opens `/us/` for US visitors is **off**, and neither redirect rule has been run on the live site.
 
 ## Order of steps
 
@@ -117,6 +117,6 @@ node scripts/preview/us-preview.mjs --country=IN   # as an Indian visitor: http:
 - Words: `content/us/*.mjs`. Layout: `scripts/generate/us/*.mjs`. Styles: `site/css/us.css`. Behavior: `site/js/us.js`.
 - After a change, run `node scripts/generate/us/make-us.mjs`, then `node scripts/build/make-sitemap.mjs`, then `npm test`.
 - If you change `us.css`, `us.js` or `lead-capture.js`, raise the `?v=` values at the top of `scripts/generate/us/shell.mjs`. The CDN keeps scripts for seven days.
-- When words or numbers really change, set `UPDATED` in `scripts/generate/us/shell.mjs`. It feeds the visible date and the schema date.
+- When words or numbers really change, set that page's date in `UPDATED` in `scripts/generate/us/shell.mjs`. It feeds the visible date and the schema date.
 - Real US results go in `US_CASES` in `content/us/work.mjs`. The section appears once the list has an entry.
 - Lead prices are in `content/us/benchmarks.mjs`. Refresh the Local Services ones every quarter.

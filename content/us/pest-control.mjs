@@ -7,12 +7,12 @@ export const PAGE = {
   path: '/us/pest-control-marketing/',
   crumb: 'Pest control',
   title: 'Pest Control Marketing Agency: Ads, SEO & Leads | QDnCo',
-  description: 'Google and Meta ads for US pest control companies from $5,000 a month, planned around seasons and recurring plans. Local SEO and websites priced separately.',
-  kicker: 'Pest control marketing agency for US companies',
+  description: 'Google, Local Services (LSA) and Meta ads for pest control companies in the USA from $5,000 a month, planned around seasons. Local SEO and websites cost extra.',
+  kicker: 'Pest control marketing agency for companies in the USA',
   headline: 'Find the customers who sign up for the year.',
-  lead: 'QDnCo runs Google and Meta ads for US pest control companies, from Bengaluru, India. Recurring service brings in <a href="https://www.npmapestworld.org/your-business/latest-news/us-pest-control-industry-sustains-steady-growth-with-6-increase-in-2025/" rel="noopener">85% of residential pest control revenue</a> in the US, so we plan your campaigns around plans and count one-time jobs apart. Retainers start at $5,000 a month.',
+  lead: 'QDnCo runs Google Ads, Local Services Ads and Meta ads for pest control companies in the USA, from Bengaluru, India. Recurring service brings in <a href="https://www.npmapestworld.org/your-business/latest-news/us-pest-control-industry-sustains-steady-growth-with-6-increase-in-2025/" rel="noopener">85% of residential pest control revenue</a> in the USA, so we plan your campaigns around plans and count one-time jobs apart. Retainers start at $5,000 a month.',
   service: 'Pest control marketing',
-  image: { src: '/og/og-us-pest-control.jpg', alt: 'A US street with a pest control van, and the line: Find the customers who sign up for the year.' },
+  image: { src: '/og/og-us-pest-control.jpg', alt: 'A street in the USA with a pest control van, and the line: Find the customers who sign up for the year.' },
 }
 
 /** Average Google Ads cost per lead by month, 2025, pest control clients of one US agency.
@@ -22,7 +22,7 @@ export const MONTHS = [['Jan', 157], ['Feb', 173], ['Mar', 165], ['Apr', 162], [
 
 export const CHART = {
   heading: 'July and August have the cheapest leads of the year',
-  lead: 'A Google Ads lead averaged $126 in August and $173 in February for one US agency’s pest control clients. Spend the same amount every month and you miss the cheap stretch.',
+  lead: 'A Google Ads lead averaged $126 in August and $173 in February for the pest control clients of one agency in the USA. Spend the same amount every month and you miss the cheap stretch.',
   source: `Market estimate: average cost per Google Ads lead, 2025. Source: <a href="${COALMARCH}" rel="noopener">Coalmarch, 2026 Marketing Benchmark Report</a>, page 40. These are Coalmarch’s clients, not ours. December is left out because the report was made on December 11.`,
 }
 
@@ -43,7 +43,7 @@ export const JOBS = {
     ['Bed bugs', 'Google Search, phone number first', 'Wants someone out this week'],
     ['Mosquito and yard', 'Facebook and Instagram from early spring', 'Has a yard in your area and wants the season'],
     ['Rodents', 'Google Search in fall and winter', 'Signs inside the home, wants an inspection'],
-    ['Commercial accounts', 'Google Search and LinkedIn', 'Runs a restaurant, building or warehouse you can serve'],
+    ['Commercial accounts', 'Google Search', 'Runs a restaurant, building or warehouse you can serve'],
   ],
 }
 
@@ -54,7 +54,7 @@ export const BLOCKED = {
 }
 
 export const FAQ = [
-  ['How much does a pest control lead cost?', `In 2025, Coalmarch’s US pest control clients paid an average of <a href="${COALMARCH}" rel="noopener">$148 for a Google Ads lead and $96 for a Local Services Ads lead</a>. A year earlier it was $113 and $86. Those clients are companies with $500,000 to $20 million in revenue, so a small market may look different.`],
+  ['How much does a pest control lead cost?', `In 2025, Coalmarch’s pest control clients in the USA paid an average of <a href="${COALMARCH}" rel="noopener">$148 for a Google Ads lead and $96 for a Local Services Ads lead</a>. A year earlier it was $113 and $86. Those clients are companies with $500,000 to $20 million in revenue, so a small market may look different.`],
   ['When should a pest control company spend the most on ads?', 'July to September, if you have technicians free. In the 2025 Coalmarch data those months turned the most clicks into leads, and July and August had the cheapest leads. February was the most expensive full month, at $173 a lead.'],
   ['Should we advertise one-time treatments or quarterly plans?', 'Answer the search people make, then offer the plan. Someone with ants today types “exterminator near me”, not “quarterly plan”. We send them to a page that books the visit and explains the plan, and your office offers it on the call. The sheet counts the two separately.'],
   ['Do termites and bed bugs need their own pages?', 'Yes. A termite customer may need a letter for a house closing. A bed bug customer wants privacy and speed. One general pest page answers neither, and Google tends to charge less for a click when the page matches the search.'],

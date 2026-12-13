@@ -1,10 +1,8 @@
 /* Section layouts shared by the trade pages and the work page. */
 import { MONTHLY_FEE } from '../../../content/us/benchmarks.mjs'
-import { ORIGIN, PUBLISHED, UPDATED } from './shell.mjs'
+import { ORIGIN, datesFor } from './shell.mjs'
 
 export const ORG = `${ORIGIN}/#organization`
-
-export const DATES = { datePublished: PUBLISHED, dateModified: UPDATED }
 
 /** The starting retainer for Google and Meta ads, as shown in the price section. */
 export const RETAINER_OFFER = {
@@ -41,17 +39,17 @@ export function blockedSection({ heading, lead, items }, tone = '') {
 
 /** @param {{path:string, crumb:string}} page @returns {string} */
 export function breadcrumb({ crumb }) {
-  return `<nav aria-label="Breadcrumb"><ol class="crumb"><li><a href="/us/">QDnCo US</a></li><li aria-current="page">${crumb}</li></ol></nav>`
+  return `<nav aria-label="Breadcrumb"><ol class="crumb"><li><a href="/us/">QDnCo USA</a></li><li aria-current="page">${crumb}</li></ol></nav>`
 }
 
 /** @param {{path:string, crumb:string, headline:string, title:string, description:string, service?:string}} page @returns {object[]} */
 export function pageSchema(page) {
   const url = ORIGIN + page.path
   const nodes = [
-    { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: page.title, description: page.description, inLanguage: 'en-US', ...DATES, publisher: { '@id': ORG }, breadcrumb: { '@id': `${url}#breadcrumb` } },
+    { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: page.title, description: page.description, inLanguage: 'en-US', ...datesFor(page.path), publisher: { '@id': ORG }, breadcrumb: { '@id': `${url}#breadcrumb` } },
     { '@type': 'Organization', '@id': ORG, name: 'QDnCo', url: `${ORIGIN}/`, logo: `${ORIGIN}/brands/qdco-logo.jpg` },
     { '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'QDnCo US', item: `${ORIGIN}/us/` },
+      { '@type': 'ListItem', position: 1, name: 'QDnCo USA', item: `${ORIGIN}/us/` },
       { '@type': 'ListItem', position: 2, name: page.crumb, item: url },
     ] },
   ]
