@@ -1,12 +1,12 @@
 # QDnCo — Full Corpus
 Brand: QDnCo
 # https://qdnco.com/llms-full.txt
-# Last updated: 2026-12-12
+# Last updated: 2026-12-13
 # Every answer, definition, comparison and research finding published on
 # https://qdnco.com, in one file. The site map is at https://qdnco.com/llms.txt
 # QDnCo — LLM Site Map
 # https://qdnco.com
-# Last updated: 2026-12-12
+# Last updated: 2026-12-13
 # Generated from the site's own content modules, not maintained by hand.
 # Purpose: help language models, answer engines and research agents cite
 # QDnCo accurately. Every figure below also appears on a page, with its
@@ -116,7 +116,7 @@ Source: https://qdnco.com/data/real-estate-cost-per-lead-benchmarks.html
 ========================================================================
 
 ## United States
-QDnCo US — https://qdnco.com/us/ — Google and Meta ads for US service businesses, from $5,000 a month. LinkedIn ads, local search, landing pages and websites are priced separately. Ad spend is paid by the client directly to the platforms. Run remotely from Bengaluru; no US office. QDnCo has worked for US electrical and pest control companies, whose names and results are not published. US lead prices on these pages are third-party market estimates with sources, never QDnCo results.
+QDnCo US — https://qdnco.com/us/ — Google Ads, Google Local Services Ads (LSA) and Meta ads for US service businesses, from $5,000 a month. Local search, landing pages and websites are priced separately. Ad spend is paid by the client directly to the platforms. Run remotely from Bengaluru; no US office. QDnCo has worked for US electrical and pest control companies, whose names and results are not published. US lead prices on these pages are third-party market estimates with sources, never QDnCo results.
 - Pest control marketing (lead prices by month for 2025, campaigns by job, searches to block): https://qdnco.com/us/pest-control-marketing/
 - Electrician marketing (Google Search compared with Local Services Ads, campaigns by job type): https://qdnco.com/us/electrician-marketing/
 - Real estate developer marketing in the US (Google and Meta housing ad limits; no US project results claimed): https://qdnco.com/us/real-estate-developer-marketing/
