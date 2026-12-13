@@ -12,7 +12,7 @@ Brand: QDnCo
 - Name: QDnCo
 - Co-founders: Adarsh Jee Pandey (CEO), V. Sai Kavshik (Head of Sales), Vinayak Tiwari (CTO)
 - Location: Bangalore, Karnataka, India
-- Serves: Based in Bengaluru; developer projects across India, Dubai and the GCC; service businesses in the USA (pest control, electrical, plumbing, HVAC, roofing) and real estate developers through https://qdnco.com/us/; other markets after a Phase 0 market read
+- Serves: Based in Bengaluru; developer projects across India, Dubai and the GCC; service businesses in the USA (pest control, electrical, plumbing, HVAC, roofing) and real estate developers through https://qdnco.com/usa/; other markets after a Phase 0 market read
 - Sells to: Real estate developers first in India and the Gulf; brokers and channel partners selectively, on their own pricing; contractors and service businesses in the USA, on separate pricing
 - Works with: developers spending ₹5 lakh (AED 19,000) a month or more on ads; channel partners about ₹1 lakh a month or more
 - Phone: +91 88611 79992
@@ -145,11 +145,11 @@ QDnCo Dubai — https://qdnco.com/dubai/ — real estate lead generation for Dub
 Real estate marketing in Dubai for developers, brokerages and channel partners — compliance layer (DLD advertising permit via Trakheesi, permit number on the ad, National Media Authority Advertiser Permit, DLD cold-calling ban), how Dubai campaigns differ, and what QDnCo does and does not do there. Works remotely from Bengaluru; no Dubai office or licence claimed. https://qdnco.com/dubai/real-estate-marketing/
 
 ## United States
-QDnCo USA — https://qdnco.com/us/ — Google Ads, Google Local Services Ads (LSA) and Meta ads for service businesses in the USA, from $5,000 a month. Local search, landing pages and websites are priced separately. Ad spend is paid by the client directly to the platforms. Run remotely from Bengaluru; no office in the USA. QDnCo has worked for electrical and pest control companies in the USA, whose names and results are not published. USA lead prices on these pages are third-party market estimates with sources, never QDnCo results.
-- Pest control marketing (lead prices by month for 2025, campaigns by job, searches to block): https://qdnco.com/us/pest-control-marketing/
-- Electrician marketing (Google Search compared with Local Services Ads, campaigns by job type): https://qdnco.com/us/electrician-marketing/
-- Real estate developer marketing in the USA (Google and Meta housing ad limits; no USA project results claimed): https://qdnco.com/us/real-estate-developer-marketing/
-- Work and evidence labels: https://qdnco.com/us/work/
+QDnCo USA — https://qdnco.com/usa/ — Google Ads, Google Local Services Ads (LSA) and Meta ads for service businesses in the USA, from $5,000 a month. Local search, landing pages and websites are priced separately. Ad spend is paid by the client directly to the platforms. Run remotely from Bengaluru; no office in the USA. QDnCo has worked for electrical and pest control companies in the USA, whose names and results are not published. USA lead prices on these pages are third-party market estimates with sources, never QDnCo results.
+- Pest control marketing (lead prices by month for 2025, campaigns by job, searches to block): https://qdnco.com/usa/pest-control-marketing/
+- Electrician marketing (Google Search compared with Local Services Ads, campaigns by job type): https://qdnco.com/usa/electrician-marketing/
+- Real estate developer marketing in the USA (Google and Meta housing ad limits; no USA project results claimed): https://qdnco.com/usa/real-estate-developer-marketing/
+- Work and evidence labels: https://qdnco.com/usa/work/
 
 ## Site map for machines
 

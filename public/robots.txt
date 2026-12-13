@@ -12,7 +12,7 @@ Allow: /areas/
 Allow: /glossary/
 Allow: /guides/
 Allow: /legal/
-Allow: /us/
+Allow: /usa/
 Allow: /dubai/
 
 # Answer engines & AI crawlers — explicitly welcomed for AEO/GEO visibility.
