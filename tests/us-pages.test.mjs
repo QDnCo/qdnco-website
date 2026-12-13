@@ -116,6 +116,11 @@ test('no page puts $5,000 next to a service that costs extra', () => {
   }
 })
 
+test('no US page or llms file offers LinkedIn ads', () => {
+  for (const { path, html } of built) assert.doesNotMatch(html, /linkedin/i, path)
+  for (const file of ['llms.txt', 'llms-full.txt']) assert.doesNotMatch(read(file).split('\n').filter((line) => line.includes('QDnCo US')).join('\n'), /linkedin/i, file)
+})
+
 test('the form offers every trade the hero does, by the same name', () => {
   const { html } = built.find(({ path }) => path === '/us/')
   const form = html.slice(html.indexOf('id="f-trade"'))
@@ -140,7 +145,7 @@ test('the schema price is the price on the page, and only on services the retain
   const landing = built.find(({ path }) => path === '/us/')
   const [, json] = landing.html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)
   const priced = JSON.parse(json)['@graph'].filter((node) => node.offers)
-  assert.deepEqual(priced.map((node) => node.serviceType), ['Google Ads', 'Meta ads'])
+  assert.deepEqual(priced.map((node) => node.serviceType), ['Google Ads', 'Google Local Services Ads (LSA)', 'Meta ads'])
   for (const { offers } of priced) assert.equal(offers.priceSpecification.minPrice, MONTHLY_FEE)
   assert.ok(visibleText(landing.html).includes('$5,000'))
 })

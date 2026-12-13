@@ -8,7 +8,7 @@ export const PAGE = {
   path: '/us/real-estate-developer-marketing/',
   crumb: 'Real estate developers',
   title: 'Real Estate Developer Marketing Agency, US | QDnCo',
-  description: 'Google and Meta ads for US real estate developers, home builders and brokerages from $5,000 a month. LinkedIn ads and project websites priced separately.',
+  description: 'Google and Meta ads for US real estate developers, home builders and brokerages from $5,000 a month. Project pages and websites are priced separately.',
   kicker: 'Real estate developer marketing agency for US projects',
   headline: 'Launching housing projects is most of what we do.',
   lead: 'QDnCo plans and runs launch campaigns for residential developers in India. We now offer the same planning and Google and Meta ads to US developers, home builders and brokerages, from $5,000 a month. We have no US project results yet, and we’d rather say so here than on the call.',

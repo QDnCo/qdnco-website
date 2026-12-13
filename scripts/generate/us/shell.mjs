@@ -22,9 +22,15 @@ const COMPANY_LINKS = [
   ['/us/work/', 'Our work'], ['/about/', 'About the team'], ['/legal/privacy.html', 'Privacy'],
   ['/legal/terms.html', 'Terms'], ['/legal/disclaimer.html', 'Disclaimer'],
 ]
-/* Set to the day the words or numbers on the US pages last really changed. */
-export const PUBLISHED = '2026-12-12'
-export const UPDATED = '2026-12-12'
+const PUBLISHED = '2026-12-12'
+/* The day the words or numbers on each page last really changed. */
+const UPDATED = {
+  '/us/': '2026-12-13',
+  '/us/pest-control-marketing/': '2026-12-13',
+  '/us/electrician-marketing/': '2026-12-13',
+  '/us/real-estate-developer-marketing/': '2026-12-13',
+  '/us/work/': '2026-12-12',
+}
 const HREFLANG = [['en-US', '/us/'], ['en-IN', '/'], ['en-AE', '/dubai/'], ['x-default', '/']]
 
 const SHARE_IMAGE = { src: '/og/og-us.jpg', alt: 'A US street with an electrician’s van, and the line: See every lead, what it cost, and whether it was any good.' }
@@ -37,6 +43,12 @@ export function esc(value) {
 /** @param {string} isoDate @returns {string} such as December 12, 2026 */
 function longDate(isoDate) {
   return new Date(`${isoDate}T00:00:00Z`).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric' })
+}
+
+/** @param {string} path @returns {{datePublished:string, dateModified:string}} */
+export function datesFor(path) {
+  if (!UPDATED[path]) throw new Error(`shell.mjs: add ${path} to UPDATED`)
+  return { datePublished: PUBLISHED, dateModified: UPDATED[path] }
 }
 
 /** @param {object} graph @returns {string} */
@@ -93,8 +105,9 @@ function header() {
 </div></header>`
 }
 
-/** @returns {string} */
-function footer() {
+/** @param {string} path @returns {string} */
+function footer(path) {
+  const { dateModified } = datesFor(path)
   return `<footer class="foot night"><div class="in">
 <div class="cols">
 <div class="plain"><img src="/brands/qdco.png" width="144" height="30" alt="QDnCo" loading="lazy"><p>Paid ads, local search and websites for US service businesses. Run from Bengaluru, India.</p><p><a href="mailto:${EMAIL}">${EMAIL}</a></p></div>
@@ -102,7 +115,7 @@ function footer() {
 <div><h2>Services</h2>${linkList(SERVICE_LINKS)}</div>
 <div><h2>Company</h2>${linkList(COMPANY_LINKS)}</div>
 </div>
-<div class="end"><span>© 2026 QDnCo. Results vary by market, budget and follow-up. Page updated <time datetime="${UPDATED}">${longDate(UPDATED)}</time>.</span><a href="/" data-region="in" hreflang="en-IN">QDnCo India</a></div>
+<div class="end"><span>© 2026 QDnCo. Results vary by market, budget and follow-up. Page updated <time datetime="${dateModified}">${longDate(dateModified)}</time>.</span><a href="/" data-region="in" hreflang="en-IN">QDnCo India</a></div>
 </div></footer>`
 }
 
@@ -143,7 +156,7 @@ ${header()}
 <main id="main">
 ${page.body}
 </main>
-${footer()}
+${footer(page.path)}
 <script defer src="/js/lead-capture.js?v=${LEAD_VERSION}"></script>
 <script defer src="/js/us-select.js?v=${ASSET_VERSION}"></script>
 <script defer src="/js/us.js?v=${ASSET_VERSION}"></script>

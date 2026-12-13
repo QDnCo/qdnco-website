@@ -47,11 +47,11 @@ export const TRADES = [
     searches: ['roof leak repair', 'roofers near me', 'hail damage roof'],
     area: 'Dallas, TX', spent: 1500,
     rows: [
-      ['Mon', 'Roof leak over the bedroom', 'Google Search', 'Plano', ''],
+      ['Mon', 'Roof leak over the bedroom', 'Local Services Ads', 'Plano', ''],
       ['Tue', 'Hail damage, wants an inspection', 'Facebook', 'Frisco', ''],
       ['Tue', 'Price of a bundle of shingles', 'Google Search', 'Garland', 'Not buying a service'],
       ['Wed', 'Full replacement quote, 2,400 sq ft', 'Google Search', 'McKinney', ''],
-      ['Thu', 'Property manager, flat roof on a strip mall', 'LinkedIn', 'Richardson', ''],
+      ['Thu', 'Property manager, flat roof on a strip mall', 'Google Search', 'Richardson', ''],
       ['Fri', 'Roof repair in Houston', 'Facebook', 'Houston', 'Outside your area'],
     ],
   },

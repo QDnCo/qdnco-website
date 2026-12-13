@@ -2,10 +2,10 @@
 import { TRADES } from '../../../content/us/trades.mjs'
 import { SERVICES, COVERS, EXTRAS, KEEP, PEOPLE, PROOF, FAQ, TRADE_NOTES } from '../../../content/us/home.mjs'
 import { MONTHLY_FEE } from '../../../content/us/benchmarks.mjs'
-import { ORIGIN, EMAIL, leadForm } from './shell.mjs'
+import { ORIGIN, EMAIL, datesFor, leadForm } from './shell.mjs'
 import { renderScene } from './scene.mjs'
 import { calculatorSection, money } from './calculator.mjs'
-import { DATES, RETAINER_OFFER } from './blocks.mjs'
+import { RETAINER_OFFER } from './blocks.mjs'
 import { tradePicker, leadSheet, checkList, faqList, faqSchema, planSection } from './parts.mjs'
 
 const DEFAULT_TRADE = 'electrical'
@@ -16,7 +16,7 @@ const ORG = `${ORIGIN}/#organization`
 function hero() {
   return `<section class="hero"><div class="hero-in"><div class="copy">
 <h1><span class="kicker">Home services marketing agency for US contractors</span> See every lead, what it cost, and whether it was any good.</h1>
-<p class="lead">QDnCo runs Google and Meta ads for US pest control, electrical, plumbing, HVAC and roofing companies, from Bengaluru, India. Every week you get a sheet that lists your leads, what they cost and which ones were good. Retainers start at $5,000 a month.</p>
+<p class="lead">QDnCo runs Google Ads, Local Services Ads and Meta ads for US pest control, electrical, plumbing, HVAC and roofing companies, from Bengaluru, India. Every week you get a sheet that lists your leads, what they cost and which ones were good. Retainers start at $5,000 a month.</p>
 ${tradePicker(TRADES, 'trade-pick', DEFAULT_TRADE, 'What do you do?')}
 <div class="acts"><a class="btn btn-main" href="#plan">Get a written plan for my area</a><a class="btn btn-line" href="#pricing">See what $5,000 covers</a></div>
 </div></div>
@@ -79,12 +79,12 @@ function tradesSection() {
 }
 
 /** Services the $5,000 retainer covers. The others are priced separately. */
-const IN_RETAINER = new Set(['Google Ads', 'Meta ads'])
+const IN_RETAINER = new Set(['Google Ads', 'Google Local Services Ads (LSA)', 'Meta ads'])
 
 /** @returns {object[]} */
 function schema() {
   return [
-    { '@type': 'WebPage', '@id': `${URL}#webpage`, url: URL, name: 'Home services marketing agency for US contractors', inLanguage: 'en-US', ...DATES, about: { '@id': ORG }, publisher: { '@id': ORG } },
+    { '@type': 'WebPage', '@id': `${URL}#webpage`, url: URL, name: 'Home services marketing agency for US contractors', inLanguage: 'en-US', ...datesFor('/us/'), about: { '@id': ORG }, publisher: { '@id': ORG } },
     { '@type': 'Organization', '@id': ORG, name: 'QDnCo', url: `${ORIGIN}/`, logo: `${ORIGIN}/brands/qdco-logo.jpg`, email: 'qdnco01@gmail.com', address: { '@type': 'PostalAddress', addressLocality: 'Bengaluru', addressCountry: 'IN' } },
     ...SERVICES.map(([name, text]) => ({ '@type': 'Service', name: `${name} for US service businesses`, serviceType: name, description: text, provider: { '@id': ORG }, areaServed: { '@type': 'Country', name: 'United States' }, ...(IN_RETAINER.has(name) ? { offers: RETAINER_OFFER } : {}) })),
     faqSchema(FAQ, URL),
@@ -99,7 +99,7 @@ export function landingPage() {
   return {
     path: '/us/',
     title: 'Home Services Marketing Agency for US Contractors | QDnCo',
-    description: 'Google and Meta ads for US pest control, electrical, plumbing, HVAC and roofing companies from $5,000 a month. Local SEO and websites priced separately.',
+    description: 'Google, Local Services (LSA) and Meta ads for US pest control, electrical, plumbing, HVAC and roofing firms from $5,000 a month. SEO and websites cost extra.',
     schema: schema(), body,
   }
 }

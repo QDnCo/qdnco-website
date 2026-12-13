@@ -1,9 +1,9 @@
 /* Copy for https://qdnco.com/us/ */
 
 export const SERVICES = [
-  ['Google Ads', 'Search ads for people who need you today, Local Services Ads where you pay per valid lead, and Performance Max once there is enough good-lead data to steer it. We track calls and forms back to the search that caused them.'],
+  ['Google Ads', 'Search ads for people who need you today, and Performance Max once there is enough good-lead data to steer it. We track calls and forms back to the search that caused them.'],
+  ['Google Local Services Ads (LSA)', 'Listings that can show above the regular search ads and bring calls and messages from people nearby. You pay per valid lead instead of per click. We set them up, walk you through Google’s screening, and tell Google which leads were good.'],
   ['Meta ads', 'Facebook and Instagram for work people put off until someone reminds them: quarterly pest plans, panel upgrades, roof inspections, system replacements. We write and design the ads.'],
-  ['LinkedIn ads', 'For commercial work only: property managers, facility managers, general contractors. If you only serve homeowners, we’ll tell you to skip it.'],
   ['Local search', 'Your Google Business Profile, reviews, service pages and listings, so you show up in the map results and in AI answers without paying for each click.'],
   ['Websites and landing pages', 'Fast pages with one job: get the call or the form. One page for each service you want more of.'],
   ['Lead follow-up', 'Calls, forms and messages land in one place, go to the right person, and get a reminder until someone answers.'],
@@ -19,7 +19,7 @@ export const COVERS = [
 
 export const EXTRAS = [
   'Ad spend. Google and Meta charge your card directly, and we add no markup.',
-  'LinkedIn ads, local search, social media and lead follow-up setup, priced in your plan if you need them',
+  'Local search, social media and lead follow-up setup, priced in your plan if you need them',
   'Landing pages and websites, at a one-time price',
   'Photo and video shoots',
 ]
@@ -49,7 +49,7 @@ export const TRADE_NOTES = [
   ['Pest control', 'Recurring work brings in 85% of residential pest revenue in the US, so a quarterly plan beats a one-time spray. We count the two separately. In one US agency’s 2025 data, a search lead cost 37% more in February than in August, so the budget should move with the season.', '/us/pest-control-marketing/'],
   ['Electrical', 'A panel upgrade and a dead outlet can start with the same search. We keep panels, EV chargers and generators in their own campaigns, away from small repair calls, and block searches from apprentices and people wiring it themselves.', '/us/electrician-marketing/'],
   ['Plumbing and HVAC', 'A burst pipe needs someone on the phone in minutes. A system replacement means a homeowner comparing quotes for a week. Each gets its own budget, ads and page. We also report searches for your company name separately, because those cheap leads flatter the average.'],
-  ['Roofing', 'Roofing search leads cost the most of the trades here. Across 28 US roofers, <a href="https://roofingdata.substack.com/p/branded-vs-non-brand-google-ads-a" rel="noopener">monthly averages ran from $182 to $315</a> in the first half of 2026. We track them through to the inspection and the signed contract, and add LinkedIn if you sell flat roofs to property managers.'],
+  ['Roofing', 'Roofing search leads cost the most of the trades here. Across 28 US roofers, <a href="https://roofingdata.substack.com/p/branded-vs-non-brand-google-ads-a" rel="noopener">monthly averages ran from $182 to $315</a> in the first half of 2026. We track them through to the inspection and the signed contract, and run Local Services Ads next to them. There, 26 US roofers paid <a href="https://roofingdata.substack.com/p/it-cost-91-per-unique-roofing-lead" rel="noopener">about $91 a lead</a> in June 2026.'],
   ['Real estate', 'For developers, home builders and brokerages. US housing ads on Google can’t target people by age, gender or ZIP code, so the ad and the page have to do the sorting.', '/us/real-estate-developer-marketing/'],
 ]
 

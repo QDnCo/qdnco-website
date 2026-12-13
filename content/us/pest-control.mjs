@@ -7,10 +7,10 @@ export const PAGE = {
   path: '/us/pest-control-marketing/',
   crumb: 'Pest control',
   title: 'Pest Control Marketing Agency: Ads, SEO & Leads | QDnCo',
-  description: 'Google and Meta ads for US pest control companies from $5,000 a month, planned around seasons and recurring plans. Local SEO and websites priced separately.',
+  description: 'Google, Local Services (LSA) and Meta ads for US pest control companies from $5,000 a month, planned around seasons. Local SEO and websites cost extra.',
   kicker: 'Pest control marketing agency for US companies',
   headline: 'Find the customers who sign up for the year.',
-  lead: 'QDnCo runs Google and Meta ads for US pest control companies, from Bengaluru, India. Recurring service brings in <a href="https://www.npmapestworld.org/your-business/latest-news/us-pest-control-industry-sustains-steady-growth-with-6-increase-in-2025/" rel="noopener">85% of residential pest control revenue</a> in the US, so we plan your campaigns around plans and count one-time jobs apart. Retainers start at $5,000 a month.',
+  lead: 'QDnCo runs Google Ads, Local Services Ads and Meta ads for US pest control companies, from Bengaluru, India. Recurring service brings in <a href="https://www.npmapestworld.org/your-business/latest-news/us-pest-control-industry-sustains-steady-growth-with-6-increase-in-2025/" rel="noopener">85% of residential pest control revenue</a> in the US, so we plan your campaigns around plans and count one-time jobs apart. Retainers start at $5,000 a month.',
   service: 'Pest control marketing',
   image: { src: '/og/og-us-pest-control.jpg', alt: 'A US street with a pest control van, and the line: Find the customers who sign up for the year.' },
 }
@@ -43,7 +43,7 @@ export const JOBS = {
     ['Bed bugs', 'Google Search, phone number first', 'Wants someone out this week'],
     ['Mosquito and yard', 'Facebook and Instagram from early spring', 'Has a yard in your area and wants the season'],
     ['Rodents', 'Google Search in fall and winter', 'Signs inside the home, wants an inspection'],
-    ['Commercial accounts', 'Google Search and LinkedIn', 'Runs a restaurant, building or warehouse you can serve'],
+    ['Commercial accounts', 'Google Search', 'Runs a restaurant, building or warehouse you can serve'],
   ],
 }
 
