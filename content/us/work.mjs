@@ -38,7 +38,7 @@ export const INDIA_CASES = [
     figure: '51%', label: 'Owner-reported',
     title: 'A home developer whose sales team called half the leads ready',
     text: 'A 14-day campaign for new homes in North Bengaluru brought in more than 150 leads. The client’s sales team scored 51% of them ready for a sales conversation.',
-    carries: 'We agreed what a good lead was before launch, so nobody argued about it afterward. The five checks on the USA lead sheet come from the same habit.',
+    carries: 'We agreed what a good lead was before launch, so nobody argued about it afterward. The five checks on the lead sheet we use in the USA come from the same habit.',
     href: '/work/indium-north-bangalore.html', link: 'Read the home developer case',
   },
   {
@@ -64,6 +64,6 @@ export const LABELS = {
     ['Observed', 'We read it from an ad account or a public source, and we give the dates.'],
     ['Client-reported', 'The client’s own team counted it.'],
     ['Owner-reported', 'It comes from QDnCo’s own past reports and has not been matched to the ad platform’s records yet.'],
-    ['Market estimate', 'Someone else published it, and we link to them. Every USA lead price on these pages is one of these.'],
+    ['Market estimate', 'Someone else published it, and we link to them. Every lead price we quote for the USA is one of these.'],
   ],
 }

@@ -28,7 +28,7 @@ ${leadSheet(trade)}
 <div class="split checks-row"><div><h3 class="h-md">A good lead passes five checks</h3><p class="muted">We agree the details with you in writing before launch.</p></div>${checkList()}</div></div></section>`
 }
 
-/** Ads the retainer covers. Local Services Ads are for home service trades, so developers don’t get them. @param {string} tradeId @returns {string} */
+/** Ads the retainer covers. We offer Local Services Ads to home service trades only, so not to developers. @param {string} tradeId @returns {string} */
 function coveredAds(tradeId) {
   return tradeId === 'realestate' ? 'Google and Meta ads' : 'Google Ads, Local Services Ads and Meta ads'
 }
