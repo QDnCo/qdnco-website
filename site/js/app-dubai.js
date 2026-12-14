@@ -4005,7 +4005,7 @@ const FAQS = [
   { q: "What exactly counts as a qualified lead?",
     a: "Lead quality is assessed against agreed contactability, budget, purchase timeline, location fit and duplicate checks. Record these in the CRM and use sales feedback to improve targeting and follow-up. Qualification is a reporting measure, not a per-lead billing or replacement guarantee. Results and bookings are not guaranteed." },
   { q: "How much do you charge in Dubai?",
-    a: "For developers, Facebook, Instagram and Google ads cost AED 9,500 a month per project; organic marketing and social media are AED 3,800 a month each, and a brand website is AED 3,800 one-time. We work with developers who spend AED 19,000 a month or more on ads. Realtors and channel partners pay from AED 4,650 a month per project, with lower rates as projects are added. Ad spend is always paid directly to Facebook and Google." },
+    a: "Dubai fees are quoted in AED, per project, a month. Realtors and channel partners pay from AED 4,650 per project, with lower rates as projects are added. Developers and mandate firms have a separate rate, shown in the calculator on this page. Ad spend is always paid directly to Facebook and Google. Other services are quoted separately." },
   { q: "Who pays for the ad spend, you or us?",
     a: "You do, directly to Meta and Google. The ad account stays in your brokerage's or company's name, so you remain the advertiser of record under the permit, media costs are visible to you rather than bundled, and a falling cost per lead shows up on your own invoice. Our fee is separate and covers the work, not the media." },
   { q: "Do you have an office or a licence in Dubai?",
@@ -4117,7 +4117,7 @@ const FOOTER_NAV = [
   {
     h: 'Offers',
     links: [
-      { l: 'Facebook, Instagram & Google ads — AED 9,500 a month', h: '#pricing' },
+      { l: 'Facebook, Instagram & Google ads — from AED 4,650', h: '#pricing' },
       { l: 'Monthly Retainer', h: '#pricing' },
       { l: 'Creative add-ons', h: '#pricing' },
     ],
@@ -5193,9 +5193,10 @@ function PricingSection() {
 const LEAD_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzfTd1BieV-6g4OFB99RTufHTYxhFdS9J0w3qHik2IxxPDlJ2ss8Xkugcs10VINJBKb/exec';
 
 const BUDGET_BANDS = [
-  'AED 19k – 40k / month',
-  'AED 40k – 100k / month',
-  'AED 100k+ / month',
+  'Under AED 10k / month',
+  'AED 10k – 25k / month',
+  'AED 25k – 60k / month',
+  'AED 60k+ / month',
   'Not decided yet',
 ];
 

@@ -353,8 +353,9 @@
   function pricedLeft(c, q) {
     const dubai = q.market === 'dubai';
     const service = c.deps.catalog.services.find((s) => s.id === c.state.selection.service);
-    const cp = c.state.selection.role === 'channel-partner';
-    const minSpend = cp ? c.deps.engine.formatMoney('INR', c.deps.catalog.cpMinAdSpendInr) : dubai ? c.deps.engine.formatMoney('AED', c.deps.catalog.minAdSpendAed) : c.deps.engine.formatMoney('INR', c.deps.catalog.minAdSpendInr);
+    const adSpend = dubai
+      ? 'Ad spend is paid directly to Facebook and Google.'
+      : 'We recommend ' + c.deps.engine.formatMoney('INR', c.deps.catalog.recommendedAdSpendInr) + ' a month or more on ads, paid directly to Facebook and Google.';
     const unit = (q.oneTime ? 'one-time · per ' + q.unit : 'per ' + q.unit + ' a month') + (dubai ? ' · excl. VAT' : ' · excl. GST');
     return [
       h('h3', { class: 'qde-role' }, [q.roleLabel]),
@@ -362,7 +363,7 @@
         h('strong', {}, [c.deps.engine.formatMoney(q.currency, q.perUnit)]),
         h('small', {}, [unit]),
       ]),
-      h('p', { class: 'qde-terms' }, [(q.oneTime ? 'One-time fee. ' : 'Monthly fee, minimum 4 months. ') + (cp && dubai ? 'Ad spend is paid directly to Facebook and Google.' : 'We work with clients who spend ' + minSpend + ' a month or more on ads, paid directly to Facebook and Google.')]),
+      h('p', { class: 'qde-terms' }, [(q.oneTime ? 'One-time fee. ' : 'Monthly fee, minimum 4 months. ') + adSpend]),
       h('ul', { class: 'qde-includes', 'aria-label': 'Included in the fee' }, ((service && service.includes) || c.deps.catalog.includes).map((line) => h('li', {}, [line]))),
     ];
   }
@@ -376,7 +377,7 @@
       h('h3', { class: 'qde-role' }, [q.roleLabel]),
       h('p', { class: 'qde-price', role: 'status', 'aria-atomic': 'true' }, [h('strong', {}, ['Let’s connect.']), h('small', {}, ['Scoped and quoted for you'])]),
       h('p', { class: 'qde-terms' }, [q.isClient
-        ? 'We’ll quote this service for you. We work with developers who spend ₹5 lakh (AED 19,000) a month or more on ads.'
+        ? 'We’ll quote this service for you, based on the scope you need.'
         : 'Partnerships, collaborations and other enquiries don’t need a campaign retainer. Tell us how you would like to connect.']),
     ];
   }

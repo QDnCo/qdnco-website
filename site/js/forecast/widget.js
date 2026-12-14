@@ -4,7 +4,7 @@
  *   Left:  "What your ad spend can deliver": Meta and Google monthly spend and the average price per unit in,
  *          4-month projection out (leads, qualified leads, site visits, bookings), from js/forecast/engine.js.
  *   Right: "What we charge to deliver it": the retainer from js/estimate/catalog.js (one source of truth for
- *          prices), optional services, the 4-month revenue pipeline and ROAS on ad spend (retainer excluded),
+ *          prices), the 4-month revenue pipeline and ROAS on ad spend (retainer excluded),
  *          and an optional "send me this forecast" capture (name + WhatsApp) that goes through QDLeadCapture.
  * Mounts on every <div data-qd-forecast data-market="india|dubai">.
  */
@@ -18,10 +18,10 @@
   const MK = {
     india: {
       cur: '₹', tax: 'GST', taxPct: '18%', feeTax: '+ GST',
-      spend: { meta: 250000, google: 250000, max: 3000000, step: 50000 },
-      chips: [500000, 1000000, 1500000, 2500000],
+      spend: { meta: 50000, google: 50000, max: 3000000, step: 50000 },
+      chips: [100000, 200000, 500000, 1000000],
       price: { def: 15000000, min: 2000000, max: 1500000000, hint: 'What a home or plot sells for (up to ₹150 Cr)' },
-      visit: 'Site visits', book: 'Bookings', min: 500000, endpointMarket: 'India',
+      visit: 'Site visits', book: 'Bookings', feeUnit: 'campaign', endpointMarket: 'India',
       how: [
         '18% of the ad spend you enter goes to GST. The rest is what actually reaches Meta and Google.',
         'Cost per lead falls as campaigns learn, to about ₹550 (Meta and Google blended) by Month 4.',
@@ -30,7 +30,7 @@
         'Bookings follow site visits by about a month, so each month’s bookings come from the previous month’s site visits. Revenue pipeline = bookings × your average price per unit.',
         'Month 1 is mostly setup: about two weeks for the market research report, governance, creatives and your approvals, access to your assets and the marketing-to-sales pipeline. Ads run for about the last two weeks, so Month 1 targets leads and site visits, not bookings.',
         'ROAS = revenue pipeline ÷ the ad spend you entered. Our fee is never counted.',
-        'Example at ₹5 lakh a month: ₹4.1 lakh after GST → Month 4 ≈ 745 leads → 447 qualified → 44 site visits. Bookings: 0 in Month 1, then 1, 2 and 3 in Months 2–4, so 6 in 4 months. Month 4’s site visits book after the 4 months and are not counted.',
+        'Example at ₹1 lakh a month: ₹82,000 after GST → Month 4 ≈ 149 leads → 90 qualified → 9 site visits. Bookings: 1 in 4 months, in Month 4. Month 4’s site visits book after the 4 months and are not counted.',
       ],
       foot: 'Ad spend is paid by you directly to Meta and Google, never through us. Fees exclude 18% GST. No call needed to see these numbers.',
     },
@@ -39,7 +39,7 @@
       spend: { meta: 8000, google: 12000, max: 150000, step: 1000 },
       chips: [20000, 40000, 60000, 100000],
       price: { def: 2000000, min: 500000, max: 60000000, hint: 'What a home or unit sells for (up to AED 60M)' },
-      visit: 'Meetings / viewings', book: 'Deals', min: 19000, endpointMarket: 'Dubai',
+      visit: 'Meetings / viewings', book: 'Deals', feeUnit: 'project', endpointMarket: 'Dubai',
       how: [
         '5% of the ad spend you enter goes to UAE VAT. The rest is what actually reaches Meta and Google.',
         'Cost per enquiry, from our Dubai plans: Meta about AED 400 falling to AED 375, Google about AED 650 falling to AED 600.',
@@ -84,22 +84,26 @@
     return { wrap, input, range };
   }
 
+  /** The developer fee for one campaign (India) or one project (Dubai), from the same table as the fee calculator.
+   *  Null when the catalog did not load: the card then says the fee is quoted instead of showing a stale number. */
+  function developerFee(cat, market) {
+    const first = cat && cat.rates && cat.rates.developer && cat.rates.developer[0];
+    if (!first) return null;
+    return market === 'dubai' ? Math.round((first * cat.dubai.aedBase) / cat.dubai.inrBase) : first;
+  }
+
   function mount(host) {
     if (host.dataset.qdfMounted) return;
     const market = host.dataset.market === 'dubai' ? 'dubai' : 'india';
     const C = MK[market], f = fmt(market);
     const cat = CAT();
     const svc = (id, fb) => { const s = cat && cat.services ? cat.services.find((x) => x.id === id) : null; return s ? { ...fb, ...s } : fb; };
-    const rate = (s) => (market === 'dubai' ? s.aedRate || Math.round(s.rate / 26) : s.rate);
-    const ADS = svc('ads', { label: 'Facebook, Instagram & Google ads', rate: 250000, aedRate: 9500, includes: [] });
-    const EXTRAS = [svc('seo', { id: 'seo', label: 'Organic marketing (Google search, Maps & AI search)', rate: 100000, aedRate: 3800 }),
-      svc('social', { id: 'social', label: 'Social media', rate: 100000, aedRate: 3800 }),
-      svc('website', { id: 'website', label: 'Brand website + basic SEO (one-time)', rate: 100000, aedRate: 3800, oneTime: true })];
-    const MIN = market === 'dubai' ? ((cat && cat.minAdSpendAed) || C.min) : ((cat && cat.minAdSpendInr) || C.min);
+    const ADS = svc('ads', { label: 'Facebook, Instagram & Google ads', includes: [] });
+    const FEE = developerFee(cat, market);
+    const RECOMMENDED = market === 'india' && cat ? cat.recommendedAdSpendInr : 0;
     host.dataset.qdfMounted = '1';
     const n = ++uid;
     let meta = C.spend.meta, google = C.spend.google, price = C.price.def;
-    const extras = new Set();
 
     // ---------- left: projection
     const left = h('section', { class: 'qdf-card qdf-left', 'aria-labelledby': 'qdf-h1-' + n });
@@ -139,17 +143,11 @@
     const right = h('section', { class: 'qdf-card qdf-right', 'aria-labelledby': 'qdf-h2-' + n });
     right.append(h('p', { class: 'qdf-eyebrow', text: 'Step 2 · our fee' }), h('h3', { id: 'qdf-h2-' + n, text: 'What we charge to deliver it' }));
     const base = h('div', { class: 'qdf-fee' }, [
-      h('div', {}, [h('strong', { text: ADS.label }), h('span', { text: 'Monthly retainer, per project' })]),
-      h('div', { class: 'qdf-price' }, [h('b', { text: f.full(rate(ADS)) }), h('span', { text: C.feeTax })]),
+      h('div', {}, [h('strong', { text: ADS.label }), h('span', { text: 'Monthly retainer, per ' + C.feeUnit + '. Less per ' + C.feeUnit + ' when you run more.' })]),
+      h('div', { class: 'qdf-price' }, [h('b', { text: FEE ? f.full(FEE) : 'On request' }), h('span', { text: FEE ? C.feeTax : '' })]),
     ]);
     const inc = h('ul', { class: 'qdf-inc' }, (ADS.includes || []).map((t) => h('li', { text: t })));
-    const opt = h('fieldset', { class: 'qdf-opt' }, [h('legend', { text: 'Add if you need them' })]);
-    EXTRAS.forEach((x) => {
-      const id = 'qdf-x-' + x.id + '-' + n;
-      const cb = /** @type {HTMLInputElement} */ (h('input', { type: 'checkbox', id }));
-      cb.addEventListener('change', () => { if (cb.checked) extras.add(x.id); else extras.delete(x.id); render(); });
-      opt.append(h('label', { for: id, class: 'qdf-check' }, [cb, h('span', { text: x.label }), h('em', { text: f.full(rate(x)) + (x.oneTime ? ' one-time' : ' / month') })]));
-    });
+    const other = h('p', { class: 'qdf-foot', text: 'SEO, social media, websites and CRM setup are quoted separately.' });
     const sums = h('dl', { class: 'qdf-sums' });
     const rev = h('div', { class: 'qdf-rev', 'aria-live': 'polite' });
 
@@ -187,7 +185,7 @@
     });
     const call = h('button', { type: 'button', class: 'qdf-cta qdf-cta-ghost', text: 'Or book a call ↗' });
     call.addEventListener('click', () => { window.dispatchEvent(new CustomEvent('qd-open-lead', { detail: { source: 'pricing-forecast', meta, google } })); });
-    right.append(base, inc, opt, sums, rev, cap, call, h('p', { class: 'qdf-foot', text: C.foot }));
+    right.append(base, inc, other, sums, rev, cap, call, h('p', { class: 'qdf-foot', text: C.foot }));
 
     host.replaceChildren(h('div', { class: 'qdf-grid' }, [left, right]));
 
@@ -215,7 +213,7 @@
 
     function render() {
       const r = F.forecast(meta, google, price, market), t = r.total, monthly = meta + google;
-      warn.textContent = monthly && monthly < MIN ? 'We take on projects spending ' + f.short(MIN) + ' a month or more. The numbers below still show what this budget can do.' : '';
+      warn.textContent = monthly && monthly < RECOMMENDED ? 'We recommend about ' + f.short(RECOMMENDED) + ' a month or more. The numbers below still show what this budget can do.' : '';
       tiles.replaceChildren(...[
         [f.num(t.leads), 'Leads'], [f.num(t.qualified), 'Qualified leads'], [f.num(t.visits), C.visit], [f.num(t.bookings), C.book],
       ].map(([v, k]) => h('div', { class: 'qdf-tile' }, [h('b', { text: v }), h('span', { text: k })])),
@@ -227,10 +225,8 @@
       const foot = h('tr', { class: 'qdf-total' }, [h('th', { scope: 'row', text: '4 months' }), h('td', { text: f.short(t.spend) }), h('td', { text: f.num(t.leads) }), h('td', { text: f.num(t.qualified) }), h('td', { text: f.num(t.visits) }), h('td', { text: f.num(t.bookings) })]);
       table.replaceChildren(h('table', {}, [h('thead', {}, [head]), h('tbody', {}, [...body, foot])]));
 
-      const monthlyFee = rate(ADS) + EXTRAS.filter((x) => extras.has(x.id) && !x.oneTime).reduce((a, x) => a + rate(x), 0);
-      const oneTime = EXTRAS.filter((x) => extras.has(x.id) && x.oneTime).reduce((a, x) => a + rate(x), 0);
       const row = (k, v, strong) => [h('dt', { class: strong ? 'is-strong' : '', text: k }), h('dd', { class: strong ? 'is-strong' : '', text: v })];
-      sums.replaceChildren(...row('Monthly retainer', f.full(monthlyFee) + ' ' + C.feeTax), ...(oneTime ? row('One-time', f.full(oneTime) + ' ' + C.feeTax) : []), ...row('Retainer, 4 months', f.short(monthlyFee * 4 + oneTime)));
+      sums.replaceChildren(...(FEE ? [...row('Monthly retainer', f.full(FEE) + ' ' + C.feeTax), ...row('Retainer, 4 months', f.short(FEE * 4))] : []));
       rev.replaceChildren(
         h('p', { class: 'qdf-rev-k', text: 'Projected revenue pipeline influenced in 4 months' }),
         h('p', { class: 'qdf-rev-v', text: price && t.spend ? f.short(t.revenue) : 'Add your price per unit' }),
