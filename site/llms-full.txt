@@ -19,7 +19,7 @@ Brand: QDnCo
 - Location: Bangalore, Karnataka, India
 - Serves: Based in Bengaluru; developer projects across India, Dubai and the GCC; service businesses in the USA (pest control, electrical, plumbing, HVAC, roofing) and real estate developers through https://qdnco.com/us/; other markets after a Phase 0 market read
 - Sells to: Real estate developers first in India and the Gulf; brokers and channel partners selectively, on their own pricing; contractors and service businesses in the USA, on separate pricing
-- Works with: developers spending ₹5 lakh (AED 19,000) a month or more on ads; channel partners about ₹1 lakh a month or more
+- Recommended ad spend: about ₹1 lakh a month or more in India, paid directly to the platforms; no fixed minimum
 - Phone: +91 88611 79992
 - Email: qdnco01@gmail.com
 - Website: https://qdnco.com
@@ -63,14 +63,12 @@ One pipeline for Meta, Google, portal, website and WhatsApp leads: instant routi
 
 ## Pricing
 
-QDnCo works with real estate developers who spend ₹5 lakh a month or more on ads (about AED 19,000), paid directly to Facebook, Instagram and Google. Developer fees exclude GST/VAT:
+QDnCo prices Facebook, Instagram and Google ad campaigns by business type and number of campaigns. Ad spend is separate and paid directly to the platforms. Fees exclude GST/VAT:
 
-- Facebook, Instagram and Google ads: ₹2,50,000 (AED 9,500) a month per project
-- Organic marketing (Google search, Maps and AI search): ₹1,00,000 (AED 3,800) a month
-- Social media: ₹1,00,000 (AED 3,800) a month
-- Brand website + basic SEO: ₹1,00,000 (AED 3,800) one-time
+- Developers and mandate firms in India: about ₹75,000–₹1,25,000 a month. The calculator shows the exact fee for your number of campaigns: https://qdnco.com/tools/marketing-cost-calculator.html
+- SEO and AI search, social media, websites and CRM automation: quoted separately
 
-Brokers and channel partners: ₹45,000 a month per campaign in India, or from AED 4,650 a month per project in Dubai, with about ₹1 lakh a month or more on ads.
+Brokers and channel partners: ₹45,000 a month per campaign in India, or from AED 4,650 a month per project in Dubai.
 
 Full pricing: https://qdnco.com/pricing/ · Who we work with: https://qdnco.com/about/who-we-work-with.html
 
@@ -126,14 +124,12 @@ QDnCo USA — https://qdnco.com/us/ — Google Ads, Google Local Services Ads (L
 URL: https://qdnco.com/answers/what-does-qd-and-co-charge.html
 Topic: pricing
 
-QDnCo works with real estate developers who spend ₹5 lakh a month or more on ads (about AED 19,000), paid directly to Facebook, Instagram and Google. Developer fees exclude GST/VAT:
+QDnCo prices Facebook, Instagram and Google ad campaigns by business type and number of campaigns. Ad spend is separate and paid directly to the platforms. Fees exclude GST/VAT:
 
-- Facebook, Instagram and Google ads: ₹2,50,000 (AED 9,500) a month per project
-- Organic marketing (Google search, Maps and AI search): ₹1,00,000 (AED 3,800) a month
-- Social media: ₹1,00,000 (AED 3,800) a month
-- Brand website + basic SEO: ₹1,00,000 (AED 3,800) one-time
+- Developers and mandate firms in India: about ₹75,000–₹1,25,000 a month. The calculator shows the exact fee for your number of campaigns: https://qdnco.com/tools/marketing-cost-calculator.html
+- SEO and AI search, social media, websites and CRM automation: quoted separately
 
-Brokers and channel partners: ₹45,000 a month per campaign in India, or from AED 4,650 a month per project in Dubai, with about ₹1 lakh a month or more on ads.
+Brokers and channel partners: ₹45,000 a month per campaign in India, or from AED 4,650 a month per project in Dubai.
 
 Service businesses in the USA: Google and Meta ads retainers start at $5,000 a month. Details: https://qdnco.com/us/
 
@@ -300,7 +296,7 @@ Cost per lead, cost per site visit, cost per booking. The first is easy to measu
 URL: https://qdnco.com/answers/minimum-budget-real-estate-marketing.html
 Topic: budget
 
-QDnCo works with developers who spend ₹5 lakh a month or more on ads (about AED 19,000 in Dubai), and with channel partners who spend about ₹1 lakh a month or more, separate from our fee. That is our rule, not a Facebook or Google requirement. The budget a project needs depends on the objective, expected event cost, test duration and number of comparisons. Agree the spending limit and success criteria before launch.
+QDnCo has no fixed minimum ad budget. We recommend about ₹1 lakh a month or more in India, separate from our fee. That is our advice, not a Facebook or Google requirement. The budget a project needs depends on the objective, expected event cost, test duration and number of comparisons. Agree the spending limit and success criteria before launch.
 
 ### What the learning phase actually requires
 Delivery systems learn from the events they receive, but an account’s learning status does not establish profit or lead quality. Useful evidence depends on reliable tracking, sufficient observations for the decision and time for leads to progress through the sales cycle.For a planning illustration, 50 leads at an assumed ₹400 CPL would require ₹20,000 of media. That arithmetic is not a minimum budget imposed by either platform and does not guarantee 50 leads. Splitting a limited budget across many comparisons reduces the evidence available for each comparison.Google’s budget guidance describes choosing a campaign budget around advertising goals and the amount you are comfortable spending.
@@ -1057,7 +1053,7 @@ At QDnCo: A form-fill event measures form completion. A reliable CRM qualificati
 
 ## Optimisation floor
 An informal planning term for whether a test can gather enough relevant observations for its intended decision. There is no universal rupee threshold established here for Meta or Google.
-At QDnCo: QDnCo works with developers who spend ₹5 lakh a month or more on ads (channel partners about ₹1 lakh); that is our rule, not a platform one. Confirm the objective, event-cost assumptions, duration and spending cap for the actual test.
+At QDnCo: QDnCo recommends about ₹1 lakh a month or more on ads; that is our advice, not a platform rule. Confirm the objective, event-cost assumptions, duration and spending cap for the actual test.
 
 ## Creative fatigue
 The decline in performance that follows an audience seeing the same creative repeatedly. Diagnosed by rising frequency accompanied by rising cost per result.
@@ -1217,7 +1213,7 @@ Guides for real estate channel partners and brokers in India on getting and conv
 - Real estate SEO and GEO for developers (allow Googlebot, Bingbot and OAI-SearchBot; one plain-text fact page per project; direct answers to buyer questions; consistent listings and Google Business Profile; Google needs no special files or schema for AI features and ignores llms.txt): https://qdnco.com/guides/real-estate-seo-and-geo-for-developers.html
 
 ## Service pages (India)
-Commercial service pages for real estate developers. Hub: https://qdnco.com/services/ — all three are parts of one service, billed at ₹2,50,000 a month per project plus GST, minimum four months, with ad spend of ₹5 lakh a month or more paid by the developer directly to Meta and Google.
+Commercial service pages for real estate developers. Hub: https://qdnco.com/services/ — all three are parts of one service, billed at about ₹75,000–₹1,25,000 a month plus GST by number of campaigns, minimum four months, with ad spend paid separately by the developer directly to Meta and Google.
 - Meta ads agency for real estate developers in Bangalore (catchment research, creatives, campaign structure, weekly lead-quality report; Bangalore case studies with their evidence labels): https://qdnco.com/services/meta-ads-real-estate-bangalore/
 - Google Ads for real estate developers in India (brand-term defence, keyword tiers, negative lists, offline conversions, read with Meta as one funnel): https://qdnco.com/services/google-ads-real-estate/
 - Real estate project launch marketing (research, EOI campaigns only once RERA-registered, launch on Meta and Google, warm-rate checks): https://qdnco.com/services/real-estate-project-launch-marketing/

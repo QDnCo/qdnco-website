@@ -4008,7 +4008,7 @@ const FAQS = [
   { q: "What is a good cost per lead for real estate in Bangalore?",
     a: "There is no single reliable CPL for every project. Ticket size, catchment, channel, creative and the qualification definition change the economics. Our published historical CPL and qualification figures are owner-reported while source reconciliation remains open; they are not promises for a new campaign. Review cost per accepted qualified lead alongside CRM feedback, and distinguish enquiries, site visits and completed sales." },
   { q: "How much should a developer spend on digital marketing for a launch?",
-    a: "Set the media budget from the project, buyer audience, expected event cost, test duration and acceptable risk. Agree a spending cap before launch, and scale only after reviewing lead quality as well as cost. We work with developers who spend ₹5 lakh a month or more on ads (channel partners about ₹1 lakh). That is our rule, not Facebook's or Google's. Ad spend is paid to the platforms, separate from our fee." },
+    a: "Set the media budget from the project, buyer audience, expected event cost, test duration and acceptable risk. Agree a spending cap before launch, and scale only after reviewing lead quality as well as cost. We recommend about ₹1 lakh a month or more. That is our advice, not a Facebook or Google rule. Ad spend is paid to the platforms, separate from our fee." },
   { q: "What is the difference between leads and qualified site visits?",
     a: "A lead is a form fill. A qualified site visit is a buyer who arrives at the project with intent and budget. Most agencies report the first because it is easy to produce cheaply. Sales teams only care about the second. Every campaign should be scored against sales feedback, with lead quality tracked weekly and creative or targeting killed when the sales-ready percentage falls." },
   { q: "What exactly counts as a qualified lead?",
@@ -4128,7 +4128,7 @@ const FOOTER_NAV = [
   {
     h: 'Offers',
     links: [
-      { l: 'Facebook, Instagram & Google ads — ₹2.5L a month', h: '#pricing' },
+      { l: 'Facebook, Instagram & Google ads — ₹75K–₹1.25L a month', h: '#pricing' },
       { l: 'Monthly Retainer', h: '#pricing' },
       { l: 'Creative add-ons', h: '#pricing' },
     ],
@@ -5069,11 +5069,11 @@ function PricingSection() {
  */
 const LEAD_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzfTd1BieV-6g4OFB99RTufHTYxhFdS9J0w3qHik2IxxPDlJ2ss8Xkugcs10VINJBKb/exec';
 
-/* Owner, 2 Dec 2026: no option below ₹5L/month ad spend in the form. */
 const BUDGET_BANDS = [
-  '₹5L – ₹10L / month',
-  '₹10L – ₹25L / month',
-  '₹25L+ / month',
+  'Under ₹1L / month',
+  '₹1L – ₹3L / month',
+  '₹3L – ₹6L / month',
+  '₹6L+ / month',
   'Not decided yet',
 ];
 

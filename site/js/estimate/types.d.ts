@@ -49,11 +49,8 @@ export interface EstimateCatalog {
   rates: Record<RateKey, number[]>;
   dubai: { aedBase: number; inrBase: number; rates?: Partial<Record<RateKey, number[]>> };
   includes: string[];
-  /** Monthly ad spend we work with (paid by the client to the platforms), shown beside every price. */
-  minAdSpendInr: number;
-  minAdSpendAed: number;
-  /** Channel partners keep the earlier ad-spend guide (INR). */
-  cpMinAdSpendInr: number;
+  /** Monthly ad spend we recommend in India (paid by the client to the platforms). Not a minimum. */
+  recommendedAdSpendInr: number;
   addons: Addon[];
 }
 
