@@ -660,7 +660,11 @@ for (const a of AREAS) {
   const others = AREAS.filter((x) => x.slug !== a.slug).slice(0, 3)
   const related = `<div class="related"><h2>Other catchments</h2><ul>${others
     .map((x) => `<li><a href="${x.slug}.html">${esc(x.h1)}<small>${esc(x.blurb)}</small></a></li>`)
-    .join('')}</ul></div>`
+    .join('')}${
+    a.slug.endsWith('-bangalore')
+      ? `<li><a href="../answers/real-estate-marketing-bangalore-catchments.html">How does marketing differ across Bangalore's catchments?<small>The four corridors side by side.</small></a></li>`
+      : ''
+  }</ul></div>`
 
   const html =
     head({ title: a.title, desc: a.desc, canonical: url, ogType: 'article' }, jsonld) +
