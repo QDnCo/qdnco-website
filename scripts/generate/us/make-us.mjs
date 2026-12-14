@@ -1,4 +1,4 @@
-/* Writes the US pages. Run: node scripts/generate/us/make-us.mjs   (add --check to fail when site/us/ is out of date)
+/* Writes the US pages. Run: node scripts/generate/us/make-us.mjs   (add --check to fail when site/usa/ is out of date)
    Copy lives in content/us/, layout in this folder, styles in site/css/us.css, behavior in site/js/us.js. */
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
 import { dirname, join } from 'node:path'

@@ -1,4 +1,4 @@
-/* The hero picture for /us/: a US street on a bright morning, drawn as flat
+/* The hero picture for /usa/: a US street on a bright morning, drawn as flat
    shapes. Each trade has its own searches over the houses and its own lettering
    on the van. Every trade is in the markup and CSS shows the one the visitor
    picked, so the picture works without JavaScript. */

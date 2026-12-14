@@ -19,7 +19,7 @@ PROFILES = [('LinkedIn', 'https://www.linkedin.com/company/qd-co/'), ('Instagram
 
 ABOUT = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span>/</span>About</nav>
 <p class="eyebrow">About QDnCo.</p><h1>About QDnCo</h1><p class="updated">Last updated {ABOUT_UPDATED}</p>
-<div class="answer"><p><strong>QDnCo is a Bengaluru-based performance marketing practice for real estate developers, brokerages and channel partners.</strong> We run research-led Meta and Google acquisition, creative testing, landing pages, lead qualification, CRM routing and WhatsApp follow-up, and we are measured on qualified leads rather than form fills. Most of our delivered work is Indian residential real estate, and we have also worked for electrical and pest control companies in the United States; see <a href="/us/">QDnCo USA</a>. Our Dubai practice is built for the India→Dubai buyer corridor and grounded in our own Dubai market research.</p></div>
+<div class="answer"><p><strong>QDnCo is a Bengaluru-based performance marketing practice for real estate developers, brokerages and channel partners.</strong> We run research-led Meta and Google acquisition, creative testing, landing pages, lead qualification, CRM routing and WhatsApp follow-up, and we are measured on qualified leads rather than form fills. Most of our delivered work is Indian residential real estate, and we have also worked for electrical and pest control companies in the United States; see <a href="/usa/">QDnCo USA</a>. Our Dubai practice is built for the India→Dubai buyer corridor and grounded in our own Dubai market research.</p></div>
 <div class="keyfacts"><div class="keyfact"><b>2024</b><span>founded, Bengaluru</span></div><div class="keyfact"><b>14</b><span>residential campaigns, 10 developer brands</span></div><div class="keyfact"><b>3</b><span>markets: India, the United States, Dubai corridor</span></div><div class="keyfact"><b>6</b><span>languages: English, Hindi, Telugu, Tamil, Marathi, Kannada</span></div></div>
 
 <h2 id="what">What we do</h2>
@@ -34,7 +34,7 @@ ABOUT = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">
 <h2 id="markets">Where we work</h2>
 <div class="tablewrap"><table><thead><tr><th>Market</th><th>What we have done</th><th>Evidence</th></tr></thead><tbody>
 <tr><td>India</td><td>Residential marketing for developers and channel partners in Bengaluru, Mysore and Chennai, including Brigade, Godrej, Kumar, Vaishnavi, Nambiar and Vajram projects</td><td><a href="../work/">Case studies with evidence ledgers</a></td></tr>
-<tr><td>United States</td><td>Google Ads, Meta ads, websites and local search for electrical and pest control companies. Client names and results are withheld.</td><td><a href="/us/work/">What we can show</a></td></tr>
+<tr><td>United States</td><td>Google Ads, Meta ads, websites and local search for electrical and pest control companies. Client names and results are withheld.</td><td><a href="/usa/work/">What we can show</a></td></tr>
 <tr><td>Dubai (India→Dubai corridor)</td><td>Research into how Dubai property is advertised in the UAE and to Indian buyers, and DLD permit requirements. We have not yet run a Dubai campaign.</td><td><a href="../data/india-dubai-buyer-acquisition-report.html">India→Dubai buyer report</a> · <a href="../data/meta-ad-library-audit-dubai-real-estate.html">Dubai ad audit</a></td></tr>
 </tbody></table></div>
 <p>We have no office in Dubai or the United States and hold no RERA broker licence. Dubai work is delivered remotely under the client's own DLD permits.</p>
@@ -48,7 +48,7 @@ ABOUT = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">
 <p>Every figure we publish is labelled as observed, client-reported, a client-supplied project fact, owner-reported, a model or a market estimate. Read the <a href="editorial-policy.html">editorial policy</a>.</p>
 
 <h2 id="how">How to work with us</h2>
-<p>Pay per qualified lead or a flat monthly retainer (minimum three months), published on the <a href="../pricing/">India pricing page</a> and in AED on <a href="../dubai/#pricing">QDnCo Dubai</a>. In India and Dubai, every engagement starts with Phase 0, a paid market read. <a href="/us/#pricing">Retainers in the USA</a> start at $5,000 a month and include the research.</p>
+<p>Pay per qualified lead or a flat monthly retainer (minimum three months), published on the <a href="../pricing/">India pricing page</a> and in AED on <a href="../dubai/#pricing">QDnCo Dubai</a>. In India and Dubai, every engagement starts with Phase 0, a paid market read. <a href="/usa/#pricing">Retainers in the USA</a> start at $5,000 a month and include the research.</p>
 
 <h2 id="contact">Contact and profiles</h2>
 <p>15A, 4th Cross, Varanasi Main Road, Bell Town Layout, Jinkethimmanahalli, Ramamurthy Nagar, Bengaluru, Karnataka 560036, India · <a href="tel:+918861179992">+91 88611 79992</a> · <a href="mailto:qdnco01@gmail.com">qdnco01@gmail.com</a></p>

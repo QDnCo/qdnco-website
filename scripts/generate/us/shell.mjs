@@ -1,37 +1,37 @@
-/* Head, header, footer and enquiry form shared by every /us/ page. */
+/* Head, header, footer and enquiry form shared by every /usa/ page. */
 
 export const ORIGIN = 'https://qdnco.com'
 export const EMAIL = 'qdnco01@gmail.com'
-const ASSET_VERSION = '2026-12-12-2'
+const ASSET_VERSION = '2026-12-13-1'
 const LEAD_VERSION = '2026-12-12-1'
 
 const NAV = [
-  ['/us/#services', 'Services'], ['/us/#trades', 'Trades'], ['/us/#pricing', 'Pricing'],
-  ['/us/work/', 'Work'], ['/us/#faq', 'FAQ'],
+  ['/usa/#services', 'Services'], ['/usa/#trades', 'Trades'], ['/usa/#pricing', 'Pricing'],
+  ['/usa/work/', 'Work'], ['/usa/#faq', 'FAQ'],
 ]
 const TRADE_LINKS = [
-  ['/us/pest-control-marketing/', 'Pest control'], ['/us/electrician-marketing/', 'Electrical'],
-  ['/us/#trades', 'Plumbing and HVAC'], ['/us/#trades', 'Roofing'],
-  ['/us/real-estate-developer-marketing/', 'Real estate developers'],
+  ['/usa/pest-control-marketing/', 'Pest control'], ['/usa/electrician-marketing/', 'Electrical'],
+  ['/usa/#trades', 'Plumbing and HVAC'], ['/usa/#trades', 'Roofing'],
+  ['/usa/real-estate-developer-marketing/', 'Real estate developers'],
 ]
 const SERVICE_LINKS = [
-  ['/us/#services', 'What we run'], ['/us/#pricing', 'What $5,000 covers'], ['/us/#cost', 'Lead cost calculator'],
-  ['/us/#sheet', 'The weekly lead sheet'], ['/us/#faq', 'FAQ'],
+  ['/usa/#services', 'What we run'], ['/usa/#pricing', 'What $5,000 covers'], ['/usa/#cost', 'Lead cost calculator'],
+  ['/usa/#sheet', 'The weekly lead sheet'], ['/usa/#faq', 'FAQ'],
 ]
 const COMPANY_LINKS = [
-  ['/us/work/', 'Our work'], ['/about/', 'About the team'], ['/legal/privacy.html', 'Privacy'],
+  ['/usa/work/', 'Our work'], ['/about/', 'About the team'], ['/legal/privacy.html', 'Privacy'],
   ['/legal/terms.html', 'Terms'], ['/legal/disclaimer.html', 'Disclaimer'],
 ]
 const PUBLISHED = '2026-12-12'
 /* The day the words or numbers on each page last really changed. */
 const UPDATED = {
-  '/us/': '2026-12-13',
-  '/us/pest-control-marketing/': '2026-12-13',
-  '/us/electrician-marketing/': '2026-12-13',
-  '/us/real-estate-developer-marketing/': '2026-12-13',
-  '/us/work/': '2026-12-13',
+  '/usa/': '2026-12-13',
+  '/usa/pest-control-marketing/': '2026-12-13',
+  '/usa/electrician-marketing/': '2026-12-13',
+  '/usa/real-estate-developer-marketing/': '2026-12-13',
+  '/usa/work/': '2026-12-13',
 }
-const HREFLANG = [['en-US', '/us/'], ['en-IN', '/'], ['en-AE', '/dubai/'], ['x-default', '/']]
+const HREFLANG = [['en-US', '/usa/'], ['en-IN', '/'], ['en-AE', '/dubai/'], ['x-default', '/']]
 
 const SHARE_IMAGE = { src: '/og/og-us.jpg', alt: 'A street in the USA with an electrician’s van, and the line: See every lead, what it cost, and whether it was any good.' }
 
@@ -60,7 +60,7 @@ function jsonLd(graph) {
 function head(page) {
   const url = ORIGIN + page.path
   const image = page.image ?? SHARE_IMAGE
-  const alternates = page.path === '/us/'
+  const alternates = page.path === '/usa/'
     ? HREFLANG.map(([lang, path]) => `<link rel="alternate" hreflang="${lang}" href="${ORIGIN}${path}">`).join('\n') + '\n' : ''
   return `<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -98,7 +98,7 @@ function linkList(links) {
 function header() {
   return `<a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="in">
-<a class="logo" href="/us/" aria-label="QDnCo USA home"><img src="/brands/qdco.png" width="432" height="89" alt="QDnCo"></a>
+<a class="logo" href="/usa/" aria-label="QDnCo USA home"><img src="/brands/qdco.png" width="432" height="89" alt="QDnCo"></a>
 <nav class="wide" aria-label="Main">${linkList(NAV)}</nav>
 <a class="btn btn-main" href="#plan">Get a plan</a>
 <details class="menu"><summary aria-label="Menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path class="bars" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6L6 18"/></svg></summary><nav aria-label="Mobile">${linkList(NAV)}</nav></details>

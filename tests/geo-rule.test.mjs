@@ -16,13 +16,13 @@ test('visitors elsewhere, or of unknown location, stay on the India page', () =>
 })
 
 test('only the bare home page is affected', () => {
-  for (const path of ['/us/', '/dubai/', '/guides/', '/index.html']) assert.equal(ask({ path }), false, path)
+  for (const path of ['/usa/', '/dubai/', '/guides/', '/index.html']) assert.equal(ask({ path }), false, path)
   assert.equal(ask({ method: 'POST' }), false)
 })
 
 test('someone who chose India, or is already on the site, is left alone', () => {
   assert.equal(ask({ headers: { cookie: 'a=1; qd_region=in' } }), false)
-  assert.equal(ask({ headers: { referer: 'https://qdnco.com/us/' } }), false)
+  assert.equal(ask({ headers: { referer: 'https://qdnco.com/usa/' } }), false)
   assert.equal(ask({ headers: { cookie: 'qd_region=india' } }), true)
 })
 

@@ -1,4 +1,4 @@
-/* https://qdnco.com/us/work/ */
+/* https://qdnco.com/usa/work/ */
 import { TRADES } from '../../../content/us/trades.mjs'
 import { PAGE, US_WORK, US_CASES, INDIA_CASES, LABELS } from '../../../content/us/work.mjs'
 import { leadForm } from './shell.mjs'

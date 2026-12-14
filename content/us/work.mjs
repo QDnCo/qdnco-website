@@ -1,9 +1,9 @@
-/* Copy for https://qdnco.com/us/work/ */
+/* Copy for https://qdnco.com/usa/work/ */
 
 const POLICY = '/about/editorial-policy.html'
 
 export const PAGE = {
-  path: '/us/work/',
+  path: '/usa/work/',
   crumb: 'Work',
   title: 'Our Work: USA Contractors and India Case Studies | QDnCo',
   description: 'What QDnCo has done for electrical and pest control companies in the USA, three case studies from India, and how every number on the page is labeled.',

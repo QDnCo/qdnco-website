@@ -5,6 +5,12 @@
 # reason, and HSTS tells browsers to stop asking.
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  # The USA pages moved from /us/ to /usa/ on 13 Dec 2026. These rules come first so
+  # every old link takes one hop, and they wait until the new page is on the server.
+  RewriteCond %{DOCUMENT_ROOT}/usa/index.html -f
+  RewriteRule ^us/?(?:index\.html)?$ https://qdnco.com/usa/ [R=301,L]
+  RewriteCond %{DOCUMENT_ROOT}/usa/$1/index.html -f
+  RewriteRule ^us/([a-z-]+)/?(?:index\.html)?$ https://qdnco.com/usa/$1/ [R=301,L]
   # /x/index.html → /x/ so each page has one URL (the canonical and the sitemap use /x/).
   # THE_REQUEST matches only what the client asked for, not Apache's internal
   # DirectoryIndex lookup, so this cannot loop.

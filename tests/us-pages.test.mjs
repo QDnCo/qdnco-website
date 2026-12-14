@@ -19,7 +19,7 @@ function visibleText(html) {
   return html.replace(/<(script|style|svg)[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ')
 }
 
-test('site/us matches the generator', () => {
+test('site/usa matches the generator', () => {
   for (const page of built) assert.equal(read(join(page.path, 'index.html')), page.html, `${page.path} is stale: run node scripts/generate/us/make-us.mjs`)
 })
 
@@ -128,8 +128,17 @@ test('US pages write the country as USA', () => {
   }
 })
 
+test('the old /us/ addresses redirect to /usa/, and nothing links to them', () => {
+  assert.ok(!existsSync(join(SITE, 'us')))
+  const rules = read('.htaccess')
+  assert.ok(rules.includes('RewriteRule ^us/?(?:index\\.html)?$ https://qdnco.com/usa/ [R=301,L]'))
+  assert.ok(rules.includes('RewriteRule ^us/([a-z-]+)/?(?:index\\.html)?$ https://qdnco.com/usa/$1/ [R=301,L]'))
+  const shared = ['index.html', 'dubai/index.html', 'about/index.html', 'pricing/index.html', 'llms.txt', 'llms-full.txt', 'robots.txt', 'sitemap.xml', 'js/app-home.js', 'js/analytics.js'].map(read)
+  for (const text of [...shared, ...built.map(({ html }) => html)]) assert.doesNotMatch(text, /(?:qdnco\.com|["'( ])\/us\//)
+})
+
 test('the form offers every trade the hero does, by the same name', () => {
-  const { html } = built.find(({ path }) => path === '/us/')
+  const { html } = built.find(({ path }) => path === '/usa/')
   const form = html.slice(html.indexOf('id="f-trade"'))
   for (const { label } of TRADES) assert.ok(form.includes(`<option>${label}</option>`), label)
 })
@@ -149,7 +158,7 @@ test('every US page shows the same date people and machines read, and links llms
 })
 
 test('the schema price is the price on the page, and only on services the retainer covers', () => {
-  const landing = built.find(({ path }) => path === '/us/')
+  const landing = built.find(({ path }) => path === '/usa/')
   const [, json] = landing.html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)
   const priced = JSON.parse(json)['@graph'].filter((node) => node.offers)
   assert.deepEqual(priced.map((node) => node.serviceType), ['Google Ads', 'Google Local Services Ads (LSA)', 'Meta ads'])

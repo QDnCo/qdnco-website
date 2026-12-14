@@ -4032,7 +4032,7 @@ const FAQS = [
   { q: "Do you handle CRM and lead routing as well as ads?",
     a: "Yes, when included in the agreed scope: lead capture, CRM routing, alerts and conversion tracking connect marketing to your team. Your team handles calls, buyer follow-up, site visits, negotiation and closing. We use their lead-quality feedback to improve campaigns." },
   { q: "Which areas do you serve?",
-    a: "Our published real estate experience is in Bengaluru, Mysore and Karnataka. We welcome India and Dubai enquiries, assessing each new market through local research before committing a campaign scope. Dubai is an expansion focus: we do not claim a Dubai office, local licence or delivered Dubai client results. In the United States we run Google and Meta ads for service businesses: see qdnco.com/us/." },
+    a: "Our published real estate experience is in Bengaluru, Mysore and Karnataka. We welcome India and Dubai enquiries, assessing each new market through local research before committing a campaign scope. Dubai is an expansion focus: we do not claim a Dubai office, local licence or delivered Dubai client results. In the United States we run Google and Meta ads for service businesses: see qdnco.com/usa/." },
   { q: "Do you charge extra for more ad creatives?",
     a: "No. Every performance package includes unlimited ad creatives as required by the agreed campaign scope, plus AI ad copy written against the research brief. When creatives fatigue or demand shifts, we regenerate more AI assets without a separate creative invoice. Studio production — professional shoot and edit, videographers, drone, UGC and IGC, motion graphics — remains a separate package, quoted per project and approved before commissioning. The ad reel shows the pipeline grade we can produce; the commercial offer is ad creatives as required by the agreed campaign scope, refreshed as needed." },
   { q: "How is this different from a traditional creative agency?",
@@ -4056,6 +4056,7 @@ function FAQSection() {
              fontSize: 'clamp(0.9rem, 1.1vw, 1.05rem)', lineHeight: 1.6, maxWidth: '62ch' },}, "Longer answers live in the"
               , ' '
           , React.createElement('a', { href: "guides/", style: { color: 'var(--accent)' },}, "guides"), " — including"  , ' '
+          , React.createElement('a', { href: "answers/what-is-real-estate-performance-marketing.html", style: { color: 'var(--accent)' },}, "what performance marketing for real estate developers involves"), ",", ' '
           , React.createElement('a', { href: "guides/ai-creative-volume-vs-traditional-agency.html", style: { color: 'var(--accent)' },}, "AI creative volume vs a traditional agency"      ), ",", ' '
           , React.createElement('a', { href: "guides/cost-per-qualified-lead-real-estate.html", style: { color: 'var(--accent)' },}, "real cost-per-qualified-lead benchmarks"  ), ",", ' '
           , React.createElement('a', { href: "guides/what-counts-as-a-qualified-lead.html", style: { color: 'var(--accent)' },}, "the written definition of a qualified lead"      ), ", and" , ' '
@@ -4425,7 +4426,7 @@ function CtaFooter() {
             , React.createElement('div', { className: "flex flex-wrap items-center justify-center gap-x-6 gap-y-2"     ,}
               , [['Privacy', 'legal/privacy.html'], ['Terms', 'legal/terms.html'],
                 ['Cookies', 'legal/cookies.html'], ['Disclaimer', 'legal/disclaimer.html'],
-                ['United States', '/us/'], ['Back to top', '#top']].map(([l, h]) => (
+                ['United States', '/usa/'], ['Back to top', '#top']].map(([l, h]) => (
                 React.createElement('a', { key: l, href: h, className: "font-body font-light transition-opacity hover:opacity-100"   ,
                    style: { color: 'rgba(var(--ink-rgb),0.66)', textDecoration: 'none', fontSize: 'var(--fs-micro)', minHeight: 28, display: 'inline-flex', alignItems: 'center' },}
                   , l
