@@ -15,7 +15,7 @@
   // Lead field -> answer label on the Vyostra lead. Vyostra reads name, phone,
   // project and budget from these labels into its own CRM columns.
   const VYOSTRA_LABELS = [
-    ['name', 'Name'], ['phone', 'Phone'], ['project', 'Project'], ['catchment', 'Market'],
+    ['name', 'Name'], ['phone', 'Phone'], ['email', 'Email'], ['project', 'Project'], ['catchment', 'Market'],
     ['budget', 'Budget'], ['role', 'Role'], ['service_name', 'Service'], ['quote', 'Quoted fee'],
     ['addons', 'Add-ons'], ['estimate', 'Estimate summary'], ['source', 'Source'],
     ['utm_source', 'UTM source'], ['utm_medium', 'UTM medium'], ['utm_campaign', 'UTM campaign'],
@@ -48,8 +48,18 @@
     }
   }
 
+  /**
+   * The sheet backend has no email column and drops fields it does not know, so an
+   * email address (US form) travels inside catchment, which it stores and emails.
+   */
+  function sheetLead(lead) {
+    if (!lead.email) return lead;
+    const market = String(lead.catchment || '').slice(0, 90);
+    return { ...lead, catchment: market + ' | Email: ' + String(lead.email).slice(0, 100) };
+  }
+
   function sendToSheet(fetcher, endpoint, lead, timeoutMs) {
-    const init = { headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(lead) };
+    const init = { headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(sheetLead(lead)) };
     return post(fetcher, endpoint, init, timeoutMs, (receipt) => {
       if (!receipt || receipt.ok !== true) throw new Error('receipt_unconfirmed');
       if (receipt.request_id && receipt.request_id !== lead.request_id) throw new Error('receipt_mismatch');

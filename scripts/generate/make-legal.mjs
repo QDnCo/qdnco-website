@@ -84,9 +84,10 @@ LLP is the entity that holds the registrations and enters into contracts.</p>
   <tr><th>Data</th><th>Where it comes from</th><th>Why</th></tr>
   <tr><td>Name</td><td>The enquiry form</td><td>To address you and to identify the enquiry</td></tr>
   <tr><td>Phone number</td><td>The enquiry form</td><td>To respond — this is the primary channel we reply on</td></tr>
+  <tr><td>Email address, business name and trade</td><td>The enquiry form on our USA pages</td><td>To respond to enquiries from the USA, which we do by email first</td></tr>
   <tr><td>Project name</td><td>The enquiry form</td><td>To research the project before the first call</td></tr>
   <tr><td>Catchment / location</td><td>The enquiry form</td><td>To assess the market before quoting</td></tr>
-  <tr><td>Indicative budget</td><td>The enquiry form</td><td>To judge whether we are the right fit</td></tr>
+  <tr><td>Indicative budget or current ad spend</td><td>The enquiry form</td><td>To judge whether we are the right fit</td></tr>
   <tr><td>Page the enquiry came from</td><td>Captured automatically on submit</td><td>To understand which part of the site prompted contact</td></tr>
   <tr><td>Anonymous usage data (pages viewed, device type, approximate city, how you arrived)</td><td>Google Analytics 4 cookies, see the <a href="cookies.html">Cookie Policy</a></td><td>To measure which pages are useful and which lead to enquiries</td></tr>
   <tr><td>Submission timestamp</td><td>Captured automatically on submit</td><td>Record-keeping and duplicate detection</td></tr>
@@ -97,13 +98,15 @@ identifiers, health information, or any other category treated as sensitive pers
 <h2>3. Legal basis</h2>
 <p>We process enquiry data on the basis of your <strong>consent</strong>, given when you submit the form,
 and for the <strong>legitimate purpose</strong> of responding to a business enquiry you initiated. Providing
-the data is voluntary; without a phone number we cannot reply.</p>
+the data is voluntary; without your contact details we cannot reply.</p>
 
 <h2>4. Who else sees it</h2>
 <p>Enquiry data is transmitted to and stored in <strong>Google Sheets</strong> and processed by
 <strong>Google Apps Script</strong>, and a notification is sent by <strong>Gmail</strong>, and site visits are measured by <strong>Google Analytics 4</strong> — all operated by
 Google LLC, acting as our processor. This may involve storage on servers outside India. We do not sell
-personal data, and we do not share it with any other third party except where we are legally compelled to.</p>
+personal data. Enquiry data is also sent to and stored in <strong>Vyostra</strong>, the CRM we use to follow up
+enquiries. Our team reads and processes enquiries in India. We do not share your data with any other third party
+except where we are legally compelled to.</p>
 <p>Client campaign data handled during an engagement is governed by the individual contract with that client,
 not by this policy.</p>
 
@@ -140,7 +143,7 @@ not by this policy.</p>
 </div>
 
 <h2>8. Security</h2>
-<p>Enquiry data is transmitted over HTTPS and stored in access-controlled Google accounts protected by
+<p>Enquiry data is transmitted over HTTPS and stored in our CRM and in access-controlled Google accounts protected by
 two-factor authentication. No transmission over the internet is completely secure, and we cannot guarantee
 absolute security; we can and do limit who has access.</p>
 
@@ -227,12 +230,15 @@ exclusive jurisdiction over any dispute arising from them.</p>
 <h2>2. What is stored locally</h2>
 <table>
   <tr><th>What</th><th>Type</th><th>Purpose</th><th>Lifetime</th></tr>
+  <tr><td>Region choice (<code>qd_region</code>)</td><td>First-party cookie</td>
+      <td>Remembers that you chose the India site from one of our USA pages, so you are not sent back</td><td>1 year</td></tr>
   <tr><td>Theme preference</td><td>Browser local storage</td>
       <td>Remembers whether you chose the light or dark version so it does not reset on every visit</td>
       <td>Until you clear site data</td></tr>
 </table>
-<p>This is stored by your browser on your own device. It is not a cookie, it is not sent to our server, and
-it identifies nothing about you.</p>
+<p>Both are stored by your browser on your own device, and neither identifies you. The region choice is a
+cookie, so your browser sends it to our server with each request. The theme preference is not a cookie and is
+not sent to our server.</p>
 
 <h2>3. Third-party services that load on this page</h2>
 <p>Some assets are served by third parties, and those requests necessarily reveal your IP address and browser
@@ -246,14 +252,14 @@ to them, as any web request does:</p>
 <p>Apart from Google Analytics 4, none of these is used by us to measure or profile visitors.</p>
 
 <h2>4. When you submit the enquiry form</h2>
-<p>Submitting the form sends the details you typed to our Google Apps Script endpoint. That is a deliberate
+<p>Submitting the form sends the details you typed to our Google Apps Script endpoint and to Vyostra, our CRM. That is a deliberate
 action by you, not passive tracking. What happens to that data is covered in the
 <a href="privacy.html">Privacy Policy</a>.</p>
 
 <h2>5. Controlling local storage</h2>
-<p>You can clear the stored theme preference at any time through your browser's "clear site data" or
+<p>You can clear the stored theme and region preferences at any time through your browser's "clear site data" or
 "clear browsing data" controls. The site will still work; it will simply follow your operating system's
-light or dark setting again.</p>
+light or dark setting again and forget the region you chose.</p>
 ` },
 
   { file: 'disclaimer.html', nav: 'Disclaimer', title: 'Disclaimer',
@@ -262,7 +268,8 @@ light or dark setting again.</p>
 <h2>1. Results are historical, not promised</h2>
 <p>Every figure published on this site — cost per lead, pipeline influenced, percentage of leads that were
 sales-ready, return on ad spend, ad spend under management — describes what actually happened on a specific
-past engagement, in that market, at that ticket size, with that budget, at that time.</p>
+past engagement, in that market, at that ticket size, with that budget, at that time. The exceptions are
+marked where they appear: figures published by other companies, illustrative samples, and calculator results.</p>
 <p><strong>Marketing results are not guaranteed and are not predictable in advance.</strong> They depend on
 factors outside our control: the product, the price, the location, the inventory, the sales team's response
 time, competitor activity, platform algorithm changes, interest rates and market sentiment. Nothing on this

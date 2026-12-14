@@ -4,7 +4,8 @@ The single reference for every UI change on qdnco.com. If a change needs somethi
 
 - Applies to: `site/` (production). Homepage and `/dubai/` (React, prerendered), the ~125 static secondary pages, and `/work/`.
 - Background research: [`docs/UI-AUDIT.md`](docs/UI-AUDIT.md), [`docs/SCROLLSTOP-DEEP-RESEARCH.md`](docs/SCROLLSTOP-DEEP-RESEARCH.md).
-- Last updated: 15 Oct 2026.
+- The US pages (`/us/...`) have their own look: see section 12.
+- Last updated: 12 Dec 2026.
 
 ---
 
@@ -456,3 +457,40 @@ The page mounts with `createRoot`, so React replaces the static HTML on load, bu
 | 2026-10-16 | Estimate card ships in violet; gold kept only as an opt-in `data-tone="gold"` | Owner chose violet after a side-by-side /design-review: one accent sitewide (1.2, 2.2), no serif (3.1) |
 | 2026-10-16 | Homepage pricing cards replaced by the marketing cost calculator; About gets the starter band instead of the calculator | Owner request: show exact price points; research favours ungated live pricing with fees, media and total shown separately |
 | 2026-10-16 | Calculator is lead-gated everywhere; per-volume tier table removed | Owner requirement: capture name and phone before any price is shown |
+
+---
+
+## 12. US pages (`/us/...`)
+
+The US pages share the logo and brand violet with the rest of the site and nothing else. They are light only, static, and need no React. Tokens and components live in `site/css/us.css`.
+
+**Idea.** A US street in daylight. Homeowners' searches sit over the houses, the trade's van is parked outside, and the same searches turn up further down as rows on a weekly lead sheet. The page shows the product (the sheet) and the price (the calculator) instead of describing them.
+
+**Why daylight.** 8 of the 12 competitors we could view open on a dark hero, and 9 of 12 use an orange, yellow, lime or gold accent (`docs/research/us/competitors.md`). A white page, violet and a drawn street keep us clear of both habits.
+
+| Token | Value | Use |
+|---|---|---|
+| `--ink` | `#1d1547` | Headings, body, strong rules, sheet border |
+| `--ink-2` | `#564d7c` | Secondary text |
+| `--violet` | `#5b32c8` | Links, main button, "Good", calculator result |
+| `--junk` | `#b3261e` | "Junk" and form errors only |
+| `--mist` / `--lilac` | `#f5f2fc` / `#e4dcfd` | Section band / sky, photo backdrop |
+
+**Type.** Archivo variable, self-hosted (`/assets/fonts/archivo-latin.woff2`). Headings 750 weight, 112% width, sentence case. Body 17px. Nothing below 14px.
+
+**Parts**
+
+- **Street scene** (`scripts/generate/us/scene.mjs`): one inline SVG. The trade picker changes the pins and van lettering with CSS `:has()`, so it works without JavaScript. Real estate gets a yard sign instead of a van.
+- **Lead sheet**: a real `<table>` that turns into cards under 760px. It always carries the stamp "Sample, not client data".
+- **Calculator**: starts from published US lead prices, names the source under the field, and always includes our own fee.
+- **Dropdowns** (`site/js/us-select.js`, `.dd`): the list is drawn in the site's style, and the real `<select>` stays underneath and holds the value. Touch screens keep their own picker. Works with arrows, Home, End, typing, Enter and Escape.
+- **Anything that opens** (FAQ, sources, month table, phone menu): a round lilac arrow button that turns violet when open.
+- **Rows** (`.rows`): name on the left, text on the right, hairlines between. Used instead of card grids.
+- **Month chart**: one color, two labeled bars, full table underneath.
+
+**Rules**
+
+- Every number is either in `content/us/benchmarks.mjs` with a source, linked to its source in the text, or labeled with the editorial policy's terms. `tests/us-pages.test.mjs` checks the labels.
+- The India and Dubai calculators ask for a name and phone before showing a price. The US page does not: the $5,000 fee is public and the calculator works out lead cost, not our quote. TODO(vinayak): confirm this exception.
+- US spelling, dollars, miles. No phone number and no link to Dubai. The India link stays small, in the footer.
+- Do not add badge strips, client counts, star ratings, stock photos of people in hard hats, or a US address.

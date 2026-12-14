@@ -46,7 +46,7 @@ export const ANSWERS = [
     topic: 'pricing',
     q: 'What does QDnCo charge?',
     short: 'Published pricing across all three commercial doors.',
-    a: 'QDnCo prices Meta/Google ad campaigns by the number of campaigns or projects and the agreed service scope. Media spend is separate and paid directly to the ad platforms. SEO, AI search visibility, landing pages and CRM automation are quoted separately. See your monthly fee in the marketing cost calculator: https://qdnco.com/tools/marketing-cost-calculator.html',
+    a: 'QDnCo prices Meta/Google ad campaigns by the number of campaigns or projects and the agreed service scope. Media spend is separate and paid directly to the ad platforms. SEO, AI search visibility, landing pages and CRM automation are quoted separately. For service businesses in the USA, Google and Meta ads retainers start at $5,000 a month: https://qdnco.com/us/ See your monthly fee in the marketing cost calculator: https://qdnco.com/tools/marketing-cost-calculator.html',
     body: [
       {
         h2: 'Why the price is published at all',
@@ -208,7 +208,7 @@ export const ANSWERS = [
       },
       {
         h2: 'What to fix if you cannot hit the window',
-        html: 'Usually routing, not effort. Leads arriving into a shared inbox, a spreadsheet or a WhatsApp group have no owner, and anything without an owner waits. A CRM that assigns on arrival and alerts a named person is the intervention that moves this number, and it is cheaper than the leads being wasted.',
+        html: 'Usually routing, not effort. Leads arriving into a shared inbox, a spreadsheet or a WhatsApp group have no owner, and anything without an owner waits. A CRM that assigns on arrival and alerts a named person is the intervention that moves this number, and it is cheaper than the leads being wasted. Leads that are never worked are the largest part of <a href="what-is-lead-leakage-in-real-estate.html">lead leakage</a>.',
       },
     ],
     related: ['why-are-my-leads-bad', 'real-estate-crm-lead-funnel-basics', 'what-counts-as-qualified-lead'],
@@ -268,7 +268,7 @@ export const ANSWERS = [
       },
       {
         h2: 'The three numbers that actually matter',
-        html: 'Cost per lead, cost per site visit, cost per booking. The first is easy to measure and easy to game. The third is hard to measure and impossible to game. Most reporting in this category stops at the first for exactly that reason.<br><br>If you track only one additional number this quarter, track cost per site visit. It is available inside your own sales process, it moves within weeks rather than quarters, and it catches lead-quality problems long before the booking data would.',
+        html: '<a href="what-is-cpl-in-real-estate.html">Cost per lead</a>, cost per site visit, cost per booking. The first is easy to measure and easy to game. The third is hard to measure and impossible to game. Most reporting in this category stops at the first for exactly that reason.<br><br>If you track only one additional number this quarter, track cost per site visit. It is available inside your own sales process, it moves within weeks rather than quarters, and it catches lead-quality problems long before the booking data would.',
       },
     ],
     related: ['what-is-sales-ready-percentage', 'how-many-leads-per-booking', 'minimum-budget-real-estate-marketing'],
@@ -649,7 +649,7 @@ export const ANSWERS = [
     body: [
       {
         h2: 'The four failure points, in order of how often they are the cause',
-        html: 'OL is not available here, so read this as a ranked list.|||LIST:<strong>Speed to first call.</strong> Median over 24 hours and nothing downstream can be assessed fairly. This is the most common cause and the least popular finding.;;<strong>Targeting or creative attracting the wrong buyer.</strong> Shows up as enquiries clustering below your entry price. Ours to fix.;;<strong>Optimisation event.</strong> If the campaign optimises for form fills rather than a CRM qualification event, the platform is finding form-fillers. Ours to fix, and it needs your CRM connected.;;<strong>Price or product.</strong> Contact rate good, site visits good, nobody books. At that point advertising is not the constraint and continuing to spend is the wrong move.',
+        html: 'OL is not available here, so read this as a ranked list.|||LIST:<strong>Speed to first call.</strong> Median over 24 hours and nothing downstream can be assessed fairly. This is the most common cause and the least popular finding, so check for <a href="what-is-lead-leakage-in-real-estate.html">lead leakage</a> first.;;<strong>Targeting or creative attracting the wrong buyer.</strong> Shows up as enquiries clustering below your entry price. Ours to fix.;;<strong>Optimisation event.</strong> If the campaign optimises for form fills rather than a CRM qualification event, the platform is finding form-fillers. Ours to fix, and it needs your CRM connected.;;<strong>Price or product.</strong> Contact rate good, site visits good, nobody books. At that point advertising is not the constraint and continuing to spend is the wrong move.',
       },
       {
         h2: 'The fourth one is the important one',
@@ -748,7 +748,7 @@ export const ANSWERS = [
       },
       {
         h2: 'What not to do first',
-        html: 'Do not raise the budget to compensate. A significant budget increase restarts learning, so you add an unstable phase on top of whatever the original problem was, and now you cannot tell them apart.|||Diagnose, then change one thing.',
+        html: 'Do not raise the budget to compensate. A significant budget increase restarts learning, so you add an unstable phase on top of whatever the original problem was, and now you cannot tell them apart.|||Diagnose, then change one thing. For what the number does and does not measure, see <a href="what-is-cpl-in-real-estate.html">what CPL is, and what a good one looks like</a>.',
       },
     ],
     related: ['how-long-to-test-a-campaign', 'how-many-creatives-should-a-launch-test', 'why-are-my-leads-bad'],
@@ -843,7 +843,7 @@ export const ANSWERS = [
       },
       {
         h2: 'Why the site is real-estate-first anyway',
-        html: 'Because that is where the delivered proof, the market research and the specialisation genuinely are, and a practice that claims every category equally is claiming none of them.|||If you are outside real estate and the process above is what you want, the conversation is worth having. Just do not buy it on the strength of a ₹266 cost per lead that came from a Bangalore apartment launch.',
+        html: 'Because that is where the delivered proof, the market research and the specialisation genuinely are, and a practice that claims every category equally is claiming none of them.|||If you are outside real estate and the process above is what you want, the conversation is worth having. Just do not buy it on the strength of a ₹266 cost per lead that came from a Bangalore apartment launch.|||In the United States we have worked for electrical and pest control companies, and we offer the same to plumbing, HVAC and roofing companies. That offer has its own prices and pages at <a href="/us/">QDnCo USA</a>.',
       },
     ],
     related: ['who-is-v-sai-kavshik', 'what-is-phase-0', 'how-to-choose-real-estate-agency'],
