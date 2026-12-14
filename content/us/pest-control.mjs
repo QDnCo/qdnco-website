@@ -1,10 +1,10 @@
-/* Copy for https://qdnco.com/us/pest-control-marketing/ */
+/* Copy for https://qdnco.com/usa/pest-control-marketing/ */
 
 const COALMARCH = 'https://coalmarch.com/public_files/coalmarch-2025-dev/2025-12/2026-Marketing-Benchmark-Report.pdf'
 
 export const PAGE = {
   id: 'pest',
-  path: '/us/pest-control-marketing/',
+  path: '/usa/pest-control-marketing/',
   crumb: 'Pest control',
   title: 'Pest Control Marketing Agency: Ads, SEO & Leads | QDnCo',
   description: 'Google, Local Services (LSA) and Meta ads for pest control companies in the USA from $5,000 a month, planned around seasons. Local SEO and websites cost extra.',

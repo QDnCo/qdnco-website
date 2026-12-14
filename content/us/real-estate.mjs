@@ -1,11 +1,11 @@
-/* Copy for https://qdnco.com/us/real-estate-developer-marketing/ */
+/* Copy for https://qdnco.com/usa/real-estate-developer-marketing/ */
 
 const GOOGLE_HOUSING = 'https://support.google.com/adspolicy/answer/143465?hl=en'
 const META_HOUSING = 'https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/special-ad-category'
 
 export const PAGE = {
   id: 'realestate',
-  path: '/us/real-estate-developer-marketing/',
+  path: '/usa/real-estate-developer-marketing/',
   crumb: 'Real estate developers',
   title: 'Real Estate Developer Marketing Agency, USA | QDnCo',
   description: 'Google and Meta ads for real estate developers, home builders and brokerages in the USA from $5,000 a month. Project pages and websites are priced separately.',

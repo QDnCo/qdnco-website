@@ -159,7 +159,7 @@ export const PROJECTS = [
       { v: 'Devanahalli', k: 'airport corridor' },
       { v: 'Investor-led', k: 'demand profile' },
     ],
-    lede: 'North Bangalore is the most investor-weighted catchment in the city, and that single fact rewrites the advertising argument.',
+    lede: '<a href="../areas/north-bangalore.html">North Bangalore</a> is the most investor-weighted catchment in the city, and that single fact rewrites the advertising argument.',
     result: null,
     body: [
       {
@@ -195,7 +195,7 @@ export const PROJECTS = [
     body: [
       {
         h2: 'The location is the argument',
-        html: 'Opposite Nagasandra Metro and opposite IKEA. In West and North-West Bangalore, walking-minutes-to-metro outperforms amenity lists reliably enough that it earns the headline rather than a supporting line.|||The creative lock the client set was a single instruction — make Tumkur Road bold — and it was the correct one. Corridor recognition does more work here than the project name.',
+        html: 'Opposite Nagasandra Metro and opposite IKEA. In <a href="../areas/west-bangalore.html">West and North-West Bangalore</a>, walking-minutes-to-metro outperforms amenity lists reliably enough that it earns the headline rather than a supporting line.|||The creative lock the client set was a single instruction — make Tumkur Road bold — and it was the correct one. Corridor recognition does more work here than the project name.',
       },
       {
         h2: 'What we fixed that was not advertising',
@@ -227,7 +227,7 @@ export const PROJECTS = [
       { v: 'NH-44', k: 'airport corridor' },
       { v: 'Registered', k: 'RERA, on-image' },
     ],
-    lede: 'A North Bangalore launch from a developer whose name is an asset — which is less common in this market than you would expect, and changes the creative approach entirely.',
+    lede: 'A <a href="../areas/north-bangalore.html">North Bangalore launch</a> from a developer whose name is an asset — which is less common in this market than you would expect, and changes the creative approach entirely.',
     result: null,
     body: [
       {
@@ -273,7 +273,7 @@ export const PROJECTS = [
       },
       {
         h2: 'Landmark over locality',
-        html: 'The anchor in the creative is a named landmark on the road rather than the locality name. In South Bangalore, where several launches compete for an overlapping audience in the same month, the landmark is what a buyer can place instantly; the locality name is what every competitor is also saying.',
+        html: 'The anchor in the creative is a named landmark on the road rather than the locality name. In <a href="../areas/south-bangalore.html">South Bangalore</a>, where several launches compete for an overlapping audience in the same month, the landmark is what a buyer can place instantly; the locality name is what every competitor is also saying.',
       },
       {
         h2: 'Possession dates are not marketing copy',
@@ -309,7 +309,7 @@ export const PROJECTS = [
       },
       {
         h2: 'The East Bangalore constraint',
-        html: 'Whitefield is the most commute-decided catchment in the city. A project twenty minutes further out is in a different market, not a slightly worse one, so the catchment is drawn tightly and geography does real work in the qualification standard.|||It is also where search budgets die: rental, resale and PG queries surround every property term here, and the negative keyword list has to be built before launch rather than after the first invoice.',
+        html: 'Whitefield is the most commute-decided catchment in the city. A project twenty minutes further out is in a different market, not a slightly worse one, so the catchment is drawn tightly and geography does real work in the qualification standard. How East Bangalore buyers compare with the rest of the city is on our <a href="../areas/east-bangalore.html">East Bangalore</a> page.|||It is also where search budgets die: rental, resale and PG queries surround every property term here, and the negative keyword list has to be built before launch rather than after the first invoice.',
       },
     ],
   },

@@ -49,7 +49,7 @@ const country = option('country', 'US').toUpperCase()
 createServer((request, response) => {
   const url = new URL(request.url ?? '/', `http://${request.headers.host ?? 'localhost'}`)
   if (opensUsPage({ method: request.method ?? 'GET', path: url.pathname, country, headers: request.headers, ownOrigin: url.origin })) {
-    response.writeHead(302, { Location: `/us/${url.search}`, 'Cache-Control': 'private, no-store' })
+    response.writeHead(302, { Location: `/usa/${url.search}`, 'Cache-Control': 'private, no-store' })
     response.end()
     return
   }

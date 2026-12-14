@@ -1,11 +1,11 @@
-/* Copy for https://qdnco.com/us/electrician-marketing/ */
+/* Copy for https://qdnco.com/usa/electrician-marketing/ */
 
 const SEARCH_DATA = 'https://searchlightdigital.io/what-is-a-good-cost-per-lead-for-hvac-google-ads/'
 const LSA_DATA = 'https://searchlightdigital.io/google-local-service-ads-cost-per-lead/'
 
 export const PAGE = {
   id: 'electrical',
-  path: '/us/electrician-marketing/',
+  path: '/usa/electrician-marketing/',
   crumb: 'Electrical',
   title: 'Electrician Marketing Agency: Google Ads & SEO | QDnCo',
   description: 'Google, Local Services (LSA) and Meta ads for USA electrical contractors from $5,000 a month: panels, EV chargers, generators. SEO and websites cost extra.',

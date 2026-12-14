@@ -16,7 +16,7 @@ function hero(page, trade) {
 ${breadcrumb(page)}
 <h1><span class="kicker">${page.kicker}</span> ${page.headline}</h1>
 <p class="lead">${page.lead}</p>
-<div class="acts"><a class="btn btn-main" href="#plan">Get a written plan for my area</a><a class="btn btn-line" href="/us/#pricing">See what $5,000 covers</a></div>
+<div class="acts"><a class="btn btn-main" href="#plan">Get a written plan for my area</a><a class="btn btn-line" href="/usa/#pricing">See what $5,000 covers</a></div>
 </div></div>
 <div class="scene-box solo">${renderScene([trade])}</div></section>`
 }
@@ -36,7 +36,7 @@ function coveredAds(tradeId) {
 /** @param {string} tradeId @returns {string} */
 function priceSection(tradeId) {
   return `<section class="band price price-slim"><div class="in split"><div><h2>From ${money(MONTHLY_FEE)} a month</h2></div>
-<div><p class="lead">That covers ${coveredAds(tradeId)}, from research to the weekly lead sheet. Landing pages, websites and local search cost extra. Ad spend goes on your own card. The first agreement is four months, then 30 days’ notice from either side.</p><div class="acts"><a class="btn btn-line" href="/us/#pricing">See everything it covers</a><a class="btn btn-line" href="/us/work/">See our work</a></div></div></div></section>`
+<div><p class="lead">That covers ${coveredAds(tradeId)}, from research to the weekly lead sheet. Landing pages, websites and local search cost extra. Ad spend goes on your own card. The first agreement is four months, then 30 days’ notice from either side.</p><div class="acts"><a class="btn btn-line" href="/usa/#pricing">See everything it covers</a><a class="btn btn-line" href="/usa/work/">See our work</a></div></div></div></section>`
 }
 
 /** @param {[string,string][]} faq @param {string} heading @returns {string} */

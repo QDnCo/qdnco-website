@@ -66,7 +66,7 @@
   /** @param {string} pathname @returns {'Dubai' | 'US' | 'India'} */
   function contentGroup(pathname) {
     if (pathname.indexOf('/dubai/') === 0) return 'Dubai';
-    if (pathname.indexOf('/us/') === 0) return 'US';
+    if (pathname.indexOf('/usa/') === 0) return 'US';
     return 'India';
   }
 

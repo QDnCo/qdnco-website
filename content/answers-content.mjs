@@ -46,7 +46,7 @@ export const ANSWERS = [
     topic: 'pricing',
     q: 'What does QDnCo charge?',
     short: 'Published pricing across all three commercial doors.',
-    a: 'QDnCo prices Meta/Google ad campaigns by the number of campaigns or projects and the agreed service scope. Media spend is separate and paid directly to the ad platforms. SEO, AI search visibility, landing pages and CRM automation are quoted separately. For service businesses in the USA, Google and Meta ads retainers start at $5,000 a month: https://qdnco.com/us/ See your monthly fee in the marketing cost calculator: https://qdnco.com/tools/marketing-cost-calculator.html',
+    a: 'QDnCo prices Meta/Google ad campaigns by the number of campaigns or projects and the agreed service scope. Media spend is separate and paid directly to the ad platforms. SEO, AI search visibility, landing pages and CRM automation are quoted separately. For service businesses in the USA, Google and Meta ads retainers start at $5,000 a month: https://qdnco.com/usa/ See your monthly fee in the marketing cost calculator: https://qdnco.com/tools/marketing-cost-calculator.html',
     body: [
       {
         h2: 'Why the price is published at all',
@@ -264,7 +264,7 @@ export const ANSWERS = [
     body: [
       {
         h2: 'What moves the number',
-        html: 'Ticket size moves it most. A ₹45 lakh plot and a ₹3 crore villa are not competing for the same buyer or the same auction, and the villa will cost several times more per lead while being worth several times more per booking.<br><br>Catchment competitiveness moves it next. North and East Bangalore corridors during launch season carry more advertisers bidding for the same audience than a Mysore plotted development does, and the auction prices accordingly. Tier-2 Karnataka has run at roughly half the Bangalore cost per lead in delivered work.',
+        html: 'Ticket size moves it most. A ₹45 lakh plot and a ₹3 crore villa are not competing for the same buyer or the same auction, and the villa will cost several times more per lead while being worth several times more per booking.<br><br>Catchment competitiveness moves it next. <a href="../areas/north-bangalore.html">North</a> and <a href="../areas/east-bangalore.html">East Bangalore</a> corridors during launch season carry more advertisers bidding for the same audience than a Mysore plotted development does, and the auction prices accordingly. Tier-2 Karnataka has run at roughly half the Bangalore cost per lead in delivered work (owner-reported).',
       },
       {
         h2: 'The three numbers that actually matter',
@@ -531,11 +531,15 @@ export const ANSWERS = [
     topic: 'geo',
     q: 'How does marketing differ across Bangalore\'s catchments?',
     short: 'Four corridors, four different buyers.',
-    a: 'The corridors buy differently and the campaigns should not be identical. North Bangalore around Devanahalli and the airport corridor is investor-heavy and infrastructure-led. East around Whitefield and Budigere Cross is IT-employment-led with a large ready-to-move audience. West around Yeshwanthpur and the metro line is end-user and price-sensitive. South is mixed and the most competitive auction in the city. Mysore and Tier-2 Karnataka is plot-dominant and has run at roughly half the Bangalore cost per lead.',
+    a: 'The corridors buy differently and the campaigns should not be identical. North Bangalore around Devanahalli and the airport corridor is investor-heavy and infrastructure-led. East around Whitefield and Budigere Cross is IT-employment-led with a large ready-to-move audience. West around Yeshwanthpur and the metro line is end-user and price-sensitive. South is mixed and the most competitive auction in the city. Mysore and Tier-2 Karnataka is plot-dominant and has run at roughly half the Bangalore cost per lead in our own campaigns (owner-reported), against a slower sales cycle.',
     body: [
       {
         h2: 'What actually changes between them',
         html: 'The argument changes, not the mechanics. North responds to connectivity and appreciation; East responds to commute and school access; West responds to value and metro proximity; Tier-2 responds to plot economics and clear title.<br><br>Language mix changes too. Kannada and English split-testing is worth running in most catchments and matters more outside the central IT corridors, where the assumption that everyone reads English advertising quietly costs reach.',
+      },
+      {
+        h2: 'Which page covers your corridor',
+        html: '<div class="tablewrap"><table><tr><th>Corridor</th><th>Main areas</th><th>What buyers respond to</th><th>Read more</th></tr><tr><td>North</td><td>Hebbal, Yelahanka, Devanahalli, Thanisandra</td><td>Airport connectivity, infrastructure, appreciation</td><td><a href="../areas/north-bangalore.html">North Bangalore</a></td></tr><tr><td>East</td><td>Whitefield, Budigere Cross, Varthur, Sarjapur Road</td><td>Commute to tech parks, schools, ready-to-move options</td><td><a href="../areas/east-bangalore.html">East Bangalore</a></td></tr><tr><td>South</td><td>Kanakapura Road, Bannerghatta Road, Electronic City, JP Nagar</td><td>Landmarks, schools, and standing out among many competing launches</td><td><a href="../areas/south-bangalore.html">South Bangalore</a></td></tr><tr><td>West</td><td>Yeshwanthpur, Tumkur Road, Rajajinagar</td><td>Value, walking minutes to the metro</td><td><a href="../areas/west-bangalore.html">West Bangalore</a></td></tr><tr><td>Mysore and Tier-2</td><td>Mysore and other Karnataka towns</td><td>Plot economics, clear title, approvals</td><td><a href="../areas/mysore.html">Mysore</a> · <a href="../areas/karnataka-tier-2.html">Karnataka tier-2</a></td></tr></table></div><br>Each corridor page covers who buys there, the argument that works, why leads cost what they do, and the language and targeting notes for that catchment.',
       },
       {
         h2: 'Why the catchment belongs in the qualification rule',
@@ -843,7 +847,7 @@ export const ANSWERS = [
       },
       {
         h2: 'Why the site is real-estate-first anyway',
-        html: 'Because that is where the delivered proof, the market research and the specialisation genuinely are, and a practice that claims every category equally is claiming none of them.|||If you are outside real estate and the process above is what you want, the conversation is worth having. Just do not buy it on the strength of a ₹266 cost per lead that came from a Bangalore apartment launch.|||In the United States we have worked for electrical and pest control companies, and we offer the same to plumbing, HVAC and roofing companies. That offer has its own prices and pages at <a href="/us/">QDnCo USA</a>.',
+        html: 'Because that is where the delivered proof, the market research and the specialisation genuinely are, and a practice that claims every category equally is claiming none of them.|||If you are outside real estate and the process above is what you want, the conversation is worth having. Just do not buy it on the strength of a ₹266 cost per lead that came from a Bangalore apartment launch.|||In the United States we have worked for electrical and pest control companies, and we offer the same to plumbing, HVAC and roofing companies. That offer has its own prices and pages at <a href="/usa/">QDnCo USA</a>.',
       },
     ],
     related: ['who-is-v-sai-kavshik', 'what-is-phase-0', 'how-to-choose-real-estate-agency'],
