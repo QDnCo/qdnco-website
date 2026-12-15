@@ -96,6 +96,7 @@ const tail = () => `
         <a href="../legal/privacy.html">Privacy</a>
         <a href="../legal/disclaimer.html">Disclaimer</a>
       </nav>
+      <nav aria-label="Services"><a href="../services/"><strong>Services</strong></a><a href="../services/real-estate-marketing-agency-bangalore/">Real estate marketing agency in Bangalore</a><a href="../services/real-estate-lead-generation-agency/">Real estate lead generation</a><a href="../services/plotted-development-marketing-agency/">Plotted development marketing</a><a href="../services/nri-real-estate-marketing-agency/">NRI real estate marketing</a><a href="../services/luxury-real-estate-marketing-agency/">Luxury real estate marketing</a><a href="../services/real-estate-marketing-agency-chennai/">Real estate marketing in Chennai</a><a href="../services/meta-ads-real-estate-bangalore/">Meta ads for real estate</a><a href="../services/google-ads-real-estate/">Google Ads for real estate</a><a href="../services/real-estate-project-launch-marketing/">Project launch marketing</a></nav>
       <p>${BRAND} &middot; Bangalore, Karnataka, India &middot;
          <a href="mailto:${EMAIL}">${EMAIL}</a> &middot; <a href="tel:${TEL}">${PHONE}</a></p>
       <p>&copy; ${UPDATED.slice(0, 4)} ${BRAND} All rights reserved. Figures are past results, not forecasts &mdash;

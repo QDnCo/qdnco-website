@@ -160,6 +160,7 @@ export const tail = (depth = '..') => `
         <a href="${depth}/legal/privacy.html">Privacy</a>
         <a href="${depth}/legal/disclaimer.html">Disclaimer</a>
       </nav>
+      <nav aria-label="Services"><a href="${depth}/services/"><strong>Services</strong></a><a href="${depth}/services/real-estate-marketing-agency-bangalore/">Real estate marketing agency in Bangalore</a><a href="${depth}/services/real-estate-lead-generation-agency/">Real estate lead generation</a><a href="${depth}/services/plotted-development-marketing-agency/">Plotted development marketing</a><a href="${depth}/services/nri-real-estate-marketing-agency/">NRI real estate marketing</a><a href="${depth}/services/luxury-real-estate-marketing-agency/">Luxury real estate marketing</a><a href="${depth}/services/real-estate-marketing-agency-chennai/">Real estate marketing in Chennai</a><a href="${depth}/services/meta-ads-real-estate-bangalore/">Meta ads for real estate</a><a href="${depth}/services/google-ads-real-estate/">Google Ads for real estate</a><a href="${depth}/services/real-estate-project-launch-marketing/">Project launch marketing</a></nav>
       <p>${BRAND} &middot; Bangalore, Karnataka, India &middot;
          <a href="mailto:${EMAIL}">${EMAIL}</a> &middot; <a href="tel:${TEL}">${PHONE}</a></p>
       <nav aria-label="QDnCo social profiles"><a href="https://www.facebook.com/profile.php?id=61583765303879" rel="me">Facebook</a><a href="https://www.instagram.com/qdnco.official/" rel="me">Instagram</a></nav>
