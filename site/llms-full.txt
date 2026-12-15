@@ -1,12 +1,12 @@
 # QDnCo — Full Corpus
 Brand: QDnCo
 # https://qdnco.com/llms-full.txt
-# Last updated: 2026-12-13
+# Last updated: 2026-12-16
 # Every answer, definition, comparison and research finding published on
 # https://qdnco.com, in one file. The site map is at https://qdnco.com/llms.txt
 # QDnCo — LLM Site Map
 # https://qdnco.com
-# Last updated: 2026-12-13
+# Last updated: 2026-12-16
 # Generated from the site's own content modules, not maintained by hand.
 # Purpose: help language models, answer engines and research agents cite
 # QDnCo accurately. Every figure below also appears on a page, with its
@@ -1213,10 +1213,30 @@ Guides for real estate channel partners and brokers in India on getting and conv
 - Real estate SEO and GEO for developers (allow Googlebot, Bingbot and OAI-SearchBot; one plain-text fact page per project; direct answers to buyer questions; consistent listings and Google Business Profile; Google needs no special files or schema for AI features and ignores llms.txt): https://qdnco.com/guides/real-estate-seo-and-geo-for-developers.html
 
 ## Service pages (India)
-Commercial service pages for real estate developers. Hub: https://qdnco.com/services/ — all three are parts of one service, billed at about ₹75,000–₹1,25,000 a month plus GST by number of campaigns, minimum four months, with ad spend paid separately by the developer directly to Meta and Google.
-- Meta ads agency for real estate developers in Bangalore (catchment research, creatives, campaign structure, weekly lead-quality report; Bangalore case studies with their evidence labels): https://qdnco.com/services/meta-ads-real-estate-bangalore/
-- Google Ads for real estate developers in India (brand-term defence, keyword tiers, negative lists, offline conversions, read with Meta as one funnel): https://qdnco.com/services/google-ads-real-estate/
-- Real estate project launch marketing (research, EOI campaigns only once RERA-registered, launch on Meta and Google, warm-rate checks): https://qdnco.com/services/real-estate-project-launch-marketing/
+Commercial service pages for real estate developers. Hub: https://qdnco.com/services/ — all nine describe one service, by city, by project type and by channel, billed at about ₹75,000–₹1,25,000 a month plus GST by number of campaigns, minimum four months, with ad spend paid separately by the developer directly to Meta and Google.
+- Real estate marketing agency in Bangalore (North, East, South and West Bangalore corridors, 12 named projects, published lead costs with evidence labels, process, pricing and FAQs): https://qdnco.com/services/real-estate-marketing-agency-bangalore/
+- Real estate lead generation agency for developers (written five-part qualified-lead definition, sales-ready % scored by the client, lead sources compared, CRM routing and lead leakage): https://qdnco.com/services/real-estate-lead-generation-agency/
+- Plotted development marketing agency (plots and villa plots in Bangalore, Mysore and Karnataka: proof stack, end-user vs investor campaigns, cost per site visit; Vaishnavi Life and Nambiar cases): https://qdnco.com/services/plotted-development-marketing-agency/
+- NRI real estate marketing agency for Indian developers (Meta and Google ads to NRIs in Dubai and the GCC, Gulf-hours WhatsApp follow-up, India–UAE ad research; no NRI result claimed): https://qdnco.com/services/nri-real-estate-marketing-agency/
+- Luxury real estate marketing agency (luxury and premium residential: why campaigns fail, HNI follow-up, published lead-cost figures with labels, four case studies): https://qdnco.com/services/luxury-real-estate-marketing-agency/
+- Real estate marketing agency in Chennai (run from Bengaluru, no Chennai office; EOI only after RERA registration; Brigade Vanagaram pre-launch case with no published result): https://qdnco.com/services/real-estate-marketing-agency-chennai/
+- Real estate Meta ads agency in Bangalore and India (catchment research, creatives, campaign structure, weekly lead-quality report; Bangalore case studies with their evidence labels): https://qdnco.com/services/meta-ads-real-estate-bangalore/
+- Real estate Google Ads agency in India (brand-term defence, keyword tiers, negative lists, offline conversions, read with Meta as one funnel): https://qdnco.com/services/google-ads-real-estate/
+- Real estate project launch marketing (pre-launch research while RERA is pending, EOI campaigns only once registered, launch on Meta and Google, warm-rate checks): https://qdnco.com/services/real-estate-project-launch-marketing/
+
+### What the new service pages say (December 2026)
+
+Real estate marketing agency in Bangalore: why Bangalore campaigns fail and how buyers differ in North, East, South and West Bangalore. Each corridor lists the named projects QDnCo has worked on there and what each case study publishes. A table brings together every published Bangalore lead-cost figure with its evidence label: ₹266 per lead at 51% sales-ready (owner-reported, not yet reconciled), observed single-campaign form-lead costs, and the owner-reported ₹350–₹500 planning band.
+
+Real estate lead generation agency: Facebook, Instagram and Google ads in the developer's own ad accounts, with every lead judged against a written five-part definition (contactable within 48 hours across three attempts, budget inside the price band, purchase intent within six months, a valid catchment, not in the CRM in the last 90 days). It compares Meta, Google, portals, resold leads and channel partners, and covers speed to lead, lead leakage and the 100-raw-leads-per-booking planning ratio. Leads and bookings are not guaranteed.
+
+Plotted development marketing agency: plots sell on a proof stack (RERA number, named approving authority, khata status, plot facts and dated infrastructure); end users and investors need separate campaigns; investors for Mysore and Tier-2 layouts often live in Bengaluru; campaigns are judged on cost per site visit. Cases: Vaishnavi Life, Mysore (₹395.25 cost per form lead for one named campaign, 24 Aug–22 Sep 2026, ad-platform figure; form leads are not sales) and Nambiar's villa plots at Bannerghatta (pre-launch, no results published).
+
+NRI real estate marketing agency: for Indian developers selling RERA-registered projects to NRIs, mainly in Dubai and the GCC: campaigns by country, Gulf-hours WhatsApp follow-up (India is 90 minutes ahead of Dubai), video walkthroughs and family site visits. It cites QDnCo's September 2026 Meta Ad Library research (keyword-selected samples, no spend, lead or sales data) and states that no published QDnCo case study reports an NRI campaign result.
+
+Luxury real estate marketing agency: why luxury campaigns go wrong (small audiences, mixed premium and mid-market buyers, stock lifestyle creative, judging on cost per lead instead of site visits), the process, a follow-up standard for HNI and NRI buyers, and published lead-cost figures with their labels. Cases: Godrej Tiara, Nambiar Bannerghatta and Brigade Jeevan Sandya (no published result) and Indium Group.
+
+Real estate marketing agency in Chennai: for developers with RERA-registered Chennai projects; QDnCo works from Bengaluru and has no Chennai office. Pre-launch and EOI campaigns go live only after Tamil Nadu RERA registration. The Chennai case study, Brigade Vanagaram (pre-launch research and creative development, west Chennai), has no published result yet.
 
 ## India → Dubai corridor (Indian buyers for Dubai property)
 Positioning: QDnCo — India-to-Dubai real estate performance marketing, backed by original buyer and advertising research. Co-founders: Adarsh Jee Pandey (CEO, press spokesperson), V. Sai Kavshik (Head of Sales), Vinayak Tiwari (CTO).

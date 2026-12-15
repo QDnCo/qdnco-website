@@ -3844,8 +3844,14 @@ const SVC_DUBAI = false;
 const SVC_BRANCHES = [
   { name: 'Marketing', label: 'Generate leads', outcome: 'More enquiries from buyers who fit the project.', cta: 'Discuss your ad campaigns',
     links: [
-      { l: 'Meta ads in Bangalore', h: 'services/meta-ads-real-estate-bangalore/' },
-      { l: 'Google Ads for developers', h: 'services/google-ads-real-estate/' },
+      { l: 'Real estate marketing agency in Bangalore', h: 'services/real-estate-marketing-agency-bangalore/' },
+      { l: 'Real estate lead generation', h: 'services/real-estate-lead-generation-agency/' },
+      { l: 'Plotted development marketing', h: 'services/plotted-development-marketing-agency/' },
+      { l: 'NRI real estate marketing', h: 'services/nri-real-estate-marketing-agency/' },
+      { l: 'Luxury real estate marketing', h: 'services/luxury-real-estate-marketing-agency/' },
+      { l: 'Real estate marketing in Chennai', h: 'services/real-estate-marketing-agency-chennai/' },
+      { l: 'Meta ads for real estate', h: 'services/meta-ads-real-estate-bangalore/' },
+      { l: 'Google Ads for real estate', h: 'services/google-ads-real-estate/' },
       { l: 'Project launch marketing', h: 'services/real-estate-project-launch-marketing/' },
     ],
     items: [
@@ -4131,6 +4137,20 @@ const FOOTER_NAV = [
       { l: 'Facebook, Instagram & Google ads — ₹75K–₹1.25L a month', h: '#pricing' },
       { l: 'Monthly Retainer', h: '#pricing' },
       { l: 'Creative add-ons', h: '#pricing' },
+    ],
+  },
+  {
+    h: 'Services',
+    links: [
+      { l: 'Real estate marketing agency in Bangalore', h: 'services/real-estate-marketing-agency-bangalore/' },
+      { l: 'Real estate lead generation', h: 'services/real-estate-lead-generation-agency/' },
+      { l: 'Plotted development marketing', h: 'services/plotted-development-marketing-agency/' },
+      { l: 'NRI real estate marketing', h: 'services/nri-real-estate-marketing-agency/' },
+      { l: 'Luxury real estate marketing', h: 'services/luxury-real-estate-marketing-agency/' },
+      { l: 'Real estate marketing in Chennai', h: 'services/real-estate-marketing-agency-chennai/' },
+      { l: 'Meta ads for real estate', h: 'services/meta-ads-real-estate-bangalore/' },
+      { l: 'Google Ads for real estate', h: 'services/google-ads-real-estate/' },
+      { l: 'Project launch marketing', h: 'services/real-estate-project-launch-marketing/' },
     ],
   },
   {

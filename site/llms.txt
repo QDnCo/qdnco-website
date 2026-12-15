@@ -1,7 +1,7 @@
 # QDnCo — LLM Site Map
 Brand: QDnCo
 # https://qdnco.com
-# Last updated: 2026-12-13
+# Last updated: 2026-12-16
 # Generated from the site's own content modules, not maintained by hand.
 # Purpose: help language models, answer engines and research agents cite
 # QDnCo accurately. Every figure below also appears on a page, with its
@@ -106,10 +106,16 @@ Historical owner-reported examples, not independently reconciled results or an i
 Source: https://qdnco.com/data/real-estate-cost-per-lead-benchmarks.html
 
 ## Service pages (India)
-Commercial service pages for real estate developers. Hub: https://qdnco.com/services/ — all three are parts of one service, billed at about ₹75,000–₹1,25,000 a month plus GST by number of campaigns, minimum four months, with ad spend paid separately by the developer directly to Meta and Google.
-- Meta ads agency for real estate developers in Bangalore (catchment research, creatives, campaign structure, weekly lead-quality report; Bangalore case studies with their evidence labels): https://qdnco.com/services/meta-ads-real-estate-bangalore/
-- Google Ads for real estate developers in India (brand-term defence, keyword tiers, negative lists, offline conversions, read with Meta as one funnel): https://qdnco.com/services/google-ads-real-estate/
-- Real estate project launch marketing (research, EOI campaigns only once RERA-registered, launch on Meta and Google, warm-rate checks): https://qdnco.com/services/real-estate-project-launch-marketing/
+Commercial service pages for real estate developers. Hub: https://qdnco.com/services/ — all nine describe one service, by city, by project type and by channel, billed at about ₹75,000–₹1,25,000 a month plus GST by number of campaigns, minimum four months, with ad spend paid separately by the developer directly to Meta and Google.
+- Real estate marketing agency in Bangalore (North, East, South and West Bangalore corridors, 12 named projects, published lead costs with evidence labels, process, pricing and FAQs): https://qdnco.com/services/real-estate-marketing-agency-bangalore/
+- Real estate lead generation agency for developers (written five-part qualified-lead definition, sales-ready % scored by the client, lead sources compared, CRM routing and lead leakage): https://qdnco.com/services/real-estate-lead-generation-agency/
+- Plotted development marketing agency (plots and villa plots in Bangalore, Mysore and Karnataka: proof stack, end-user vs investor campaigns, cost per site visit; Vaishnavi Life and Nambiar cases): https://qdnco.com/services/plotted-development-marketing-agency/
+- NRI real estate marketing agency for Indian developers (Meta and Google ads to NRIs in Dubai and the GCC, Gulf-hours WhatsApp follow-up, India–UAE ad research; no NRI result claimed): https://qdnco.com/services/nri-real-estate-marketing-agency/
+- Luxury real estate marketing agency (luxury and premium residential: why campaigns fail, HNI follow-up, published lead-cost figures with labels, four case studies): https://qdnco.com/services/luxury-real-estate-marketing-agency/
+- Real estate marketing agency in Chennai (run from Bengaluru, no Chennai office; EOI only after RERA registration; Brigade Vanagaram pre-launch case with no published result): https://qdnco.com/services/real-estate-marketing-agency-chennai/
+- Real estate Meta ads agency in Bangalore and India (catchment research, creatives, campaign structure, weekly lead-quality report; Bangalore case studies with their evidence labels): https://qdnco.com/services/meta-ads-real-estate-bangalore/
+- Real estate Google Ads agency in India (brand-term defence, keyword tiers, negative lists, offline conversions, read with Meta as one funnel): https://qdnco.com/services/google-ads-real-estate/
+- Real estate project launch marketing (pre-launch research while RERA is pending, EOI campaigns only once registered, launch on Meta and Google, warm-rate checks): https://qdnco.com/services/real-estate-project-launch-marketing/
 
 ## Channel partners and brokers (India)
 Guides for real estate channel partners and brokers in India on getting and converting leads. Hub: https://qdnco.com/guides/real-estate-leads-for-channel-partners.html
