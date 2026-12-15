@@ -762,9 +762,9 @@ const HERO_LIGHT_STATS = [
    HERO_COPY is the single source for every word both heroes show. The two
    themes keep their own layout, but a claim that differs by theme is a claim
    nobody can rely on — so neither hero carries copy of its own. */
-const HERO_LIGHT_WORDS = ['Built', 'For', 'Developers'];
+const HERO_LIGHT_WORDS = ['Real Estate', 'Marketing Agency', 'In Bangalore'];
 const HERO_COPY = {
-  eyebrow: 'Real estate marketing for property developers',
+  eyebrow: 'For property developers across India',
   headline: HERO_LIGHT_WORDS.join(' '),
   sub: 'Facebook, Instagram and Google ads for real estate developers, measured on the leads your sales team actually wants to call, not on form fills.',
   primary: 'Get my free plan',
@@ -810,7 +810,6 @@ function HeroLight() {
           , React.createElement(motion.p, { custom: 1, variants: fadeUp, initial: "hidden", animate: "show", className: "hero-eyebrow",}, HERO_COPY.eyebrow)
           , React.createElement('h1', { className: "text-right font-semibold uppercase hero-light-h1",
                 style: { color: '#000', lineHeight: 0.9 },}
-            , React.createElement('span', { className: "sr-only",}, "Real estate performance marketing agency: ")
             , HERO_LIGHT_WORDS.map((word, i) => (
               React.createElement('span', { key: word, className: "block overflow-hidden",}
                 , React.createElement(motion.span, { className: "block",
@@ -4341,6 +4340,11 @@ function CtaFooter() {
               )
             )
           )
+          /* Name, address and phone as plain text (not animated), so crawlers read the same NAP as the JSON-LD.
+             TODO(vinayak): confirm this address is current; it will also go on the Google Business Profile. */
+          , React.createElement('address', { className: "closing-note", style: { fontStyle: 'normal', fontWeight: 400, textTransform: 'none', letterSpacing: 'normal', fontSize: 'var(--fs-caption)', lineHeight: 1.55, maxWidth: '34ch' },}
+            , "QDnCo, 15A, 4th Cross, Varanasi Main Road, Bell Town Layout, Jinkethimmanahalli, Ramamurthy Nagar, Bengaluru, Karnataka 560036. Phone +91 88611 79992."
+          )
             )
           )
         )
@@ -4355,9 +4359,14 @@ function CtaFooter() {
             /* NAP — the entity block */
             , React.createElement('div', null
               , React.createElement('p', { className: "font-body font-semibold uppercase"  , style: { color: 'var(--ink)', letterSpacing: '0.12em', fontSize: 'var(--fs-micro)' },}, "QDnCo"  )
-              , React.createElement('p', { className: "font-body font-light mt-3"  , style: { color: 'rgba(var(--ink-rgb),0.72)', fontSize: 'var(--fs-text)', lineHeight: 1.6 },}, "Real estate marketing."
+              , React.createElement('p', { className: "font-body font-light mt-3"  , style: { color: 'rgba(var(--ink-rgb),0.72)', fontSize: 'var(--fs-text)', lineHeight: 1.6 },}, "Real estate marketing agency."
                   , React.createElement('br', null ), "Bangalore & Mysore, Karnataka."
 
+              )
+              /* Postal address as plain text, matching the Organization JSON-LD, so Google can match it to the Business Profile.
+                 TODO(vinayak): confirm this address is current; it will also go on the Google Business Profile. */
+              , React.createElement('address', { className: "font-body font-light mt-2", style: { fontStyle: 'normal', color: 'rgba(var(--ink-rgb),0.72)', fontSize: 'var(--fs-caption)', lineHeight: 1.6 },}
+                , "15A, 4th Cross, Varanasi Main Road, Bell Town Layout, Jinkethimmanahalli, Ramamurthy Nagar, Bengaluru, Karnataka 560036"
               )
               , React.createElement('div', { className: "flex flex-col gap-1.5 mt-4"   ,}
                 , React.createElement('a', { href: "tel:+918861179992", className: "font-body inline-flex items-center gap-2 w-fit"    ,
@@ -4369,6 +4378,7 @@ function CtaFooter() {
                    style: { color: 'rgba(var(--ink-rgb),0.86)', textDecoration: 'none', fontSize: 'var(--fs-caption)', minHeight: 28 },}
                   , React.createElement(WhatsAppIcon, { className: "h-3.5 w-3.5 shrink-0"  , style: { color: '#25D366' },} ), " WhatsApp"
                 )
+                /* TODO(vinayak): switch to an @qdnco.com address if one exists. */
                 , React.createElement('a', { href: "mailto:qdnco01@gmail.com", className: "font-body inline-flex items-center gap-2 w-fit"    ,
                    style: { color: 'rgba(var(--ink-rgb),0.86)', textDecoration: 'none', fontSize: 'var(--fs-caption)', minHeight: 28, wordBreak: 'break-all' },}
                   , React.createElement(Mail, { className: "h-3.5 w-3.5 shrink-0"  ,} ), " qdnco01@gmail.com"
