@@ -24,6 +24,7 @@
  * switch cannot drift from the landing page or the guides.
  */
 import { CSS, GUIDE_CSS, homeLockup } from './site-shell.mjs'
+import { robotsFor } from '../../content/noindex-pages.mjs'
 
 export const SITE = 'https://qdnco.com'
 export const BRAND = 'QDnCo'
@@ -109,7 +110,7 @@ export const head = (p, jsonld, depth = '..') => `<!doctype html>
 <title>${esc(p.title)}</title>
 <meta name="description" content="${esc(p.desc)}">
 <link rel="canonical" href="${p.canonical}">
-<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="robots" content="${robotsFor(p.canonical)}">
 <meta name="theme-color" content="#0A0D12">
 <meta property="og:type" content="${p.ogType || 'article'}">
 <meta property="og:title" content="${esc(p.title)}">

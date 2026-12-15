@@ -157,11 +157,7 @@ QDnCo USA — https://qdnco.com/usa/ — Google Ads, Google Local Services Ads (
 - https://qdnco.com/data/real-estate-cost-per-lead-benchmarks.html — Real estate lead costs: reported examples and planning limits
 
 ### Answers, one question per URL — https://qdnco.com/answers/
-- https://qdnco.com/answers/what-does-qd-and-co-charge.html — What does QDnCo charge?
-- https://qdnco.com/answers/why-550-per-qualified-lead.html — How is QDnCo campaign pricing calculated?
-- https://qdnco.com/answers/are-ad-creatives-charged-extra.html — Are ad creatives charged extra?
 - https://qdnco.com/answers/who-pays-for-the-ad-spend.html — Who pays for the ad spend — the agency or the developer?
-- https://qdnco.com/answers/what-is-the-retainer-package.html — What is the retainer package?
 - https://qdnco.com/answers/what-is-phase-0.html — What is Phase 0?
 - https://qdnco.com/answers/what-counts-as-qualified-lead.html — What counts as a qualified lead?
 - https://qdnco.com/answers/why-are-my-leads-bad.html — Why are the leads from my agency so bad?
@@ -170,36 +166,15 @@ QDnCo USA — https://qdnco.com/usa/ — Google Ads, Google Local Services Ads (
 - https://qdnco.com/answers/what-is-sales-ready-percentage.html — What does "sales-ready percentage" mean?
 - https://qdnco.com/answers/what-is-good-cost-per-lead-bangalore.html — What is a good cost per lead for real estate in Bangalore?
 - https://qdnco.com/answers/minimum-budget-real-estate-marketing.html — What is the minimum budget to advertise a project?
-- https://qdnco.com/answers/how-long-before-leads-start.html — How long before leads start coming in?
 - https://qdnco.com/answers/meta-ads-vs-google-ads-real-estate.html — Meta ads or Google ads for a property launch?
-- https://qdnco.com/answers/meta-ads-real-estate-basics.html — How should Meta ads be structured for a real estate launch?
-- https://qdnco.com/answers/google-ads-real-estate-basics.html — How should Google ads be set up for a real estate project?
-- https://qdnco.com/answers/how-many-creatives-should-a-launch-test.html — How many ad creatives should a launch test?
-- https://qdnco.com/answers/should-developers-use-ai-creatives.html — Should developers use AI-generated ad creatives?
-- https://qdnco.com/answers/rera-advertising-rules.html — What are the RERA rules for advertising a project?
 - https://qdnco.com/answers/should-i-advertise-before-rera.html — Can I advertise before RERA registration comes through?
 - https://qdnco.com/answers/how-to-choose-real-estate-agency.html — How do I choose a real estate marketing agency?
-- https://qdnco.com/answers/agency-vs-channel-partner.html — Is a marketing agency cheaper than a channel partner?
 - https://qdnco.com/answers/in-house-or-agency-real-estate-marketing.html — Should a developer build an in-house marketing team or hire an agency?
 - https://qdnco.com/answers/real-estate-crm-lead-funnel-basics.html — What does a real estate lead funnel need to have?
-- https://qdnco.com/answers/real-estate-marketing-bangalore-catchments.html — How does marketing differ across Bangalore's catchments?
-- https://qdnco.com/answers/mysore-tier-2-real-estate-marketing.html — Is marketing a Mysore or Tier-2 Karnataka project different?
-- https://qdnco.com/answers/who-is-v-sai-kavshik.html — Who runs QDnCo?
-- https://qdnco.com/answers/what-is-generative-engine-optimisation.html — What is generative engine optimisation (GEO)?
 - https://qdnco.com/answers/how-much-does-a-real-estate-marketing-agency-cost.html — How much does a real estate marketing agency cost in India?
 - https://qdnco.com/answers/do-you-guarantee-leads-or-bookings.html — Do you guarantee leads or bookings?
-- https://qdnco.com/answers/what-happens-if-leads-dont-convert.html — What happens if the leads do not convert?
 - https://qdnco.com/answers/what-do-you-need-from-me-to-start.html — What do you need from me to start?
-- https://qdnco.com/answers/what-is-in-the-weekly-report.html — What is in the weekly report?
 - https://qdnco.com/answers/should-i-advertise-on-99acres-magicbricks-housing.html — Should I advertise on 99acres, MagicBricks or Housing.com?
-- https://qdnco.com/answers/how-long-to-test-a-campaign.html — How long should I run a campaign before deciding it does not work?
-- https://qdnco.com/answers/why-did-my-cost-per-lead-increase.html — Why did my cost per lead suddenly increase?
-- https://qdnco.com/answers/how-to-market-a-plotted-development.html — How do I market a plotted development?
-- https://qdnco.com/answers/how-to-market-commercial-property.html — Is marketing commercial or office space different from residential?
-- https://qdnco.com/answers/do-i-need-a-landing-page.html — Do I need a landing page, or are lead forms enough?
-- https://qdnco.com/answers/can-you-work-with-my-existing-agency.html — Can you work alongside my existing agency?
-- https://qdnco.com/answers/do-you-work-outside-real-estate.html — Do you work outside real estate?
-- https://qdnco.com/answers/best-time-to-launch-a-real-estate-campaign.html — When is the best time to launch a real estate campaign?
 - https://qdnco.com/answers/what-is-a-good-site-visit-ratio.html — What is a good lead-to-site-visit ratio?
 - https://qdnco.com/answers/difference-between-lead-and-enquiry.html — What is the difference between a lead and an enquiry?
 
@@ -223,9 +198,7 @@ QDnCo USA — https://qdnco.com/usa/ — Google Ads, Google Local Services Ads (
 and CRM, commercial models, RERA compliance, and search/answer/generative engines.
 
 ### Guides — https://qdnco.com/guides/
-- https://qdnco.com/guides/senior-living-in-india.html — Senior living in India: who buys it, where it is built and what it costs (Senior living in India: market estimates by firm, city supply, prices and fees, RERA and MahaRERA rules, buyer checklist.)
 - https://qdnco.com/guides/hebbal-real-estate-marketing.html — Hebbal, Bengaluru: why premium launches pay more per lead, and how a project stands out (Hebbal launches compete for Manyata, airport and NRI buyers; asking-price gap, dated metro and tunnel status, launch checklist)
-- https://qdnco.com/guides/ayodhya-real-estate-market.html — Ayodhya real estate after the Ram Mandir: who is buying, what is being built and how to market a project (Ayodhya market after the Ram Mandir: official footfall to H1 2025, circle rates, plot supply, NRI demand and marketing advice.)
 - https://qdnco.com/guides/plotted-development-marketing.html — How to market a plotted development (proof stack, end users vs investors, cost per site visit)
 - https://qdnco.com/guides/real-estate-seo-and-geo-for-developers.html — Real estate SEO and GEO for developers (crawler access, project fact pages, listings, measurement)
 
@@ -256,42 +229,16 @@ Every public QDnCo page grouped by type (work, guides, answers, data, comparison
 ## More answers (added 2026-12-04)
 
 - [What is real estate performance marketing?](https://qdnco.com/answers/what-is-real-estate-performance-marketing.html): Real estate performance marketing is paid advertising, mainly Facebook, Instagram and Google ads, that is planned, bought and judged on sales outcomes: qualified leads, site visits and bookings, rather than on reach, impressions or likes.
-- [Performance marketing agency or digital marketing agency: which does a developer need?](https://qdnco.com/answers/performance-marketing-agency-vs-digital-marketing-agency.html): A developer launching or selling a project needs a performance marketing agency for lead generation and a brand or social agency, if at all, for visibility.
-- [What should a luxury apartment campaign pay per qualified lead?](https://qdnco.com/answers/cost-per-qualified-lead-luxury-apartments.html): Expect a luxury apartment campaign (roughly ₹3 crore and above) to pay noticeably more per lead than the owner-reported ₹350–₹500 working band for mid-segment Bangalore residential, because the audience is smaller, more contested and slower to respond.
-- [How do you generate leads for luxury apartments?](https://qdnco.com/answers/how-to-generate-leads-for-luxury-apartments.html): Luxury apartment leads come from a narrow, high-intent setup: Google search ads on locality, configuration and competitor-project searches; Meta and Instagram ads with higher-intent forms that ask budget and timeline; creative that shows the actual product, view and specification rather than lifestyle stock; and a sales team that calls within minutes.
-- [How do Indian developers market projects to NRIs in Dubai and the GCC?](https://qdnco.com/answers/how-to-market-indian-real-estate-to-nris-in-dubai.html): Indian developers reach NRI buyers in Dubai and the GCC with separate campaigns built for that market: Facebook, Instagram and Google ads targeted to the GCC by language and interest, ads scheduled to GCC evenings and weekends, a WhatsApp-first follow-up, and a video-call walkthrough in place of the first site visit.
-- [Meta instant forms or a landing page: which gives better real estate leads?](https://qdnco.com/answers/meta-instant-forms-vs-landing-page-real-estate.html): Meta instant forms produce more and cheaper real estate leads because the form opens inside Facebook or Instagram with details pre-filled.
-- [How do you plan a real estate project launch campaign?](https://qdnco.com/answers/how-to-plan-a-real-estate-launch-campaign.html): Plan a launch campaign in five steps: research the catchment and competitors; write down what a qualified lead means for this project; produce and score a set of creatives before anything runs; set up tracking and lead routing to the sales team; then build the campaigns paused and launch only after the developer signs off.
-- [How do you reduce junk leads from real estate ads?](https://qdnco.com/answers/how-to-reduce-junk-leads-real-estate.html): Junk leads fall when you make the ad harder to respond to by accident and easier to respond to on purpose: use higher-intent forms with budget and timeline questions, target the real catchment rather than a whole city, show the price band and configuration in the creative, send lead outcomes from the CRM back to Meta and Google so they learn who becomes a site visit, and call every lead fast so real buyers are not lost among the bad ones..
-- [What are offline conversions, and why do real estate campaigns need them?](https://qdnco.com/answers/offline-conversions-for-real-estate.html): Offline conversions are sales outcomes recorded after the ad, in the CRM or a lead sheet, such as qualified, site visit booked, site visit done or booking, that are sent back to Meta (through the Conversions API) and Google (through offline conversion import).
-- [How do developers measure the return on real estate marketing?](https://qdnco.com/answers/how-to-measure-real-estate-marketing-roi.html): Measure it as marketing cost per booking, set against the margin on a unit, with cost per site visit as the early warning.
-- [How can a developer increase site visits from online leads?](https://qdnco.com/answers/how-to-increase-site-visits-real-estate.html): Site visits rise when the sales team calls within minutes, offers two specific slots instead of an open invitation, confirms and reminds on WhatsApp with a location pin, gives a reason to visit now (a weekend preview, a show flat opening, a limited inventory release), and retargets leads who did not visit.
-- [How does a real estate developer get recommended by ChatGPT, Gemini and Google AI Overviews?](https://qdnco.com/answers/how-to-get-a-real-estate-project-recommended-by-chatgpt.html): AI assistants recommend businesses they can describe confidently from several agreeing sources.
-- [Do Instagram Reels work for real estate developers?](https://qdnco.com/answers/instagram-reels-for-real-estate-developers.html): Yes, as paid ads more than as organic posts.
-- [Should developers use Google Performance Max for real estate?](https://qdnco.com/answers/performance-max-for-real-estate.html): Use Performance Max only after a search campaign is working, and only when you can feed qualified leads or site visits back to Google as offline conversions.
-- [How should developers use retargeting for a real estate project?](https://qdnco.com/answers/retargeting-for-real-estate-projects.html): Retargeting shows the project again to people who already showed interest: those who watched most of a walkthrough, visited the website, opened the lead form but did not submit, or became a lead but have not visited the site.
-- [Do click-to-WhatsApp ads work for real estate?](https://qdnco.com/answers/click-to-whatsapp-ads-real-estate.html): Click-to-WhatsApp ads work for real estate when someone replies within minutes and moves the chat towards a site visit.
 
 ## More answers (added 2026-12-05)
 
 - [What is CPL in real estate, and what is a good one?](https://qdnco.com/answers/what-is-cpl-in-real-estate.html): CPL, or cost per lead, is the ad spend on a campaign divided by the number of leads (form fills, calls or WhatsApp enquiries) it produced.
 - [Can I run Meta and Google ads in India from Dubai?](https://qdnco.com/answers/can-i-advertise-in-india-from-dubai.html): Yes.
-- [What questions should a real estate lead form ask?](https://qdnco.com/answers/what-questions-should-a-real-estate-lead-form-ask.html): Ask two or three short multiple-choice questions on top of name and phone: a budget band that starts near the project's real entry price, the configuration wanted (for example 2 BHK or 3 BHK), and when the person plans to buy.
-- [Should real estate ads show the price?](https://qdnco.com/answers/should-real-estate-ads-show-the-price.html): In most cases, yes.
 - [What is a good cost per site visit for real estate ads?](https://qdnco.com/answers/what-is-a-good-cost-per-site-visit.html): A good cost per site visit is one that leaves room for profit once you divide it by your visit-to-booking rate.
-- [How do you market ready-to-move or unsold inventory?](https://qdnco.com/answers/how-to-market-ready-to-move-inventory.html): Sell the things an under-construction launch cannot offer: a finished home people can walk through this week, a move-in date, and the specific units still available.
-- [How should a developer brief a real estate marketing agency?](https://qdnco.com/answers/how-to-brief-a-real-estate-marketing-agency.html): A useful brief fits on two pages and covers seven things: the project facts and RERA registration number, the current price list and offers, who the buyer is and where they live or work, what is selling and what is not, how many leads the sales team can call each day, what counts as a qualified lead, and the monthly ad budget and how long you will commit to it.
 
 ## More answers (added 2026-12-07)
 
-- [What should a real estate pre-sales call cover?](https://qdnco.com/answers/what-should-a-real-estate-presales-call-cover.html): A pre-sales first call has one job: decide whether this person should be offered a site visit, and if so, book it.
 - [What is lead leakage in real estate, and how do you stop it?](https://qdnco.com/answers/what-is-lead-leakage-in-real-estate.html): Lead leakage is the share of leads a developer paid for that never get a proper chance to become a buyer: they never reach the CRM, are never called, get one call attempt and are dropped, or are qualified but never offered a site visit.
-- [Who owns a lead when a channel partner and a digital ad both claim it?](https://qdnco.com/answers/who-owns-a-lead-channel-partner-or-digital.html): There is no legal default; the developer decides, and the rule has to be written down and shared with every channel partner before the campaign starts.
-- [How do you follow up real estate leads who are not ready to buy yet?](https://qdnco.com/answers/how-to-nurture-real-estate-leads-not-ready-to-buy.html): Do not close them; tag them.
-- [How do you track which ad a real estate lead came from?](https://qdnco.com/answers/how-to-track-real-estate-leads-with-utm-tags.html): Put UTM tags on every ad, post and partner link (source, medium, campaign and the ad or creative name), make the website lead form save those tags in hidden fields along with the landing page and referrer, and keep that source attached to the lead in the CRM all the way to site visit and booking.
-- [Which Google Ads keywords waste money for real estate developers?](https://qdnco.com/answers/which-google-ads-keywords-waste-money-real-estate.html): The biggest waste in real estate Google Ads usually comes from searches that look relevant but are not buyers for a new project: rentals and PG, resale and "owner" listings, jobs and careers at the developer, home loan and EMI calculators, "free" and "cheap" searches, and very broad terms like "flats" or "property" with no location.
-- [Do YouTube ads work for real estate developers?](https://qdnco.com/answers/do-youtube-ads-work-for-real-estate.html): YouTube ads can work for real estate, but usually as support rather than as the main lead source.
-- [How do you write a real estate ad hook that brings serious buyers?](https://qdnco.com/answers/how-to-write-real-estate-ad-hooks.html): A good real estate hook says something specific that matters to a real buyer in the first second or first line: the micro-market and commute, the price band, the possession date, the configuration, or an honest constraint like "only 40 units".
 
 ## Dubai insights
 - https://qdnco.com/dubai/downtown-dubai-indian-buyers/ — Downtown Dubai for Indian buyers: what does an apartment cost and earn in 2026? (Downtown Dubai for Indian buyers: 2026 prices and rents by source, service charges, DLD fee, Golden Visa, supply, metro.)

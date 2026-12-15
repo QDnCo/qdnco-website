@@ -22,6 +22,7 @@ import fs from 'fs'
 import path from 'path'
 import { CSS, GUIDE_CSS, homeLockup } from './site-shell.mjs'
 import { GUIDES, HUB } from '../../content/guides-content.mjs'
+import { robotsFor } from '../../content/noindex-pages.mjs'
 
 const OUT = 'public/guides'
 const SITE = 'https://qdnco.com'
@@ -45,7 +46,7 @@ const head = (p, jsonld) => `<!doctype html>
 <title>${esc(p.title)}</title>
 <meta name="description" content="${esc(p.desc)}">
 <link rel="canonical" href="${SITE}/guides/${p.slug}.html">
-<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="robots" content="${robotsFor(`${SITE}/guides/${p.slug}.html`)}">
 <meta name="theme-color" content="#0A0D12">
 <meta property="og:type" content="article">
 <meta property="og:title" content="${esc(p.title)}">
