@@ -3443,14 +3443,14 @@ function FounderFilm() {
         )
         , React.createElement('div', { className: "qd-film-frame",}
           , React.createElement('video', { ref: ref, controls: true, playsInline: true, muted: true, preload: "metadata",
-              poster: "/assets/qd-intro-cover.jpg?v=2026-12-02", src: "/assets/qd-intro-web-720x1280.mp4?v=2026-12-02", 'aria-label': "QDnCo intro: Meta and Google ads for real estate developers",
+              poster: "/assets/qd-ad-enhanced-cover.jpg", src: "/assets/qd-ad-web-720x1280.mp4", 'aria-label': "Adarsh: your buyer has changed",
               onVolumeChange: () => { const v = ref.current; if (v) setNeedsSound(v.muted || v.volume === 0); },
               /* the label would cover the film's own subtitles, so it steps aside while the film plays */
               onPlay: (e) => e.currentTarget.parentElement.classList.add('is-playing'),
               onPause: (e) => e.currentTarget.parentElement.classList.remove('is-playing'),
               onEnded: (e) => e.currentTarget.parentElement.classList.remove('is-playing'),})
           , needsSound ? React.createElement('button', { type: "button", className: "qd-film-sound", onClick: playWithSound,}, "🔊 Tap for sound") : null
-          , React.createElement('div', { className: "qd-film-label",}, "QDnCo · Meta & Google ads for developers", React.createElement('br', null), React.createElement('strong', null, "Research first. A forecast you can hold us to."))
+          , React.createElement('div', { className: "qd-film-label",}, "Adarsh Jee Pandey · CEO & co-founder", React.createElement('br', null), React.createElement('strong', null, "A better start for your sales team."))
         )
       )
     )
