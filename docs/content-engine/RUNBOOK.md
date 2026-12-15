@@ -1,5 +1,7 @@
 # Daily content engine: runbook
 
+> **Paused 15 Dec 2026.** No new guides or answers until the agency pages are indexed and ranking. The engine may only build or refresh pages in `site/services/`, one at a time, through `service-page-builder`. See `docs/handoff/HANDOFF-SEO-RANKING-PLAN-2026-12-15.md`.
+
 Every day this publishes **one India post** (`site/guides/<slug>.html`) and **one UAE post**
 (`site/dubai/<slug>/index.html`) to qdnco.com. A scheduled task starts a fresh session that
 follows this file from top to bottom. Read it fully before doing anything.
