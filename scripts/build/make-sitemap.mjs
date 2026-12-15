@@ -90,8 +90,9 @@ function fileHistory(file) {
   return commits
 }
 
-/** @param {string} html @returns {string} what a reader or a search engine reads */
-function pageText(html) {
+/** @param {string} raw @returns {string} what a reader or a search engine reads */
+function pageText(raw) {
+  const html = normalize(raw) // drop boilerplate (e.g. the footer Services row) before reading the text
   const meta = (html.match(/<title>[\s\S]*?<\/title>|<meta\b[^>]*name="description"[^>]*>/gi) ?? []).join('\n')
   const ld = (html.match(/<script type="application\/ld\+json">[\s\S]*?<\/script>/gi) ?? []).join('\n')
   const body = html
