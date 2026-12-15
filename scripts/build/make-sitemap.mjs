@@ -31,6 +31,8 @@ const MECHANICAL_REWRITES = [
   [/\b((?:shots|brands|adreel)\/[\w-]+)\.(?:png|jpe?g|webp)\b/g, '$1.img'],
   // Cache-busting ?v= tags on our own scripts and stylesheets.
   [/(\/(?:js|css)\/[\w./-]+\.(?:js|css)\?v=)[\w-]+/g, '$1v'],
+  // 2026-12-16: site-wide footer row linking the service pages (boilerplate, not page content).
+  [/<nav aria-label="Services">[\s\S]*?<\/nav>/g, ''],
 ]
 const SKIP_DIRS = new Set(['growth-status', 'creative-review', 'togethired', '.well-known', 'seo'])
 const HOME = 'https://qdnco.com/'
