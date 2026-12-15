@@ -65,8 +65,12 @@ function normalize(line) {
 
 /** @param {string[]} removed @param {string[]} added @returns {boolean} */
 function isMechanical(removed, added) {
-  if (removed.length !== added.length) return false
-  return removed.every((line, i) => normalize(line) === normalize(added[i]))
+  // A line that is blank once the rewrites are applied (e.g. an added footer row) is no content.
+  const kept = (lines) => lines.map(normalize).filter((line) => line.trim() !== '')
+  const before = kept(removed)
+  const after = kept(added)
+  if (before.length !== after.length) return false
+  return before.every((line, i) => line === after[i])
 }
 
 /** @param {string} file @returns {{ hash: string, date: string, removed: string[], added: string[] }[]} newest first */
