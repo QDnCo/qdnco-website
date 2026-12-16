@@ -531,7 +531,7 @@ for (const c of COMPARISONS) {
     `<div class="answer"><p>${c.verdict}</p></div>` +
     `<h2 id="side-by-side">Side by side</h2>` + table +
     body + faqs + related +
-    ctaBand('Not sure which fits your project?', 'A Phase 0 call is a questionnaire, not a pitch — and it can end with us telling you not to spend.') +
+    ctaBand('Not sure which fits your project?', 'A Phase 0 call is a questionnaire about your project, not a pitch.') +
     tail()
 
   totalWords += write(CMP_DIR, `${c.slug}.html`, html)

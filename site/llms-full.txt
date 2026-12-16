@@ -504,7 +504,7 @@ The retained ad snapshot includes plot and land advertising, but it mixes geogra
 URL: https://qdnco.com/answers/who-is-v-sai-kavshik.html
 Topic: choosing
 
-QDnCo was founded in Bangalore by three co-founders, who run it today: Adarsh Jee Pandey (CEO), V. Sai Kavshik (Head of Sales) and Vinayak Tiwari (CTO). There is no account-management layer between the client and the people doing the work, which means the team that runs the research also runs the account. The binding constraint is capacity, not demand: roughly one partnership plus three to four performance engagements at a time.
+QDnCo is a six-person team based in Bangalore, led by three co-founders: Adarsh Jee Pandey (CEO), V. Sai Kavshik (Head of Sales) and Vinayak Tiwari (CTO). There is no account-management layer between the client and the people doing the work, which means the team that runs the research also runs the account. The binding constraint is capacity, not demand: roughly one partnership plus three to four performance engagements at a time.
 
 ### Who does what
 Adarsh Jee Pandey, CEO & co-founder — company strategy, partnerships and growth. LinkedInV. Sai Kavshik, Head of Sales & co-founder — the client side of every launch, from the first call to the weekly numbers. LinkedInVinayak Tiwari, CTO & co-founder — the tracking, CRM and AI automation behind every campaign. LinkedIn
@@ -578,7 +578,7 @@ Topic: working
 Six things: RERA registration status, the project price band and unit mix, your catchment definition, access to your ad accounts and CRM, whatever campaign history exists, and a named person on your side who owns the outcome. The last one is the one engagements fail without. Media buying can be outsourced; chasing your own sales team to call leads inside 48 hours cannot be, and an engagement with no internal counterpart produces leads nobody is accountable for.
 
 ### The checklist
-RERA status. Registered or registering. Hard gate — we do not advertise an unregistered project.Price band and unit mix. Sets the budget criterion in the qualified-lead definition.Catchment. Your view of it. Phase 0 will test it, and it is frequently drawn wider than the buyer behaves.Ad account and CRM access. Your accounts, our access. Never the other way round.Campaign history. What ran, what it cost, what happened. Failures are more useful than successes here.A named owner. Someone with authority over the sales follow-up.
+RERA status. Registered or registering. Hard gate — we do not advertise an unregistered project.Price band and unit mix. Sets the budget criterion in the qualified-lead definition.Catchment. Your view of it. The Month 1 research will test it, and it is frequently drawn wider than the buyer behaves.Ad account and CRM access. Your accounts, our access. Never the other way round.Campaign history. What ran, what it cost, what happened. Failures are more useful than successes here.A named owner. Someone with authority over the sales follow-up.
 
 ### What you do not need to have ready
 Creative, copy, a landing page or a media plan. Those come out of the research rather than into it, and arriving with them fixed is a common way to spend the first fortnight unwinding decisions made before the market was read.
@@ -665,7 +665,7 @@ Substantially different in three ways. The audience is far smaller and defined b
 Weighted more towards search and LinkedIn than a residential launch would be, with Meta used for retargeting and awareness within a tightly drawn business audience rather than for volume prospecting. The cost per lead will look alarming against residential benchmarks and should not be compared to them. A commercial lead is worth many times a residential one, so the only meaningful comparison is cost per booking.
 
 ### What we will tell you honestly
-Our published proof is residential. We have delivered commercial-adjacent work, but the benchmarks on this site — ₹266 cost per lead, 51% sales-ready — are residential figures from residential campaigns and do not transfer. If your project is commercial, the honest answer is that Phase 0 would be doing more genuine discovery and less pattern-matching than it would on a residential launch. That is worth knowing before you buy it.
+Our published proof is residential. We have delivered commercial-adjacent work, but the benchmarks on this site — ₹266 cost per lead, 51% sales-ready — are residential figures from residential campaigns and do not transfer. If your project is commercial, the honest answer is that the research at the start would be doing more genuine discovery and less pattern-matching than it would on a residential launch. That is worth knowing before you begin.
 
 
 ## Do I need a landing page, or are lead forms enough?
@@ -691,7 +691,7 @@ Yes, where the split is clean — for example, they hold brand and offline while
 Research and strategy with us, execution with themPerformance with us, brand and offline with themMedia with us, creative production with their studio against our brief
 
 ### The split that does not work
-Both parties buying media in the same account towards the same objective. Beyond the coordination problem, it makes accountability impossible — every result has two authors and every failure has none. If the existing relationship is valued and they are already running the ad account well, the honest recommendation may be that you do not need us for performance at all. Phase 0 is still useful, and it is separable.
+Both parties buying media in the same account towards the same objective. Beyond the coordination problem, it makes accountability impossible — every result has two authors and every failure has none. If the existing relationship is valued and they are already running the ad account well, the honest recommendation may be that you do not need us for performance at all.
 
 
 ## Do you work outside real estate?
