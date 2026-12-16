@@ -371,7 +371,7 @@ Broad match with a thin negative keyword list is the fastest way to burn a real 
 URL: https://qdnco.com/answers/how-many-creatives-should-a-launch-test.html
 Topic: channels
 
-Think in concepts rather than files. Four to six distinct concepts, each with a few variations, is enough to find a winner without splitting the budget so thin that no cell reaches statistical significance. Our fee includes ad creatives as required by the agreed campaign scope, which supports that structure with room to refresh on fatigue. Twenty variations of one concept is not a test — it is one bet with extra steps.
+Think in concepts rather than files. Four to six distinct concepts, each with a few variations, is enough to find a winner without splitting the budget so thin that no cell reaches statistical significance. Our fee includes ad creatives as the campaign scope requires, with room to refresh on fatigue. Twenty variations of one concept is not a test — it is one bet with extra steps.
 
 ### What counts as a distinct concept
 A different argument, not a different crop. Price-led, location-led, amenity-led, urgency-led and proof-led are five concepts. The same price message in five colourways is one concept and will win or lose as one.The purpose of a test is to find out which argument the market responds to. Only then does it make sense to generate variations of the winner.
@@ -818,7 +818,7 @@ A marketing hire with no authority over sales follow-up, or an agency with no co
 ## AI creative volume vs studio production
 URL: https://qdnco.com/compare/ai-creative-volume-vs-studio-production.html
 
-VERDICT: AI-generated statics win on concepting, layout and the volume that real testing requires — bringing the marginal cost of a concept near zero changes which tests are worth running at all. Studio production wins, and is the only honest option, for anything depicting the actual property: the building, the elevation, the amenities, the view. Under RERA the promoter carries liability for what an advertisement depicts, so the project itself is photographed or rendered from approved plans, never generated.
+VERDICT: AI-generated statics win on concepting, layout and the volume that real testing requires. Bringing the marginal cost of a concept near zero changes which tests are worth running at all. Studio production wins, and is the only honest option, for anything depicting the actual property: the building, the elevation, the amenities, the view. Under RERA the promoter carries liability for what an advertisement depicts, so the project itself is photographed or rendered from approved plans, never generated.
 
 ### What actually changes
 At studio rates, running six distinct concepts through three refresh cycles is a budget line most launches refuse. So campaigns run tired creative and blame the audience, and the refresh happens when a change order clears rather than when the numbers say so. Dropping the marginal cost changes which tests are affordable. The advantage is operational — more shots on goal, taken at the right moment — and it shows up in the account rather than in the artwork.

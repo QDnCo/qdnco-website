@@ -108,7 +108,7 @@ Source: https://qdnco.com/answers/google-ads-real-estate-basics.html
 
 ## How many ad creatives should a launch test?
 
-Think in concepts rather than files. Four to six distinct concepts, each with a few variations, is enough to find a winner without splitting the budget so thin that no cell reaches statistical significance. Our fee includes ad creatives as required by the agreed campaign scope, which supports that structure with room to refresh on fatigue. Twenty variations of one concept is not a test — it is one bet with extra steps.
+Think in concepts rather than files. Four to six distinct concepts, each with a few variations, is enough to find a winner without splitting the budget so thin that no cell reaches statistical significance. Our fee includes ad creatives as the campaign scope requires, with room to refresh on fatigue. Twenty variations of one concept is not a test — it is one bet with extra steps.
 
 Source: https://qdnco.com/answers/how-many-creatives-should-a-launch-test.html
 
