@@ -4218,7 +4218,7 @@ function CtaFooter() {
             , React.createElement(motion.p, { ...fade(0), className: "font-semibold uppercase tracking-widest"  ,
                       style: { color: 'var(--ink)', fontSize: 'var(--fs-micro)',
                                lineHeight: 1.5, maxWidth: 'clamp(130px, 20vw, 260px)' },}, "A Questionnaire"
-               , React.createElement('br', null ), "Not A Proposal"  , React.createElement('br', null ), "Paid, Not Pitched"
+               , React.createElement('br', null ), "Not A Proposal"  , React.createElement('br', null ), "Free, No Pitch"
             )
 
             /* Was a bare mailto link that read as text and bypassed the form.
