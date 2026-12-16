@@ -53,7 +53,7 @@ ABOUT = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">
 <h2 id="contact">Contact and profiles</h2>
 <p>15A, 4th Cross, Varanasi Main Road, Bell Town Layout, Jinkethimmanahalli, Ramamurthy Nagar, Bengaluru, Karnataka 560036, India · <a href="tel:+918861179992">+91 88611 79992</a> · <a href="mailto:qdnco01@gmail.com">qdnco01@gmail.com</a></p>
 <p>{" · ".join(f'<a href="{u}" rel="noopener me">{E(k)}</a>' for k, u in PROFILES)}</p>
-<div class="cta-band"><h2>Start with the market read</h2><p>A Phase 0 call is a questionnaire, not a pitch.</p><a href="../index.html#contact">Book a Phase 0 call &nearr;</a></div>
+<div class="cta-band"><h2>Start with a free Phase 0 call</h2><p>A Phase 0 call is a questionnaire, not a pitch.</p><a href="../index.html#contact">Book a Phase 0 call &nearr;</a></div>
 '''
 
 POLICY = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span>/</span><a href="index.html">About</a><span>/</span>Editorial policy</nav>
