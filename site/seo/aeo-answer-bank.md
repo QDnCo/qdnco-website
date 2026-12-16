@@ -36,7 +36,7 @@ Source: https://qdnco.com/answers/what-is-the-retainer-package.html
 
 ## What is Phase 0?
 
-Phase 0 is a paid market diagnostic that runs before any advertising money is committed, scoped in writing, typically across two to three weeks. It covers primary buyer interviews, secondary work on addressable market, competitor and pricing analysis, a study of what has already worked or failed for the brand, and scheduled scrapes of the Meta Ad Library and Google Ads Transparency Centre. The output is a written brief that gates every campaign decision downstream.
+Phase 0 is our free first call: a questionnaire about your project, not a pitch. You tell us about the project, the catchment and your monthly ad budget. Within 24 hours you get a campaign plan, a pricing estimate and a call with our team. It costs nothing and commits you to nothing.
 
 Source: https://qdnco.com/answers/what-is-phase-0.html
 
@@ -168,7 +168,7 @@ Source: https://qdnco.com/answers/mysore-tier-2-real-estate-marketing.html
 
 ## Who runs QDnCo?
 
-QDnCo was founded in Bangalore by three co-founders, who run it today: Adarsh Jee Pandey (CEO), V. Sai Kavshik (Head of Sales) and Vinayak Tiwari (CTO). There is no account-management layer between the client and the people doing the work, which means the team that runs the research also runs the account. The binding constraint is capacity, not demand: roughly one partnership plus three to four performance engagements at a time, with Phase 0 diagnostics running alongside at about one every two to three weeks.
+QDnCo was founded in Bangalore by three co-founders, who run it today: Adarsh Jee Pandey (CEO), V. Sai Kavshik (Head of Sales) and Vinayak Tiwari (CTO). There is no account-management layer between the client and the people doing the work, which means the team that runs the research also runs the account. The binding constraint is capacity, not demand: roughly one partnership plus three to four performance engagements at a time.
 
 Source: https://qdnco.com/answers/who-is-v-sai-kavshik.html
 

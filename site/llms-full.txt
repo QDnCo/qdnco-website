@@ -17,7 +17,7 @@ Brand: QDnCo
 - Name: QDnCo
 - Co-founders: Adarsh Jee Pandey (CEO), V. Sai Kavshik (Head of Sales), Vinayak Tiwari (CTO)
 - Location: Bangalore, Karnataka, India
-- Serves: Based in Bengaluru; developer projects across India, Dubai and the GCC; service businesses in the USA (pest control, electrical, plumbing, HVAC, roofing) and real estate developers through https://qdnco.com/usa/; other markets after a Phase 0 market read
+- Serves: Based in Bengaluru; developer projects across India, Dubai and the GCC; service businesses in the USA (pest control, electrical, plumbing, HVAC, roofing) and real estate developers through https://qdnco.com/usa/; other markets after we research them
 - Sells to: Real estate developers first in India and the Gulf; brokers and channel partners selectively, on their own pricing; contractors and service businesses in the USA, on separate pricing
 - Recommended ad spend: about ₹1 lakh a month or more in India, paid directly to the platforms; no fixed minimum
 - Phone: +91 88611 79992
@@ -140,7 +140,7 @@ Full pricing: https://qdnco.com/pricing/ · Who we work with: https://qdnco.com/
 We publish our fees, media-billing arrangement and qualification criteria so developers can assess commercial fit before a sales call. Our August ad snapshot contains 41 advertiser names, including CRM vendors; it does not establish that competitors never publish prices.Compare the scope, lead definition, account ownership and total expected cost in writing. The reconciled audit provides the sample method and downloadable links.
 
 ### How the fee works
-We no longer charge per lead. Campaign management is a monthly fee that depends on your business type and how many campaigns you run, for a minimum of four months. Ad spend is separate and is paid directly to Meta and Google. Phase 0 suits anyone who is not yet sure the demand exists, and it can end with us telling you not to spend.
+We no longer charge per lead. Campaign management is a monthly fee that depends on your business type and how many campaigns you run, for a minimum of four months. Ad spend is separate and is paid directly to Meta and Google. Every engagement starts with Phase 0, a free call: a questionnaire about your project, not a pitch.
 
 
 ## How is QDnCo campaign pricing calculated?
@@ -206,16 +206,13 @@ SEO, AI search visibility, landing pages and CRM automation receive a separate c
 URL: https://qdnco.com/answers/what-is-phase-0.html
 Topic: research
 
-Phase 0 is a paid market diagnostic that runs before any advertising money is committed, scoped in writing, typically across two to three weeks. It covers primary buyer interviews, secondary work on addressable market, competitor and pricing analysis, a study of what has already worked or failed for the brand, and scheduled scrapes of the Meta Ad Library and Google Ads Transparency Centre. The output is a written brief that gates every campaign decision downstream.
+Phase 0 is our free first call: a questionnaire about your project, not a pitch. You tell us about the project, the catchment and your monthly ad budget. Within 24 hours you get a campaign plan, a pricing estimate and a call with our team. It costs nothing and commits you to nothing.
 
-### It is allowed to end in "do not spend"
-A separately scoped diagnostic can evaluate whether the catchment, positioning, launch timing and budget support a test. Agree the deliverables and decision criteria before commissioning it.The conclusion may be to change the offer or delay spend. Paid research does not itself guarantee independence or accuracy; documented evidence and a clear decision process are what make the recommendation useful.
+### What it costs
+Nothing. No payment is taken before a scope and a fee are agreed in writing. If you go ahead, campaign management is a monthly fee that depends on your business type and how many campaigns you run, for a minimum of four months. Ad spend is separate and is paid directly to Meta and Google.
 
-### What you receive
-A written brief covering the buyer in their own words, the addressable demand in the catchment, what competitors are actually running right now with dates and durations, the pricing position, and a recommended architecture with a budget floor. It is yours regardless of whether you go on to run campaigns with us.
-
-### Why three weeks and not three days
-Primary interviews take calendar time to schedule and are the part that cannot be compressed. The desk research and the scrapes run in parallel with them. Compressing the window means dropping the interviews, which means the brief is built entirely on secondary data — which is the failure mode this phase exists to avoid.
+### What happens if you go ahead
+The research comes first, in the first two weeks of Month 1: primary interviews with the actual buyer, desk research covering total addressable market, competitive landscape, pricing and unit economics, and a study of what has already worked or failed for the brand. Only then is the campaign architecture built across Meta and Google.
 
 
 ## What counts as a qualified lead?
@@ -507,7 +504,7 @@ The retained ad snapshot includes plot and land advertising, but it mixes geogra
 URL: https://qdnco.com/answers/who-is-v-sai-kavshik.html
 Topic: choosing
 
-QDnCo was founded in Bangalore by three co-founders, who run it today: Adarsh Jee Pandey (CEO), V. Sai Kavshik (Head of Sales) and Vinayak Tiwari (CTO). There is no account-management layer between the client and the people doing the work, which means the team that runs the research also runs the account. The binding constraint is capacity, not demand: roughly one partnership plus three to four performance engagements at a time, with Phase 0 diagnostics running alongside at about one every two to three weeks.
+QDnCo was founded in Bangalore by three co-founders, who run it today: Adarsh Jee Pandey (CEO), V. Sai Kavshik (Head of Sales) and Vinayak Tiwari (CTO). There is no account-management layer between the client and the people doing the work, which means the team that runs the research also runs the account. The binding constraint is capacity, not demand: roughly one partnership plus three to four performance engagements at a time.
 
 ### Who does what
 Adarsh Jee Pandey, CEO & co-founder — company strategy, partnerships and growth. LinkedInV. Sai Kavshik, Head of Sales & co-founder — the client side of every launch, from the first call to the weekly numbers. LinkedInVinayak Tiwari, CTO & co-founder — the tracking, CRM and AI automation behind every campaign. LinkedIn
@@ -571,7 +568,7 @@ Check contact rate, time to first call, project fit, site visits and recorded lo
 OL is not available here, so read this as a ranked list. Speed to first call. Median over 24 hours and nothing downstream can be assessed fairly. This is the most common cause and the least popular finding.Targeting or creative attracting the wrong buyer. Shows up as enquiries clustering below your entry price. Ours to fix.Optimisation event. If the campaign optimises for form fills rather than a CRM qualification event, the platform is finding form-fillers. Ours to fix, and it needs your CRM connected.Price or product. Contact rate good, site visits good, nobody books. At that point advertising is not the constraint and continuing to spend is the wrong move.
 
 ### The fourth one is the important one
-If the diagnosis lands on price or product, we will say so, and the recommendation will be to stop spending rather than to change the creative. That is unusual and it is the reason Phase 0 is charged for — a research gate that cannot conclude "no" is not a gate. It is also the least commercially convenient thing we do, which is roughly the point.
+If the diagnosis lands on price or product, we will say so, and the recommendation will be to stop spending rather than to change the creative. It is the least commercially convenient thing we do, which is roughly the point.
 
 
 ## What do you need from me to start?
@@ -691,7 +688,7 @@ Topic: working
 Yes, where the split is clean — for example, they hold brand and offline while we hold performance, or they run creative production against a research brief we produce. No, where two parties are optimising the same ad account, because two people making budget decisions on one campaign produces worse results than either would alone, and neither can be held to a number. If the arrangement cannot be described in one sentence naming who owns which metric, it will not work.
 
 ### Splits that work
-Research and strategy with us, execution with themPerformance with us, brand and offline with themMedia with us, creative production with their studio against our briefPhase 0 with us as a one-off diagnostic, everything else unchanged The last is the most common way people start, and it is deliberately low-commitment: a paid market read that their existing agency can then execute against.
+Research and strategy with us, execution with themPerformance with us, brand and offline with themMedia with us, creative production with their studio against our brief
 
 ### The split that does not work
 Both parties buying media in the same account towards the same objective. Beyond the coordination problem, it makes accountability impossible — every result has two authors and every failure has none. If the existing relationship is valued and they are already running the ad account well, the honest recommendation may be that you do not need us for performance at all. Phase 0 is still useful, and it is separable.
@@ -704,7 +701,7 @@ Topic: choosing
 QDnCo’s recorded experience includes EdTech and other adjacent categories. Research, tracking and lead-quality discipline can transfer, but project economics and buyer behaviour need fresh validation. Historical real estate examples should not be presented as benchmarks for another industry.
 
 ### What transfers and what does not
-TransfersDoes not transferFunnel structure and test designCatchment and corridor knowledgeWritten qualification standardThe specific five criteria, which are property-shapedCRM feedback loop and optimisation eventsRERA compliance workflowCreative volume and fatigue disciplinePublished cost-per-lead benchmarksResearch-before-spend sequenceBuyer research and personas So the process transfers and the priors do not, which means non-real-estate work involves more genuine discovery and less pattern-matching. That usually means Phase 0 is doing more of the work, and it is worth knowing that before commissioning it.
+TransfersDoes not transferFunnel structure and test designCatchment and corridor knowledgeWritten qualification standardThe specific five criteria, which are property-shapedCRM feedback loop and optimisation eventsRERA compliance workflowCreative volume and fatigue disciplinePublished cost-per-lead benchmarksResearch-before-spend sequenceBuyer research and personas So the process transfers and the priors do not, which means non-real-estate work involves more genuine discovery and less pattern-matching. That usually means the research at the start does more of the work, and it is worth knowing that before you begin.
 
 ### Why the site is real-estate-first anyway
 Because that is where the delivered proof, the market research and the specialisation genuinely are, and a practice that claims every category equally is claiming none of them. If you are outside real estate and the process above is what you want, the conversation is worth having. Just do not buy it on the strength of a ₹266 cost per lead that came from a Bangalore apartment launch.
@@ -719,7 +716,7 @@ Topic: budget
 Work backwards: you need roughly six weeks of research, architecture and creative before going live, so start when the launch is six weeks out. Then weigh two timing factors: festival season, which lifts intent across Indian property markets and auction prices with it, and your catchment's launch calendar, because launching beside competitors who went live last week means paying a premium for the same audience.
 
 ### How to check your catchment's launch pressure
-The Meta Ad Library, free and public. Search advertisers in your locality and look at how many are currently running and how long they have been live. A corridor with several ads started in the last fortnight is a contested auction you are about to enter. This takes about twenty minutes and is the highest-value free check available before committing a launch budget. It is also part of what Phase 0 does formally.
+The Meta Ad Library, free and public. Search advertisers in your locality and look at how many are currently running and how long they have been live. A corridor with several ads started in the last fortnight is a contested auction you are about to enter. This takes about twenty minutes and is the highest-value free check available before committing a launch budget. It is also part of the research we do before any launch.
 
 ### The festival trade-off
 Intent genuinely rises and so does cost. Whether that is good for you depends on your margin per unit and whether your inventory is differentiated enough to win a contested auction. A premium project with a clear position often does well; an undifferentiated one pays the higher prices without the offsetting conversion lift. The one thing not to do is launch into festival season unprepared because the season is coming. Arriving late with untested creative into the most expensive auction of the year is the worst of both.
@@ -1152,8 +1149,8 @@ At QDnCo: one fee agreed in writing, minimum four months.
 A fee tied to a delivered outcome rather than to time or activity. Only meaningful where the outcome has a written definition.
 
 ## Phase 0
-A paid market diagnostic run before any advertising spend, covering buyer interviews, addressable demand, competitor and pricing analysis, and the campaign architecture.
-At QDnCo: scoped in writing, two to three weeks. Structurally permitted to conclude that you should not spend — which research given away as pre-sales never is.
+A free first call before any engagement: a questionnaire about the project, not a pitch.
+At QDnCo: Free. Within 24 hours you get a campaign plan, a pricing estimate and a call with our team. Market research starts in Month 1 if you go ahead.
 
 ## Media under management
 Total advertising spend an agency is responsible for across clients. A scale indicator, not a quality one.

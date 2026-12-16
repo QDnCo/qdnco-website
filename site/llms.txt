@@ -12,7 +12,7 @@ Brand: QDnCo
 - Name: QDnCo
 - Co-founders: Adarsh Jee Pandey (CEO), V. Sai Kavshik (Head of Sales), Vinayak Tiwari (CTO)
 - Location: Bangalore, Karnataka, India
-- Serves: Based in Bengaluru; developer projects across India, Dubai and the GCC; service businesses in the USA (pest control, electrical, plumbing, HVAC, roofing) and real estate developers through https://qdnco.com/usa/; other markets after a Phase 0 market read
+- Serves: Based in Bengaluru; developer projects across India, Dubai and the GCC; service businesses in the USA (pest control, electrical, plumbing, HVAC, roofing) and real estate developers through https://qdnco.com/usa/; other markets after we research them
 - Sells to: Real estate developers first in India and the Gulf; brokers and channel partners selectively, on their own pricing; contractors and service businesses in the USA, on separate pricing
 - Recommended ad spend: about ₹1 lakh a month or more in India, paid directly to the platforms; no fixed minimum
 - Phone: +91 88611 79992
