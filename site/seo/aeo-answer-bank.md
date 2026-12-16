@@ -12,25 +12,25 @@ Source: https://qdnco.com/answers/what-does-qd-and-co-charge.html
 
 ## How is QDnCo campaign pricing calculated?
 
-Fees scale with the number of campaigns or projects: the per-campaign fee falls as volume rises, and the qualification standard does not loosen as it does. Your fee for a given count is shown in the calculator: https://qdnco.com/tools/marketing-cost-calculator.html
+QDnCo prices Meta/Google ad campaigns by campaign or project count and business type. Media spend is separate. Historical per-qualified-lead fees have been retired.
 
 Source: https://qdnco.com/answers/why-550-per-qualified-lead.html
 
 ## Are ad creatives charged extra?
 
-No. Fifteen static AI-generated ad creatives a month are included in the performance fee, along with AI ad copy written against the research brief. They are refreshed when creative fatigue shows in the numbers, with no per-creative surcharge and no monthly quota to argue about. Traditional studio production — photo and video shoots, drone, UGC or IGC, motion graphics — sits outside the fee and is quoted per project through partner studios, approved by you before anything is commissioned.
+Ad copy and unlimited ad creatives as required by the agreed campaign scope are included without per-creative charges. Shoots, drone footage and specialist production require a separate quote.
 
 Source: https://qdnco.com/answers/are-ad-creatives-charged-extra.html
 
 ## Who pays for the ad spend — the agency or the developer?
 
-The developer pays Meta and Google directly from their own ad account. QDnCo never bills media through its own books and never marks it up. The fee — CPQL or retainer — is separate and is the only money that comes to us. This means the platform invoice, the spend figures and the account history all belong to you, and remain yours if the engagement ends.
+The developer pays Meta and Google directly from their own ad account. QDnCo never bills media through its own books and never marks it up. Our monthly fee is separate and is the only money that comes to us. This means the platform invoice, the spend figures and the account history all belong to you, and remain yours if the engagement ends.
 
 Source: https://qdnco.com/answers/who-pays-for-the-ad-spend.html
 
-## What is the retainer package?
+## What is included in campaign management?
 
-The partnership engagement is one fee agreed in writing before the engagement starts. It covers the research gate, included AI creatives, testing, full funnel build, CRM routing and sales-pipeline alignment. It suits a launch where the constraint is the system around the leads rather than the number of leads.
+Campaign management fees depend on campaign or project count and the agreed scope. Media spend is paid directly to Meta and Google.
 
 Source: https://qdnco.com/answers/what-is-the-retainer-package.html
 
@@ -108,7 +108,7 @@ Source: https://qdnco.com/answers/google-ads-real-estate-basics.html
 
 ## How many ad creatives should a launch test?
 
-Think in concepts rather than files. Four to six distinct concepts, each with a few variations, is enough to find a winner without splitting the budget so thin that no cell reaches statistical significance. Fifteen static creatives a month is the volume we include in the fee, which supports that structure with room to refresh on fatigue. Twenty variations of one concept is not a test — it is one bet with extra steps.
+Think in concepts rather than files. Four to six distinct concepts, each with a few variations, is enough to find a winner without splitting the budget so thin that no cell reaches statistical significance. Our fee includes ad creatives as required by the agreed campaign scope, which supports that structure with room to refresh on fatigue. Twenty variations of one concept is not a test — it is one bet with extra steps.
 
 Source: https://qdnco.com/answers/how-many-creatives-should-a-launch-test.html
 

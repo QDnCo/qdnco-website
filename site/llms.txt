@@ -42,7 +42,7 @@ SEO for the queries buyers type, Google Business Profile and local map-pack rank
 Generative and answer engine optimisation (GEO and AEO): answer-first pages, AI search crawler access, full-HTML delivery, schema that matches each page, cited claims and server-log tracking of AI crawler visits.
 
 ### Creative Direction
-Fifteen static AI-generated ad creatives a month included and refreshed on fatigue; studio production quoted separately and commissioned only after written sign-off.
+Ad creatives as required by the agreed campaign scope included and refreshed on fatigue, with no separate creative invoice; studio production quoted separately and commissioned only after written sign-off.
 
 ### AI Workflows
 AI creative pipelines, n8n and Zapier automation for reporting and handoffs, real-time CRM routing and a weekly dashboard.

@@ -47,7 +47,7 @@ SEO for the queries buyers type, Google Business Profile and local map-pack rank
 Generative and answer engine optimisation (GEO and AEO): answer-first pages, AI search crawler access, full-HTML delivery, schema that matches each page, cited claims and server-log tracking of AI crawler visits.
 
 ### Creative Direction
-Fifteen static AI-generated ad creatives a month included and refreshed on fatigue; studio production quoted separately and commissioned only after written sign-off.
+Ad creatives as required by the agreed campaign scope included and refreshed on fatigue, with no separate creative invoice; studio production quoted separately and commissioned only after written sign-off.
 
 ### AI Workflows
 AI creative pipelines, n8n and Zapier automation for reporting and handoffs, real-time CRM routing and a weekly dashboard.
@@ -139,41 +139,44 @@ Full pricing: https://qdnco.com/pricing/ · Who we work with: https://qdnco.com/
 ### Why the price is published at all
 We publish our fees, media-billing arrangement and qualification criteria so developers can assess commercial fit before a sales call. Our August ad snapshot contains 41 advertiser names, including CRM vendors; it does not establish that competitors never publish prices.Compare the scope, lead definition, account ownership and total expected cost in writing. The reconciled audit provides the sample method and downloadable links.
 
-### What each door is actually for
-The three doors are not tiers of the same product; they answer different questions.CPQL suits a developer who wants acquisition risk moved onto the agency and has an in-house sales team able to work leads inside 48 hours. The retainer suits a launch that needs research, funnel, CRM and sales alignment rather than lead volume alone. Phase 0 suits anyone who is not yet sure the demand exists, and it is the only one of the three that can end with us telling you not to spend.
+### How the fee works
+We no longer charge per lead. Campaign management is a monthly fee that depends on your business type and how many campaigns you run, for a minimum of four months. Ad spend is separate and is paid directly to Meta and Google. Phase 0 suits anyone who is not yet sure the demand exists, and it can end with us telling you not to spend.
 
 
 ## How is QDnCo campaign pricing calculated?
 URL: https://qdnco.com/answers/why-550-per-qualified-lead.html
 Topic: pricing
 
-Fees scale with the number of campaigns or projects: the per-campaign fee falls as volume rises, and the qualification standard does not loosen as it does. Your fee for a given count is shown in the calculator: https://qdnco.com/tools/marketing-cost-calculator.html
+QDnCo prices Meta/Google ad campaigns by campaign or project count and business type. Media spend is separate. Historical per-qualified-lead fees have been retired.
 
-### The volume ladder
-One qualification standard at every volume. The definition of a qualified lead does not loosen as the fee per campaign falls.
+### What determines the estimate?
+- Your business type: developer, mandate firm or channel partner
+- Number of projects or campaigns
+- Service scope and reporting requirements
+Ask for a current written estimate. SEO, AI search, landing pages and CRM automation are quoted separately from campaign management.
 
-### What the fee does not include
-Media. You fund Meta and Google directly from your own ad account, and the invoice from the platform is yours. This is not a billing convenience, it is the thing that makes the arrangement auditable: you can see the spend without asking us for it, which removes the single most common source of distrust in this category.Fifteen static AI-generated ad creatives a month are included in the fee, refreshed on fatigue with no per-creative surcharge. Studio production — shoots, drone, UGC, motion graphics — is quoted separately through partner studios and approved before commission.
+### What is included?
+Market research, strategy, required ad creatives, Meta asset setup, campaign launch and maintenance, weekly reporting and a dedicated relationship manager are included in the agreed campaign scope. Specialist production is quoted separately.
 
 
 ## Are ad creatives charged extra?
 URL: https://qdnco.com/answers/are-ad-creatives-charged-extra.html
 Topic: pricing
 
-No. Fifteen static AI-generated ad creatives a month are included in the performance fee, along with AI ad copy written against the research brief. They are refreshed when creative fatigue shows in the numbers, with no per-creative surcharge and no monthly quota to argue about. Traditional studio production — photo and video shoots, drone, UGC or IGC, motion graphics — sits outside the fee and is quoted per project through partner studios, approved by you before anything is commissioned.
+Ad copy and unlimited ad creatives as required by the agreed campaign scope are included without per-creative charges. Shoots, drone footage and specialist production require a separate quote.
 
-### Why creative volume is included rather than metered
-Metered creative creates the wrong incentive on both sides. The agency rations output to protect margin, and the client rations requests to protect budget, so the campaign runs on tired assets precisely when the numbers are telling you to change them.Including a fixed volume removes the negotiation from the moment when speed matters. When fatigue appears in frequency and cost-per-result, the refresh happens because the data said so, not because a change order cleared.
+### Creative refresh follows campaign needs
+We review creative performance and prepare new variations where the campaign requires them. The quantity follows the agreed campaign requirements, with no additional per-creative charge.
 
-### What "fifteen a month" means in practice
-Fifteen is the committed floor, not the capacity ceiling. The production pipeline behind it can generate substantially more when a test cell demands it — the number in the contract is what you are guaranteed, and the pipeline is what actually gets used.Every creative is checked against RERA requirements before it runs, because a non-compliant ad is a legal exposure for the developer, not for the agency that made it.
+### What is quoted separately?
+Specialist production such as shoots, drone footage or commissioned creators is scoped and approved separately before costs are incurred. Confirm the deliverables and approvals in writing.
 
 
 ## Who pays for the ad spend — the agency or the developer?
 URL: https://qdnco.com/answers/who-pays-for-the-ad-spend.html
 Topic: pricing
 
-The developer pays Meta and Google directly from their own ad account. QDnCo never bills media through its own books and never marks it up. The fee — CPQL or retainer — is separate and is the only money that comes to us. This means the platform invoice, the spend figures and the account history all belong to you, and remain yours if the engagement ends.
+The developer pays Meta and Google directly from their own ad account. QDnCo never bills media through its own books and never marks it up. Our monthly fee is separate and is the only money that comes to us. This means the platform invoice, the spend figures and the account history all belong to you, and remain yours if the engagement ends.
 
 ### Why this is the single most important commercial term
 When an agency funds media and rebills it, three things become unverifiable at once: what was actually spent, what the platform actually charged, and what margin sits between them. Every dispute in this category eventually reduces to that opacity.Client-funded media removes the argument rather than managing it. You are looking at the same numbers we are, in the same interface, at the same time.
@@ -182,15 +185,21 @@ When an agency funds media and rebills it, three things become unverifiable at o
 Your business should retain its advertising account and the assets it owns, subject to platform access and retention rules. Record who owns each asset and remove agency permissions when the relationship ends.Historical data can help analysis and optimisation, but an older pixel does not guarantee cheaper acquisition or preserve a particular learning status after changes.
 
 
-## What is the retainer package?
+## What is included in campaign management?
 URL: https://qdnco.com/answers/what-is-the-retainer-package.html
 Topic: pricing
 
-The partnership engagement is one fee agreed in writing before the engagement starts. It covers the research gate, included AI creatives, testing, full funnel build, CRM routing and sales-pipeline alignment. It suits a launch where the constraint is the system around the leads rather than the number of leads.
+Campaign management fees depend on campaign or project count and the agreed scope. Media spend is paid directly to Meta and Google.
 
-### Retainer or CPQL — how to tell which one you need
-Pay per qualified lead if your sales process already works and your problem is the top of the funnel. You are buying volume against a definition, and you want the acquisition risk carried by the agency.Take the retainer if your leads are not the bottleneck — if they arrive and then rot in a spreadsheet, if nobody calls inside 48 hours, if you cannot say what your cost per site visit is. Buying more leads into a broken funnel makes the loss bigger, not smaller.
+### What you receive
+- Market research and positioning
+- Campaign strategy, setup, launch and maintenance
+- Unlimited ad creatives as required by the agreed scope, without per-creative charges
+- Meta asset creation as required, without an additional asset-setup charge
+- Weekly reporting and a dedicated relationship manager
 
+### Other services
+SEO, AI search visibility, landing pages and CRM automation receive a separate custom quote. Confirm campaign count, duration, fees, taxes and exclusions before work starts.
 
 
 ## What is Phase 0?
@@ -365,7 +374,7 @@ Broad match with a thin negative keyword list is the fastest way to burn a real 
 URL: https://qdnco.com/answers/how-many-creatives-should-a-launch-test.html
 Topic: channels
 
-Think in concepts rather than files. Four to six distinct concepts, each with a few variations, is enough to find a winner without splitting the budget so thin that no cell reaches statistical significance. Fifteen static creatives a month is the volume we include in the fee, which supports that structure with room to refresh on fatigue. Twenty variations of one concept is not a test — it is one bet with extra steps.
+Think in concepts rather than files. Four to six distinct concepts, each with a few variations, is enough to find a winner without splitting the budget so thin that no cell reaches statistical significance. Our fee includes ad creatives as required by the agreed campaign scope, which supports that structure with room to refresh on fatigue. Twenty variations of one concept is not a test — it is one bet with extra steps.
 
 ### What counts as a distinct concept
 A different argument, not a different crop. Price-led, location-led, amenity-led, urgency-led and proof-led are five concepts. The same price message in five colourways is one concept and will win or lose as one.The purpose of a test is to find out which argument the market responds to. Only then does it make sense to generate variations of the winner.
@@ -549,7 +558,7 @@ Lead quality is assessed against agreed contactability, budget, purchase timelin
 It gets priced in. Nobody carries risk for free, so a booking guarantee is funded either by a materially higher fee or by a definition of "booking" so hedged that it is unenforceable — usually the second. It also changes behaviour badly. An agency on the hook for bookings has an incentive to claim credit for every sale in the period, including walk-ins, channel-partner introductions and repeat buyers. The dispute is not avoidable; it is deferred to the moment when it is most expensive to have.
 
 ### What we do guarantee
-Campaign work delivered against a written scope with lead-quality reportingMedia stays in your account, so you can audit spend without asking usWeekly reporting carrying cost per qualified lead, quality rate and the reasoning behind each scaling decisionFifteen static creatives a month, refreshed on fatigue rather than on request That is a guarantee on the part of the process we control. It is deliberately narrower than what you would like, and narrower than what you will be offered elsewhere.
+Campaign work delivered against a written scope with lead-quality reportingMedia stays in your account, so you can audit spend without asking usWeekly reporting carrying cost per qualified lead, quality rate and the reasoning behind each scaling decisionAd creatives as required by the agreed campaign scope, refreshed on fatigue rather than on request That is a guarantee on the part of the process we control. It is deliberately narrower than what you would like, and narrower than what you will be offered elsewhere.
 
 
 ## What happens if the leads do not convert?
