@@ -543,7 +543,7 @@ export const ANSWERS = [
       },
       {
         h2: 'Why the catchment belongs in the qualification rule',
-        html: 'A lead from outside a project\'s realistic catchment is not a bad lead in the abstract — it is a lead that will not visit the site. Geography is one of the five criteria in our qualified-lead definition for that reason, and the boundary is drawn per project during Phase 0 rather than assumed from the postcode.',
+        html: 'A lead from outside a project\'s realistic catchment is not a bad lead in the abstract — it is a lead that will not visit the site. Geography is one of the five criteria in our qualified-lead definition for that reason, and the boundary is drawn per project during Month 1 research rather than assumed from the postcode.',
       },
     ],
     related: ['mysore-tier-2-real-estate-marketing', 'what-is-good-cost-per-lead-bangalore', 'what-counts-as-qualified-lead'],

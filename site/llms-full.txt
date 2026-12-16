@@ -484,7 +484,7 @@ The corridors buy differently and the campaigns should not be identical. North B
 The argument changes, not the mechanics. North responds to connectivity and appreciation; East responds to commute and school access; West responds to value and metro proximity; Tier-2 responds to plot economics and clear title.Language mix changes too. Kannada and English split-testing is worth running in most catchments and matters more outside the central IT corridors, where the assumption that everyone reads English advertising quietly costs reach.
 
 ### Why the catchment belongs in the qualification rule
-A lead from outside a project's realistic catchment is not a bad lead in the abstract — it is a lead that will not visit the site. Geography is one of the five criteria in our qualified-lead definition for that reason, and the boundary is drawn per project during Phase 0 rather than assumed from the postcode.
+A lead from outside a project's realistic catchment is not a bad lead in the abstract — it is a lead that will not visit the site. Geography is one of the five criteria in our qualified-lead definition for that reason, and the boundary is drawn per project during Month 1 research rather than assumed from the postcode.
 
 
 ## Is marketing a Mysore or Tier-2 Karnataka project different?
