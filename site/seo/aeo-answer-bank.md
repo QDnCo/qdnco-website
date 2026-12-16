@@ -270,7 +270,7 @@ Source: https://qdnco.com/answers/what-is-a-good-site-visit-ratio.html
 
 ## What is the difference between a lead and an enquiry?
 
-An enquiry is the action: someone asks about a project by form, call, WhatsApp, portal message or walk-in. A lead is the contact record sales follows up, created from an enquiry or any other source. In everyday use the two are interchangeable, and neither tells you whether the person can buy. A written qualified-lead definition does.Both words describe a person who submitted their details, which tells you nothing about whether they can be reached, can afford the unit, are in your catchment, or already exist in your CRM. An agency quoting a price per lead without a written definition is quoting a price for an undefined unit.
+An enquiry is the action: someone asks about a project by form, call, WhatsApp, portal message or walk-in. A lead is the contact record sales follows up, created from an enquiry or any other source. In everyday use the two are interchangeable, and neither tells you whether the person can buy. A written qualified-lead definition does. Both words describe a person who submitted their details, which tells you nothing about whether they can be reached, can afford the unit, are in your catchment, or already exist in your CRM. An agency quoting a price per lead without a written definition is quoting a price for an undefined unit.
 
 Source: https://qdnco.com/answers/difference-between-lead-and-enquiry.html
 

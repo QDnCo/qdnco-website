@@ -478,7 +478,7 @@ If the stages exist to make a dashboard look organised, salespeople will not mai
 URL: https://qdnco.com/answers/real-estate-marketing-bangalore-catchments.html
 Topic: geo
 
-The corridors buy differently and the campaigns should not be identical. North Bangalore around Devanahalli and the airport corridor is investor-heavy and infrastructure-led. East around Whitefield and Budigere Cross is IT-employment-led with a large ready-to-move audience. West around Yeshwanthpur and the metro line is end-user and price-sensitive. South is mixed and the most competitive auction in the city. Mysore and Tier-2 Karnataka is plot-dominant and has run at roughly half the Bangalore cost per lead.
+The corridors buy differently and the campaigns should not be identical. North Bangalore around Devanahalli and the airport corridor is investor-heavy and infrastructure-led. East around Whitefield and Budigere Cross is IT-employment-led with a large ready-to-move audience. West around Yeshwanthpur and the metro line is end-user and price-sensitive. South is mixed and the most competitive auction in the city. Mysore and Tier-2 Karnataka is plot-dominant and has run at roughly half the Bangalore cost per lead in our own campaigns (owner-reported), against a slower sales cycle.
 
 ### What actually changes between them
 The argument changes, not the mechanics. North responds to connectivity and appreciation; East responds to commute and school access; West responds to value and metro proximity; Tier-2 responds to plot economics and clear title.Language mix changes too. Kannada and English split-testing is worth running in most catchments and matters more outside the central IT corridors, where the assumption that everyone reads English advertising quietly costs reach.
@@ -533,7 +533,7 @@ Near-duplicate content is the strongest negative signal available. A corpus that
 URL: https://qdnco.com/answers/how-much-does-a-real-estate-marketing-agency-cost.html
 Topic: pricing
 
-Agency pricing can use a monthly retainer, a percentage of media, payment per qualified lead or a combination. Compare a dated written scope and ask whether media, production and applicable taxes are included. QDnCo prices campaigns by count and scope; see the calculator: https://qdnco.com/tools/marketing-cost-calculator.html. This is our offer, not a surveyed market average.
+QDnCo prices Meta/Google ad campaigns by the number of campaigns or projects and the agreed service scope. Media spend is separate and paid directly to the ad platforms. SEO, AI search visibility, landing pages and CRM automation are quoted separately. Ask for a current written estimate; historical per-lead rates are no longer the current offer.
 
 ### What each model actually costs you
 ModelFee basisWhat to confirmMonthly retainerA fee for the agreed service scopeDeliverables, exclusions and review cadencePercentage of mediaA disclosed percentage of platform spendHow scope and budget decisions are governedPer qualified leadA fee per accepted leadQualification, volume tiers, rejection and replacement rulesMediaA separate campaign budgetAccount ownership, direct platform billing and spending cap Compare complete written offers. A pricing model alone cannot tell you the quality of delivery or the expected cost per booking.
@@ -742,7 +742,7 @@ If leads hold and site visits fall, either the lead quality has drifted or the s
 URL: https://qdnco.com/answers/difference-between-lead-and-enquiry.html
 Topic: quality
 
-In practice the two are used interchangeably and neither means anything on its own. Both describe a person who submitted their details, which tells you nothing about whether they can be reached, can afford the unit, are in your catchment, or already exist in your CRM. This is precisely why the useful term is "qualified lead" with a written definition attached, and why an agency quoting a price per lead without that definition is quoting a price for an undefined unit.
+An enquiry is the action: someone asks about a project by form, call, WhatsApp, portal message or walk-in. A lead is the contact record sales follows up, created from an enquiry or any other source. In everyday use the two are interchangeable, and neither tells you whether the person can buy. A written qualified-lead definition does. Both words describe a person who submitted their details, which tells you nothing about whether they can be reached, can afford the unit, are in your catchment, or already exist in your CRM. An agency quoting a price per lead without a written definition is quoting a price for an undefined unit.
 
 ### The distinction worth making instead
 Not lead versus enquiry, but raw versus qualified. A raw lead is any submitted set of contact details. A qualified lead has been tested against criteria agreed in advance — in our case contactability within 48 hours across three attempts, budget inside the price band, intent within six months, valid catchment, and no CRM duplicate within 90 days. The gap between those two numbers is where every dispute in this category lives, and it is worth measuring in your own CRM regardless of who does your marketing.

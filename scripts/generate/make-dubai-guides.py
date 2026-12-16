@@ -218,7 +218,7 @@ BODY2 = crumbs('Lead generation for brokers') + f'''<p class="eyebrow">Dubai · 
 <p>Agencies publish Dubai cost-per-lead ranges, but they rarely say whether they mean a form fill, a contacted lead or a qualified enquiry, or which community and ticket size. We do not publish a Dubai benchmark until we have our own campaign data. Our India figures, with their method and limits, are in our <a href="../../data/real-estate-cost-per-lead-benchmarks.html">cost-per-lead benchmarks</a>.</p>
 
 <h2>Where QDnCo fits</h2>
-<p>We run research, creative testing and Meta and Google lead generation from your licensed account, under your permits. Your agents handle viewings, negotiation and closing. Our delivered work is in India; every Dubai engagement starts with a market read. Pricing is published in AED on <a href="../#pricing">QDnCo Dubai</a>.</p>
+<p>We run research, creative testing and Meta and Google lead generation from your licensed account, under your permits. Your agents handle viewings, negotiation and closing. Our delivered work is in India; every Dubai engagement starts with a free Phase 0 call: a campaign plan and a pricing estimate you can judge before a retainer. Pricing is published in AED on <a href="../#pricing">QDnCo Dubai</a>.</p>
 {faq_html(FAQ2)}{related([
  ('../trakheesi-permit-guide/', 'Trakheesi permits for marketers', 'What every Dubai property ad needs.'),
  ('../indian-buyers/', 'Selling Dubai property to Indian buyers', 'The largest foreign buyer group, reached from India.'),
@@ -282,7 +282,7 @@ BODY3 = crumbs('Indian buyers') + f'''<p class="eyebrow">Dubai · The India corr
 </ol>
 
 <h2>Why an India-based team</h2>
-<p>We run property campaigns to Indian buyers every week: 43+ projects are active across our India work, with method and labelled numbers published in <a href="../../work/">our case studies</a>. For Dubai developers and brokers, that means the India pool is built by people who already know how Indian buyers respond to price, payment-plan and trust signals. We have not yet run a Dubai campaign; every engagement starts with a market read you can judge before a retainer.</p>
+<p>We run property campaigns to Indian buyers every week: 43+ projects are active across our India work, with method and labelled numbers published in <a href="../../work/">our case studies</a>. For Dubai developers and brokers, that means the India pool is built by people who already know how Indian buyers respond to price, payment-plan and trust signals. We have not yet run a Dubai campaign; every engagement starts with a free Phase 0 call: a campaign plan and a pricing estimate you can judge before a retainer.</p>
 {faq_html(FAQ3)}{related([
  ('../real-estate-lead-generation/', 'Lead generation for Dubai brokers', 'Portals, Meta, Google and speed to lead.'),
  ('../trakheesi-permit-guide/', 'Trakheesi permits for marketers', 'What every Dubai property ad needs.'),
