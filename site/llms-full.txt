@@ -610,7 +610,7 @@ High-intent capture at predictable cost, and reaching buyers who start their sea
 You are listed beside your competitors. A portal page is a comparison surface by design. If your project is not the best value on that page, the page is working against you.You do not own the relationship or the data. Leads arrive through the portal's system, on their terms, and the audience you build there is not portable. Contrast an ad account where the pixel, the audiences and the spend history stay yours. Portal leads also tend to be shared or resold depending on the package, which places some of them close to the resold-lead problem — cheap, non-exclusive, and already being called by others.
 
 ### The sensible split
-Portals for capture, paid social for creation, search for defence. If you only have budget for one, the answer depends on whether people are already searching for property in your catchment at the volume you need — which is a Phase 0 question, not a general one.
+Portals for capture, paid social for creation, search for defence. If you only have budget for one, the answer depends on whether people are already searching for property in your catchment at the volume you need — which is a Month 1 research question, not a general one.
 
 
 ## How long should I run a campaign before deciding it does not work?

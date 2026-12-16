@@ -135,20 +135,16 @@ export const ANSWERS = [
     slug: 'what-is-phase-0',
     topic: 'research',
     q: 'What is Phase 0?',
-    short: 'The paid market read that gates every rupee after it.',
-    a: 'Phase 0 is a paid market diagnostic that runs before any advertising money is committed, scoped in writing, typically across two to three weeks. It covers primary buyer interviews, secondary work on addressable market, competitor and pricing analysis, a study of what has already worked or failed for the brand, and scheduled scrapes of the Meta Ad Library and Google Ads Transparency Centre. The output is a written brief that gates every campaign decision downstream.',
+    short: 'Our free first call: a questionnaire, not a pitch.',
+    a: 'Phase 0 is our free first call: a questionnaire about your project, not a pitch. You tell us about the project, the catchment and your monthly ad budget. Within 24 hours you get a campaign plan, a pricing estimate and a call with our team. It costs nothing and commits you to nothing.',
     body: [
       {
-        h2: 'It is allowed to end in "do not spend"',
-        html: "A separately scoped diagnostic can evaluate whether the catchment, positioning, launch timing and budget support a test. Agree the deliverables and decision criteria before commissioning it.<br><br>The conclusion may be to change the offer or delay spend. Paid research does not itself guarantee independence or accuracy; documented evidence and a clear decision process are what make the recommendation useful.",
+        h2: 'What it costs',
+        html: 'Nothing. No payment is taken before a scope and a fee are agreed in writing. If you go ahead, campaign management is a monthly fee that depends on your business type and how many campaigns you run, for a minimum of four months. Ad spend is separate and is paid directly to Meta and Google.',
       },
       {
-        h2: 'What you receive',
-        html: 'A written brief covering the buyer in their own words, the addressable demand in the catchment, what competitors are actually running right now with dates and durations, the pricing position, and a recommended architecture with a budget floor. It is yours regardless of whether you go on to run campaigns with us.',
-      },
-      {
-        h2: 'Why three weeks and not three days',
-        html: 'Primary interviews take calendar time to schedule and are the part that cannot be compressed. The desk research and the scrapes run in parallel with them. Compressing the window means dropping the interviews, which means the brief is built entirely on secondary data — which is the failure mode this phase exists to avoid.',
+        h2: 'What happens if you go ahead',
+        html: 'The research comes first, in the first two weeks of Month 1: primary interviews with the actual buyer, desk research covering total addressable market, competitive landscape, pricing and unit economics, and a study of what has already worked or failed for the brand. Only then is the campaign architecture built across Meta and Google.',
       },
     ],
     related: ['what-does-qd-and-co-charge', 'how-long-before-leads-start', 'should-i-advertise-before-rera'],
@@ -571,7 +567,7 @@ export const ANSWERS = [
     topic: 'choosing',
     q: 'Who runs QDnCo?',
     short: 'Owner-operated, and what that means for capacity.',
-    a: 'QDnCo is founded and run by V. Sai Kavshik in Bangalore. It is an owner-operated practice rather than an agency with an account-management layer, which means the person who runs the research also runs the account. The binding constraint is capacity, not demand: roughly one partnership plus three to four performance engagements at a time, with Phase 0 diagnostics running alongside at about one every two to three weeks.',
+    a: 'QDnCo is a six-person team based in Bangalore, led by three co-founders: Adarsh Jee Pandey (CEO), V. Sai Kavshik (Head of Sales) and Vinayak Tiwari (CTO). There is no account-management layer between the client and the people doing the work, which means the team that runs the research also runs the account. The binding constraint is capacity, not demand: roughly one partnership plus three to four performance engagements at a time.',
     body: [
       {
         h2: 'Why the capacity limit is published',
@@ -657,7 +653,7 @@ export const ANSWERS = [
       },
       {
         h2: 'The fourth one is the important one',
-        html: 'If the diagnosis lands on price or product, we will say so, and the recommendation will be to stop spending rather than to change the creative. That is unusual and it is the reason Phase 0 is charged for — a research gate that cannot conclude "no" is not a gate.|||It is also the least commercially convenient thing we do, which is roughly the point.',
+        html: 'If the diagnosis lands on price or product, we will say so, and the recommendation will be to stop spending rather than to change the creative.|||It is the least commercially convenient thing we do, which is roughly the point.',
       },
     ],
     related: ['why-are-my-leads-bad', 'how-fast-should-leads-be-called', 'do-you-guarantee-leads-or-bookings'],
@@ -671,7 +667,7 @@ export const ANSWERS = [
     body: [
       {
         h2: 'The checklist',
-        html: 'LIST:<strong>RERA status.</strong> Registered or registering. Hard gate — we do not advertise an unregistered project.;;<strong>Price band and unit mix.</strong> Sets the budget criterion in the qualified-lead definition.;;<strong>Catchment.</strong> Your view of it. Phase 0 will test it, and it is frequently drawn wider than the buyer behaves.;;<strong>Ad account and CRM access.</strong> Your accounts, our access. Never the other way round.;;<strong>Campaign history.</strong> What ran, what it cost, what happened. Failures are more useful than successes here.;;<strong>A named owner.</strong> Someone with authority over the sales follow-up.',
+        html: 'LIST:<strong>RERA status.</strong> Registered or registering. Hard gate — we do not advertise an unregistered project.;;<strong>Price band and unit mix.</strong> Sets the budget criterion in the qualified-lead definition.;;<strong>Catchment.</strong> Your view of it. The Month 1 research will test it, and it is frequently drawn wider than the buyer behaves.;;<strong>Ad account and CRM access.</strong> Your accounts, our access. Never the other way round.;;<strong>Campaign history.</strong> What ran, what it cost, what happened. Failures are more useful than successes here.;;<strong>A named owner.</strong> Someone with authority over the sales follow-up.',
       },
       {
         h2: 'What you do not need to have ready',
@@ -715,7 +711,7 @@ export const ANSWERS = [
       },
       {
         h2: 'The sensible split',
-        html: 'Portals for capture, paid social for creation, search for defence. If you only have budget for one, the answer depends on whether people are already searching for property in your catchment at the volume you need — which is a Phase 0 question, not a general one.',
+        html: 'Portals for capture, paid social for creation, search for defence. If you only have budget for one, the answer depends on whether people are already searching for property in your catchment at the volume you need — which is a Month 1 research question, not a general one.',
       },
     ],
     related: ['meta-ads-vs-google-ads-real-estate', 'why-are-my-leads-bad', 'what-is-good-cost-per-lead-bangalore'],
@@ -793,7 +789,7 @@ export const ANSWERS = [
       },
       {
         h2: 'What we will tell you honestly',
-        html: 'Our published proof is residential. We have delivered commercial-adjacent work, but the benchmarks on this site — ₹266 cost per lead, 51% sales-ready — are residential figures from residential campaigns and do not transfer.|||If your project is commercial, the honest answer is that Phase 0 would be doing more genuine discovery and less pattern-matching than it would on a residential launch. That is worth knowing before you buy it.',
+        html: 'Our published proof is residential. We have delivered commercial-adjacent work, but the benchmarks on this site — ₹266 cost per lead, 51% sales-ready — are residential figures from residential campaigns and do not transfer.|||If your project is commercial, the honest answer is that the research at the start would be doing more genuine discovery and less pattern-matching than it would on a residential launch. That is worth knowing before you begin.',
       },
     ],
     related: ['what-is-good-cost-per-lead-bangalore', 'meta-ads-vs-google-ads-real-estate', 'what-is-phase-0'],
@@ -825,11 +821,11 @@ export const ANSWERS = [
     body: [
       {
         h2: 'Splits that work',
-        html: 'LIST:Research and strategy with us, execution with them;;Performance with us, brand and offline with them;;Media with us, creative production with their studio against our brief;;Phase 0 with us as a one-off diagnostic, everything else unchanged|||The last is the most common way people start, and it is deliberately low-commitment: a paid market read that their existing agency can then execute against.',
+        html: 'LIST:Research and strategy with us, execution with them;;Performance with us, brand and offline with them;;Media with us, creative production with their studio against our brief',
       },
       {
         h2: 'The split that does not work',
-        html: 'Both parties buying media in the same account towards the same objective. Beyond the coordination problem, it makes accountability impossible — every result has two authors and every failure has none.|||If the existing relationship is valued and they are already running the ad account well, the honest recommendation may be that you do not need us for performance at all. Phase 0 is still useful, and it is separable.',
+        html: 'Both parties buying media in the same account towards the same objective. Beyond the coordination problem, it makes accountability impossible — every result has two authors and every failure has none.|||If the existing relationship is valued and they are already running the ad account well, the honest recommendation may be that you do not need us for performance at all.',
       },
     ],
     related: ['what-do-you-need-from-me-to-start', 'how-to-choose-real-estate-agency', 'what-is-phase-0'],
@@ -843,7 +839,7 @@ export const ANSWERS = [
     body: [
       {
         h2: 'What transfers and what does not',
-        html: 'TABLE:Transfers|Does not transfer;;Funnel structure and test design|Catchment and corridor knowledge;;Written qualification standard|The specific five criteria, which are property-shaped;;CRM feedback loop and optimisation events|RERA compliance workflow;;Creative volume and fatigue discipline|Published cost-per-lead benchmarks;;Research-before-spend sequence|Buyer research and personas|||So the process transfers and the priors do not, which means non-real-estate work involves more genuine discovery and less pattern-matching. That usually means Phase 0 is doing more of the work, and it is worth knowing that before commissioning it.',
+        html: 'TABLE:Transfers|Does not transfer;;Funnel structure and test design|Catchment and corridor knowledge;;Written qualification standard|The specific five criteria, which are property-shaped;;CRM feedback loop and optimisation events|RERA compliance workflow;;Creative volume and fatigue discipline|Published cost-per-lead benchmarks;;Research-before-spend sequence|Buyer research and personas|||So the process transfers and the priors do not, which means non-real-estate work involves more genuine discovery and less pattern-matching. That usually means the research at the start does more of the work, and it is worth knowing that before you begin.',
       },
       {
         h2: 'Why the site is real-estate-first anyway',
