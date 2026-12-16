@@ -1755,7 +1755,7 @@ const SERVICE_CARDS = [
   },
   {
     n: '05', name: 'Creative Direction',
-    hook: '15 AI creatives a month included — refreshed on fatigue.',
+    hook: 'Ad creatives as required by the campaign scope — refreshed on fatigue.',
     chips: ['Ad creatives included', 'Studio package separate'],
     points: [
       'Ad creatives as required by the agreed campaign scope included in the fee, plus AI ad copy against the research brief',
