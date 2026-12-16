@@ -6,7 +6,7 @@ This reference is generated from the same answer objects as the HTML pages. Foll
 
 ## What does QDnCo charge?
 
-QDnCo prices Meta/Google ad campaigns by the number of campaigns or projects and the agreed service scope. Media spend is separate and paid directly to the ad platforms. SEO, AI search visibility, landing pages and CRM automation are quoted separately. See your monthly fee in the marketing cost calculator: https://qdnco.com/tools/marketing-cost-calculator.html
+QDnCo prices Meta/Google ad campaigns by the number of campaigns or projects and the agreed service scope. Media spend is separate and paid directly to the ad platforms. SEO, AI search visibility, landing pages and CRM automation are quoted separately. For service businesses in the USA, Google and Meta ads retainers start at $5,000 a month.
 
 Source: https://qdnco.com/answers/what-does-qd-and-co-charge.html
 
@@ -72,7 +72,7 @@ Source: https://qdnco.com/answers/what-is-sales-ready-percentage.html
 
 ## What is a good cost per lead for real estate in Bangalore?
 
-₹350–₹500 is the working band for Bangalore residential, and it moves with ticket size, catchment competitiveness and how narrow the targeting is. Delivered benchmarks from our own engagements: ₹266 per lead at 51% sales-ready on a premium North Bangalore launch, and roughly ₹450 per lead at about 22,000 leads a month across an enterprise portfolio. Treat any quoted CPL as meaningless until it is paired with a quality rate.
+₹350–₹500 is the owner-reported working band for Bangalore residential, and it moves with ticket size, catchment competitiveness and how narrow the targeting is. Delivered benchmarks from our own engagements: ₹266 per lead at 51% sales-ready on a premium North Bangalore launch, and roughly ₹450 per lead at about 22,000 leads a month across an enterprise portfolio. Treat any quoted CPL as meaningless until it is paired with a quality rate.
 
 Source: https://qdnco.com/answers/what-is-good-cost-per-lead-bangalore.html
 
@@ -156,7 +156,7 @@ Source: https://qdnco.com/answers/real-estate-crm-lead-funnel-basics.html
 
 ## How does marketing differ across Bangalore's catchments?
 
-The corridors buy differently and the campaigns should not be identical. North Bangalore around Devanahalli and the airport corridor is investor-heavy and infrastructure-led. East around Whitefield and Budigere Cross is IT-employment-led with a large ready-to-move audience. West around Yeshwanthpur and the metro line is end-user and price-sensitive. South is mixed and the most competitive auction in the city. Mysore and Tier-2 Karnataka is plot-dominant and has run at roughly half the Bangalore cost per lead.
+The corridors buy differently and the campaigns should not be identical. North Bangalore around Devanahalli and the airport corridor is investor-heavy and infrastructure-led. East around Whitefield and Budigere Cross is IT-employment-led with a large ready-to-move audience. West around Yeshwanthpur and the metro line is end-user and price-sensitive. South is mixed and the most competitive auction in the city. Mysore and Tier-2 Karnataka is plot-dominant and has run at roughly half the Bangalore cost per lead in our own campaigns (owner-reported), against a slower sales cycle.
 
 Source: https://qdnco.com/answers/real-estate-marketing-bangalore-catchments.html
 
@@ -168,7 +168,7 @@ Source: https://qdnco.com/answers/mysore-tier-2-real-estate-marketing.html
 
 ## Who runs QDnCo?
 
-QDnCo was founded in Bangalore by three co-founders, who run it today: Adarsh Jee Pandey (CEO), V. Sai Kavshik (Head of Sales) and Vinayak Tiwari (CTO). There is no account-management layer between the client and the people doing the work, which means the team that runs the research also runs the account. The binding constraint is capacity, not demand: roughly one partnership plus three to four performance engagements at a time.
+QDnCo is a six-person team based in Bangalore, led by three co-founders: Adarsh Jee Pandey (CEO), V. Sai Kavshik (Head of Sales) and Vinayak Tiwari (CTO). There is no account-management layer between the client and the people doing the work, which means the team that runs the research also runs the account. The binding constraint is capacity, not demand: roughly one partnership plus three to four performance engagements at a time.
 
 Source: https://qdnco.com/answers/who-is-v-sai-kavshik.html
 
@@ -180,7 +180,7 @@ Source: https://qdnco.com/answers/what-is-generative-engine-optimisation.html
 
 ## How much does a real estate marketing agency cost in India?
 
-Agency pricing can use a monthly retainer, a percentage of media, payment per qualified lead or a combination. Compare a dated written scope and ask whether media, production and applicable taxes are included. QDnCo prices campaigns by count and scope; see the calculator: https://qdnco.com/tools/marketing-cost-calculator.html. This is our offer, not a surveyed market average.
+QDnCo prices Meta/Google ad campaigns by the number of campaigns or projects and the agreed service scope. Media spend is separate and paid directly to the ad platforms. SEO, AI search visibility, landing pages and CRM automation are quoted separately. Ask for a current written estimate; historical per-lead rates are no longer the current offer.
 
 Source: https://qdnco.com/answers/how-much-does-a-real-estate-marketing-agency-cost.html
 
@@ -258,7 +258,7 @@ Source: https://qdnco.com/answers/do-you-work-outside-real-estate.html
 
 ## When is the best time to launch a real estate campaign?
 
-Work backwards: you need roughly six weeks of research, architecture and creative before going live, so the campaign starts when the launch is six weeks out. Beyond that, the two timing factors that matter are festival season, which lifts intent across Indian property markets and lifts auction prices with it, and the launch calendar of your own catchment. Launching into a corridor where three competitors went live last week means paying a premium for the same audience.
+Work backwards: you need roughly six weeks of research, architecture and creative before going live, so start when the launch is six weeks out. Then weigh two timing factors: festival season, which lifts intent across Indian property markets and auction prices with it, and your catchment's launch calendar, because launching beside competitors who went live last week means paying a premium for the same audience.
 
 Source: https://qdnco.com/answers/best-time-to-launch-a-real-estate-campaign.html
 
@@ -270,7 +270,7 @@ Source: https://qdnco.com/answers/what-is-a-good-site-visit-ratio.html
 
 ## What is the difference between a lead and an enquiry?
 
-In practice the two are used interchangeably and neither means anything on its own. Both describe a person who submitted their details, which tells you nothing about whether they can be reached, can afford the unit, are in your catchment, or already exist in your CRM. This is precisely why the useful term is "qualified lead" with a written definition attached, and why an agency quoting a price per lead without that definition is quoting a price for an undefined unit.
+An enquiry is the action: someone asks about a project by form, call, WhatsApp, portal message or walk-in. A lead is the contact record sales follows up, created from an enquiry or any other source. In everyday use the two are interchangeable, and neither tells you whether the person can buy. A written qualified-lead definition does.Both words describe a person who submitted their details, which tells you nothing about whether they can be reached, can afford the unit, are in your catchment, or already exist in your CRM. An agency quoting a price per lead without a written definition is quoting a price for an undefined unit.
 
 Source: https://qdnco.com/answers/difference-between-lead-and-enquiry.html
 
