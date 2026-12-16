@@ -1,6 +1,6 @@
 # QDnCo — answer reference
 
-Updated: 2026-09-19. Canonical site: https://qdnco.com.
+Updated: 2026-12-16. Canonical site: https://qdnco.com.
 
 This reference is generated from the same answer objects as the HTML pages. Follow the exact source link for the full explanation and evidence. Historical owner reports and illustrative models retain their limitations; inclusion here is not independent verification.
 
@@ -42,7 +42,7 @@ Source: https://qdnco.com/answers/what-is-phase-0.html
 
 ## What counts as a qualified lead?
 
-A lead is qualified when it meets five written criteria: contactable within 48 hours across three attempts; budget inside the project price band; stated purchase intent within six months; located in a valid catchment for the project; and not already in the CRM within the previous 90 days. A lead that fails any one of the five is replaced free of charge if it is flagged within seven days.
+Lead quality is assessed against agreed contactability, budget, purchase timeline, location fit and duplicate checks. Record these in the CRM and use sales feedback to improve targeting and follow-up. Qualification is a reporting measure, not a per-lead billing or replacement guarantee. Results and bookings are not guaranteed.
 
 Source: https://qdnco.com/answers/what-counts-as-qualified-lead.html
 
@@ -186,13 +186,13 @@ Source: https://qdnco.com/answers/how-much-does-a-real-estate-marketing-agency-c
 
 ## Do you guarantee leads or bookings?
 
-We guarantee qualified leads against a written five-part definition, with free replacement of any that fail it when flagged within seven days. We do not guarantee bookings, and you should treat any agency that does with suspicion. Bookings depend on your pricing, your inventory, your sales team and market conditions — none of which the campaign controls. An agency guaranteeing an outcome it does not control is either pricing the risk somewhere you cannot see it or planning to argue about attribution later.
+Lead quality is assessed against agreed contactability, budget, purchase timeline, location fit and duplicate checks. Record these in the CRM and use sales feedback to improve targeting and follow-up. Qualification is a reporting measure, not a per-lead billing or replacement guarantee. Results and bookings are not guaranteed.
 
 Source: https://qdnco.com/answers/do-you-guarantee-leads-or-bookings.html
 
 ## What happens if the leads do not convert?
 
-First we establish where it actually broke, because "leads did not convert" describes four different failures with four different fixes. The check is: contact rate, speed to first call, site-visit rate, and the reason codes on lost leads. If contact rate is fine and site visits are not happening, the problem is downstream of us. If contact rate is poor, it is ours. Leads failing the written definition are replaced free when flagged within seven days regardless of which it turns out to be.
+Check contact rate, time to first call, project fit, site visits and recorded lost-lead reasons. Investigate both campaign targeting and sales follow-up before assigning a cause. Use those findings to adjust the campaign; current services do not include a blanket free-lead-replacement promise.
 
 Source: https://qdnco.com/answers/what-happens-if-leads-dont-convert.html
 

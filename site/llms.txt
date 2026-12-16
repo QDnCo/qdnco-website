@@ -73,8 +73,9 @@ Studio production (shoots, drone, UGC, motion) is quoted separately per project 
 
 ## Definition of a qualified lead
 
-A lead is qualified only when it meets all five criteria. Failing any one, it is
-replaced free of charge if flagged within seven days.
+A lead counts as qualified only when it meets all five criteria. Qualification is
+a reporting measure, not per-lead billing: there is no guarantee of leads or
+bookings, no free replacement and no seven-day acceptance window.
 
 - Contactable within 48 hours across three attempts
 - Budget inside the project price band
