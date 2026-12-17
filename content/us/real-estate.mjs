@@ -71,6 +71,7 @@ export const STAGES = {
 }
 
 export const FAQ = [
+  ['What counts as a result on a development campaign?', 'Record the property, buyer or renter, tour attendance and transaction status separately. A scheduled tour is pipeline. Count a lease when signed and a sale at the agreed closing milestone. Report cancellations and the measurement period alongside cost per outcome.'],
   ['Have you marketed a housing project in the USA?', 'No. Our housing work is in India, and our work in the USA has been for service businesses. If you need an agency with closings in the USA to show, hire one that has them. If you want the launch method and full access to the numbers, talk to us.'],
   ['Do you work with individual real estate agents?', 'Usually not. Our retainers start at $5,000 a month, or $60,000 a year, and the median REALTOR® <a href="https://www.nar.realtor/newsroom/experienced-realtors-anchor-the-industry-as-housing-affordability-remains-top-hurdle-new-nar-report" rel="noopener">grossed $59,200 in 2025</a>. It can make sense for a brokerage or a large team.'],
   ['What does a real estate lead cost in the USA?', 'On search ads, the median in the USA is <a href="https://localiq.com/blog/real-estate-search-advertising-benchmarks/" rel="noopener">$157.59 for residential agents and $162.39 for brokerages</a>, from April 2025 to March 2026. We haven’t found a reliable figure for home builders, so we’d set your target from your own first weeks of data.'],

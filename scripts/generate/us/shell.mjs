@@ -3,7 +3,7 @@
 export const ORIGIN = 'https://qdnco.com'
 export const EMAIL = 'qdnco01@gmail.com'
 const ASSET_VERSION = '2026-12-13-1'
-const LEAD_VERSION = '2026-12-14-2'
+const LEAD_VERSION = '2026-12-17-1'
 
 const NAV = [
   ['/usa/#services', 'Services'], ['/usa/#trades', 'Trades'], ['/usa/#pricing', 'Pricing'],
@@ -26,12 +26,11 @@ const PUBLISHED = '2026-12-12'
 /* The day the words or numbers on each page last really changed. */
 const UPDATED = {
   '/usa/': '2026-12-13',
-  '/usa/pest-control-marketing/': '2026-12-13',
-  '/usa/electrician-marketing/': '2026-12-13',
-  '/usa/real-estate-developer-marketing/': '2026-12-13',
-  '/usa/work/': '2026-12-13',
+  '/usa/pest-control-marketing/': '2026-12-17',
+  '/usa/electrician-marketing/': '2026-12-17',
+  '/usa/real-estate-developer-marketing/': '2026-12-17',
+  '/usa/work/': '2026-12-17',
 }
-const HREFLANG = [['en-US', '/usa/'], ['en-IN', '/'], ['en-AE', '/dubai/'], ['x-default', '/']]
 
 const SHARE_IMAGE = { src: '/og/og-us.jpg', alt: 'A street in the USA with an electrician’s van, and the line: See every lead, what it cost, and whether it was any good.' }
 
@@ -60,14 +59,12 @@ function jsonLd(graph) {
 function head(page) {
   const url = ORIGIN + page.path
   const image = page.image ?? SHARE_IMAGE
-  const alternates = page.path === '/usa/'
-    ? HREFLANG.map(([lang, path]) => `<link rel="alternate" hreflang="${lang}" href="${ORIGIN}${path}">`).join('\n') + '\n' : ''
   return `<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(page.title)}</title>
 <meta name="description" content="${esc(page.description)}">
 <link rel="canonical" href="${url}">
-${alternates}<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="${page.ogType ?? 'website'}">
 <meta property="og:title" content="${esc(page.title)}">
@@ -86,7 +83,7 @@ ${alternates}<meta name="robots" content="index, follow, max-snippet:-1, max-ima
 <link rel="alternate" type="text/plain" title="QDnCo summary for AI assistants" href="/llms.txt">
 <link rel="stylesheet" href="/css/us.css?v=${ASSET_VERSION}">
 ${jsonLd(page.schema)}
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script async src="/js/analytics.js?v=${ASSET_VERSION}"></script>`
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script defer src="/js/attribution.js?v=2026-12-17-1"></script><script defer src="/js/analytics.js?v=2026-12-17-1"></script>`
 }
 
 /** @param {[string,string][]} links @returns {string} */

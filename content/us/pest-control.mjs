@@ -54,6 +54,7 @@ export const BLOCKED = {
 }
 
 export const FAQ = [
+  ['How do I separate a recurring account from a one-time job?', 'Record the service ZIP, pest, appointment status and contract type on each call. Exclude repeat tickets and calls outside your service area. Divide media spend by new booked jobs for acquisition cost. Track signed recurring accounts and first visits separately so a single treatment never counts as an annual plan.'],
   ['How much does a pest control lead cost?', `In 2025, Coalmarch’s pest control clients in the USA paid an average of <a href="${COALMARCH}" rel="noopener">$148 for a Google Ads lead and $96 for a Local Services Ads lead</a>. A year earlier it was $113 and $86. Those clients are companies with $500,000 to $20 million in revenue, so a small market may look different.`],
   ['When should a pest control company spend the most on ads?', 'July to September, if you have technicians free. In the 2025 Coalmarch data those months turned the most clicks into leads, and July and August had the cheapest leads. February was the most expensive full month, at $173 a lead.'],
   ['Should we advertise one-time treatments or quarterly plans?', 'Answer the search people make, then offer the plan. Someone with ants today types “exterminator near me”, not “quarterly plan”. We send them to a page that books the visit and explains the plan, and your office offers it on the call. The sheet counts the two separately.'],
