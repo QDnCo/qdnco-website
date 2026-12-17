@@ -160,7 +160,7 @@ for (const a of ANSWERS) {
     related +
     ctaBand(
       'Want this answered for your project specifically?',
-      'A Phase 0 call is a questionnaire, not a pitch. You get the market read before anyone spends a rupee on advertising.'
+      'Your first call and estimate are free. Buyer and competitor research begins in Month 1 of the engagement, before ad spend.'
     ) +
     tail()
 
@@ -215,7 +215,7 @@ for (const a of ANSWERS) {
     `<p class="updated">Last updated ${UPDATED} &middot; ${ANSWERS.length} answers</p>` +
     `<p class="lede">${ANSWER_HUB.lede}</p>` +
     jump + sections +
-    ctaBand('Start with the market, not the media plan', 'A Phase 0 call is a questionnaire, not a pitch.') +
+    ctaBand('Start with the market, not the media plan', 'Your first call and estimate are free. Buyer and competitor research begins in Month 1 of the engagement, before ad spend.') +
     tail()
 
   totalWords += write(ANS_DIR, 'index.html', html)
@@ -274,7 +274,7 @@ for (const a of ANSWERS) {
     `<p class="updated">Last updated ${UPDATED} &middot; ${TERMS.length} terms</p>` +
     `<p class="lede">${GLOSSARY_HUB.lede}</p>` +
     jump + sections +
-    ctaBand('Any of these worth a conversation?', 'A Phase 0 call is a questionnaire, not a pitch.') +
+    ctaBand('Any of these worth a conversation?', 'Your first call and estimate are free. Buyer and competitor research begins in Month 1 of the engagement, before ad spend.') +
     tail()
 
   totalWords += write(dir, 'index.html', html)
@@ -531,7 +531,7 @@ for (const c of COMPARISONS) {
     `<div class="answer"><p>${c.verdict}</p></div>` +
     `<h2 id="side-by-side">Side by side</h2>` + table +
     body + faqs + related +
-    ctaBand('Not sure which fits your project?', 'A Phase 0 call is a questionnaire about your project, not a pitch.') +
+    ctaBand('Not sure which fits your project?', 'Your first call and estimate are free. Buyer and competitor research begins in Month 1 of the engagement, before ad spend.') +
     tail()
 
   totalWords += write(CMP_DIR, `${c.slug}.html`, html)
@@ -570,7 +570,7 @@ for (const c of COMPARISONS) {
     `<p class="updated">Last updated ${UPDATED} &middot; ${COMPARISONS.length} comparisons</p>` +
     `<p class="lede">${COMPARE_HUB.lede}</p>` +
     `<div class="guide-grid">${cards}</div>` +
-    ctaBand('Still deciding?', 'A Phase 0 call is a questionnaire, not a pitch.') +
+    ctaBand('Still deciding?', 'Your first call and estimate are free. Buyer and competitor research begins in Month 1 of the engagement, before ad spend.') +
     tail()
 
   totalWords += write(CMP_DIR, 'index.html', html)
@@ -714,7 +714,7 @@ for (const a of AREAS) {
     `<p class="updated">Last updated ${UPDATED} &middot; ${AREAS.length} catchments</p>` +
     `<p class="lede">${AREAS_HUB.lede}</p>` +
     `<div class="guide-grid">${cards}</div>` +
-    ctaBand('Which catchment is your project in?', 'A Phase 0 call is a questionnaire, not a pitch.') +
+    ctaBand('Which catchment is your project in?', 'Your first call and estimate are free. Buyer and competitor research begins in Month 1 of the engagement, before ad spend.') +
     tail()
 
   totalWords += write(AREA_DIR, 'index.html', html)
@@ -974,7 +974,7 @@ ${plain(t.def)}${t.note ? `\nAt ${FACTS.brand}: ${plain(t.note)}` : ''}`).join('
 
   const related = `<div class="related"><h2>Related reading</h2><ul>
     <li><a href="../compare/cpql-vs-retainer-agency.html">Paying per qualified lead vs paying a retainer<small>Which one you need depends on where your funnel breaks</small></a></li>
-    <li><a href="../answers/what-counts-as-qualified-lead.html">What counts as a qualified lead?<small>The five-part definition the price is attached to</small></a></li>
+    <li><a href="../answers/what-counts-as-qualified-lead.html">What counts as a qualified lead?<small>The five-part test used in reporting</small></a></li>
     <li><a href="../data/meta-ad-library-audit-bangalore-agencies.html">51 ad links, with a reproducible method<small>Inspect the August snapshot and its limits</small></a></li>
     <li><a href="../compare/performance-marketing-vs-channel-partner.html">Performance marketing vs channel partners<small>Cost per booking, compared honestly</small></a></li>
   </ul></div>`
@@ -987,9 +987,9 @@ ${plain(t.def)}${t.note ? `\nAt ${FACTS.brand}: ${plain(t.note)}` : ''}`).join('
     `<p class="updated">Last updated ${UPDATED} &middot; ${p.mins} min read</p>` +
     `<p class="lede">${p.lede}</p>` +
     facts +
-    `<h2 id="doors">The four doors</h2><dl class="terms">${doors}</dl>` +
+    `<h2 id="doors">India campaign management</h2><dl class="terms">${doors}</dl>` +
     sections + faqs + related +
-    ctaBand('Start with the market, not the media plan', 'A Phase 0 call is a questionnaire, not a pitch.') +
+    ctaBand('Start with the market, not the media plan', 'Your first call and estimate are free. Buyer and competitor research begins in Month 1 of the engagement, before ad spend.') +
     tail()
 
   totalWords += write('public/pricing', 'index.html', html)
@@ -1125,7 +1125,7 @@ for (const pr of PROJECTS) {
     `<p class="lede">${pr.lede}</p>` +
     facts + result + body + related +
     ctaBand('Want this run on your project?',
-      'A Phase 0 call is a questionnaire, not a pitch. You get the market read before anyone spends a rupee on advertising.') +
+      'Your first call and estimate are free. Buyer and competitor research begins in Month 1 of the engagement, before ad spend.') +
     tail()
 
   totalWords += write(WORK_DIR, `${pr.slug}.html`, html)
@@ -1187,7 +1187,7 @@ for (const pr of PROJECTS) {
       Agency-account execution is identified separately from direct delivery. Illustrative models are
       planning assumptions, not delivered results or forecasts. Project inventory is not units sold —
       see the <a href="../legal/disclaimer.html">disclaimer</a>.</p></div>` +
-    ctaBand('Want this run on your project?', 'A Phase 0 call is a questionnaire, not a pitch.') +
+    ctaBand('Want this run on your project?', 'Your first call and estimate are free. Buyer and competitor research begins in Month 1 of the engagement, before ad spend.') +
     tail()
 
   totalWords += write(WORK_DIR, 'index.html', html)

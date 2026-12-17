@@ -129,7 +129,7 @@ document.documentElement.dataset.theme=t}catch(e){}})();
 </script>
 <style>${CSS}${GUIDE_CSS}${AEO_CSS}</style>
 <script type="application/ld+json">${JSON.stringify(jsonld)}</script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script async src="/js/analytics.js?v=1"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script defer src="/js/attribution.js?v=2026-12-17-1"></script><script defer src="/js/analytics.js?v=2026-12-17-1"></script>
 </head>
 <body>
 <div class="wall" aria-hidden="true"><video id="wall" muted playsinline loop preload="none"></video><div class="wash"></div></div>

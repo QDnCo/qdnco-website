@@ -342,7 +342,7 @@ h2,h3{letter-spacing:-.015em}
   </header>
   <div class="page"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb">
     <a href="../">Home</a><span>/</span><a href="../guides/">Guides</a><span>/</span>Lead cost calculator
-  </nav><p class="eyebrow">Free tool &middot; developers &amp; brokers</p><h1>Real estate lead cost calculator: from cost per lead to cost per booking</h1><p class="updated">Last updated 2026-09-30 &middot; runs in your browser, nothing is sent</p>
+  </nav><p class="eyebrow">Free tool &middot; developers &amp; brokers</p><h1>Real estate lead cost calculator: from cost per lead to cost per booking</h1><p class="updated">Last updated 2026-09-30 &middot; your figures stay in your browser</p>
 <h2 id="answer">What does a real estate lead really cost you?</h2>
 <div class="answer"><p><strong>Cost per qualified lead = media spend ÷ qualified leads. Cost per booking = cost per qualified lead × qualified leads needed per booking.</strong> A campaign is worth running when cost per booking sits comfortably below what one booking earns you. Enter your own numbers below; the defaults are illustrative, not benchmarks.</p></div>
 <form class="calc" id="calc" onsubmit="return false">
@@ -445,7 +445,21 @@ $('o-cpl').textContent=inr(cpl);$('o-cpql').textContent=inr(cpql);$('o-cpb').tex
 $('o-books').textContent=isFinite(books)?books.toFixed(1):'\u2013';
 $('o-share').textContent=isFinite(share)?Math.round(share*100)+'%':'\u2013';
 $('o-verdict').textContent=!isFinite(share)?'':share<=0.25?'Media cost per booking is within a quarter of what a booking earns.':share<=0.5?'Media takes a large share of each booking; improve qualification or speed to lead before adding spend.':'Media costs more than half of what a booking earns; fix qualification and targeting before scaling.';}
-['spend','leads','qual','perbook','earn'].forEach(function(i){$(i).addEventListener('input',run)});run();})();
+if(new URLSearchParams(location.search).get('scenario')==='luxury-20'){
+  $('spend').value=100000; $('leads').value=100; $('qual').value=20;
+}
+function track(name){
+  if(window.QDAttribution?.allowed()) window.gtag?.('event',name,{calculator:'lead_cost'});
+}
+$('calc').addEventListener('input',function(){run();});
+$('calc').addEventListener('input',function(){track('calculator_start');},{once:true});
+function adjusted(){
+  if(!$('calc').checkValidity())return;
+  track('calculator_complete');
+  $('calc').removeEventListener('change',adjusted);
+}
+$('calc').addEventListener('change',adjusted);
+run();})();
 </script>
 </body>
 </html>

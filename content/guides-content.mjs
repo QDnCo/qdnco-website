@@ -146,7 +146,7 @@ export const GUIDES = [
         html: ANSWER(P(
           '<strong>For Bangalore residential the owner-reported working band is ₹350–500 per raw lead, and roughly 60% of those should survive a reasonable qualification bar.</strong> On a premium North Bangalore project we ran leads at ₹266 with 51% qualifying as sales-ready. At the other end of the scale, on an enterprise portfolio running about ₹1 crore a month of media, cost per lead sat near ₹450 across roughly 22,000 leads a month.'
         )) + P(
-          'Those two figures are worth holding side by side, because they show the thing CPL benchmarks usually hide: <strong>the cheaper lead came from the smaller, more tightly targeted campaign.</strong> Scale pushes cost per lead up, not down, because you exhaust the highest-intent audience first and then pay progressively more for the next tier.'
+          'Compare campaigns over the same time window using one written acceptance test. Review audience, offer and response times before increasing the budget.'
         ),
       },
       {
