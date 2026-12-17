@@ -781,7 +781,34 @@ const fadeUp = {
   show: (i) => ({ opacity: 1, y: 0, transition: { delay: i * 0.12, duration: 0.6, ease: [0.22, 1, 0.36, 1] } }),
 };
 
+// Decorative media waits for critical resources, and respects motion and data preferences.
+function useBackgroundMedia() {
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const connection = navigator.connection;
+    let timer;
+    function sync() {
+      clearTimeout(timer);
+      if (motion.matches || connection?.saveData) return setReady(false);
+      if (document.readyState === 'complete') timer = setTimeout(() => setReady(true), 350);
+    }
+    window.addEventListener('load', sync);
+    motion.addEventListener?.('change', sync);
+    connection?.addEventListener?.('change', sync);
+    sync();
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener('load', sync);
+      motion.removeEventListener?.('change', sync);
+      connection?.removeEventListener?.('change', sync);
+    };
+  }, []);
+  return ready;
+}
+
 function HeroLight() {
+  const mediaReady = useBackgroundMedia();
   const partners = [BRANDS.brigade, BRANDS.woodscapes, BRANDS.vaishnavi, BRANDS.bhartiya, BRANDS.nambiar, BRANDS.urbanrise, BRANDS.vajram, BRANDS.kumar, BRANDS.indium];
   const lead = useLead();
 
@@ -790,10 +817,9 @@ function HeroLight() {
              className: "hero-light relative h-[100dvh] max-h-[100dvh] w-full overflow-hidden flex flex-col"       ,
              style: { background: '#FFFFFF', fontFamily: "system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif, sans-serif" },}
 
-      , React.createElement('video', { autoPlay: true, loop: true, muted: true, playsInline: true, 'aria-hidden': "true",
+      , React.createElement('video', { src: mediaReady ? HERO_LIGHT_VIDEO : undefined, autoPlay: true, loop: true, muted: true, playsInline: true, 'aria-hidden': "true",
              className: "absolute inset-0 w-full h-full object-cover z-0"     ,
              style: { pointerEvents: 'none' },}
-        , React.createElement('source', { src: HERO_LIGHT_VIDEO, type: "video/mp4",} )
       )
 
       , React.createElement('div', { 'aria-hidden': "true", className: "absolute inset-0 z-[1] pointer-events-none"   ,
@@ -859,10 +885,10 @@ function HeroLight() {
 function Hero() {
   const { theme } = useTheme();
   const light = theme === 'light';
+  const lead = useLead();
   if (light) return React.createElement(HeroLight, null );
   const partners = [BRANDS.brigade, BRANDS.woodscapes, BRANDS.vaishnavi, BRANDS.bhartiya, BRANDS.nambiar, BRANDS.urbanrise, BRANDS.vajram, BRANDS.kumar, BRANDS.indium];
   const edge = '#0A0D12';
-  const lead = useLead();
 
   return (
     React.createElement('section', { id: "top", 'data-dark': "1",
@@ -1861,10 +1887,11 @@ function loadHls() {
 }
 
 function HlsVideo({ src, className, style }) {
+  const mediaReady = useBackgroundMedia();
   const ref = useRef(null);
   useEffect(() => {
     const video = ref.current;
-    if (!video) return;
+    if (!video || !mediaReady) return;
     let hls = null;
     let cancelled = false;
     const start = () => loadHls().then((Hls) => {
@@ -1884,8 +1911,8 @@ function HlsVideo({ src, className, style }) {
       start();
     }, { rootMargin: '300px' }) : null;
     if (io) io.observe(video); else start();
-    return () => { cancelled = true; if (io) io.disconnect(); if (hls) hls.destroy(); };
-  }, [src]);
+    return () => { cancelled = true; if (io) io.disconnect(); if (hls) hls.destroy(); video.removeAttribute('src'); video.load(); };
+  }, [src, mediaReady]);
   return (
     React.createElement('video', { ref: ref, autoPlay: true, loop: true, muted: true, playsInline: true, 'aria-hidden': "true",
            className: className, style: style,} )
@@ -3436,7 +3463,7 @@ function FounderFilm() {
           )
         )
         , React.createElement('div', { className: "qd-film-frame",}
-          , React.createElement('video', { ref: ref, controls: true, playsInline: true, muted: true, preload: "metadata",
+          , React.createElement('video', { ref: ref, controls: true, playsInline: true, muted: true, preload: "none",
               poster: "/assets/qd-ad-enhanced-cover.jpg", src: "/assets/qd-ad-web-720x1280.mp4", 'aria-label': "Adarsh: your buyer has changed",
               onVolumeChange: () => { const v = ref.current; if (v) setNeedsSound(v.muted || v.volume === 0); },
               /* the label would cover the film's own subtitles, so it steps aside while the film plays */
@@ -3759,7 +3786,7 @@ function MarketsMap() {
       , React.createElement('div', { className: "qd-map-pin sticky top-0 h-screen overflow-hidden flex flex-col justify-center px-4 sm:px-7 md:px-10",}
         , React.createElement('div', { className: "qd-tour3-head",}
           , React.createElement('span', { className: "qd-map-eyebrow",}, "Connected across borders")
-          , React.createElement('h2', { id: "worldwide-heading",}, "India, Dubai and Chicago. ", React.createElement('em', null, "One team, close to every market."))
+          , React.createElement('h2', { id: "worldwide-heading",}, "India, Dubai and Chicago. ", React.createElement('em', null, "One team based in Bengaluru."))
         )
         , React.createElement('div', { className: "qd-tour3-grid",}
           , React.createElement('figure', { className: "qd-tour3-panel qd-tour3-globe",}

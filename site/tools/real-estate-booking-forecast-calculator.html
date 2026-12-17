@@ -55,7 +55,7 @@ h2{font-size:clamp(1.3rem,2.5vw,1.8rem);line-height:1.25;margin:2.6rem 0 .7rem;l
   ]
 }
 </script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script async src="/js/analytics.js?v=1"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script defer src="/js/attribution.js?v=2026-12-17-1"></script><script defer src="/js/analytics.js?v=2026-12-17-1"></script>
 </head>
 <body>
 <header class="bar"><a class="home" href="../"><img src="../brands/qdco.png" alt="QDnCo" width="160" height="32" decoding="async"><span class="home-tag">The Next-Gen Brand Lab</span></a><div class="bar-right"><button class="theme" id="theme" type="button" aria-label="Toggle colour theme" role="switch" aria-checked="false">Theme</button><a class="back" href="../">Back to site</a></div></header>
@@ -65,7 +65,8 @@ h2{font-size:clamp(1.3rem,2.5vw,1.8rem);line-height:1.25;margin:2.6rem 0 .7rem;l
 <h1>How many bookings will your ad budget actually produce?</h1>
 <p class="lede">Enter your monthly ad budget and channel mix to see a Month 1–3 forecast of leads, qualified leads, site visits and bookings for Meta and Google Ads. The ratios come from QDnCo's house planning model, built down from a delivered ₹40,000 test (₹266 per lead, 51% sales-ready), and every one is shown, so you can check the math.</p>
 <p class="note"><strong>Planning scenario, not a promise.</strong> This is an India model. The ₹40,000 result is owner-reported; its platform export and CRM cohort have not yet been independently reconciled. Google channel rates and funnel conversion rates are planning assumptions, not verified Google campaign results.</p>
-<section aria-labelledby="inputs-title"><h2 id="inputs-title">Build a forecast</h2><p class="section-intro">No email needed. Your inputs stay in this browser and are not saved.</p>
+<section aria-labelledby="inputs-title"><p>The three-month forecast is a planning example. The <a href="/pricing/">India developer engagement</a> has a four-month minimum.</p>
+<h2 id="inputs-title">Build a forecast</h2><p class="section-intro">No email needed. Your inputs stay in this browser and are not saved.</p>
 <form id="forecast-form" class="grid" novalidate>
   <div class="field"><label for="budget">Monthly ad budget</label><small>Media only, paid by you directly to Meta and Google. Agency fees are separate.</small><div class="range-row"><input id="budget-range" type="range" min="50000" max="5000000" step="10000" value="300000" aria-label="Monthly ad budget slider"><div class="range-number"><span aria-hidden="true">₹</span><input id="budget" type="number" min="50000" max="5000000" step="10000" value="300000" inputmode="numeric" required></div></div><div class="range-caption"><span>₹50,000</span><span>₹50,00,000</span></div></div>
   <div class="field"><label for="meta-share">Meta vs Google split</label><small>Meta finds buyers who weren't searching yet. Google catches people already searching for projects like yours.</small><input id="meta-share" type="range" min="0" max="100" step="5" value="50" aria-describedby="mix-value"><output id="mix-value" for="meta-share">50% Meta · 50% Google</output></div>

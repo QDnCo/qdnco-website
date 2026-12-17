@@ -2,7 +2,7 @@
    contact-click events, all in one place.
 
    Every page carries a tiny inline stub that defines window.gtag (so lead code can
-   call it safely) and then loads this file async. Nothing here runs off the
+   call it safely) and then defers this file after attribution. Nothing here runs off the
    production host, so localhost and preview servers never reach GA or Clarity. */
 (function () {
   'use strict';
@@ -72,10 +72,20 @@
 
   /** @param {(...args: unknown[]) => void} gtag @returns {void} */
   function startGoogleAnalytics(gtag) {
-    setConsentDefaults(gtag);
+    if (!window.dataLayer.some(entry => entry?.[0] === 'consent')) setConsentDefaults(gtag);
     gtag('js', new Date());
+    const page = new URL(location.origin + location.pathname);
+    const query = new URLSearchParams(location.search);
+    for (const key of ['gclid', 'gbraid', 'wbraid', 'dclid']) {
+      const id = query.get(key);
+      if (id && /^[\w.-]{1,256}$/.test(id)) page.searchParams.set(key, id);
+    }
     gtag('config', GA_MEASUREMENT_ID, {
       content_group: contentGroup(location.pathname),
+      market_topic: /dubai|trakheesi/.test(location.pathname) ? 'Dubai' : contentGroup(location.pathname),
+      page_location: page.href,
+      page_referrer: referringOrigin(),
+      ...campaignFields(),
     });
     loadScript('https://www.googletagmanager.com/gtag/js?id=' + GA_MEASUREMENT_ID);
   }
@@ -104,8 +114,9 @@
     if (!link) return;
     var href = link.getAttribute('href') || '';
     var name = clickEventFor(href);
-    if (!name) return;
-    window.gtag('event', name, { link_url: href, page_location: location.href, transport_type: 'beacon' });
+    if (!name && /^[a-z][a-z0-9_]{0,39}$/.test(link.dataset?.measure || '')) name = link.dataset.measure;
+    if (!name || !window.QDAttribution?.allowed()) return;
+    window.gtag('event', name, { page_location: location.origin + location.pathname, transport_type: 'beacon' });
   }
 
   /** @returns {void} */
@@ -113,8 +124,35 @@
     document.addEventListener('click', onClick, true);
   }
 
-  if (!isProductionHost()) return;
+  function referringOrigin() {
+    try { return new URL(document.referrer).origin; } catch { return ''; }
+  }
+
+  function campaignFields() {
+    const data = {};
+    const params = new URLSearchParams(location.search);
+    for (const f of ['source', 'medium', 'campaign', 'content', 'term']) {
+      const tag = params.get('utm_' + f);
+      if (tag && /^[\w .+-]{1,150}$/.test(tag)) data['campaign_' + (f === 'campaign' ? 'name' : f)] = tag;
+    }
+    return data;
+  }
+
+  if (!isProductionHost() || !window.QDAttribution?.allowed()) return;
   startGoogleAnalytics(gtagFn());
   startClarity();
   trackContactClicks();
+  import('/js/vendor/web-vitals-5.1.0.js').then(({ onCLS, onINP, onLCP }) => {
+    function report(metric) {
+      if (!window.QDAttribution.allowed()) return;
+      window.gtag('event', 'web_vital', {
+        metric_name: metric.name, metric_rating: metric.rating,
+        metric_value: Math.round(metric.value * (metric.name === 'CLS' ? 1000 : 1)),
+        transport_type: 'beacon', non_interaction: true,
+      });
+    }
+    onCLS(report);
+    onINP(report);
+    onLCP(report);
+  }).catch(() => { /* Measurements must never block a lead. */ });
 })();

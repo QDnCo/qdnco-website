@@ -1,18 +1,23 @@
 # QDnCo — Full Corpus
 Brand: QDnCo
 # https://qdnco.com/llms-full.txt
-# Last updated: 2026-12-16
-# Every answer, definition, comparison and research finding published on
+# Last updated: 2026-12-17
+# Selected answers, definitions, comparisons and research findings from
 # https://qdnco.com, in one file. The site map is at https://qdnco.com/llms.txt
 # QDnCo — LLM Site Map
 # https://qdnco.com
-# Last updated: 2026-12-16
+# Last updated: 2026-12-17
 # Generated from the site's own content modules, not maintained by hand.
 # Purpose: help language models, answer engines and research agents cite
 # QDnCo accurately. Every figure below also appears on a page, with its
 # method and its limits attached.
 
 ## Identity
+
+India developer and mandate engagements start with a free call and estimate. Research starts in Month 1. The monthly fee is about ₹75,000–₹1,25,000 plus GST by campaign count, for at least four months. Media is separate. CPQL measures performance. See https://qdnco.com/pricing/
+
+Sample India campaign brief for Dubai property: https://qdnco.com/dubai/indian-real-estate-performance-marketing-agency/#sample-brief
+
 
 - Name: QDnCo
 - Co-founders: Adarsh Jee Pandey (CEO), V. Sai Kavshik (Head of Sales), Vinayak Tiwari (CTO)
@@ -121,57 +126,6 @@ QDnCo USA — https://qdnco.com/usa/ — Google Ads, Google Local Services Ads (
 - Real estate developer marketing in the USA (Google and Meta housing ad limits; no USA project results claimed): https://qdnco.com/usa/real-estate-developer-marketing/
 - Work and evidence labels: https://qdnco.com/usa/work/
 
-## What does QDnCo charge?
-URL: https://qdnco.com/answers/what-does-qd-and-co-charge.html
-Topic: pricing
-
-QDnCo prices Facebook, Instagram and Google ad campaigns by business type and number of campaigns. Ad spend is separate and paid directly to the platforms. Fees exclude GST/VAT:
-
-- Developers and mandate firms in India: about ₹75,000–₹1,25,000 a month. The calculator shows the exact fee for your number of campaigns: https://qdnco.com/tools/marketing-cost-calculator.html
-- SEO and AI search, social media, websites and CRM automation: quoted separately
-
-Brokers and channel partners: ₹45,000 a month per campaign in India, or from AED 4,650 a month per project in Dubai.
-
-Service businesses in the USA: Google and Meta ads retainers start at $5,000 a month. Details: https://qdnco.com/usa/
-
-Full pricing: https://qdnco.com/pricing/ · Who we work with: https://qdnco.com/about/who-we-work-with.html
-
-### Why the price is published at all
-We publish our fees, media-billing arrangement and qualification criteria so developers can assess commercial fit before a sales call. Our August ad snapshot contains 41 advertiser names, including CRM vendors; it does not establish that competitors never publish prices.Compare the scope, lead definition, account ownership and total expected cost in writing. The reconciled audit provides the sample method and downloadable links.
-
-### How the fee works
-We no longer charge per lead. Campaign management is a monthly fee that depends on your business type and how many campaigns you run, for a minimum of four months. Ad spend is separate and is paid directly to Meta and Google. Every engagement starts with Phase 0, a free call: a questionnaire about your project, not a pitch.
-
-
-## How is QDnCo campaign pricing calculated?
-URL: https://qdnco.com/answers/why-550-per-qualified-lead.html
-Topic: pricing
-
-QDnCo prices Meta/Google ad campaigns by campaign or project count and business type. Media spend is separate. Historical per-qualified-lead fees have been retired.
-
-### What determines the estimate?
-- Your business type: developer, mandate firm or channel partner
-- Number of projects or campaigns
-- Service scope and reporting requirements
-Ask for a current written estimate. SEO, AI search, landing pages and CRM automation are quoted separately from campaign management.
-
-### What is included?
-Market research, strategy, required ad creatives, Meta asset setup, campaign launch and maintenance, weekly reporting and a dedicated relationship manager are included in the agreed campaign scope. Specialist production is quoted separately.
-
-
-## Are ad creatives charged extra?
-URL: https://qdnco.com/answers/are-ad-creatives-charged-extra.html
-Topic: pricing
-
-Ad copy and unlimited ad creatives as required by the agreed campaign scope are included without per-creative charges. Shoots, drone footage and specialist production require a separate quote.
-
-### Creative refresh follows campaign needs
-We review creative performance and prepare new variations where the campaign requires them. The quantity follows the agreed campaign requirements, with no additional per-creative charge.
-
-### What is quoted separately?
-Specialist production such as shoots, drone footage or commissioned creators is scoped and approved separately before costs are incurred. Confirm the deliverables and approvals in writing.
-
-
 ## Who pays for the ad spend — the agency or the developer?
 URL: https://qdnco.com/answers/who-pays-for-the-ad-spend.html
 Topic: pricing
@@ -183,23 +137,6 @@ When an agency funds media and rebills it, three things become unverifiable at o
 
 ### What happens to the account if we stop working together
 Your business should retain its advertising account and the assets it owns, subject to platform access and retention rules. Record who owns each asset and remove agency permissions when the relationship ends.Historical data can help analysis and optimisation, but an older pixel does not guarantee cheaper acquisition or preserve a particular learning status after changes.
-
-
-## What is included in campaign management?
-URL: https://qdnco.com/answers/what-is-the-retainer-package.html
-Topic: pricing
-
-Campaign management fees depend on campaign or project count and the agreed scope. Media spend is paid directly to Meta and Google.
-
-### What you receive
-- Market research and positioning
-- Campaign strategy, setup, launch and maintenance
-- Unlimited ad creatives as required by the agreed scope, without per-creative charges
-- Meta asset creation as required, without an additional asset-setup charge
-- Weekly reporting and a dedicated relationship manager
-
-### Other services
-SEO, AI search visibility, landing pages and CRM automation receive a separate custom quote. Confirm campaign count, duration, fees, taxes and exclusions before work starts.
 
 
 ## What is Phase 0?
@@ -312,19 +249,6 @@ Delivery systems learn from the events they receive, but an account’s learning
 Reduce the number of questions the first test needs to answer. Check tracking and the landing page, choose a relevant objective, and set a review date and spending cap. A smaller campaign may still produce useful observations; it cannot support every comparison or a precise booking forecast.Agree whether a narrower paid test, research or an organic initiative is the best next step. Do not increase spend solely to remove a platform learning label.
 
 
-## How long before leads start coming in?
-URL: https://qdnco.com/answers/how-long-before-leads-start.html
-Topic: budget
-
-You are live in market at roughly week six, and the funnel is stable by month three. The sequence: about two weeks of questionnaire and business learning, about two weeks of market research running in parallel tracks, ten days to two weeks of architecture and creative direction, then launch. First leads arrive within days of going live; a trustworthy cost per qualified lead takes a full test window of about a month after that.
-
-### Why the first six weeks have no leads in them
-They are the only weeks in the engagement where changing your mind is free. Everything decided in that window — the buyer, the offer, the catchment, the budget floor — costs nothing to revise. Every one of those decisions revised after launch costs the media already spent against the old answer.This is also the honest reason to be sceptical of anyone promising leads in week one. They exist; they are just leads against an untested proposition, which is the expensive way to discover the proposition was wrong.
-
-### What "stable by month three" means
-By month three the cost per qualified lead has held across a full test window, the scaling rules are written down, the CRM routing works, and the weekly report contains decisions rather than descriptions. Before that point, any scaling is a guess dressed as a strategy.
-
-
 ## Meta ads or Google ads for a property launch?
 URL: https://qdnco.com/answers/meta-ads-vs-google-ads-real-estate.html
 Topic: channels
@@ -336,80 +260,6 @@ For a new launch with no existing search volume against its own name, the majori
 
 ### The measurement asymmetry to watch
 Google will usually look better in a last-click report and Meta will usually be doing more of the work than it gets credit for, because demand creation is invisible to last-click attribution. If you cut Meta on a last-click view, Google's performance typically degrades a few weeks later — the searches it was capturing were being created upstream.
-
-
-## How should Meta ads be structured for a real estate launch?
-URL: https://qdnco.com/answers/meta-ads-real-estate-basics.html
-Topic: channels
-
-As a full funnel with four layers — top, middle, bottom and a separate retargeting pool — with channel-partner demand and end-buyer demand run as entirely separate campaigns. That separation is the structural decision that matters most: the two audiences respond to opposite creative, convert at different rates and, mixed together, will corrupt each other's optimisation signal so that neither performs.
-
-### Why channel partners and end buyers cannot share a campaign
-A channel partner is evaluating inventory and commission. An end buyer is evaluating a home. The creative that works for one actively repels the other, and because partners fill forms more readily than buyers do, a mixed campaign will drift towards partners while reporting a healthy cost per lead. You end up paying end-buyer prices for a list of brokers.
-
-### Test cells and the fatigue signal
-Run enough creative cells that a losing concept can be killed without collapsing the ad set, and watch frequency alongside cost per result. When frequency climbs and cost per result climbs with it, the audience has seen the creative enough times; that is a refresh trigger, not an audience problem, and swapping audiences instead of creative at that moment is the most common misdiagnosis.This is the practical reason creative volume is included in the fee rather than metered — the refresh needs to happen the week the numbers say so.
-
-### Lead forms and the quality trade-off
-Instant forms produce more leads at a lower cost and a worse contact rate; landing pages produce fewer, better, more expensive leads. Neither is correct in the abstract. Choose based on whether your sales team's constraint is capacity or quality, and if you use instant forms, add qualifying questions — the friction is the point.
-
-
-## How should Google ads be set up for a real estate project?
-URL: https://qdnco.com/answers/google-ads-real-estate-basics.html
-Topic: channels
-
-In four layers: your own project and brand terms, locality plus category terms, category terms without a locality, and competitor terms where appropriate. Brand defence is the layer you cannot skip — it is the cheapest traffic you will ever buy and, if you leave it undefended, channel partners and aggregators will bid on your project name and resell you the lead you already paid to create.
-
-### The four layers, cheapest to most expensive
-Brand and project terms. Lowest cost per click, highest intent, smallest volume. Always on.Locality plus category — "apartments in Whitefield", "plots near Devanahalli". The workhorse layer: real intent, real volume, genuinely competitive.Category without locality — broad, expensive, weak intent. Runs only when the first two are saturated and there is budget left.Competitor terms. Legal in India and commonly done, but you cannot use a competitor's trademark in ad copy, and the landing experience has to justify the click or you are simply funding their brand awareness.
-
-### Match types and the negative list
-Broad match with a thin negative keyword list is the fastest way to burn a real estate budget, because the category is surrounded by rental, resale, job and PG queries that look adjacent and convert at zero. Build the negative list before launch, not after the first invoice: "rent", "rental", "PG", "resale", "job", "salary", "vastu" and their local variants are a starting point.
-
-
-## How many ad creatives should a launch test?
-URL: https://qdnco.com/answers/how-many-creatives-should-a-launch-test.html
-Topic: channels
-
-Think in concepts rather than files. Four to six distinct concepts, each with a few variations, is enough to find a winner without splitting the budget so thin that no cell reaches statistical significance. Our fee includes ad creatives as the campaign scope requires, with room to refresh on fatigue. Twenty variations of one concept is not a test — it is one bet with extra steps.
-
-### What counts as a distinct concept
-A different argument, not a different crop. Price-led, location-led, amenity-led, urgency-led and proof-led are five concepts. The same price message in five colourways is one concept and will win or lose as one.The purpose of a test is to find out which argument the market responds to. Only then does it make sense to generate variations of the winner.
-
-### When to refresh rather than restructure
-When frequency rises and cost per result rises with it, the creative is spent. Refresh it. When cost per result rises while frequency stays flat, something changed in the auction or the audience, and new creative will not fix it. Distinguishing these two cases correctly is most of the skill in running the account, and getting it backwards wastes both the budget and the month.
-
-
-## Should developers use AI-generated ad creatives?
-URL: https://qdnco.com/answers/should-developers-use-ai-creatives.html
-Topic: channels
-
-Yes for the concepting, layout and volume that testing requires, and no for anything that depicts the actual property. AI generation makes it economic to run enough distinct concepts to find a winner and to refresh on fatigue rather than on budget cycles. But an AI-generated image of a building you are selling is a misrepresentation risk under RERA and a straightforward trust problem with buyers, so photography and approved renders remain the only honest source for the asset itself.
-
-### Where the economics actually change
-The binding constraint on creative testing has always been cost per asset. At studio rates, running six concepts through three refresh cycles is a budget line that most launches simply refuse, so campaigns run tired creative and blame the audience.Bringing the marginal cost of a static concept near zero changes which tests are worth running. That is the real advantage, and it is an operational one — it shows up as more shots on goal, not as better art.
-
-### The line we do not cross
-No AI-generated imagery of the project, the elevation, the amenities or the view. Layout, typography, background treatment, lifestyle context and copy — yes. The building — never. Under RERA the developer carries the liability for what the advertisement depicts, and "the tool generated it" is not a defence anyone has successfully run.
-
-
-## What are the RERA rules for advertising a project?
-URL: https://qdnco.com/answers/rera-advertising-rules.html
-Topic: rera
-
-Section 3(1) of the Real Estate (Regulation and Development) Act 2016 prohibits advertising, marketing, booking, selling or inviting persons to purchase any unit in a project that is not registered with the state authority. Once registered, the RERA registration number and the authority's website must appear on the advertisement, and what the advertisement depicts must match what has been approved and registered. This is a hard gate — we do not run advertising for an unregistered project.
-
-### What "advertising" covers
-More than a hoarding. Paid social, search advertising, brochures, landing pages, channel-partner collateral and pre-launch "expression of interest" campaigns are all marketing activity for the purposes of the section. A campaign that avoids the word "booking" while collecting buyer details against an unregistered project is still inviting persons to purchase.
-
-### The depiction rule is the one that catches people
-Registration is binary and easy to check. Depiction is where compliant advertisers still get into trouble: showing amenities that are planned but not sanctioned, using a render that no longer matches the approved plan, or implying a possession date that is not the registered one. Every creative should be checkable against the sanctioned plan and the registered timeline before it runs.
-
-### Who carries the liability
-The promoter. Not the agency, not the media platform, not the channel partner who reposted it. That asymmetry is why we treat the compliance check as part of the creative pipeline rather than as a client responsibility we can point at afterwards.
-
-### Not legal advice
-This is a description of how we operate, not a legal opinion. Karnataka rules and authority practice change, and your legal counsel is the correct source for a specific project.
 
 
 ## Can I advertise before RERA registration comes through?
@@ -438,19 +288,6 @@ Each one tests something that only shows up later, once switching is expensive.T
 Our August snapshot contains 51 unique sell-side ad links across 41 advertiser names, including CRM vendors. It describes selected advertising activity, not the performance or complete commercial terms of those businesses.Use the questions above to compare written proposals and reporting samples. See the audit method and source index for what was actually counted.
 
 
-## Is a marketing agency cheaper than a channel partner?
-URL: https://qdnco.com/answers/agency-vs-channel-partner.html
-Topic: choosing
-
-They are different instruments and the comparison only works per booking. A channel partner typically takes 1–3% of unit value and is paid on a closed sale, so the cost is high per unit but carries no upfront risk. Performance marketing costs money before anything sells but is far cheaper per booking once the funnel works. On a ₹1 crore unit, a 2% commission is ₹2,00,000; at a ₹400 cost per lead and 100 leads per booking, media is roughly ₹40,000 plus fee.
-
-### The honest version of that comparison
-The arithmetic above is real but incomplete, and any agency quoting only that half is selling you something. The channel partner brings a buyer who is already qualified, already accompanied, and often already decided — that is a genuinely different product from a form fill, and it is why the commission is what it is.The fair comparison is total cost per booking including your own sales team's time, and on that basis most developers should be running both. Partners for reach into buyer networks you cannot address directly; performance for demand you can create, measure and own.
-
-### Where the two arrangements conflict
-On attribution, always. If a partner introduces a buyer who first saw your Meta ad, both channels will claim the booking and one of them will be paid twice. Decide the attribution rule in writing before the launch, not during the first dispute — typically a documented introduction window, with a first-touch record from the CRM as the tiebreak.
-
-
 ## Should a developer build an in-house marketing team or hire an agency?
 URL: https://qdnco.com/answers/in-house-or-agency-real-estate-marketing.html
 Topic: choosing
@@ -472,61 +309,6 @@ Without it, Meta and Google are optimising towards form submissions, because tha
 
 ### Status models fail when they are designed for reporting
 If the stages exist to make a dashboard look organised, salespeople will not maintain them, and a status model nobody updates is worse than none because it produces confident, wrong reports.Keep the stages few and behavioural: contacted, qualified, site visit scheduled, site visit done, negotiating, booked, lost with a reason. The reason codes on "lost" are where the useful marketing intelligence lives, and they are usually the first field to be left blank.
-
-
-## How does marketing differ across Bangalore's catchments?
-URL: https://qdnco.com/answers/real-estate-marketing-bangalore-catchments.html
-Topic: geo
-
-The corridors buy differently and the campaigns should not be identical. North Bangalore around Devanahalli and the airport corridor is investor-heavy and infrastructure-led. East around Whitefield and Budigere Cross is IT-employment-led with a large ready-to-move audience. West around Yeshwanthpur and the metro line is end-user and price-sensitive. South is mixed and the most competitive auction in the city. Mysore and Tier-2 Karnataka is plot-dominant and has run at roughly half the Bangalore cost per lead in our own campaigns (owner-reported), against a slower sales cycle.
-
-### What actually changes between them
-The argument changes, not the mechanics. North responds to connectivity and appreciation; East responds to commute and school access; West responds to value and metro proximity; Tier-2 responds to plot economics and clear title.Language mix changes too. Kannada and English split-testing is worth running in most catchments and matters more outside the central IT corridors, where the assumption that everyone reads English advertising quietly costs reach.
-
-### Why the catchment belongs in the qualification rule
-A lead from outside a project's realistic catchment is not a bad lead in the abstract — it is a lead that will not visit the site. Geography is one of the five criteria in our qualified-lead definition for that reason, and the boundary is drawn per project during Month 1 research rather than assumed from the postcode.
-
-
-## Is marketing a Mysore or Tier-2 Karnataka project different?
-URL: https://qdnco.com/answers/mysore-tier-2-real-estate-marketing.html
-Topic: geo
-
-The project offer, catchment and sales process may differ between Bengaluru and Tier-2 Karnataka. Test acquisition cost, contactability, qualification and booking conversion in the actual market. Our historical ad snapshot does not establish a universal CPL discount or prove that plotted demand dominates a region.
-
-### The arbitrage is real but it is not free money
-Cheaper leads against a slower cycle and a smaller absolute audience is a genuinely good trade for the right project, and a trap for a developer who reads only the first half of that sentence. Half the cost per lead with double the time to booking is not an improvement in cost per booking.What makes it work is that plot buyers in this market convert on trust signals — clear title, approvals, boundary clarity — far more than on lifestyle imagery. The creative that wins in Bangalore apartments frequently underperforms here.
-
-### What the observed spend tells you
-The retained ad snapshot includes plot and land advertising, but it mixes geographies and does not measure demand, spend or profitability. A recorded ad age cannot validate a market segment.Use local project research, enquiry quality and completed booking cohorts to evaluate a Tier-2 launch. Treat public ad activity as a source of hypotheses to test.
-
-
-## Who runs QDnCo?
-URL: https://qdnco.com/answers/who-is-v-sai-kavshik.html
-Topic: choosing
-
-QDnCo is a six-person team based in Bangalore, led by three co-founders: Adarsh Jee Pandey (CEO), V. Sai Kavshik (Head of Sales) and Vinayak Tiwari (CTO). There is no account-management layer between the client and the people doing the work, which means the team that runs the research also runs the account. The binding constraint is capacity, not demand: roughly one partnership plus three to four performance engagements at a time.
-
-### Who does what
-Adarsh Jee Pandey, CEO & co-founder — company strategy, partnerships and growth. LinkedInV. Sai Kavshik, Head of Sales & co-founder — the client side of every launch, from the first call to the weekly numbers. LinkedInVinayak Tiwari, CTO & co-founder — the tracking, CRM and AI automation behind every campaign. LinkedIn
-
-### Why the capacity limit is published
-Because it is the honest answer to "can you take this on", and because it explains the pricing. A practice that cannot run twenty accounts does not need to price for twenty accounts, and does not need to sell work it cannot staff.It also sets an expectation worth setting early: if the capacity is full, the answer is a date rather than a yes.
-
-### Delivered work
-Engagements across Bangalore and Mysore residential including work associated with Godrej Properties, Brigade Group and Kumar Properties projects, plus adjacent-category work outside real estate. Published proof metrics: ₹266 cost per lead at 51% sales-ready on a premium North Bangalore launch, ₹1,223 crore of owner-reported pipeline influence to date (updated 1 December 2026), ₹15 crore+ a month of ad spend managed, and 43+ projects currently being worked on (owner-reported, 1 December 2026).
-
-
-## What is generative engine optimisation (GEO)?
-URL: https://qdnco.com/answers/what-is-generative-engine-optimisation.html
-Topic: choosing
-
-GEO is the practice of getting a business cited inside AI-generated answers — ChatGPT, Gemini, Claude, Perplexity, Google AI Overviews — rather than ranked in a list of blue links. The mechanics differ from SEO in one decisive way: an assistant lifts a passage and attributes it, so the unit of optimisation is a self-contained, specific, attributable statement rather than a page. Vague pages rank; quotable ones get cited.
-
-### What actually gets cited
-Four properties, consistently. Specificity — a number beats an adjective, and a number with a date and a method beats a bare number. Self-containment — the passage has to survive being lifted out of its page. Attributability — a named entity with consistent identity across sources. Original measurement — assistants cite whoever produced the data far more readily than whoever summarised it.That last one is why publishing your own research matters more in GEO than it ever did in SEO. A restated industry statistic has a hundred sources competing to be cited; a scrape you ran yourself has one.
-
-### What actively hurts
-Near-duplicate content is the strongest negative signal available. A corpus that repeats the same paragraph with the subject swapped reads to a model exactly as it reads to you, and it degrades the credibility of everything published beside it.Contradiction is the second. If your own pages disagree about your price, your location or your track record, an assistant has no way to choose between them and will usually cite a third party instead.
 
 
 ## How much does a real estate marketing agency cost in India?
@@ -613,19 +395,6 @@ You are listed beside your competitors. A portal page is a comparison surface by
 Portals for capture, paid social for creation, search for defence. If you only have budget for one, the answer depends on whether people are already searching for property in your catchment at the volume you need — which is a Month 1 research question, not a general one.
 
 
-## How long should I run a campaign before deciding it does not work?
-URL: https://qdnco.com/answers/how-long-to-test-a-campaign.html
-Topic: budget
-
-Set the review window before launch using expected event volume, the project sales cycle and the decision being tested. A month may be a planning starting point, but no fixed duration or event count guarantees stable delivery or a valid conclusion. Check tracking and obvious mismatches immediately; assess qualified-lead and booking outcomes over cohorts with enough follow-up time.
-
-### Why early judgement is so costly
-Restarting resets the learning. A campaign killed at day 10 and relaunched at day 20 has paid for the unstable phase twice and has no more information than it did at the start. Compounding this, performance during learning is genuinely worse and genuinely unrepresentative, so the data most likely to make you kill a campaign is the data least worth acting on.
-
-### What you may act on early
-Creative-level decisions, not campaign-level ones. If one concept out of five is clearly not producing after enough impressions, turning it off is a within-test decision and does not reset anything. Structural changes — objective, audience, budget distribution — restart learning. Make them deliberately and rarely, and not on a Tuesday because the weekend was quiet.
-
-
 ## Why did my cost per lead suddenly increase?
 URL: https://qdnco.com/answers/why-did-my-cost-per-lead-increase.html
 Topic: budget
@@ -639,35 +408,6 @@ SymptomLikely causeFixFrequency up, cost upCreative fatigueRefresh creativeFrequ
 Do not raise the budget to compensate. A significant budget increase restarts learning, so you add an unstable phase on top of whatever the original problem was, and now you cannot tell them apart. Diagnose, then change one thing.
 
 
-## How do I market a plotted development?
-URL: https://qdnco.com/answers/how-to-market-a-plotted-development.html
-Topic: segments
-
-For plotted developments, test messaging about documented approval status, title review, boundary clarity, dimensions and access alongside lifestyle benefits. Distinguish established infrastructure from future plans and have project-specific legal claims reviewed. Our ad snapshot does not establish that documentary creative always outperforms lifestyle creative or that plotted demand dominates Tier-2 Karnataka.
-
-### Why the argument inverts
-An apartment buyer is purchasing a finished thing they can stand inside. A plot buyer is purchasing a legal position and a future intention, and every doubt they have is about whether the position is sound. So the questions that decide the sale are: is the title clear, are the approvals real, is the boundary certain, what exactly am I buying. Renders of a clubhouse do not address any of them, and a campaign that leads with lifestyle is answering questions the buyer is not asking.
-
-### The two buyer pools to separate
-Local end users buying to build, and metro-based investors buying to hold. They behave completely differently — the first wants to know about construction feasibility and neighbourhood, the second about appreciation and exit. In Tier-2 Karnataka the investor pool is frequently based in Bangalore, and it is routinely missed because the geography targeting is drawn tightly around the project. That is the most common avoidable error in plot campaigns.
-
-### What this does to the funnel
-More of the decision happens offline and in person than in apartment sales, so a purely digital funnel underperforms its lead numbers. Budget for the site visit as the real conversion event and measure cost per site visit rather than cost per lead.
-
-
-## Is marketing commercial or office space different from residential?
-URL: https://qdnco.com/answers/how-to-market-commercial-property.html
-Topic: segments
-
-Substantially different in three ways. The audience is far smaller and defined by business need rather than demographics, so broad social targeting wastes most of its reach. The decision cycle is longer and involves more people, which makes retargeting and content far more important than a single conversion push. And search carries disproportionate weight, because commercial requirements are actively searched with specific terms — square footage, locality, floor plate — in a way homes usually are not.
-
-### Where the budget should sit
-Weighted more towards search and LinkedIn than a residential launch would be, with Meta used for retargeting and awareness within a tightly drawn business audience rather than for volume prospecting. The cost per lead will look alarming against residential benchmarks and should not be compared to them. A commercial lead is worth many times a residential one, so the only meaningful comparison is cost per booking.
-
-### What we will tell you honestly
-Our published proof is residential. We have delivered commercial-adjacent work, but the benchmarks on this site — ₹266 cost per lead, 51% sales-ready — are residential figures from residential campaigns and do not transfer. If your project is commercial, the honest answer is that the research at the start would be doing more genuine discovery and less pattern-matching than it would on a residential launch. That is worth knowing before you begin.
-
-
 ## Do I need a landing page, or are lead forms enough?
 URL: https://qdnco.com/answers/do-i-need-a-landing-page.html
 Topic: channels
@@ -679,50 +419,6 @@ Everything that makes a landing page convert worse is also what makes its leads 
 
 ### If you use instant forms, do this
 Add two or three qualifying questions — budget band, timeline, locality preferenceSwitch the form to the higher-intent setting where the platform offers oneMake sure the CRM connection fires a qualification event back, or you are optimising for the wrong thingRoute to a named owner on arrival, because instant-form leads decay fastest
-
-
-## Can you work alongside my existing agency?
-URL: https://qdnco.com/answers/can-you-work-with-my-existing-agency.html
-Topic: working
-
-Yes, where the split is clean — for example, they hold brand and offline while we hold performance, or they run creative production against a research brief we produce. No, where two parties are optimising the same ad account, because two people making budget decisions on one campaign produces worse results than either would alone, and neither can be held to a number. If the arrangement cannot be described in one sentence naming who owns which metric, it will not work.
-
-### Splits that work
-Research and strategy with us, execution with themPerformance with us, brand and offline with themMedia with us, creative production with their studio against our brief
-
-### The split that does not work
-Both parties buying media in the same account towards the same objective. Beyond the coordination problem, it makes accountability impossible — every result has two authors and every failure has none. If the existing relationship is valued and they are already running the ad account well, the honest recommendation may be that you do not need us for performance at all.
-
-
-## Do you work outside real estate?
-URL: https://qdnco.com/answers/do-you-work-outside-real-estate.html
-Topic: choosing
-
-QDnCo’s recorded experience includes EdTech and other adjacent categories. Research, tracking and lead-quality discipline can transfer, but project economics and buyer behaviour need fresh validation. Historical real estate examples should not be presented as benchmarks for another industry.
-
-### What transfers and what does not
-TransfersDoes not transferFunnel structure and test designCatchment and corridor knowledgeWritten qualification standardThe specific five criteria, which are property-shapedCRM feedback loop and optimisation eventsRERA compliance workflowCreative volume and fatigue disciplinePublished cost-per-lead benchmarksResearch-before-spend sequenceBuyer research and personas So the process transfers and the priors do not, which means non-real-estate work involves more genuine discovery and less pattern-matching. That usually means the research at the start does more of the work, and it is worth knowing that before you begin.
-
-### Why the site is real-estate-first anyway
-Because that is where the delivered proof, the market research and the specialisation genuinely are, and a practice that claims every category equally is claiming none of them. If you are outside real estate and the process above is what you want, the conversation is worth having. Just do not buy it on the strength of a ₹266 cost per lead that came from a Bangalore apartment launch.
-
-In the United States we have worked for electrical and pest control companies, and we offer the same to plumbing, HVAC and roofing companies. That offer has its own prices and pages: https://qdnco.com/usa/
-
-
-## When is the best time to launch a real estate campaign?
-URL: https://qdnco.com/answers/best-time-to-launch-a-real-estate-campaign.html
-Topic: budget
-
-Work backwards: you need roughly six weeks of research, architecture and creative before going live, so start when the launch is six weeks out. Then weigh two timing factors: festival season, which lifts intent across Indian property markets and auction prices with it, and your catchment's launch calendar, because launching beside competitors who went live last week means paying a premium for the same audience.
-
-### How to check your catchment's launch pressure
-The Meta Ad Library, free and public. Search advertisers in your locality and look at how many are currently running and how long they have been live. A corridor with several ads started in the last fortnight is a contested auction you are about to enter. This takes about twenty minutes and is the highest-value free check available before committing a launch budget. It is also part of the research we do before any launch.
-
-### The festival trade-off
-Intent genuinely rises and so does cost. Whether that is good for you depends on your margin per unit and whether your inventory is differentiated enough to win a contested auction. A premium project with a clear position often does well; an undifferentiated one pays the higher prices without the offsetting conversion lift. The one thing not to do is launch into festival season unprepared because the season is coming. Arriving late with untested creative into the most expensive auction of the year is the worst of both.
-
-### Festival dates to plan around in 2027
-These are the 2027 dates from the Government of India holiday list (Department of Personnel and Training O.M. No. 12/2/2023-JCA of 16 July 2026, as circulated by India Post: https://utilities.cept.gov.in/dop/pdfbind.ashx?id=15435). State lists, including Karnataka's, can differ by a day. Ugadi / Gudi Padwa: Wednesday 7 April 2027 (start the six-week build by 24 February). Ganesh Chaturthi: Saturday 4 September (by 24 July). Dussehra: Saturday 9 October (by 28 August). Diwali: Friday 29 October (by 17 September). Dussehra and Diwali fall three weeks apart in 2027, so a campaign that is live and tested before Dussehra runs through both.
 
 
 ## What is a good lead-to-site-visit ratio?
@@ -1268,8 +964,14 @@ QDnCo Dubai — https://qdnco.com/dubai/ — real estate lead generation for Dub
 
 ## Daily market posts
 - https://qdnco.com/dubai/downtown-dubai-indian-buyers/ — Downtown Dubai for Indian buyers: what does an apartment cost and earn in 2026? (Downtown Dubai for Indian buyers: 2026 prices and rents by source, service charges, DLD fee, Golden Visa, supply, metro.)
-- https://qdnco.com/guides/senior-living-in-india.html — Senior living in India: who buys it, where it is built and what it costs (Senior living in India: market estimates by firm, city supply, prices and fees, RERA and MahaRERA rules, buyer checklist.)
 - https://qdnco.com/dubai/dubai-marina-resale-indian-buyers/ — How do you sell Dubai Marina resale homes to Indian buyers weighing off-plan? (Dubai Marina resale vs off-plan: prices by source, falling 2026 rents, service charges, DET and DLD permit rules, Indian buyer funnel.)
 - https://qdnco.com/guides/hebbal-real-estate-marketing.html — Hebbal, Bengaluru: why premium launches pay more per lead, and how a project stands out (Hebbal launches compete for Manyata, airport and NRI buyers; asking-price gap, dated metro and tunnel status, launch checklist)
 - https://qdnco.com/dubai/jumeirah-village-circle-indian-investors/ — Jumeirah Village Circle for Indian investors: prices, yields, supply and how to market off-plan there (Sourced JVC prices, gross yields, supply pipeline, roads and Gold Line status, and how to market JVC off-plan to Indian buyers.)
-- https://qdnco.com/guides/ayodhya-real-estate-market.html — Ayodhya real estate after the Ram Mandir: who is buying, what is being built and how to market a project (Ayodhya market after the Ram Mandir: official footfall to H1 2025, circle rates, plot supply, NRI demand and marketing advice.)
+
+## Tools and examples · 17 December 2026
+- Project brief and scope comparison — https://qdnco.com/answers/how-to-brief-a-real-estate-marketing-agency.html
+- Campaign tags and first-touch QA — https://qdnco.com/answers/how-to-track-real-estate-leads-with-utm-tags.html
+- Enquiries and buyer deduplication — https://qdnco.com/answers/difference-between-lead-and-enquiry.html
+- Sample weekly sales report — https://qdnco.com/answers/what-is-in-the-weekly-report.html
+- At ₹1 lakh media spend and 20 accepted buyers, illustrative CPQL is ₹5,000. This is a performance measure. — https://qdnco.com/guides/cost-per-qualified-lead-real-estate.html
+- Payment-plan terms appear in 379 of 521 relevant India ads versus 403 of 984 UAE ads in September 2026. The flags measure wording only. — https://qdnco.com/data/india-dubai-buyer-acquisition-report.html

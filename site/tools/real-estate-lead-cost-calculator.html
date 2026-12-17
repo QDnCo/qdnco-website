@@ -260,7 +260,7 @@ td{color:rgba(var(--ink-rgb),.78)}
 .verdict{font-weight:600}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "@id": "https://qdnco.com/tools/real-estate-lead-cost-calculator.html#app", "name": "Real estate lead cost calculator", "url": "https://qdnco.com/tools/real-estate-lead-cost-calculator.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "inLanguage": "en-IN", "description": "Free real estate lead cost calculator: turn spend, leads and qualification rate into cost per qualified lead and cost per booking. Runs in your browser.", "publisher": {"@id": "https://qdnco.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://qdnco.com/tools/real-estate-lead-cost-calculator.html#crumbs", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://qdnco.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://qdnco.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Lead cost calculator", "item": "https://qdnco.com/tools/real-estate-lead-cost-calculator.html"}]}, {"@type": "FAQPage", "@id": "https://qdnco.com/tools/real-estate-lead-cost-calculator.html#faq", "mainEntity": [{"@type": "Question", "name": "How do I calculate cost per qualified lead?", "acceptedAnswer": {"@type": "Answer", "text": "Divide your media spend by the number of leads that meet your written qualification definition. Equivalently, divide cost per lead by the qualification rate: at ₹600 per lead and 30% qualified, each qualified lead costs ₹2,000."}}, {"@type": "Question", "name": "How do I calculate marketing cost per booking?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply cost per qualified lead by the number of qualified leads your team needs for one booking. At ₹2,000 per qualified lead and 15 qualified leads per booking, media cost per booking is ₹30,000."}}, {"@type": "Question", "name": "What share of commission should marketing take?", "acceptedAnswer": {"@type": "Answer", "text": "There is no fixed rule. Set a ceiling you are comfortable with, for example a quarter of what a booking earns after your team's costs, and check that cost per booking stays under it. Use your own CRM rates, not published averages."}}, {"@type": "Question", "name": "Does this calculator send my numbers anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything is calculated in your browser. Nothing you type is sent to QDnCo or stored."}}]}]}</script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script async src="/js/analytics.js?v=1"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script defer src="/js/attribution.js?v=2026-12-17-1"></script><script defer src="/js/analytics.js?v=2026-12-17-1"></script>
 <meta property="og:image" content="https://qdnco.com/og/og-india.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -342,7 +342,7 @@ h2,h3{letter-spacing:-.015em}
   </header>
   <div class="page"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb">
     <a href="../">Home</a><span>/</span><a href="../guides/">Guides</a><span>/</span>Lead cost calculator
-  </nav><p class="eyebrow">Free tool &middot; developers &amp; brokers</p><h1>Real estate lead cost calculator: from cost per lead to cost per booking</h1><p class="updated">Last updated 2026-09-30 &middot; runs in your browser, nothing is sent</p>
+  </nav><p class="eyebrow">Free tool &middot; developers &amp; brokers</p><h1>Real estate lead cost calculator: from cost per lead to cost per booking</h1><p class="updated">Last updated 2026-09-30 &middot; your figures stay in your browser</p>
 <h2 id="answer">What does a real estate lead really cost you?</h2>
 <div class="answer"><p><strong>Cost per qualified lead = media spend ÷ qualified leads. Cost per booking = cost per qualified lead × qualified leads needed per booking.</strong> A campaign is worth running when cost per booking sits comfortably below what one booking earns you. Enter your own numbers below; the defaults are illustrative, not benchmarks.</p></div>
 <form class="calc" id="calc" onsubmit="return false">
@@ -445,7 +445,21 @@ $('o-cpl').textContent=inr(cpl);$('o-cpql').textContent=inr(cpql);$('o-cpb').tex
 $('o-books').textContent=isFinite(books)?books.toFixed(1):'\u2013';
 $('o-share').textContent=isFinite(share)?Math.round(share*100)+'%':'\u2013';
 $('o-verdict').textContent=!isFinite(share)?'':share<=0.25?'Media cost per booking is within a quarter of what a booking earns.':share<=0.5?'Media takes a large share of each booking; improve qualification or speed to lead before adding spend.':'Media costs more than half of what a booking earns; fix qualification and targeting before scaling.';}
-['spend','leads','qual','perbook','earn'].forEach(function(i){$(i).addEventListener('input',run)});run();})();
+if(new URLSearchParams(location.search).get('scenario')==='luxury-20'){
+  $('spend').value=100000; $('leads').value=100; $('qual').value=20;
+}
+function track(name){
+  if(window.QDAttribution?.allowed()) window.gtag?.('event',name,{calculator:'lead_cost'});
+}
+$('calc').addEventListener('input',function(){run();});
+$('calc').addEventListener('input',function(){track('calculator_start');},{once:true});
+function adjusted(){
+  if(!$('calc').checkValidity())return;
+  track('calculator_complete');
+  $('calc').removeEventListener('change',adjusted);
+}
+$('calc').addEventListener('change',adjusted);
+run();})();
 </script>
 </body>
 </html>

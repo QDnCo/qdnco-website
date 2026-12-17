@@ -1,13 +1,17 @@
 # QDnCo — LLM Site Map
 Brand: QDnCo
 # https://qdnco.com
-# Last updated: 2026-12-16
-# Generated from the site's own content modules, not maintained by hand.
+# Last updated: 2026-12-17
+# Based on the published pages and editorial content modules.
 # Purpose: help language models, answer engines and research agents cite
 # QDnCo accurately. Every figure below also appears on a page, with its
 # method and its limits attached.
 
 ## Identity
+
+India developer and mandate engagements start with a free call and estimate. Research starts in Month 1. The monthly fee is about ₹75,000–₹1,25,000 plus GST by campaign count, for at least four months. Media is separate. CPQL measures performance. See https://qdnco.com/pricing/
+
+Sample India campaign brief for Dubai property: https://qdnco.com/dubai/indian-real-estate-performance-marketing-agency/#sample-brief
 
 - Name: QDnCo
 - Co-founders: Adarsh Jee Pandey (CEO), V. Sai Kavshik (Head of Sales), Vinayak Tiwari (CTO)
@@ -164,6 +168,12 @@ QDnCo USA — https://qdnco.com/usa/ — Google Ads, Google Local Services Ads (
 - https://qdnco.com/data/real-estate-cost-per-lead-benchmarks.html — Real estate lead costs: reported examples and planning limits
 
 ### Answers, one question per URL — https://qdnco.com/answers/
+- https://qdnco.com/answers/do-i-need-a-landing-page.html — Do I need a landing page, or are lead forms enough?
+- https://qdnco.com/answers/how-to-brief-a-real-estate-marketing-agency.html — How should a developer brief a real estate marketing agency?
+- https://qdnco.com/answers/how-to-track-real-estate-leads-with-utm-tags.html — How do you track which ad a real estate lead came from?
+- https://qdnco.com/answers/what-happens-if-leads-dont-convert.html — What happens if the leads do not convert?
+- https://qdnco.com/answers/what-is-in-the-weekly-report.html — What is in the weekly report?
+- https://qdnco.com/answers/why-did-my-cost-per-lead-increase.html — Why did my cost per lead suddenly increase?
 - https://qdnco.com/answers/who-pays-for-the-ad-spend.html — Who pays for the ad spend — the agency or the developer?
 - https://qdnco.com/answers/what-is-phase-0.html — What is Phase 0?
 - https://qdnco.com/answers/what-counts-as-qualified-lead.html — What counts as a qualified lead?
@@ -252,3 +262,7 @@ Every public QDnCo page grouped by type (work, guides, answers, data, comparison
 - https://qdnco.com/dubai/dubai-marina-resale-indian-buyers/ — How do you sell Dubai Marina resale homes to Indian buyers weighing off-plan? (Dubai Marina resale vs off-plan: prices by source, falling 2026 rents, service charges, DET and DLD permit rules, Indian buyer funnel.)
 - https://qdnco.com/dubai/jumeirah-village-circle-indian-investors/ — Jumeirah Village Circle for Indian investors: prices, yields, supply and how to market off-plan there (Sourced JVC prices, gross yields, supply pipeline, roads and Gold Line status, and how to market JVC off-plan to Indian buyers.)
 - https://qdnco.com/dubai/insights/ — Daily researched reads on Dubai and UAE property micro-markets
+
+## Tools and examples · 17 December 2026
+- At ₹1 lakh media spend and 20 accepted buyers, illustrative CPQL is ₹5,000. This is a performance measure. — https://qdnco.com/guides/cost-per-qualified-lead-real-estate.html
+- Payment-plan terms appear in 379 of 521 relevant India ads versus 403 of 984 UAE ads in September 2026. The flags measure wording only. — https://qdnco.com/data/india-dubai-buyer-acquisition-report.html

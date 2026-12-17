@@ -1,0 +1,4 @@
+buyer_id,enquiry_id,channel,signal,decision,next_step
+B01,E01,Meta,Asked for price,Pending,Confirm budget
+B01,E02,WhatsApp,Requested floor plan,Existing buyer,Append activity
+B01,E03,Search,Confirmed budget and visit window,Accepted once,Assign viewing

@@ -65,7 +65,7 @@ document.documentElement.dataset.theme=t}catch(e){}})();
 </script>
 <style>${CSS}${GUIDE_CSS}</style>
 <script type="application/ld+json">${JSON.stringify(jsonld)}</script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script async src="/js/analytics.js?v=1"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script defer src="/js/attribution.js?v=2026-12-17-1"></script><script defer src="/js/analytics.js?v=2026-12-17-1"></script>
 </head>
 <body>
 <div class="wall" aria-hidden="true"><video id="wall" muted playsinline loop preload="none"></video><div class="wash"></div></div>
@@ -156,7 +156,7 @@ const renderGuide = (g) => {
   const cta = `
   <div class="cta-band">
     <h2>${esc(g.ctaH || 'Want this run on your project?')}</h2>
-    <p>${g.ctaP || 'A Phase 0 call is a questionnaire, not a pitch. You get the market read before anyone spends a rupee on advertising.'}</p>
+    <p>${g.ctaP || 'Your first call and estimate are free. Buyer and competitor research begins in Month 1 of the engagement, before ad spend.'}</p>
     <a href="../index.html#contact">Book a Phase 0 call &nearr;</a>
   </div>`
 
@@ -253,7 +253,7 @@ const renderIndex = () => {
     HUB.body +
     `<div class="guide-grid">${cards}</div>` +
     `<div class="cta-band"><h2>Start with the market, not the media plan</h2>
-      <p>A Phase 0 call is a questionnaire, not a pitch.</p>
+      <p>Your first call and estimate are free. Research begins in Month 1 of the engagement.</p>
       <a href="../index.html#contact">Book a Phase 0 call &nearr;</a></div>` +
     tail()
 }

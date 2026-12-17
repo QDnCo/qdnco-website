@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "site": "node scripts/build/sync-faq-schema.mjs && node scripts/generate/make-legal.mjs && node scripts/generate/make-guides.mjs && node scripts/build/build-dist.mjs && node scripts/build/prerender.mjs",
+    "site": "python3 ci/build.py",
     "audit": "node scripts/audit/audit-responsive.mjs && node scripts/audit/audit-touch.mjs && node scripts/audit/audit-headroom.mjs && node scripts/audit/audit-fit.mjs && node scripts/audit/audit-seo.mjs && node scripts/audit/audit-links.mjs && node scripts/audit/audit-deadcode.mjs && node scripts/audit/verify.mjs",
     "deploy": "node scripts/deploy/deploy.mjs",
     "build": "tsc -b && vite build",
@@ -13,12 +13,15 @@
     "preview": "vite preview",
     "faq": "node scripts/build/sync-faq-schema.mjs --check",
     "verify": "node scripts/audit/verify.mjs",
-    "seo": "node scripts/audit/audit-seo.mjs",
+    "seo": "python3 ci/check_search.py && node scripts/audit/audit-seo.mjs site",
     "legal": "node scripts/generate/make-legal.mjs",
     "gaps": "node scripts/audit/audit-gaps.mjs",
     "fit": "node scripts/audit/audit-fit.mjs",
     "guides": "node scripts/generate/make-guides.mjs",
-    "test": "node --test tests/lead-capture.test.mjs tests/estimate.test.mjs tests/booking-forecast.test.mjs tests/content-engine.test.mjs tests/us-pages.test.mjs tests/geo-rule.test.mjs"
+    "test": "node --test tests/lead-capture.test.mjs tests/estimate.test.mjs tests/booking-forecast.test.mjs tests/content-engine.test.mjs tests/us-pages.test.mjs tests/geo-rule.test.mjs tests/search.test.mjs",
+    "site:legacy": "node scripts/build/sync-faq-schema.mjs && node scripts/generate/make-legal.mjs && node scripts/generate/make-guides.mjs && node scripts/build/build-dist.mjs && node scripts/build/prerender.mjs",
+    "seo:legacy": "node scripts/audit/audit-seo.mjs",
+    "test:browser": "node tests/search-browser.mjs"
   },
   "dependencies": {
     "framer-motion": "^13.0.0",

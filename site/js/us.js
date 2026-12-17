@@ -202,12 +202,12 @@
       showCosts(fee, isPublished ? published().note : 'Your own number.');
       fillSliders(box);
     };
-    var useBenchmark = function () {
+    var applyBenchmark = function () {
       byId('c-cpl').value = published().cpl;
       update();
     };
     box.addEventListener('input', function (event) {
-      if (event.target.id === 'c-trade' || event.target.name === 'c-source') useBenchmark();
+      if (event.target.id === 'c-trade' || event.target.name === 'c-source') applyBenchmark();
       else update();
     });
     box.addEventListener('submit', function (event) { event.preventDefault(); });
@@ -215,9 +215,9 @@
       if (!benchmarks[trade]) return;
       byId('c-trade').value = trade;
       syncDropdown(byId('c-trade'));
-      useBenchmark();
+      applyBenchmark();
     });
-    useBenchmark();
+    applyBenchmark();
   }
 
   /** Runs now for the checked trade (browsers restore it on reload) and again on every change. @param {(trade:string, label:string) => void} handler @returns {void} */

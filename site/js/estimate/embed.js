@@ -13,11 +13,12 @@
 (function (root) {
   'use strict';
 
-  const VERSION = '2026-12-14-2';
+  const VERSION = '2026-12-17-1';
   const BASE = '/js/estimate/';
   const CSS = '/css/estimate.css';
   /** @type {Array<[string, string]>} script URL, global it defines */
   const SCRIPTS = [
+    ['/js/attribution.js', 'QDAttribution'],
     ['/js/lead-capture.js', 'QDLeadCapture'],
     [BASE + 'catalog.js', 'QDEstimateCatalog'],
     [BASE + 'engine.js', 'QDEstimate'],

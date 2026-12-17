@@ -72,7 +72,11 @@ test('legacy seven-column sheet is extended without changing old row values', ()
   const original = ['2020-01-01', 'Old record', '12345678', 'Historical', 'Area', 'Band', 'https://qdnco.com/']
   const h = harness({ rows: [['Submitted', 'Name', 'Phone', 'Project', 'Catchment', 'Budget', 'Page'], original] })
   assert.equal(h.submit(base).ok, true)
-  assert.deepEqual(h.rows[1], original); assert.equal(h.rows[0].length, 19)
+  assert.deepEqual(h.rows[1], original)
+  assert.equal(h.rows[0].length, 25)
+  assert.deepEqual(h.rows[0].slice(19).map(x => x.toLowerCase()), [
+    'first_landing', 'first_source', 'first_medium', 'last_landing', 'last_source', 'last_medium',
+  ])
 })
 test('formula-shaped inputs are stored as text', () => {
   const h = harness(); assert.equal(h.submit({ ...base, name: '=1+1' }).ok, true)

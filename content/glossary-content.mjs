@@ -241,7 +241,7 @@ export const TERMS = [
     group: 'commercial',
     term: 'Retainer',
     def: 'A fixed monthly fee for an agreed scope, independent of results. Suits engagements where the constraint is the system around the leads rather than lead volume.',
-    note: 'One fee agreed in writing, minimum three months.',
+    note: 'One fee agreed in writing, minimum four months for India developers.',
   },
   {
     group: 'commercial',
@@ -251,8 +251,8 @@ export const TERMS = [
   {
     group: 'commercial',
     term: 'Phase 0',
-    def: 'A paid market diagnostic run before any advertising spend, covering buyer interviews, addressable demand, competitor and pricing analysis, and the campaign architecture.',
-    note: 'Scoped in writing, two to three weeks. Structurally permitted to conclude that you should not spend — which research given away as pre-sales never is.',
+    def: 'A free initial call to discuss the project and prepare an estimate.',
+    note: 'Buyer and competitor research starts in Month 1 of the engagement, before media spend.',
   },
   {
     group: 'commercial',

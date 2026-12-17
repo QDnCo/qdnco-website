@@ -5,6 +5,7 @@
 # reason, and HSTS tells browsers to stop asking.
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  RewriteRule ^inner_pages/blog\.html$ https://qdnco.com/guides/ [R=301,L]
   # The USA pages moved from /us/ to /usa/ on 13 Dec 2026. These rules come first so
   # every old link takes one hop, and they wait until the new page is on the server.
   RewriteCond %{DOCUMENT_ROOT}/usa/index.html -f
@@ -70,7 +71,6 @@ AddType application/manifest+json .webmanifest
 # ── Legacy URLs from the pre-2026 site (Google still lists some as sitelinks) → 301 to the live equivalent ──
 <IfModule mod_rewrite.c>
   RewriteEngine On
-  RewriteRule ^inner_pages/blog\.html$ /guides/ [R=301,L]
   RewriteRule ^inner_pages/(blog|blogs|insights|articles|resources)[^/]*$ /guides/ [R=301,L]
   RewriteRule ^(blog|blogs|articles)(/.*)?$ /guides/ [R=301,L]
   # /insights/ and /resources/ are live sections again; only old URLs that no
@@ -118,11 +118,9 @@ AddType application/manifest+json .webmanifest
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule ^(faq|faqs)(\.html?)?/?$ https://qdnco.com/answers/ [R=301,L]
-  # /services/ and any service page not built yet → the services section of the homepage.
-  # The folder guard lets the Phase 2 /services/<page>/ pages through once they exist.
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule ^services?(/.*)?$ https://qdnco.com/#services [R=301,NE,L]
+  # Retain known aliases. A typo under /services/ must return the actual 404.
+  RewriteRule ^service/?$ https://qdnco.com/services/ [R=301,L]
+  RewriteRule ^services?\.html?$ https://qdnco.com/services/ [R=301,L]
   # Dubai sub-sections that never existed as pages.
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d

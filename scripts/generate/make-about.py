@@ -48,7 +48,7 @@ ABOUT = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">
 <p>Every figure we publish is labelled as observed, client-reported, a client-supplied project fact, owner-reported, a model or a market estimate. Read the <a href="editorial-policy.html">editorial policy</a>.</p>
 
 <h2 id="how">How to work with us</h2>
-<p>Pay per qualified lead or a flat monthly retainer (minimum three months), published on the <a href="../pricing/">India pricing page</a> and in AED on <a href="../dubai/#pricing">QDnCo Dubai</a>. In India and Dubai, every engagement starts with Phase 0, a paid market read. <a href="/usa/#pricing">Retainers in the USA</a> start at $5,000 a month and include the research.</p>
+<p>India developer and mandate campaign fees depend on campaign count, with a four-month minimum. The first call and estimate are free. Research begins in Month 1. See <a href="/pricing/">India pricing</a>, <a href="/dubai/#pricing">Dubai pricing</a> or <a href="/usa/#pricing">USA pricing</a>.</p>
 
 <h2 id="contact">Contact and profiles</h2>
 <p>15A, 4th Cross, Varanasi Main Road, Bell Town Layout, Jinkethimmanahalli, Ramamurthy Nagar, Bengaluru, Karnataka 560036, India · <a href="tel:+918861179992">+91 88611 79992</a> · <a href="mailto:qdnco01@gmail.com">qdnco01@gmail.com</a></p>
