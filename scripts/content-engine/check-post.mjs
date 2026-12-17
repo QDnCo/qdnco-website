@@ -14,6 +14,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { execFileSync } from 'node:child_process'
+import { NOINDEX_URLS } from '../../content/noindex-pages.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const SITE = path.join(ROOT, 'site')
@@ -59,7 +60,10 @@ export function checkPost(file, researchFile) {
   const rel = path.relative(SITE, file).replace(/\\/g, '/')
   const expected = 'https://qdnco.com/' + rel.replace(/index\.html$/, '')
   if (canon !== expected) fail(file, `canonical ${canon} ≠ ${expected}`)
-  if (!/<meta name="robots" content="index, follow/.test(head)) fail(file, 'robots meta is not index, follow')
+  /* A post deliberately taken out of the index (content/noindex-pages.mjs) must say
+     noindex, follow; every other post must be indexable. */
+  const robots = NOINDEX_URLS.has(expected) ? /<meta name="robots" content="noindex, follow"/ : /<meta name="robots" content="index, follow/
+  if (!robots.test(head)) fail(file, NOINDEX_URLS.has(expected) ? 'robots meta is not noindex, follow (listed in content/noindex-pages.mjs)' : 'robots meta is not index, follow')
 
   const lds = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
   const types = new Set()

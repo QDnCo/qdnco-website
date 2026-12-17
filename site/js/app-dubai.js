@@ -1761,7 +1761,7 @@ const SERVICE_CARDS = [
   },
   {
     n: '05', name: 'Creative Direction',
-    hook: '15 AI creatives a month included — refreshed on fatigue.',
+    hook: 'Ad creatives as required by the campaign scope — refreshed on fatigue.',
     chips: ['Ad creatives included', 'Studio package separate'],
     points: [
       'Ad creatives as required by the agreed campaign scope included in the fee, plus AI ad copy against the research brief',
@@ -3848,7 +3848,7 @@ function ProofSection() {
 const SVC_DUBAI = true;
 const SVC_BRANCHES = [
   { name: 'Marketing', label: 'Generate leads', outcome: 'More enquiries from buyers who fit the project.', cta: 'Discuss your ad campaigns', items: [
-    { title: 'Meta/Google Ad Campaigns', copy: 'Everything your campaign needs.', points: ['Market research & intelligence', 'Project positioning & strategy', SVC_DUBAI ? '15 static AI creatives/month + AI ad copy; fatigue refresh included' : 'Unlimited ad creatives — as required, no extra charge', 'Meta asset setup — as required, no extra charge', 'Campaign launch', 'Campaign management & optimization', 'Weekly reporting', 'Dedicated relationship manager', ...(SVC_DUBAI ? ['Studio shoots, drone, UGC and motion production quoted separately', 'Permit and QR-ready layouts using approved project materials'] : [])] },
+    { title: 'Meta/Google Ad Campaigns', copy: 'Everything your campaign needs.', points: ['Market research & intelligence', 'Project positioning & strategy', SVC_DUBAI ? 'Ad creatives as required + AI ad copy; fatigue refresh included' : 'Unlimited ad creatives — as required, no extra charge', 'Meta asset setup — as required, no extra charge', 'Campaign launch', 'Campaign management & optimization', 'Weekly reporting', 'Dedicated relationship manager', ...(SVC_DUBAI ? ['Studio shoots, drone, UGC and motion production quoted separately', 'Permit and QR-ready layouts using approved project materials'] : [])] },
     { title: 'Real Estate SEO & AI Search Optimization', copy: 'One service. Search visibility, brand presence and PR.', points: ['SEO — Google & Bing', 'AEO & GEO — AI search visibility', 'Google Business Profile', 'Brand citations & relevant backlinks', 'Digital PR & expert content'] },
   ] },
   { name: 'Technology', label: 'Manage your leads', outcome: 'Every enquiry answered, routed and followed up.', cta: 'Discuss your lead systems', items: [
@@ -4011,7 +4011,7 @@ const FAQS = [
   { q: "Do you have an office or a licence in Dubai?",
     a: "No. QDnCo works from Bengaluru, India, and serves Dubai clients remotely. We do not hold a RERA broker licence and we do not sell property. We build and run the marketing inside your accounts and under your permits; your agents handle viewings, negotiation and closing." },
   { q: "Have you run campaigns in Dubai before?",
-    a: "Not yet. Our delivered real-estate acquisition work is in India, across ten developer brands; our Dubai practice is built for the India→Dubai buyer corridor and grounded in original research: an audit of 984 Dubai property ads in the UAE and 521 shown in India. Every Dubai engagement starts with Phase 0, a market read you can judge before any retainer, and every India figure on this page is labelled as India. We will publish our first India→Dubai results, labelled, when we have them." },
+    a: "Not yet. Our delivered real-estate acquisition work is in India, across ten developer brands; our Dubai practice is built for the India→Dubai buyer corridor and grounded in original research: an audit of 984 Dubai property ads in the UAE and 521 shown in India. Every Dubai engagement starts with Phase 0, a free call: within 24 hours you get a campaign plan and a pricing estimate you can judge before any retainer, and every India figure on this page is labelled as India. We will publish our first India→Dubai results, labelled, when we have them." },
   { q: "Do you work with agents and brokerages as well as developers?",
     a: "Yes. Brokerages holding off-plan mandates, independent agents and channel partners running under their own licence, and developers launching off-plan all fit. Campaigns run from your own ad account and brand, so the leads are yours alone and are not resold to other agents." },
   { q: "How do you reach Indian buyers for Dubai property?",
@@ -4218,7 +4218,7 @@ function CtaFooter() {
             , React.createElement(motion.p, { ...fade(0), className: "font-semibold uppercase tracking-widest"  ,
                       style: { color: 'var(--ink)', fontSize: 'var(--fs-micro)',
                                lineHeight: 1.5, maxWidth: 'clamp(130px, 20vw, 260px)' },}, "A Questionnaire"
-               , React.createElement('br', null ), "Not A Proposal"  , React.createElement('br', null ), "Paid, Not Pitched"
+               , React.createElement('br', null ), "Not A Proposal"  , React.createElement('br', null ), "Free, No Pitch"
             )
 
             /* Was a bare mailto link that read as text and bypassed the form.

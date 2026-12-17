@@ -762,9 +762,9 @@ const HERO_LIGHT_STATS = [
    HERO_COPY is the single source for every word both heroes show. The two
    themes keep their own layout, but a claim that differs by theme is a claim
    nobody can rely on — so neither hero carries copy of its own. */
-const HERO_LIGHT_WORDS = ['Built', 'For', 'Developers'];
+const HERO_LIGHT_WORDS = ['Real Estate', 'Marketing Agency', 'In Bangalore'];
 const HERO_COPY = {
-  eyebrow: 'Real estate marketing for property developers',
+  eyebrow: 'For property developers across India',
   headline: HERO_LIGHT_WORDS.join(' '),
   sub: 'Facebook, Instagram and Google ads for real estate developers, measured on the leads your sales team actually wants to call, not on form fills.',
   primary: 'Get my free plan',
@@ -810,7 +810,6 @@ function HeroLight() {
           , React.createElement(motion.p, { custom: 1, variants: fadeUp, initial: "hidden", animate: "show", className: "hero-eyebrow",}, HERO_COPY.eyebrow)
           , React.createElement('h1', { className: "text-right font-semibold uppercase hero-light-h1",
                 style: { color: '#000', lineHeight: 0.9 },}
-            , React.createElement('span', { className: "sr-only",}, "Real estate performance marketing agency: ")
             , HERO_LIGHT_WORDS.map((word, i) => (
               React.createElement('span', { key: word, className: "block overflow-hidden",}
                 , React.createElement(motion.span, { className: "block",
@@ -1756,7 +1755,7 @@ const SERVICE_CARDS = [
   },
   {
     n: '05', name: 'Creative Direction',
-    hook: '15 AI creatives a month included — refreshed on fatigue.',
+    hook: 'Ad creatives as required by the campaign scope — refreshed on fatigue.',
     chips: ['Ad creatives included', 'Studio package separate'],
     points: [
       'Ad creatives as required by the agreed campaign scope included in the fee, plus AI ad copy against the research brief',
@@ -3845,12 +3844,18 @@ const SVC_DUBAI = false;
 const SVC_BRANCHES = [
   { name: 'Marketing', label: 'Generate leads', outcome: 'More enquiries from buyers who fit the project.', cta: 'Discuss your ad campaigns',
     links: [
-      { l: 'Meta ads in Bangalore', h: 'services/meta-ads-real-estate-bangalore/' },
-      { l: 'Google Ads for developers', h: 'services/google-ads-real-estate/' },
+      { l: 'Real estate marketing agency in Bangalore', h: 'services/real-estate-marketing-agency-bangalore/' },
+      { l: 'Real estate lead generation', h: 'services/real-estate-lead-generation-agency/' },
+      { l: 'Plotted development marketing', h: 'services/plotted-development-marketing-agency/' },
+      { l: 'NRI real estate marketing', h: 'services/nri-real-estate-marketing-agency/' },
+      { l: 'Luxury real estate marketing', h: 'services/luxury-real-estate-marketing-agency/' },
+      { l: 'Real estate marketing in Chennai', h: 'services/real-estate-marketing-agency-chennai/' },
+      { l: 'Meta ads for real estate', h: 'services/meta-ads-real-estate-bangalore/' },
+      { l: 'Google Ads for real estate', h: 'services/google-ads-real-estate/' },
       { l: 'Project launch marketing', h: 'services/real-estate-project-launch-marketing/' },
     ],
     items: [
-    { title: 'Meta/Google Ad Campaigns', copy: 'Everything your campaign needs.', points: ['Market research & intelligence', 'Project positioning & strategy', SVC_DUBAI ? '15 static AI creatives/month + AI ad copy; fatigue refresh included' : 'Unlimited ad creatives — as required, no extra charge', 'Meta asset setup — as required, no extra charge', 'Campaign launch', 'Campaign management & optimization', 'Weekly reporting', 'Dedicated relationship manager', ...(SVC_DUBAI ? ['Studio shoots, drone, UGC and motion production quoted separately', 'Permit and QR-ready layouts using approved project materials'] : [])] },
+    { title: 'Meta/Google Ad Campaigns', copy: 'Everything your campaign needs.', points: ['Market research & intelligence', 'Project positioning & strategy', SVC_DUBAI ? 'Ad creatives as required + AI ad copy; fatigue refresh included' : 'Unlimited ad creatives — as required, no extra charge', 'Meta asset setup — as required, no extra charge', 'Campaign launch', 'Campaign management & optimization', 'Weekly reporting', 'Dedicated relationship manager', ...(SVC_DUBAI ? ['Studio shoots, drone, UGC and motion production quoted separately', 'Permit and QR-ready layouts using approved project materials'] : [])] },
     { title: 'Real Estate SEO & AI Search Optimization', copy: 'One service. Search visibility, brand presence and PR.', points: ['SEO — Google & Bing', 'AEO & GEO — AI search visibility', 'Google Business Profile', 'Brand citations & relevant backlinks', 'Digital PR & expert content'] },
   ] },
   { name: 'Technology', label: 'Manage your leads', outcome: 'Every enquiry answered, routed and followed up.', cta: 'Discuss your lead systems', items: [
@@ -4135,6 +4140,20 @@ const FOOTER_NAV = [
     ],
   },
   {
+    h: 'Services',
+    links: [
+      { l: 'Real estate marketing agency in Bangalore', h: 'services/real-estate-marketing-agency-bangalore/' },
+      { l: 'Real estate lead generation', h: 'services/real-estate-lead-generation-agency/' },
+      { l: 'Plotted development marketing', h: 'services/plotted-development-marketing-agency/' },
+      { l: 'NRI real estate marketing', h: 'services/nri-real-estate-marketing-agency/' },
+      { l: 'Luxury real estate marketing', h: 'services/luxury-real-estate-marketing-agency/' },
+      { l: 'Real estate marketing in Chennai', h: 'services/real-estate-marketing-agency-chennai/' },
+      { l: 'Meta ads for real estate', h: 'services/meta-ads-real-estate-bangalore/' },
+      { l: 'Google Ads for real estate', h: 'services/google-ads-real-estate/' },
+      { l: 'Project launch marketing', h: 'services/real-estate-project-launch-marketing/' },
+    ],
+  },
+  {
     h: 'The work',
     links: [
       { l: 'Services', h: '#services' },
@@ -4246,7 +4265,7 @@ function CtaFooter() {
             , React.createElement(motion.p, { ...fade(0), className: "font-semibold uppercase tracking-widest"  ,
                       style: { color: 'var(--ink)', fontSize: 'var(--fs-micro)',
                                lineHeight: 1.5, maxWidth: 'clamp(130px, 20vw, 260px)' },}, "A Questionnaire"
-               , React.createElement('br', null ), "Not A Proposal"  , React.createElement('br', null ), "Paid, Not Pitched"
+               , React.createElement('br', null ), "Not A Proposal"  , React.createElement('br', null ), "Free, No Pitch"
             )
 
             /* Was a bare mailto link that read as text and bypassed the form.
@@ -4341,6 +4360,11 @@ function CtaFooter() {
               )
             )
           )
+          /* Name, address and phone as plain text (not animated), so crawlers read the same NAP as the JSON-LD.
+             TODO(vinayak): confirm this address is current; it will also go on the Google Business Profile. */
+          , React.createElement('address', { className: "closing-note", style: { fontStyle: 'normal', fontWeight: 400, textTransform: 'none', letterSpacing: 'normal', fontSize: 'var(--fs-caption)', lineHeight: 1.55, maxWidth: '34ch' },}
+            , "QDnCo, 15A, 4th Cross, Varanasi Main Road, Bell Town Layout, Jinkethimmanahalli, Ramamurthy Nagar, Bengaluru, Karnataka 560036. Phone +91 88611 79992."
+          )
             )
           )
         )
@@ -4355,9 +4379,14 @@ function CtaFooter() {
             /* NAP — the entity block */
             , React.createElement('div', null
               , React.createElement('p', { className: "font-body font-semibold uppercase"  , style: { color: 'var(--ink)', letterSpacing: '0.12em', fontSize: 'var(--fs-micro)' },}, "QDnCo"  )
-              , React.createElement('p', { className: "font-body font-light mt-3"  , style: { color: 'rgba(var(--ink-rgb),0.72)', fontSize: 'var(--fs-text)', lineHeight: 1.6 },}, "Real estate marketing."
+              , React.createElement('p', { className: "font-body font-light mt-3"  , style: { color: 'rgba(var(--ink-rgb),0.72)', fontSize: 'var(--fs-text)', lineHeight: 1.6 },}, "Real estate marketing agency."
                   , React.createElement('br', null ), "Bangalore & Mysore, Karnataka."
 
+              )
+              /* Postal address as plain text, matching the Organization JSON-LD, so Google can match it to the Business Profile.
+                 TODO(vinayak): confirm this address is current; it will also go on the Google Business Profile. */
+              , React.createElement('address', { className: "font-body font-light mt-2", style: { fontStyle: 'normal', color: 'rgba(var(--ink-rgb),0.72)', fontSize: 'var(--fs-caption)', lineHeight: 1.6 },}
+                , "15A, 4th Cross, Varanasi Main Road, Bell Town Layout, Jinkethimmanahalli, Ramamurthy Nagar, Bengaluru, Karnataka 560036"
               )
               , React.createElement('div', { className: "flex flex-col gap-1.5 mt-4"   ,}
                 , React.createElement('a', { href: "tel:+918861179992", className: "font-body inline-flex items-center gap-2 w-fit"    ,
@@ -4369,6 +4398,7 @@ function CtaFooter() {
                    style: { color: 'rgba(var(--ink-rgb),0.86)', textDecoration: 'none', fontSize: 'var(--fs-caption)', minHeight: 28 },}
                   , React.createElement(WhatsAppIcon, { className: "h-3.5 w-3.5 shrink-0"  , style: { color: '#25D366' },} ), " WhatsApp"
                 )
+                /* TODO(vinayak): switch to an @qdnco.com address if one exists. */
                 , React.createElement('a', { href: "mailto:qdnco01@gmail.com", className: "font-body inline-flex items-center gap-2 w-fit"    ,
                    style: { color: 'rgba(var(--ink-rgb),0.86)', textDecoration: 'none', fontSize: 'var(--fs-caption)', minHeight: 28, wordBreak: 'break-all' },}
                   , React.createElement(Mail, { className: "h-3.5 w-3.5 shrink-0"  ,} ), " qdnco01@gmail.com"

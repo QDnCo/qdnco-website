@@ -173,14 +173,14 @@ export const AREAS = [
 
   {
     slug: 'mysore',
-    h1: 'Real estate marketing in Mysore',
+    h1: 'Real estate marketing agency in Mysore',
     blurb: 'Half the cost per lead, a slower cycle, and a plot-led market.',
-    title: 'Mysore Real Estate Marketing — Plots and Residential | QDnCo',
-    desc: 'Marketing property in Mysore: roughly half the Bangalore cost per lead, plot-dominant demand, and why trust signals outperform lifestyle creative here.',
+    title: 'Real Estate Marketing Agency in Mysore | QDnCo',
+    desc: 'Real estate marketing agency in Mysore: Meta and Google ads for plots and homes, built on trust signals, at roughly half the Bangalore cost per lead.',
     mins: 5,
     corridors: 'Mysore city · Ring Road corridors · Bogadi · Hunsur Road · Nanjangud Road · Bangalore–Mysore expressway belt',
     keywords: ['Mysore real estate marketing', 'Mysore plot marketing', 'Tier-2 Karnataka property ads'],
-    lede: 'Mysore is our delivered second market and the clearest cost arbitrage available in Karnataka — with a slower sales cycle attached that most people quoting the cost advantage leave out.',
+    lede: 'QDnCo is a Bengaluru-based real estate marketing agency. In Mysore we run Facebook, Instagram and Google ads for plot and residential projects; our work here includes <a href="../work/vaishnavi-life-mysore.html">Vaishnavi Life</a>, gated plots in Mysore city. The fee is about ₹75,000–₹1,25,000 a month plus GST, minimum four months, and ad spend is paid separately to the platforms (see <a href="../pricing/">pricing</a>). Mysore is our delivered second market and the clearest cost arbitrage available in Karnataka — with a slower sales cycle attached that most people quoting the cost advantage leave out.',
     proof: 'Delivered cost per lead in Mysore and Tier-2 Karnataka has run at <strong>roughly half the Bangalore level</strong>, because the auction is far less contested. We publish this as a ratio rather than an absolute because it moves with ticket size.',
     body: [
       {

@@ -31,6 +31,8 @@ const MECHANICAL_REWRITES = [
   [/\b((?:shots|brands|adreel)\/[\w-]+)\.(?:png|jpe?g|webp)\b/g, '$1.img'],
   // Cache-busting ?v= tags on our own scripts and stylesheets.
   [/(\/(?:js|css)\/[\w./-]+\.(?:js|css)\?v=)[\w-]+/g, '$1v'],
+  // 2026-12-16: site-wide footer row linking the service pages (boilerplate, not page content).
+  [/<nav aria-label="Services">[\s\S]*?<\/nav>/g, ''],
 ]
 const SKIP_DIRS = new Set(['growth-status', 'creative-review', 'togethired', '.well-known', 'seo'])
 const HOME = 'https://qdnco.com/'
@@ -63,8 +65,12 @@ function normalize(line) {
 
 /** @param {string[]} removed @param {string[]} added @returns {boolean} */
 function isMechanical(removed, added) {
-  if (removed.length !== added.length) return false
-  return removed.every((line, i) => normalize(line) === normalize(added[i]))
+  // A line that is blank once the rewrites are applied (e.g. an added footer row) is no content.
+  const kept = (lines) => lines.map(normalize).filter((line) => line.trim() !== '')
+  const before = kept(removed)
+  const after = kept(added)
+  if (before.length !== after.length) return false
+  return before.every((line, i) => line === after[i])
 }
 
 /** @param {string} file @returns {{ hash: string, date: string, removed: string[], added: string[] }[]} newest first */
@@ -84,8 +90,9 @@ function fileHistory(file) {
   return commits
 }
 
-/** @param {string} html @returns {string} what a reader or a search engine reads */
-function pageText(html) {
+/** @param {string} raw @returns {string} what a reader or a search engine reads */
+function pageText(raw) {
+  const html = normalize(raw) // drop boilerplate (e.g. the footer Services row) before reading the text
   const meta = (html.match(/<title>[\s\S]*?<\/title>|<meta\b[^>]*name="description"[^>]*>/gi) ?? []).join('\n')
   const ld = (html.match(/<script type="application\/ld\+json">[\s\S]*?<\/script>/gi) ?? []).join('\n')
   const body = html

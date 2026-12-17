@@ -137,7 +137,7 @@ BODY = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">H
   </div>
   <div class="cta-band">
     <h2>Want this run on your Dubai competitors?</h2>
-    <p>Phase 0 includes an Ad Library read of your own launch window and communities.</p>
+    <p>Month 1 research includes an Ad Library read of your own launch window and communities.</p>
     <a href="../dubai/#contact">Book a Phase 0 call &nearr;</a>
   </div>
 '''

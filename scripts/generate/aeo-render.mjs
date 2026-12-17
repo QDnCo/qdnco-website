@@ -399,7 +399,7 @@ for (const d of DATASETS) {
     `<p class="updated">Published ${esc(d.published)} &middot; updated ${UPDATED} &middot; ${d.mins || 6} min read</p>` +
     `<p class="lede">${d.lede}</p>` +
     facts + method + body + faqs + related + cite +
-    ctaBand('Want this run on your catchment?', 'Phase 0 includes a competitive scrape of your own market, not this one.') +
+    ctaBand('Want this run on your catchment?', 'Month 1 research includes a competitive scrape of your own market, not this one.') +
     tail()
 
   totalWords += write(DATA_DIR, `${d.slug}.html`, html)
@@ -445,7 +445,7 @@ for (const d of DATASETS) {
     `<p class="lede">${DATA_HUB.lede}</p>` +
     `<div class="guide-grid">${cards}</div>` +
     `<div class="srcnote" style="margin-top:2rem"><p>When citing this research, preserve the source date, sample and limitations. Third-party material remains subject to its owners’ terms.</p></div>` +
-    ctaBand('Want this run on your catchment?', 'Phase 0 includes a competitive scrape of your own market.') +
+    ctaBand('Want this run on your catchment?', 'Month 1 research includes a competitive scrape of your own market.') +
     tail()
 
   totalWords += write(DATA_DIR, 'index.html', html)
@@ -531,7 +531,7 @@ for (const c of COMPARISONS) {
     `<div class="answer"><p>${c.verdict}</p></div>` +
     `<h2 id="side-by-side">Side by side</h2>` + table +
     body + faqs + related +
-    ctaBand('Not sure which fits your project?', 'A Phase 0 call is a questionnaire, not a pitch — and it can end with us telling you not to spend.') +
+    ctaBand('Not sure which fits your project?', 'A Phase 0 call is a questionnaire about your project, not a pitch.') +
     tail()
 
   totalWords += write(CMP_DIR, `${c.slug}.html`, html)
@@ -675,7 +675,7 @@ for (const a of AREAS) {
     `<p class="lede">${a.lede}</p>` +
     `<div class="srcnote" style="margin-bottom:1.6rem"><p><b>Corridors</b> ${esc(a.corridors)}</p></div>` +
     proof + body + faqs + related +
-    ctaBand('Want a read on this catchment for your project?', 'Phase 0 includes a competitive scrape of your own corridor, not a generic one.') +
+    ctaBand('Want a read on this catchment for your project?', 'Month 1 research includes a competitive scrape of your own corridor, not a generic one.') +
     tail()
 
   totalWords += write(AREA_DIR, `${a.slug}.html`, html)

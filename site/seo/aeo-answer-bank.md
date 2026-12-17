@@ -1,48 +1,48 @@
 # QDnCo — answer reference
 
-Updated: 2026-09-19. Canonical site: https://qdnco.com.
+Updated: 2026-12-16. Canonical site: https://qdnco.com.
 
 This reference is generated from the same answer objects as the HTML pages. Follow the exact source link for the full explanation and evidence. Historical owner reports and illustrative models retain their limitations; inclusion here is not independent verification.
 
 ## What does QDnCo charge?
 
-QDnCo prices Meta/Google ad campaigns by the number of campaigns or projects and the agreed service scope. Media spend is separate and paid directly to the ad platforms. SEO, AI search visibility, landing pages and CRM automation are quoted separately. See your monthly fee in the marketing cost calculator: https://qdnco.com/tools/marketing-cost-calculator.html
+QDnCo prices Meta/Google ad campaigns by the number of campaigns or projects and the agreed service scope. Media spend is separate and paid directly to the ad platforms. SEO, AI search visibility, landing pages and CRM automation are quoted separately. For service businesses in the USA, Google and Meta ads retainers start at $5,000 a month.
 
 Source: https://qdnco.com/answers/what-does-qd-and-co-charge.html
 
 ## How is QDnCo campaign pricing calculated?
 
-Fees scale with the number of campaigns or projects: the per-campaign fee falls as volume rises, and the qualification standard does not loosen as it does. Your fee for a given count is shown in the calculator: https://qdnco.com/tools/marketing-cost-calculator.html
+QDnCo prices Meta/Google ad campaigns by campaign or project count and business type. Media spend is separate. Historical per-qualified-lead fees have been retired.
 
 Source: https://qdnco.com/answers/why-550-per-qualified-lead.html
 
 ## Are ad creatives charged extra?
 
-No. Fifteen static AI-generated ad creatives a month are included in the performance fee, along with AI ad copy written against the research brief. They are refreshed when creative fatigue shows in the numbers, with no per-creative surcharge and no monthly quota to argue about. Traditional studio production — photo and video shoots, drone, UGC or IGC, motion graphics — sits outside the fee and is quoted per project through partner studios, approved by you before anything is commissioned.
+Ad copy and unlimited ad creatives as required by the agreed campaign scope are included without per-creative charges. Shoots, drone footage and specialist production require a separate quote.
 
 Source: https://qdnco.com/answers/are-ad-creatives-charged-extra.html
 
 ## Who pays for the ad spend — the agency or the developer?
 
-The developer pays Meta and Google directly from their own ad account. QDnCo never bills media through its own books and never marks it up. The fee — CPQL or retainer — is separate and is the only money that comes to us. This means the platform invoice, the spend figures and the account history all belong to you, and remain yours if the engagement ends.
+The developer pays Meta and Google directly from their own ad account. QDnCo never bills media through its own books and never marks it up. Our monthly fee is separate and is the only money that comes to us. This means the platform invoice, the spend figures and the account history all belong to you, and remain yours if the engagement ends.
 
 Source: https://qdnco.com/answers/who-pays-for-the-ad-spend.html
 
-## What is the retainer package?
+## What is included in campaign management?
 
-The partnership engagement is one fee agreed in writing before the engagement starts. It covers the research gate, included AI creatives, testing, full funnel build, CRM routing and sales-pipeline alignment. It suits a launch where the constraint is the system around the leads rather than the number of leads.
+Campaign management fees depend on campaign or project count and the agreed scope. Media spend is paid directly to Meta and Google.
 
 Source: https://qdnco.com/answers/what-is-the-retainer-package.html
 
 ## What is Phase 0?
 
-Phase 0 is a paid market diagnostic that runs before any advertising money is committed, scoped in writing, typically across two to three weeks. It covers primary buyer interviews, secondary work on addressable market, competitor and pricing analysis, a study of what has already worked or failed for the brand, and scheduled scrapes of the Meta Ad Library and Google Ads Transparency Centre. The output is a written brief that gates every campaign decision downstream.
+Phase 0 is our free first call: a questionnaire about your project, not a pitch. You tell us about the project, the catchment and your monthly ad budget. Within 24 hours you get a campaign plan, a pricing estimate and a call with our team. It costs nothing and commits you to nothing.
 
 Source: https://qdnco.com/answers/what-is-phase-0.html
 
 ## What counts as a qualified lead?
 
-A lead is qualified when it meets five written criteria: contactable within 48 hours across three attempts; budget inside the project price band; stated purchase intent within six months; located in a valid catchment for the project; and not already in the CRM within the previous 90 days. A lead that fails any one of the five is replaced free of charge if it is flagged within seven days.
+Lead quality is assessed against agreed contactability, budget, purchase timeline, location fit and duplicate checks. Record these in the CRM and use sales feedback to improve targeting and follow-up. Qualification is a reporting measure, not a per-lead billing or replacement guarantee. Results and bookings are not guaranteed.
 
 Source: https://qdnco.com/answers/what-counts-as-qualified-lead.html
 
@@ -72,7 +72,7 @@ Source: https://qdnco.com/answers/what-is-sales-ready-percentage.html
 
 ## What is a good cost per lead for real estate in Bangalore?
 
-₹350–₹500 is the working band for Bangalore residential, and it moves with ticket size, catchment competitiveness and how narrow the targeting is. Delivered benchmarks from our own engagements: ₹266 per lead at 51% sales-ready on a premium North Bangalore launch, and roughly ₹450 per lead at about 22,000 leads a month across an enterprise portfolio. Treat any quoted CPL as meaningless until it is paired with a quality rate.
+₹350–₹500 is the owner-reported working band for Bangalore residential, and it moves with ticket size, catchment competitiveness and how narrow the targeting is. Delivered benchmarks from our own engagements: ₹266 per lead at 51% sales-ready on a premium North Bangalore launch, and roughly ₹450 per lead at about 22,000 leads a month across an enterprise portfolio. Treat any quoted CPL as meaningless until it is paired with a quality rate.
 
 Source: https://qdnco.com/answers/what-is-good-cost-per-lead-bangalore.html
 
@@ -108,7 +108,7 @@ Source: https://qdnco.com/answers/google-ads-real-estate-basics.html
 
 ## How many ad creatives should a launch test?
 
-Think in concepts rather than files. Four to six distinct concepts, each with a few variations, is enough to find a winner without splitting the budget so thin that no cell reaches statistical significance. Fifteen static creatives a month is the volume we include in the fee, which supports that structure with room to refresh on fatigue. Twenty variations of one concept is not a test — it is one bet with extra steps.
+Think in concepts rather than files. Four to six distinct concepts, each with a few variations, is enough to find a winner without splitting the budget so thin that no cell reaches statistical significance. Our fee includes ad creatives as the campaign scope requires, with room to refresh on fatigue. Twenty variations of one concept is not a test — it is one bet with extra steps.
 
 Source: https://qdnco.com/answers/how-many-creatives-should-a-launch-test.html
 
@@ -156,7 +156,7 @@ Source: https://qdnco.com/answers/real-estate-crm-lead-funnel-basics.html
 
 ## How does marketing differ across Bangalore's catchments?
 
-The corridors buy differently and the campaigns should not be identical. North Bangalore around Devanahalli and the airport corridor is investor-heavy and infrastructure-led. East around Whitefield and Budigere Cross is IT-employment-led with a large ready-to-move audience. West around Yeshwanthpur and the metro line is end-user and price-sensitive. South is mixed and the most competitive auction in the city. Mysore and Tier-2 Karnataka is plot-dominant and has run at roughly half the Bangalore cost per lead.
+The corridors buy differently and the campaigns should not be identical. North Bangalore around Devanahalli and the airport corridor is investor-heavy and infrastructure-led. East around Whitefield and Budigere Cross is IT-employment-led with a large ready-to-move audience. West around Yeshwanthpur and the metro line is end-user and price-sensitive. South is mixed and the most competitive auction in the city. Mysore and Tier-2 Karnataka is plot-dominant and has run at roughly half the Bangalore cost per lead in our own campaigns (owner-reported), against a slower sales cycle.
 
 Source: https://qdnco.com/answers/real-estate-marketing-bangalore-catchments.html
 
@@ -168,7 +168,7 @@ Source: https://qdnco.com/answers/mysore-tier-2-real-estate-marketing.html
 
 ## Who runs QDnCo?
 
-QDnCo was founded in Bangalore by three co-founders, who run it today: Adarsh Jee Pandey (CEO), V. Sai Kavshik (Head of Sales) and Vinayak Tiwari (CTO). There is no account-management layer between the client and the people doing the work, which means the team that runs the research also runs the account. The binding constraint is capacity, not demand: roughly one partnership plus three to four performance engagements at a time, with Phase 0 diagnostics running alongside at about one every two to three weeks.
+QDnCo is a six-person team based in Bangalore, led by three co-founders: Adarsh Jee Pandey (CEO), V. Sai Kavshik (Head of Sales) and Vinayak Tiwari (CTO). There is no account-management layer between the client and the people doing the work, which means the team that runs the research also runs the account. The binding constraint is capacity, not demand: roughly one partnership plus three to four performance engagements at a time.
 
 Source: https://qdnco.com/answers/who-is-v-sai-kavshik.html
 
@@ -180,19 +180,19 @@ Source: https://qdnco.com/answers/what-is-generative-engine-optimisation.html
 
 ## How much does a real estate marketing agency cost in India?
 
-Agency pricing can use a monthly retainer, a percentage of media, payment per qualified lead or a combination. Compare a dated written scope and ask whether media, production and applicable taxes are included. QDnCo prices campaigns by count and scope; see the calculator: https://qdnco.com/tools/marketing-cost-calculator.html. This is our offer, not a surveyed market average.
+QDnCo prices Meta/Google ad campaigns by the number of campaigns or projects and the agreed service scope. Media spend is separate and paid directly to the ad platforms. SEO, AI search visibility, landing pages and CRM automation are quoted separately. Ask for a current written estimate; historical per-lead rates are no longer the current offer.
 
 Source: https://qdnco.com/answers/how-much-does-a-real-estate-marketing-agency-cost.html
 
 ## Do you guarantee leads or bookings?
 
-We guarantee qualified leads against a written five-part definition, with free replacement of any that fail it when flagged within seven days. We do not guarantee bookings, and you should treat any agency that does with suspicion. Bookings depend on your pricing, your inventory, your sales team and market conditions — none of which the campaign controls. An agency guaranteeing an outcome it does not control is either pricing the risk somewhere you cannot see it or planning to argue about attribution later.
+Lead quality is assessed against agreed contactability, budget, purchase timeline, location fit and duplicate checks. Record these in the CRM and use sales feedback to improve targeting and follow-up. Qualification is a reporting measure, not a per-lead billing or replacement guarantee. Results and bookings are not guaranteed.
 
 Source: https://qdnco.com/answers/do-you-guarantee-leads-or-bookings.html
 
 ## What happens if the leads do not convert?
 
-First we establish where it actually broke, because "leads did not convert" describes four different failures with four different fixes. The check is: contact rate, speed to first call, site-visit rate, and the reason codes on lost leads. If contact rate is fine and site visits are not happening, the problem is downstream of us. If contact rate is poor, it is ours. Leads failing the written definition are replaced free when flagged within seven days regardless of which it turns out to be.
+Check contact rate, time to first call, project fit, site visits and recorded lost-lead reasons. Investigate both campaign targeting and sales follow-up before assigning a cause. Use those findings to adjust the campaign; current services do not include a blanket free-lead-replacement promise.
 
 Source: https://qdnco.com/answers/what-happens-if-leads-dont-convert.html
 
@@ -258,7 +258,7 @@ Source: https://qdnco.com/answers/do-you-work-outside-real-estate.html
 
 ## When is the best time to launch a real estate campaign?
 
-Work backwards: you need roughly six weeks of research, architecture and creative before going live, so the campaign starts when the launch is six weeks out. Beyond that, the two timing factors that matter are festival season, which lifts intent across Indian property markets and lifts auction prices with it, and the launch calendar of your own catchment. Launching into a corridor where three competitors went live last week means paying a premium for the same audience.
+Work backwards: you need roughly six weeks of research, architecture and creative before going live, so start when the launch is six weeks out. Then weigh two timing factors: festival season, which lifts intent across Indian property markets and auction prices with it, and your catchment's launch calendar, because launching beside competitors who went live last week means paying a premium for the same audience.
 
 Source: https://qdnco.com/answers/best-time-to-launch-a-real-estate-campaign.html
 
@@ -270,7 +270,7 @@ Source: https://qdnco.com/answers/what-is-a-good-site-visit-ratio.html
 
 ## What is the difference between a lead and an enquiry?
 
-In practice the two are used interchangeably and neither means anything on its own. Both describe a person who submitted their details, which tells you nothing about whether they can be reached, can afford the unit, are in your catchment, or already exist in your CRM. This is precisely why the useful term is "qualified lead" with a written definition attached, and why an agency quoting a price per lead without that definition is quoting a price for an undefined unit.
+An enquiry is the action: someone asks about a project by form, call, WhatsApp, portal message or walk-in. A lead is the contact record sales follows up, created from an enquiry or any other source. In everyday use the two are interchangeable, and neither tells you whether the person can buy. A written qualified-lead definition does. Both words describe a person who submitted their details, which tells you nothing about whether they can be reached, can afford the unit, are in your catchment, or already exist in your CRM. An agency quoting a price per lead without a written definition is quoting a price for an undefined unit.
 
 Source: https://qdnco.com/answers/difference-between-lead-and-enquiry.html
 
