@@ -891,10 +891,10 @@ function HeroLight() {
 function Hero() {
   const { theme } = useTheme();
   const light = theme === 'light';
+  const lead = useLead();
   if (light) return React.createElement(HeroLight, null );
   const partners = [BRANDS.brigade, BRANDS.woodscapes, BRANDS.vaishnavi, BRANDS.bhartiya, BRANDS.nambiar, BRANDS.urbanrise, BRANDS.vajram, BRANDS.kumar, BRANDS.indium];
   const edge = '#0A0D12';
-  const lead = useLead();
 
   return (
     React.createElement('section', { id: "top", 'data-dark': "1",

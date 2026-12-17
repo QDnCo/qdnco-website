@@ -131,6 +131,20 @@ try {
         })
         if (!adjusted.includes('10,000')) issues.push(['adjusted', adjusted])
       }
+      if (p === '/' || p === '/dubai/') {
+        for (let step = 0; step < 2; step++) {
+          const changed = await page.evaluate(async () => {
+            const control = document.querySelector('button[aria-label^="Switch to "][aria-label$=" mode"]')
+            if (!control) return false
+            const before = document.documentElement.dataset.theme
+            control.click()
+            await new Promise((resolve) => setTimeout(resolve, 250))
+            return document.documentElement.dataset.theme !== before &&
+              document.querySelectorAll('h1').length === 1
+          })
+          if (!changed) issues.push([width, p, 'theme switch'])
+        }
+      }
       if (p === '/about/') {
         await page.evaluate(() =>
           document

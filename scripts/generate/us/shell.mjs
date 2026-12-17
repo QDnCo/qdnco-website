@@ -2,7 +2,7 @@
 
 export const ORIGIN = 'https://qdnco.com'
 export const EMAIL = 'qdnco01@gmail.com'
-const ASSET_VERSION = '2026-12-13-1'
+const ASSET_VERSION = '2026-12-17-1'
 const LEAD_VERSION = '2026-12-17-1'
 
 const NAV = [

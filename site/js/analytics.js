@@ -125,7 +125,7 @@
   }
 
   function referringOrigin() {
-    try { return new URL(document.referrer).origin; } catch (_) { return ''; }
+    try { return new URL(document.referrer).origin; } catch { return ''; }
   }
 
   function campaignFields() {

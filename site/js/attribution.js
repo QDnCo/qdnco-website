@@ -52,12 +52,12 @@
           channel: { utm_source: clean(item.channel.utm_source), utm_medium: clean(item.channel.utm_medium) } };
       }
       if (item) root.localStorage.removeItem(key);
-    } catch (_) { /* No storage, malformed data or blocked cookies. */ }
+    } catch { /* No storage, malformed data or blocked cookies. */ }
     return null;
   }
 
   function clear() {
-    try { for (const key of [FIRST, LAST]) root.localStorage.removeItem(key); } catch (_) {}
+    try { for (const key of [FIRST, LAST]) root.localStorage.removeItem(key); } catch {}
   }
 
   function current() {
@@ -67,7 +67,7 @@
       const other = new URL(root.document.referrer);
       if (/^https?:$/.test(other.protocol) &&
           other.hostname.replace(/^www\./, '') !== page.hostname.replace(/^www\./, '')) ref = other.origin;
-    } catch (_) {}
+    } catch {}
     const tags = {};
     for (const field of fields) {
       const value = clean(page.searchParams.get(field));
@@ -89,7 +89,7 @@
     try {
       root.localStorage.setItem(FIRST, JSON.stringify(first));
       root.localStorage.setItem(LAST, JSON.stringify(last));
-    } catch (_) { /* Current-page attribution remains available in memory. */ }
+    } catch { /* Current-page attribution remains available in memory. */ }
   }
 
   function context() {
