@@ -20,7 +20,7 @@
   "topic": "Meta, Google and channel choice",
   "q": "Can I run Meta and Google ads in India from Dubai?",
   "short": "Yes. Location targeting is separate from where the ad account sits; Indian rules still apply.",
-  "desc": "Yes: Meta and Google ad accounts can target India from the UAE. What to decide first (account currency, who pays, lead routing) and why RERA rules still apply to Indian projects.",
+  "desc": "Yes, a UAE ad account can target India on Meta and Google. What to settle first: account currency, who pays, who calls the leads, and Indian RERA rules.",
   "a": "Yes. Meta and Google both let an ad account based in the UAE target people in India, and an Indian account target the UAE; where the ads show is a targeting setting, not a property of where the account was opened. What changes is the paperwork around it: the account's currency and billing country are fixed when it is created, the invoices come from a different billing entity, and an Indian real estate project advertised from Dubai still has to follow Indian RERA advertising rules.",
   "body": [
    ["Decide these before the first campaign", "<ul><li><b>Whose account.</b> The developer or brand selling the project should own the ad account and pay the platforms directly, so the data and history stay with them.</li><li><b>Currency and billing country.</b> These are set when the account is created and are hard to change later. Pick the one your finance team will reconcile against.</li><li><b>Lead routing.</b> Leads from India need to reach a sales team that can call in Indian hours, in the right language, within minutes. See <a href=\"how-fast-should-leads-be-called.html\">how fast leads should be called</a>.</li></ul>"],
