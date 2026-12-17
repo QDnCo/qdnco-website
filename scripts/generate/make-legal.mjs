@@ -89,7 +89,8 @@ LLP is the entity that holds the registrations and enters into contracts.</p>
   <tr><td>Catchment / location</td><td>The enquiry form</td><td>To assess the market before quoting</td></tr>
   <tr><td>Indicative budget or current ad spend</td><td>The enquiry form</td><td>To judge whether we are the right fit</td></tr>
   <tr><td>Page the enquiry came from</td><td>Captured automatically on submit</td><td>To understand which part of the site prompted contact</td></tr>
-  <tr><td>Anonymous usage data (pages viewed, device type, approximate city, how you arrived)</td><td>Google Analytics 4 cookies, see the <a href="cookies.html">Cookie Policy</a></td><td>To measure which pages are useful and which lead to enquiries</td></tr>
+  <tr><td>First and latest landing paths, referring site and campaign fields when available</td><td>Local storage and your enquiry form</td><td>To understand which channels lead to enquiries</td></tr>
+  <tr><td>Usage data (pages viewed, device type, approximate city, how you arrived)</td><td>Google Analytics 4 cookies, see the <a href="cookies.html">Cookie Policy</a></td><td>To measure which pages are useful and which lead to enquiries</td></tr>
   <tr><td>Submission timestamp</td><td>Captured automatically on submit</td><td>Record-keeping and duplicate detection</td></tr>
 </table>
 <p>We do <strong>not</strong> ask for, and you should not send us, financial account details, government
@@ -230,13 +231,16 @@ exclusive jurisdiction over any dispute arising from them.</p>
 <h2>2. What is stored locally</h2>
 <table>
   <tr><th>What</th><th>Type</th><th>Purpose</th><th>Lifetime</th></tr>
+  <tr><td>Enquiry source (<code>qd_first_touch</code> and <code>qd_last_external</code>)</td>
+      <td>Browser local storage</td><td>Associates the first and latest acquisition paths, referring site and campaign tags with a submitted enquiry</td>
+      <td>30 days per touch. Expired entries are discarded on a later visit. Clear site data to remove them sooner.</td></tr>
   <tr><td>Region choice (<code>qd_region</code>)</td><td>First-party cookie</td>
       <td>Remembers that you chose the India site from one of our USA pages, so you are not sent back</td><td>1 year</td></tr>
   <tr><td>Theme preference</td><td>Browser local storage</td>
       <td>Remembers whether you chose the light or dark version so it does not reset on every visit</td>
       <td>Until you clear site data</td></tr>
 </table>
-<p>Both are stored by your browser on your own device, and neither identifies you. The region choice is a
+<p>These entries are stored on your device. We skip enquiry source storage when Global Privacy Control or Do Not Track is enabled, or our analytics consent signal is denied. The region choice is a
 cookie, so your browser sends it to our server with each request. The theme preference is not a cookie and is
 not sent to our server.</p>
 
@@ -435,7 +439,7 @@ if(t!=='light'&&t!=='dark')t='light';
 document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}})();
 </script>
 <style>${CSS}</style>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script async src="/js/analytics.js?v=1"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script defer src="/js/attribution.js?v=2026-12-17-1"></script><script defer src="/js/analytics.js?v=2026-12-17-1"></script>
 </head>
 <body>
 

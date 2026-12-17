@@ -10,12 +10,14 @@
 var NOTIFY_EMAIL = 'qdnco01@gmail.com';
 var SHEET_NAME = 'Leads';
 var SHEET_ID = PropertiesService.getScriptProperties().getProperty('SHEET_ID');
-var LEAD_VERSION = '2026-10-16-estimate-v1';
+var LEAD_VERSION = '2026-12-17-attribution-v1';
 var FIELDS = ['submitted', 'name', 'phone', 'project', 'catchment', 'budget', 'page',
   'request_id', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term',
-  'referrer', 'notification', 'services', 'addons', 'estimate', 'source'];
-// Optional context sent by the estimate widget (site/js/estimate/). Never required.
-var OPTIONAL_FIELDS = ['services', 'addons', 'estimate', 'source'];
+  'referrer', 'notification'];
+// Optional estimate and attribution columns. Preserve the order of previous deployments.
+var OPTIONAL_FIELDS = ['services', 'addons', 'estimate', 'source',
+  'first_landing', 'first_source', 'first_medium', 'last_landing', 'last_source', 'last_medium'];
+FIELDS = FIELDS.concat(OPTIONAL_FIELDS);
 
 function book() {
   // Never fall back to a different workbook after a target/access error.
@@ -74,6 +76,9 @@ function cleanLead(input) {
   lead.referrer = origin ? origin[0] : '';
   lead.notification = 'pending';
   OPTIONAL_FIELDS.forEach(function (field) { lead[field] = textField(input[field], 300); });
+  ['first_landing', 'last_landing'].forEach(function (field) {
+    lead[field] = /^\/(?!\/)/.test(lead[field]) ? lead[field].split(/[?#]/)[0] : '';
+  });
   return lead;
 }
 
