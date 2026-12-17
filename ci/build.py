@@ -49,7 +49,9 @@ def refresh_sitemap():
 
 
 if __name__ == '__main__':
+    from check_search import check
     refresh_sitemap()
+    check(SOURCE)
     files = validate(SOURCE)
     if OUTPUT.exists():
         shutil.rmtree(OUTPUT)

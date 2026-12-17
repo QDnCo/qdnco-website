@@ -2,7 +2,7 @@
    JavaScript actually receives. Auditing the source would pass on markup the
    answer engines never see. */
 import fs from 'fs'
-const raw = fs.readFileSync('dist/index.html', 'utf8')
+const raw = fs.readFileSync((process.argv[2] || 'dist') + '/index.html', 'utf8')
 /* Strip the inline Babel bundle before counting anything. The JSX source ships
    inside the page, so scanning it whole finds <h1> and <img> in code and
    comments that no crawler will ever parse as markup. Keep the JSON-LD. */
