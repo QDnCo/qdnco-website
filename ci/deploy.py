@@ -20,7 +20,7 @@ def safe_path(name):
 
 
 # Hostinger sometimes drops GitHub runner connections; a later try usually gets through.
-CONNECT_WAITS = (15, 30, 60, 120)
+CONNECT_WAITS = (3, 6, 12, 24)
 PAGE_WAITS = (10, 20, 40)
 
 
@@ -59,10 +59,16 @@ class Reader:
     def __init__(self):
         self.ftp = connect()
 
-    def get(self, path, tries=4):
+    def get(self, path, tries=4, optional=True):
+        return self.retry(lambda ftp: get(ftp, path, optional=optional), tries)
+
+    def retry(self, operation, tries=4):
+        # Only used for reads or operations which can be replayed at the same absolute path.
         for left in reversed(range(tries)):
             try:
-                return get(self.ftp, path, optional=True)
+                return operation(self.ftp)
+            except ssl.SSLCertVerificationError:
+                raise
             except (OSError, EOFError, ftplib.error_temp) as exc:
                 if not left:
                     raise
@@ -73,8 +79,47 @@ class Reader:
     def quit(self):
         try:
             self.ftp.quit()
-        except ftplib.all_errors:  # nothing was written, so a lost goodbye is harmless
+        except ftplib.all_errors:  # A lost goodbye does not invalidate verified data.
             self.ftp.close()
+
+
+class Writer(Reader):
+    """One serial writer, with bounded retries on staging and verification."""
+
+    def __init__(self):
+        super().__init__()
+        self.dirs = set()
+
+    def stage(self, path, data):
+        # Only temporary paths and private backup paths may be written directly.
+        if not (path.endswith(('.qdnco-upload', '.qdnco-rollback', '.tmp')) or
+                '/.qdnco-deploy-backups/' in path):
+            raise ValueError('Refusing a direct write to a live path')
+
+        def upload(ftp):
+            mkdirs(ftp, str(PurePosixPath(path).parent), self.dirs)
+            # put_verified creates a fresh stream from the original bytes on every attempt.
+            put_verified(ftp, path, data)
+        self.retry(upload)
+
+    def promote(self, source, target, before, after):
+        # RNTO can succeed on the server even when the client loses its reply.
+        # Check both paths before deciding whether a repeat would be safe.
+        attempted = False
+
+        def move(ftp):
+            nonlocal attempted
+            if attempted:
+                current = get(ftp, target, optional=True)
+                current_hash = digest(current) if current is not None else None
+                staged = get(ftp, source, optional=True)
+                if current_hash == after and staged is None:
+                    return
+                if current_hash != before or staged is None or digest(staged) != after:
+                    raise ValueError('Ambiguous remote rename: ' + target)
+            attempted = True
+            ftp.rename(source, target)
+        self.retry(move)
 
 
 def connect_once():
@@ -84,7 +129,10 @@ def connect_once():
     ctx.check_hostname = False
     ftp = ftplib.FTP_TLS(context=ctx, timeout=60)
     try:
-        ftp.connect(os.environ['FTP_HOST'], 21)
+        # Bound an unreachable runner's TCP handshake. File transfers keep the full timeout.
+        ftp.connect(os.environ['FTP_HOST'], 21, timeout=15)
+        ftp.timeout = 60
+        ftp.sock.settimeout(60)
         ftp.auth()
         sans = {v for k, v in ftp.sock.getpeercert().get('subjectAltName', ()) if k == 'DNS'}
         if '*.hstgr.io' not in sans:
@@ -199,60 +247,56 @@ def main(*, artifact='release', manifest='release-manifest.json', validator=None
     removals = load_removals()
     changes = plan(desired, previous, actual, removals)
     removed = sorted(set(previous) - set(desired))
-    ftp = connect()
+    writer = Writer()
     print(f'Drift checks passed; {len(changes)} files to update, {len(removed)} to remove', flush=True)
-    if '--dry-run' in sys.argv:
-        ftp.quit()
-        return
-    # Paths are absolute. Avoid repeated MKD/CWD checks on the same writer session.
-    known_dirs = set()
-    mkdirs(ftp, backup, known_dirs)
-    put_verified(ftp, backup + '/state.json', old_state or json.dumps({'files': previous}).encode())
     changed = []
     try:
+        if '--dry-run' in sys.argv:
+            return
+        writer.stage(backup + '/state.json', old_state or json.dumps({'files': previous}).encode())
         # Upload/verify every candidate before switching any live file.
         for index, name in enumerate(changes, 1):
             if originals[name] is not None:
-                mkdirs(ftp, backup + '/' + str(PurePosixPath(name).parent), known_dirs)
-                put_verified(ftp, backup + '/' + name, originals[name])
-            mkdirs(ftp, root + '/' + str(PurePosixPath(name).parent), known_dirs)
-            put_verified(ftp, root + '/' + name + '.qdnco-upload', (Path(artifact) / name).read_bytes())
+                writer.stage(backup + '/' + name, originals[name])
+            writer.stage(root + '/' + name + '.qdnco-upload', (Path(artifact) / name).read_bytes())
             if index % 25 == 0:
                 print(f'Staged and verified {index}/{len(changes)} files', flush=True)
-        for name in sorted(changes, key=lambda n: (n == 'index.html', n.endswith('.html'), n)):
+        order = sorted(changes, key=lambda n: (n == 'index.html', n.endswith('.html'), n))
+        for index, name in enumerate(order, 1):
             # Refuse edits made while staging this deployment.
-            current = get(ftp, root + '/' + name, optional=True)
+            current = writer.get(root + '/' + name)
             if (digest(current) if current is not None else None) != actual[name]:
                 raise ValueError('Concurrent server edit: ' + name)
-            ftp.rename(root + '/' + name + '.qdnco-upload', root + '/' + name)
+            writer.promote(root + '/' + name + '.qdnco-upload', root + '/' + name, actual[name], desired[name])
             changed.append(name)
-            if digest(get(ftp, root + '/' + name)) != desired[name]:
+            if digest(writer.get(root + '/' + name, optional=False)) != desired[name]:
                 raise ValueError('Post-deploy file mismatch: ' + name)
+            if index % 25 == 0:
+                print(f'Switched and verified {index}/{len(order)} files', flush=True)
         for name in removed:
             # Back up, then delete; the rollback below re-uploads it on failure.
-            mkdirs(ftp, backup + '/' + str(PurePosixPath(name).parent), known_dirs)
-            put_verified(ftp, backup + '/' + name, originals[name])
-            ftp.delete(root + '/' + name)
+            writer.stage(backup + '/' + name, originals[name])
+            writer.ftp.delete(root + '/' + name)
             changed.append(name)
         for name in (public_paths or ['index.html', 'dubai/index.html']):
             public_name = name if scope else ('' if name == 'index.html' else 'dubai/')
             url = 'https://qdnco.com/' + (scope + '/' if scope else '') + public_name + '?deploy=' + sha
             request = urllib.request.Request(url, headers={'Cache-Control': 'no-cache', 'User-Agent': 'QDnCo-GitHub-Actions'})
-            if digest(fetch_public(request, lambda: ftp.voidcmd('NOOP'))) != desired[name]:
+            if digest(fetch_public(request, lambda: writer.retry(lambda ftp: ftp.voidcmd('NOOP')))) != desired[name]:
                 raise ValueError('Public HTTP verification failed: ' + name)
         new_state = json.dumps({'commit': sha, 'files': desired}, indent=2).encode()
-        put_verified(ftp, state_path + '.tmp', new_state)
-        ftp.rename(state_path + '.tmp', state_path)
+        writer.stage(state_path + '.tmp', new_state)
+        writer.promote(state_path + '.tmp', state_path, digest(old_state) if old_state else None, digest(new_state))
     except Exception:
         for name in reversed(changed):
             if originals[name] is None:
-                ftp.delete(root + '/' + name)
+                writer.ftp.delete(root + '/' + name)
             else:
-                put_verified(ftp, root + '/' + name + '.qdnco-rollback', originals[name])
-                ftp.rename(root + '/' + name + '.qdnco-rollback', root + '/' + name)
+                writer.stage(root + '/' + name + '.qdnco-rollback', originals[name])
+                writer.promote(root + '/' + name + '.qdnco-rollback', root + '/' + name, desired.get(name), actual[name])
         raise
     finally:
-        ftp.quit()
+        writer.quit()
     print(f'Production verified for {sha}; backup retained outside web root', flush=True)
 
 

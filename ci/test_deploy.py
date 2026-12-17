@@ -168,3 +168,73 @@ class DirectorySetup(unittest.TestCase):
         with self.assertRaises(error_perm):
             mkdirs(ftp, '/root/private', checked)
         self.assertNotIn('/root/private', checked)
+
+
+class WriterRecovery(unittest.TestCase):
+    def setUp(self):
+        from unittest.mock import Mock, patch
+        import deploy
+        self.initial, self.fresh = Mock(), Mock()
+        self.open_session = patch.object(deploy, 'connect', side_effect=[self.initial, self.fresh])
+        self.connect = self.open_session.start()
+        self.addCleanup(self.open_session.stop)
+        self.writer = deploy.Writer()
+        self.temp = '/example/page.html.qdnco-upload'
+        self.target = '/example/page.html'
+
+    def test_readback_timeout_replays_verified_bytes_at_staging_path_only(self):
+        sent = []
+        def capture(command, data):
+            sent.append((command, data.read()))
+        self.initial.storbinary.side_effect = capture
+        self.fresh.storbinary.side_effect = capture
+        self.initial.retrbinary.side_effect = TimeoutError('readback timeout')
+        self.fresh.retrbinary.side_effect = lambda command, sink: sink(b'new')
+        self.writer.stage(self.temp, b'new')
+        self.assertEqual(sent, [('STOR ' + self.temp, b'new')] * 2)
+        self.initial.close.assert_called_once()
+        self.fresh.rename.assert_not_called()
+
+    def test_digest_mismatch_aborts_without_retry(self):
+        self.initial.retrbinary.side_effect = lambda command, sink: sink(b'wrong')
+        with self.assertRaisesRegex(ValueError, 'verification failed'):
+            self.writer.stage(self.temp, b'new')
+        self.connect.assert_called_once()
+        self.initial.rename.assert_not_called()
+
+    def test_direct_writes_are_refused(self):
+        with self.assertRaisesRegex(ValueError, 'direct write'):
+            self.writer.stage(self.target, b'new')
+        self.initial.storbinary.assert_not_called()
+
+    def check_rename(self, remote, staged):
+        import deploy
+        from unittest.mock import patch
+        self.initial.rename.side_effect = EOFError('lost reply')
+        with patch.object(deploy, 'get', side_effect=[remote, staged]):
+            self.writer.promote(self.temp, self.target, deploy.digest(b'old'), deploy.digest(b'new'))
+
+    def test_lost_acknowledgment_of_successful_rename(self):
+        self.check_rename(b'new', None)
+        self.fresh.rename.assert_not_called()
+
+    def test_rename_retried_if_both_files_are_intact(self):
+        self.check_rename(b'old', b'new')
+        self.fresh.rename.assert_called_once_with(self.temp, self.target)
+
+    def test_concurrent_edit_after_disconnect_is_protected(self):
+        with self.assertRaisesRegex(ValueError, 'Ambiguous remote rename'):
+            self.check_rename(b'someone else changed the file', b'new')
+        self.fresh.rename.assert_not_called()
+
+    def test_changed_staged_file_after_disconnect_is_refused(self):
+        with self.assertRaisesRegex(ValueError, 'Ambiguous remote rename'):
+            self.check_rename(b'old', b'wrong content')
+        self.fresh.rename.assert_not_called()
+
+    def test_post_switch_verification_reconnects_and_requires_a_real_file(self):
+        import deploy
+        from unittest.mock import patch
+        with patch.object(deploy, 'get', side_effect=[TimeoutError(), b'new']) as reader:
+            self.assertEqual(self.writer.get(self.target, optional=False), b'new')
+            reader.assert_called_with(self.fresh, self.target, optional=False)
