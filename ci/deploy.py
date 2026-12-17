@@ -108,18 +108,22 @@ def get(ftp, path, optional=False):
     return out.getvalue()
 
 
-def mkdirs(ftp, path):
+def mkdirs(ftp, path, known=None):
     current = ''
     for part in PurePosixPath(path).parts:
         if part == '/':
             current = '/'
             continue
         current = current.rstrip('/') + '/' + part
+        if known is not None and current in known:
+            continue
         try:
             ftp.mkd(current)
         except ftplib.error_perm:
             # Only tolerate an existing directory, not a permission failure.
             ftp.cwd(current)
+        if known is not None:
+            known.add(current)
 
 
 def put_verified(ftp, path, data):
@@ -200,17 +204,21 @@ def main(*, artifact='release', manifest='release-manifest.json', validator=None
     if '--dry-run' in sys.argv:
         ftp.quit()
         return
-    mkdirs(ftp, backup)
+    # Paths are absolute. Avoid repeated MKD/CWD checks on the same writer session.
+    known_dirs = set()
+    mkdirs(ftp, backup, known_dirs)
     put_verified(ftp, backup + '/state.json', old_state or json.dumps({'files': previous}).encode())
     changed = []
     try:
         # Upload/verify every candidate before switching any live file.
-        for name in changes:
+        for index, name in enumerate(changes, 1):
             if originals[name] is not None:
-                mkdirs(ftp, backup + '/' + str(PurePosixPath(name).parent))
+                mkdirs(ftp, backup + '/' + str(PurePosixPath(name).parent), known_dirs)
                 put_verified(ftp, backup + '/' + name, originals[name])
-            mkdirs(ftp, root + '/' + str(PurePosixPath(name).parent))
+            mkdirs(ftp, root + '/' + str(PurePosixPath(name).parent), known_dirs)
             put_verified(ftp, root + '/' + name + '.qdnco-upload', (Path(artifact) / name).read_bytes())
+            if index % 25 == 0:
+                print(f'Staged and verified {index}/{len(changes)} files', flush=True)
         for name in sorted(changes, key=lambda n: (n == 'index.html', n.endswith('.html'), n)):
             # Refuse edits made while staging this deployment.
             current = get(ftp, root + '/' + name, optional=True)
@@ -222,7 +230,7 @@ def main(*, artifact='release', manifest='release-manifest.json', validator=None
                 raise ValueError('Post-deploy file mismatch: ' + name)
         for name in removed:
             # Back up, then delete; the rollback below re-uploads it on failure.
-            mkdirs(ftp, backup + '/' + str(PurePosixPath(name).parent))
+            mkdirs(ftp, backup + '/' + str(PurePosixPath(name).parent), known_dirs)
             put_verified(ftp, backup + '/' + name, originals[name])
             ftp.delete(root + '/' + name)
             changed.append(name)

@@ -151,3 +151,20 @@ class RetryTests(unittest.TestCase):
         sessions[0].quit.side_effect = OSError('cannot read from timed out object')
         reader.quit()
         sessions[0].close.assert_called_once()
+
+
+class DirectorySetup(unittest.TestCase):
+    def test_directory_cache_only_records_successful_checks(self):
+        from deploy import mkdirs
+        from ftplib import error_perm
+        from unittest.mock import Mock, call
+        ftp = Mock()
+        ftp.mkd.side_effect = error_perm('exists or forbidden')
+        checked = set()
+        mkdirs(ftp, '/root/data', checked)
+        mkdirs(ftp, '/root/data/docs', checked)
+        self.assertEqual(ftp.cwd.call_args_list, [call('/root'), call('/root/data'), call('/root/data/docs')])
+        ftp.cwd.side_effect = error_perm('denied')
+        with self.assertRaises(error_perm):
+            mkdirs(ftp, '/root/private', checked)
+        self.assertNotIn('/root/private', checked)
