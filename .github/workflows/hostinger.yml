@@ -43,7 +43,8 @@ jobs:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    # PR 28 (about 180 pages) took 58 minutes. A cut-off run cannot finish its rollback.
+    timeout-minutes: 120
     environment:
       name: production
       url: https://qdnco.com

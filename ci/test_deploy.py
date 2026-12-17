@@ -60,3 +60,57 @@ class TransactionTests(unittest.TestCase):
                 self.assertEqual(store[root+'/dubai/index.html'],old)
                 self.assertNotIn('/domains/qdnco.com/.qdnco-deploy-state.json',store)
             finally:os.chdir(prior_cwd)
+
+
+class RetryTests(unittest.TestCase):
+    def run_connect(self, outcomes):
+        import deploy
+        from unittest.mock import patch
+        with patch.object(deploy, 'connect_once', side_effect=outcomes) as once, patch.object(deploy.time, 'sleep') as sleep:
+            try:
+                return deploy.connect(), once.call_count, sleep.call_count
+            except Exception as exc:
+                return exc, once.call_count, sleep.call_count
+
+    def run_fetch(self, outcomes):
+        import deploy
+        from unittest.mock import Mock, patch
+        keepalive = Mock()
+        with patch.object(deploy.urllib.request, 'urlopen', side_effect=outcomes) as opened, patch.object(deploy.time, 'sleep'):
+            try:
+                result = deploy.fetch_public('request', keepalive)
+            except Exception as exc:
+                result = exc
+        return result, opened.call_count, keepalive.call_count
+
+    def http_error(self, code):
+        import urllib.error
+        return urllib.error.HTTPError('https://qdnco.com/', code, 'x', {}, None)
+
+    def test_connection_timeout_is_retried(self):
+        self.assertEqual(self.run_connect([TimeoutError(), ConnectionResetError(), 'ftp']), ('ftp', 3, 2))
+
+    def test_connection_gives_up_after_five_tries(self):
+        result, tries, waits = self.run_connect([TimeoutError()] * 6)
+        self.assertIsInstance(result, TimeoutError)
+        self.assertEqual((tries, waits), (5, 4))
+
+    def test_bad_login_or_certificate_is_never_retried(self):
+        import ftplib
+        import ssl
+        for fault in [ftplib.error_perm('530 Login incorrect'), ssl.SSLCertVerificationError(), ValueError('identity')]:
+            result, tries, waits = self.run_connect([fault, 'ftp'])
+            self.assertIs(result, fault)
+            self.assertEqual((tries, waits), (1, 0))
+
+    def test_page_check_retries_403_and_keeps_ftp_alive(self):
+        import io
+        self.assertEqual(self.run_fetch([self.http_error(403), TimeoutError(), io.BytesIO(b'page')]), (b'page', 3, 2))
+
+    def test_page_check_gives_up_so_rollback_runs(self):
+        result, tries, _ = self.run_fetch([self.http_error(403) for _ in range(5)])
+        self.assertEqual((result.code, tries), (403, 4))
+
+    def test_missing_page_is_not_retried(self):
+        result, tries, _ = self.run_fetch([self.http_error(404)])
+        self.assertEqual((result.code, tries), (404, 1))

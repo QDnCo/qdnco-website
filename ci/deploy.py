@@ -7,6 +7,7 @@ import os
 from pathlib import Path, PurePosixPath
 import ssl
 import sys
+import time
 import urllib.request
 from build import digest, validate
 
@@ -18,19 +19,57 @@ def safe_path(name):
     return name
 
 
+# Hostinger sometimes drops GitHub runner connections; a later try usually gets through.
+CONNECT_WAITS = (15, 30, 60, 120)
+PAGE_WAITS = (10, 20, 40)
+
+
 def connect():
+    """Open a session, retrying network faults only: never a bad login or certificate."""
+    for wait in (*CONNECT_WAITS, None):
+        try:
+            return connect_once()
+        except ssl.SSLCertVerificationError:
+            raise
+        except (OSError, EOFError, ftplib.error_temp) as exc:
+            if wait is None:
+                raise
+            print(f'FTPS connection failed ({type(exc).__name__}); retrying in {wait}s', flush=True)
+            time.sleep(wait)
+
+
+def fetch_public(request, keepalive):
+    """Read a live page, retrying network faults, 403, 429 and 5xx. Wrong content is not retried."""
+    for wait in (*PAGE_WAITS, None):
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                return response.read()
+        except OSError as exc:  # HTTPError, URLError and timeouts are all OSError
+            code = getattr(exc, 'code', None)
+            if wait is None or (code is not None and code not in (403, 429) and code < 500):
+                raise
+            print(f'Public page check failed ({code or type(exc).__name__}); retrying in {wait}s', flush=True)
+            keepalive()  # the same FTP session is needed for a rollback
+            time.sleep(wait)
+
+
+def connect_once():
     ctx = ssl.create_default_context()
     # The verified Hostinger IP uses a shared *.hstgr.io certificate.
     # Verify its CA chain and exact infrastructure SAN before sending credentials.
     ctx.check_hostname = False
     ftp = ftplib.FTP_TLS(context=ctx, timeout=60)
-    ftp.connect(os.environ['FTP_HOST'], 21)
-    ftp.auth()
-    sans = {v for k, v in ftp.sock.getpeercert().get('subjectAltName', ()) if k == 'DNS'}
-    if '*.hstgr.io' not in sans:
-        raise ValueError('Unexpected FTPS certificate identity')
-    ftp.login(os.environ['FTP_USER'], os.environ['FTP_PASSWORD'])
-    ftp.prot_p()
+    try:
+        ftp.connect(os.environ['FTP_HOST'], 21)
+        ftp.auth()
+        sans = {v for k, v in ftp.sock.getpeercert().get('subjectAltName', ()) if k == 'DNS'}
+        if '*.hstgr.io' not in sans:
+            raise ValueError('Unexpected FTPS certificate identity')
+        ftp.login(os.environ['FTP_USER'], os.environ['FTP_PASSWORD'])
+        ftp.prot_p()
+    except Exception:
+        ftp.close()
+        raise
     return ftp
 
 
@@ -167,7 +206,7 @@ def main(*, artifact='release', manifest='release-manifest.json', validator=None
             public_name = name if scope else ('' if name == 'index.html' else 'dubai/')
             url = 'https://qdnco.com/' + (scope + '/' if scope else '') + public_name + '?deploy=' + sha
             request = urllib.request.Request(url, headers={'Cache-Control': 'no-cache', 'User-Agent': 'QDnCo-GitHub-Actions'})
-            if digest(urllib.request.urlopen(request, timeout=60).read()) != desired[name]:
+            if digest(fetch_public(request, lambda: ftp.voidcmd('NOOP'))) != desired[name]:
                 raise ValueError('Public HTTP verification failed: ' + name)
         new_state = json.dumps({'commit': sha, 'files': desired}, indent=2).encode()
         put_verified(ftp, state_path + '.tmp', new_state)
