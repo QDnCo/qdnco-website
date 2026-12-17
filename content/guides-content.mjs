@@ -160,13 +160,13 @@ export const GUIDES = [
               ['C — tight targeting, qualified on intake', '₹300', '75%', '₹400'],
             ]
           ) + P(
-            'Same headline number, nearly a 4× spread in what it actually costs to put a real prospect in front of the sales team. This is why the unit we price against is the qualified lead, not the lead — and why the definition has to be written down before the campaign starts rather than argued about after the invoice.'
+            'Same headline number, nearly a 4× spread in what it actually costs to put a real prospect in front of the sales team. This is why we judge campaigns on the qualified lead, not the lead, and why the definition has to be written down before the campaign starts.'
           ),
       },
       {
         id: 'what-to-measure', h2: 'What to measure instead',
         html: OL([
-          '<strong>Cost per qualified lead.</strong> Media spend divided by leads meeting the written definition, not by every enquiry that arrives (see <a href="../answers/difference-between-lead-and-enquiry.html">lead vs enquiry</a>). This is the number that should appear on the invoice.',
+          '<strong>Cost per qualified lead.</strong> Media spend divided by leads meeting the written definition, not by every enquiry that arrives (see <a href="../answers/difference-between-lead-and-enquiry.html">lead vs enquiry</a>). This is the number the weekly report should lead with.',
           '<strong>Cost per site visit.</strong> The first point at which a lead has spent something of their own — time — and the strongest single predictor of a booking.',
           '<strong>Cost per booking.</strong> The only number the finance team cares about. Lagging, but it is the one that closes the loop.',
           '<strong>Sales-ready percentage, weekly.</strong> Not as a report card, as an early-warning system. When it falls, creative or targeting is drifting and you have about a week to catch it before the budget follows.',
@@ -188,12 +188,20 @@ export const GUIDES = [
             'A developer selling ₹1.5 crore units can rationally pay far more per lead than one selling ₹45 lakh units, and the same ₹500 CPL is a bargain for the first and possibly ruinous for the second. Industry benchmarks cannot tell you which you are.'
           ),
       },
+      {
+        id: 'luxury', h2: "What should a ₹3 crore+ luxury campaign pay per qualified lead?",
+        html: P("Plan to pay more than the ₹350–500 mid-segment band (owner-reported) at ₹3 crore and above, and do not plan on a quoted figure. Fewer households can afford the ticket, every premium developer nearby is bidding for the same people, and they rarely fill a form on impulse. We have not published a cost per lead from a campaign at this price, so work out your own ceiling first, then run a two-to-three week test against it.") +
+          P("Here is that ceiling for a ₹3.5 crore apartment. Every input is an assumption to replace with your own figure, not a benchmark or a result:") +
+          TABLE(['Step', 'Assumption', 'Result'], [["Ad spend you can afford per booking", "0.5% of ₹3.5 crore", "₹1,75,000"], ["Raw leads planned per booking", "100 (our conservative planning ratio)", "₹1,750 per raw lead at most"], ["Share of raw leads that qualify", "60%", "About ₹2,900 per qualified lead at most"]]) +
+          P("If the test comes in under the ceiling and the qualified leads turn into site visits, increase the budget. If it comes in over, change the audience, the form or the message before adding spend. Halving the share you allow per booking halves both ceilings, so agree that share with finance first. Our <a href=\"../services/luxury-real-estate-marketing-agency/\">luxury real estate marketing</a> page explains how we set up the campaign itself."),
+      },
     ],
     faqs: [
       { q: 'What is a good cost per lead for real estate in Bangalore?', a: 'The owner-reported working band is ₹350–500 per raw lead for residential, but the figure is meaningless without the qualification rate beside it. On a premium North Bangalore project we ran leads at ₹266 with 51% qualifying as sales-ready. On an enterprise portfolio at roughly ₹1 crore a month of media, cost per lead sat near ₹450 across about 22,000 leads a month. Measure cost per qualified lead and cost per site visit, not cost per form fill.' },
       { q: 'Why does cost per lead go up as I spend more?', a: 'Because you exhaust the highest-intent audience first. The cheapest leads come from the people closest to buying, and there are a finite number of them in any catchment. Scaling means paying progressively more to reach the next tier out. A campaign whose CPL stays flat as budget triples is usually either not actually scaling or is buying worse leads at the same price.' },
       { q: 'Is a ₹200 lead better than a ₹600 lead?', a: 'Not necessarily, and usually not. A ₹200 lead that never books a site visit costs infinitely more than a ₹600 lead that does. Cheap leads in this category typically come from broad targeting and low-friction forms, which is exactly the combination that produces uncontactable and out-of-budget enquiries. Judge on cost per site visit and cost per booking.' },
       { q: 'How many leads does it take to sell one unit?', a: 'Plan on 100 raw leads per closure until your own sales data proves better. Around 60% of raw leads should meet a reasonable qualification bar, and a strong sales team closes roughly 10% of those qualified leads — which would be a far better ratio. The 100:1 figure is deliberately the worst case, because a budget built on the optimistic number fails in exactly the month you cannot afford it to.' },
+      { q: "What should I expect to pay per qualified lead for a ₹3.5 crore luxury apartment campaign?", a: "More than the owner-reported ₹350–500 per raw lead for mid-segment Bangalore; we have not published a figure from a campaign at this price. As an illustration, allowing 0.5% of a ₹3.5 crore unit per booking, 100 raw leads per booking and 60% qualifying gives a ceiling of about ₹2,900 per qualified lead. Replace those assumptions with your own, then run a two-to-three week test." },
     ],
     related: ['what-counts-as-a-qualified-lead', 'how-much-should-a-developer-spend', 'real-estate-performance-marketing-bangalore', 'real-estate-crm-and-lead-funnel'],
   },
