@@ -53,6 +53,30 @@ def fetch_public(request, keepalive):
             time.sleep(wait)
 
 
+class Reader:
+    """Read-only session that reconnects and repeats the read if Hostinger drops it."""
+
+    def __init__(self):
+        self.ftp = connect()
+
+    def get(self, path, tries=4):
+        for left in reversed(range(tries)):
+            try:
+                return get(self.ftp, path, optional=True)
+            except (OSError, EOFError, ftplib.error_temp) as exc:
+                if not left:
+                    raise
+                print(f'FTPS session dropped ({type(exc).__name__}); reconnecting', flush=True)
+                self.ftp.close()
+            self.ftp = connect()
+
+    def quit(self):
+        try:
+            self.ftp.quit()
+        except ftplib.all_errors:  # nothing was written, so a lost goodbye is harmless
+            self.ftp.close()
+
+
 def connect_once():
     ctx = ssl.create_default_context()
     # The verified Hostinger IP uses a shared *.hstgr.io certificate.
@@ -141,19 +165,19 @@ def main(*, artifact='release', manifest='release-manifest.json', validator=None
             raise ValueError('Unsupported deployment scope')
         root += '/' + scope
     backup = parent + '/.qdnco-deploy-backups/' + sha + '-' + os.environ.get('GITHUB_RUN_ATTEMPT', '1') + ('-' + scope if scope else '')
-    ftp = connect()
-    old_state = get(ftp, state_path, optional=True)
+    reader = Reader()
+    old_state = reader.get(state_path)
     previous = json.loads(old_state)['files'] if old_state else json.loads(Path(baseline).read_text())
-    ftp.quit()
+    reader.quit()
     actual, originals = {}, {}
     names = sorted(set(previous) | set(desired))
     def inspect_shard(shard):
-        reader = connect()
+        reader = Reader()
         results = []
         try:
             for i, name in enumerate(shard):
                 safe_path(name)
-                data = get(reader, root + '/' + name, optional=True)
+                data = reader.get(root + '/' + name)
                 value = digest(data) if data is not None else None
                 results.append((name, value, data if value != desired.get(name) else None))
                 if (i + 1) % 25 == 0:

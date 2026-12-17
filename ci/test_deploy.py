@@ -114,3 +114,40 @@ class RetryTests(unittest.TestCase):
     def test_missing_page_is_not_retried(self):
         result, tries, _ = self.run_fetch([self.http_error(404)])
         self.assertEqual((result.code, tries), (404, 1))
+
+    def run_reader(self, outcomes):
+        import deploy
+        from unittest.mock import Mock, patch
+        sessions = [Mock(name=f'session{i}') for i in range(6)]
+        with patch.object(deploy, 'connect', side_effect=sessions) as opened, patch.object(deploy, 'get', side_effect=outcomes) as read:
+            reader = deploy.Reader()
+            try:
+                result = reader.get('/page')
+            except Exception as exc:
+                result = exc
+        return result, opened.call_count, [c.args for c in read.call_args_list], sessions, reader
+
+    def test_dropped_read_reconnects_and_repeats_the_same_file(self):
+        result, opened, reads, sessions, _ = self.run_reader([TimeoutError(), b'page'])
+        self.assertEqual((result, opened), (b'page', 2))
+        self.assertEqual(reads, [(sessions[0], '/page'), (sessions[1], '/page')])
+        sessions[0].close.assert_called_once()
+
+    def test_missing_remote_file_is_an_answer_not_a_fault(self):
+        result, opened, _, _, _ = self.run_reader([None])
+        self.assertEqual((result, opened), (None, 1))
+
+    def test_reads_give_up_and_permission_errors_are_not_retried(self):
+        import ftplib
+        result, opened, _, _, _ = self.run_reader([TimeoutError()] * 6)
+        self.assertIsInstance(result, TimeoutError)
+        self.assertEqual(opened, 4)
+        result, opened, _, _, _ = self.run_reader([ftplib.error_perm('553 denied')])
+        self.assertIsInstance(result, ftplib.error_perm)
+        self.assertEqual(opened, 1)
+
+    def test_lost_goodbye_does_not_fail_the_deploy(self):
+        *_, sessions, reader = self.run_reader([b'page'])
+        sessions[0].quit.side_effect = OSError('cannot read from timed out object')
+        reader.quit()
+        sessions[0].close.assert_called_once()
