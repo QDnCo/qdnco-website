@@ -66,6 +66,7 @@ try {
     '/dubai/indian-real-estate-performance-marketing-agency/',
     '/guides/cost-per-qualified-lead-real-estate.html',
     '/usa/electrician-marketing/',
+    '/tools/real-estate-lead-source-comparison.html',
     '/tools/marketing-cost-calculator.html',
     '/tools/real-estate-booking-forecast-calculator.html',
     '/answers/do-i-need-a-landing-page.html',
@@ -130,6 +131,23 @@ try {
           return document.querySelector('#o-cpql').textContent
         })
         if (!adjusted.includes('10,000')) issues.push(['adjusted', adjusted])
+      }
+      if (p.includes('lead-source-comparison')) {
+        const summary = () => page.$eval('#summary', el => el.textContent)
+        assert.match(await summary(), /Source B costs ₹4,333.33 less/)
+        const change = value => page.$eval('#bodyRows input[aria-label="Completed visits A"]', (el, v) => {
+          el.value = v
+          el.dispatchEvent(new Event('input', { bubbles:true }))
+        }, value)
+        await change(0)
+        assert.match(await summary(), /at least one/)
+        await change(31)
+        assert.match(await summary(), /cannot exceed/)
+        await change(20)
+        assert.match(await summary(), /Source A costs ₹1,500.00 less/)
+        await page.click('button[type=reset]')
+        await page.waitForFunction(() => document.querySelector('#summary').textContent.includes('Source B'), { timeout: 2000 })
+        assert.match(await summary(), /Source B costs ₹4,333.33 less/)
       }
       if (p === '/' || p === '/dubai/') {
         for (let step = 0; step < 2; step++) {
