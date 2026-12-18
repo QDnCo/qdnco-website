@@ -382,10 +382,10 @@ const fields=[
 const examples=[[50000,60000],[200,150],[30,60],[6,15]];
 const metrics=[['Cost per enquiry','',1],['Cost per qualified buyer','',1],['Cost per visit','',1],['Enquiries that qualified','enquiry → qualified',0],['Qualified buyers who visited','qualified → visit',0]];
 wrap.innerHTML=['A','B'].map((n,j)=>'<div class="source" role="group" aria-label="Source '+n+'" data-src="'+j+'"><div class="source-head"><span class="tag" aria-hidden="true">'+n+'</span><input class="name" id="name'+n+'" maxlength="28" value="Source '+n+'" aria-label="Name for source '+n+'" title="Rename this source"></div>'+
-  fields.map(([label,hint,step,money],i)=>(i?'<div class="step" aria-hidden="true"></div>':'')+'<div class="field"><label for="f'+n+i+'">'+label+'</label><small id="h'+n+i+'">'+hint+'</small><span class="in'+(money?' money':'')+'"><input id="f'+n+i+'" data-src="'+j+'" data-i="'+i+'" aria-describedby="h'+n+i+'" type="number" inputmode="'+(money?'decimal':'numeric')+'" min="0" step="'+step+'" required value="'+examples[i][j]+'"></span></div>').join('')+'</div>').join('');
+  fields.map(([label,hint,step,money],i)=>(i?'<div class="step" aria-hidden="true"></div>':'')+'<div class="field"><label for="f'+n+i+'">'+label+'</label><small id="h'+n+i+'">'+hint+'</small><span class="in'+(money?' money':'')+'"><input id="f'+n+i+'" data-src="'+j+'" data-i="'+i+'" aria-label="'+label+' '+n+'" aria-describedby="h'+n+i+'" type="number" inputmode="'+(money?'decimal':'numeric')+'" min="0" step="'+step+'" required value="'+examples[i][j]+'"></span></div>').join('')+'</div>').join('');
 tbody.innerHTML=metrics.map(([label,sub,isCost])=>'<tr'+(isCost?'':' class="sub"')+'><th scope="row">'+label+(sub?'<small>'+sub+'</small>':'')+'</th>'+[0,1].map(()=>'<td><div class="val"><span class="num">—</span>'+(isCost?'<span class="best" hidden>Lower</span>':'')+'</div>'+(isCost?'<div class="meter" aria-hidden="true"><i></i></div>':'')+'</td>').join('')+'</tr>').join('');
 const nums=[...form.querySelectorAll('input[type=number]')];
-const money=n=>n===null?'—':n.toLocaleString('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:n>=1000?0:2});
+const money=n=>n===null?'—':n.toLocaleString('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:2});
 const pct=(a,b)=>b?Math.round(a/b*1000)/10+'%':'—';
 function costs([s,e,q,v]){return [e,q,v].map(n=>n?s/n:null)}
 function label(j){const v=document.getElementById('name'+'AB'[j]).value.trim();return v||'Source '+'AB'[j]}
