@@ -2,6 +2,11 @@
 
 Website source and landing-page tooling for [qdnco.com](https://qdnco.com).
 
+## Public tools and research
+
+- [Compare two real estate lead sources](https://qdnco.com/tools/real-estate-lead-source-comparison.html) by cost per enquiry, qualified buyer and completed site visit. Use the same reporting period for both sources. Calculations run in your browser.
+- [Explore the India and UAE property advertising data](https://qdnco.com/data/india-dubai-buyer-acquisition-report.html) and download the September 2026 Meta Ad Library snapshots. To reproduce the payment-plan counts, filter each CSV to `relevant = 1`, then count rows with `payment_plan = 1`. These flags describe ad wording and do not measure sales.
+
 ## Local development
 
 Use Node.js 22.12+ and npm.
