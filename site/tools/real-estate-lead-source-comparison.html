@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Real Estate Lead Source Calculator | Cost per Site Visit | QDnCo</title>
+<link rel="canonical" href="https://qdnco.com/tools/real-estate-lead-source-comparison.html">
+<meta name="description" content="Compare two real estate lead sources in India by cost per enquiry, qualified buyer and completed site visit. Use your own figures and print the results.">
+<meta property="og:title" content="Real Estate Lead Source Calculator | Cost per Site Visit | QDnCo">
+<meta property="og:url" content="https://qdnco.com/tools/real-estate-lead-source-comparison.html">
+<meta property="og:description" content="Compare two real estate lead sources in India by cost per enquiry, qualified buyer and completed site visit. Use your own figures and print the results.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Real Estate Lead Source Calculator", "url": "https://qdnco.com/tools/real-estate-lead-source-comparison.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "description": "Compare two real estate lead sources in India by cost per enquiry, qualified buyer and completed site visit. Use your own figures and print the results.", "publisher": {"@type": "Organization", "name": "QDnCo", "url": "https://qdnco.com/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script defer src="/js/attribution.js?v=2026-12-17-1"></script><script defer src="/js/analytics.js?v=2026-12-17-1"></script>
+<style>
+body{font:17px/1.5 system-ui;background:#f7f6ef;color:#103833;margin:4vw auto;padding:0 5%;max-width:940px}h1{font:normal clamp(34px,5vw,56px)/1.06 Georgia;max-width:790px}small,strong,a{color:#016759}section{overflow:auto}table{background:white;width:100%;border-collapse:collapse}th,td{padding:10px;text-align:right;border-bottom:1px solid #ddd}th:first-child{text-align:left}input{font:inherit;color:#074537;width:90%;min-width:94px;background:#edfaf6;border:1px solid #98bcb3;text-align:right;padding:5px}output{display:block;background:#103833;color:white;padding:18px}button{font:inherit;padding:7px 15px;background:#fff;border:1px solid;margin:12px 10px 10px 0;cursor:pointer}footer{border-top:1px solid;padding-top:16px;margin-top:26px}@media print{button{display:none}body{font-size:11pt}output{background:white;color:black}}
+*{box-sizing:border-box}input{min-width:0;width:100%;font-variant-numeric:tabular-nums}table{table-layout:fixed}td{overflow-wrap:anywhere}button{border-radius:6px;cursor:pointer}button:last-child{background:#016759;color:white}button:hover{outline:2px solid #00806a}strong a{text-decoration:none}
+@media(max-width:550px){th,td{padding:9px 3px;font-size:14px}input{font-size:16px;padding:8px 2px}body{padding:0 3%}th:first-child{width:36%}}
+@media print{section{overflow:visible}input{min-width:0}output{background:white;color:black}}
+</style></head><body>
+<strong><a href="/">QDnCo</a> &nbsp; / &nbsp; CHANNEL PARTNER WORKSHEET</strong>
+<h1>Which source brings buyers to the site for less?</h1>
+<p>Compare two channels using the same project, dates, qualification rules and follow-up window. Replace the green cells with aggregate counts. The starting figures are fictional. Your figures stay in this browser. Print a copy to keep the comparison.</p>
+<noscript>Enable JavaScript for the calculator. For each source, divide spend by completed visits to compare costs.</noscript><form autocomplete="off" id="comparison"><section><table><thead><tr><th>Same cohort</th><th>Source A</th><th>Source B</th></tr></thead><tbody id="bodyRows"></tbody></table></section><output aria-live="polite" id="summary"></output><button type="reset">Reset example</button><button type="button" onclick="window.print()">Print or save PDF</button></form>
+<h2>Count once, then compare</h2>
+<p>Assign each enquiry to its first recorded source. Remove duplicates and tests. Count a buyer as qualified only after sales confirms budget, preferred location and purchase timeline. Count each qualified buyer’s first completed visit once. Keep pending reviews separate and allow both cohorts equal time to mature.</p>
+<p>Each cost divides spend by the count at that stage. A dash means the denominator is zero. For portals, allocate the subscription cost for the same period. Include the same cost categories on both sides. Check booking outcomes before reallocating spend.</p>
+<footer>Prepared by <a href="https://qdnco.com/">QDnCo</a> · <a href="https://qdnco.com/guides/real-estate-leads-for-channel-partners.html">Read the channel partner guide</a><br><small>Suggested citation — QDnCo, Real estate lead source comparison worksheet, December 2026. Illustrative arithmetic only.</small></footer>
+<script>
+const form=document.getElementById('comparison'),tbody=document.getElementById('bodyRows'),msg=document.getElementById('summary');
+const rows=['Spend (₹)','Unique enquiries','Qualified buyers','Completed visits','Cost per enquiry','Cost per qualified buyer','Cost per visit'];
+const examples=[[50000,60000],[200,150],[30,60],[6,15]];
+tbody.innerHTML=rows.map((label,i)=>'<tr><th scope="row">'+label+'</th>'+['A','B'].map((n,j)=>'<td>'+(i<4?'<input aria-label="'+label+' '+n+'" type="number" min="0" step="'+(i?'1':'0.01')+'" required value="'+examples[i][j]+'">':'—')+'</td>').join('')+'</tr>').join('');
+function costs([s,e,q,v]){return [e,q,v].map(n=>n?s/n:null)}
+function render(){
+const inputs=[...form.querySelectorAll('input')],data=[0,1].map(j=>inputs.filter((_,i)=>i%2===j).map(x=>x.valueAsNumber));
+const valid=inputs.every(x=>x.validity.valid && x.valueAsNumber<=Number.MAX_SAFE_INTEGER)&&data.every(([,e,q,v])=>e>=q&&q>=v);
+const results=data.map(costs),money=n=>n===null?'—':n.toLocaleString('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:2});
+results.forEach((r,j)=>r.forEach((v,i)=>tbody.rows[i+4].cells[j+1].textContent=valid?money(v):'—'));
+const [a,b]=results.map(r=>r[2]);
+msg.textContent=!valid?'Enter nonnegative spend and whole counts. Visits cannot exceed qualified buyers, and qualified buyers cannot exceed enquiries.':a===null||b===null?'A comparison needs at least one completed visit in each source.':a===b?'Cost per visit is equal.':'Source '+(a<b?'A':'B')+' costs '+money(Math.abs(a-b))+' less per completed visit.';
+}
+form.onsubmit=e=>e.preventDefault();
+form.addEventListener('input',()=>{if(window.QDAttribution?.allowed()) window.gtag?.('event','calculator_start',{calculator:'source_comparison'})},{once:true});
+form.oninput=render;form.onreset=()=>queueMicrotask(render);render();
+</script></body></html>
