@@ -146,6 +146,7 @@ try {
         await change(20)
         assert.match(await summary(), /Source A costs ₹1,500.00 less/)
         await page.click('button[type=reset]')
+        await page.waitForFunction(() => document.querySelector('#summary').textContent.includes('Source B'), { timeout: 2000 })
         assert.match(await summary(), /Source B costs ₹4,333.33 less/)
       }
       if (p === '/' || p === '/dubai/') {

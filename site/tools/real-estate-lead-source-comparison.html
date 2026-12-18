@@ -36,5 +36,5 @@ msg.textContent=!valid?'Enter nonnegative spend and whole counts. Visits cannot 
 }
 form.onsubmit=e=>e.preventDefault();
 form.addEventListener('input',()=>{if(window.QDAttribution?.allowed()) window.gtag?.('event','calculator_start',{calculator:'source_comparison'})},{once:true});
-form.oninput=render;form.onreset=()=>queueMicrotask(render);render();
+form.oninput=render;form.onreset=()=>setTimeout(render,0);render();
 </script></body></html>
