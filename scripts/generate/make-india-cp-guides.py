@@ -58,6 +58,8 @@ FAQ0 = [
   "From five places: property portals, their own Meta and Google ads, WhatsApp and their existing contact database, referrals from past buyers, and local visibility such as a Google Business Profile. Portals are the fastest to start but the most shared. Own-account ads and a worked database give leads that are yours alone, and they compound."),
  ("Do channel partners need RERA registration to advertise?",
   "An agent facilitating sales in a RERA-registered project must register with the state RERA authority and quote that registration number, and must not facilitate sales in unregistered projects. The project's own RERA number must appear on its advertisements. Check your state authority's rules before a campaign runs."),
+ ("What advertising rules apply when generating real estate leads for channel partners in India?",
+  "Three apply to every source. The agent needs a state RERA agent registration and should quote that number; the project's RERA registration number must appear on the ad, and in Maharashtra MahaRERA has also required a QR code with it since 1 August 2023; and bulk SMS must go through a DLT-registered header and template under TRAI's regulations. Details differ by state, so check the state authority's rules before a campaign runs."),
  ("What is a good cost per lead for a real estate broker?",
   "There is no single number. Ticket size, city, project and how strictly you define a lead all move it. Judge a source on cost per qualified lead and cost per booking against the commission you earn, not on cost per form fill. Our cost guide shows the arithmetic."),
  ("Should a broker buy leads or generate them?",
@@ -91,8 +93,8 @@ BODY0 = crumbs('Real estate lead generation for channel partners') + f'''<p clas
 <p>QDnCo runs research, creative testing and lead generation for developers and channel partners. We build campaigns in your own ad account and hand leads to your team; your team handles site visits, negotiation and closing. {OWN}</p>
 {faq_html(FAQ0)}{related([(h, t, d) for h, t, d in G[:3]] + [('../compare/buying-leads-vs-generating-them.html', 'Buying leads vs generating them', 'When each one wins for a broker.')])}{CTA.format(h="Want a lead engine that is yours, not a portal’s?")}'''
 P.append(dict(slug=HUB[0], label='Channel partner lead generation', eyebrow='Channel partners',
-  title='Real Estate Leads for Channel Partners in India | QDnCo',
-  desc='How channel partners and brokers in India get real estate leads: portals, own Meta and Google ads, WhatsApp, referrals, RERA rules and cost per booking.',
+  title='Channel Partner Leads in India: Sources and Ad Rules | QDnCo',
+  desc='Ad rules for channel partner leads in India: agent and project RERA numbers, MahaRERA's QR code, TRAI DLT for SMS. Plus five lead sources and cost per booking.',
   headline='Real estate lead generation for channel partners and brokers in India', body=BODY0, faq=FAQ0))
 
 # ───────────────────────── 1. WITHOUT PORTALS ─────────────────────────
