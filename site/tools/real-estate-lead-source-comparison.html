@@ -6,35 +6,425 @@
 <meta property="og:description" content="Compare two real estate lead sources in India by cost per enquiry, qualified buyer and completed site visit. Use your own figures and print the results.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Real Estate Lead Source Calculator", "url": "https://qdnco.com/tools/real-estate-lead-source-comparison.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "description": "Compare two real estate lead sources in India by cost per enquiry, qualified buyer and completed site visit. Use your own figures and print the results.", "publisher": {"@type": "Organization", "name": "QDnCo", "url": "https://qdnco.com/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}}</script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script defer src="/js/attribution.js?v=2026-12-17-1"></script><script defer src="/js/analytics.js?v=2026-12-17-1"></script>
+<meta name="theme-color" content="#0A0D12">
+<link rel="icon" href="/favicon.ico?v=qd2" sizes="48x48"><link rel="icon" href="/favicon.svg?v=qd2" type="image/svg+xml"><link rel="icon" href="/icon-192.png?v=qd2" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=qd2"><link rel="manifest" href="/site.webmanifest">
+<script>
+(function(){try{var t=localStorage.getItem('qd-theme');
+if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}
+document.documentElement.dataset.theme=t}catch(e){}})();
+</script>
 <style>
-body{font:17px/1.5 system-ui;background:#f7f6ef;color:#103833;margin:4vw auto;padding:0 5%;max-width:940px}h1{font:normal clamp(34px,5vw,56px)/1.06 Georgia;max-width:790px}small,strong,a{color:#016759}section{overflow:auto}table{background:white;width:100%;border-collapse:collapse}th,td{padding:10px;text-align:right;border-bottom:1px solid #ddd}th:first-child{text-align:left}input{font:inherit;color:#074537;width:90%;min-width:94px;background:#edfaf6;border:1px solid #98bcb3;text-align:right;padding:5px}output{display:block;background:#103833;color:white;padding:18px}button{font:inherit;padding:7px 15px;background:#fff;border:1px solid;margin:12px 10px 10px 0;cursor:pointer}footer{border-top:1px solid;padding-top:16px;margin-top:26px}@media print{button{display:none}body{font-size:11pt}output{background:white;color:black}}
-*{box-sizing:border-box}input{min-width:0;width:100%;font-variant-numeric:tabular-nums}table{table-layout:fixed}td{overflow-wrap:anywhere}button{border-radius:6px;cursor:pointer}button:last-child{background:#016759;color:white}button:hover{outline:2px solid #00806a}strong a{text-decoration:none}
-@media(max-width:550px){th,td{padding:9px 3px;font-size:14px}input{font-size:16px;padding:8px 2px}body{padding:0 3%}th:first-child{width:36%}}
-@media print{section{overflow:visible}input{min-width:0}output{background:white;color:black}}
-</style></head><body>
-<strong><a href="/">QDnCo</a> &nbsp; / &nbsp; CHANNEL PARTNER WORKSHEET</strong>
+/* Site tokens (DESIGN.md 2.1, 2.2). Theme key shared with the rest of the site. */
+:root{
+  --page-rgb:10,13,18; --ink-rgb:244,246,248; --fill-rgb:255,255,255;
+  --page:#0A0D12; --ink:#F4F6F8; --veil:rgba(10,13,18,.82);
+  --accent:#A87BFF; --brand:#5B32C8; --brand-hover:#4A28A6;
+  --warn:#FFB4A8;
+}
+:root[data-theme="light"]{
+  --page-rgb:255,255,255; --ink-rgb:10,13,18; --fill-rgb:10,13,18;
+  --page:#FFFFFF; --ink:#0A0D12; --veil:rgba(255,255,255,.90);
+  --accent:#5B32C8; --warn:#B3261E;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--ink);
+  font:400 17px/1.65 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
+
+/* Wallpaper, as on every page (DESIGN.md 4). */
+.wall{position:fixed;inset:0;z-index:0;pointer-events:none;background:var(--page)}
+.wall video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.45) contrast(1.12)}
+:root[data-theme="light"] .wall video{filter:invert(1) hue-rotate(180deg) saturate(1.4) brightness(1.04)}
+.wall .wash{position:absolute;inset:0;background:rgba(0,0,0,.22)}
+:root[data-theme="light"] .wall .wash{background:rgba(255,255,255,.4)}
+.wall::after{content:"";position:absolute;inset:0;background:rgba(var(--page-rgb),.3)}
+.shell{position:relative;z-index:1}
+.page{padding:clamp(1.2rem,3vw,2.4rem) clamp(1rem,3vw,2.5rem) clamp(3rem,8vw,6rem)}
+.wrap{max-width:1040px;margin:0 auto;
+  padding:clamp(1.6rem,4vw,3.2rem) clamp(1.1rem,4vw,3rem) clamp(2.4rem,6vw,4rem);
+  background:rgba(var(--page-rgb),.8);
+  -webkit-backdrop-filter:blur(22px) saturate(1.15);backdrop-filter:blur(22px) saturate(1.15);
+  border:1px solid rgba(var(--ink-rgb),.12);border-radius:clamp(20px,2.4vw,32px)}
+:root[data-theme="light"] .wrap{background:rgba(255,255,255,.84)}
+
+/* Header bar (same lockup and switch as the site). */
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;
+  padding:clamp(.8rem,2vw,1.1rem) clamp(1.1rem,5vw,2rem);
+  background:rgba(var(--page-rgb),.86);
+  -webkit-backdrop-filter:blur(26px) saturate(1.35);backdrop-filter:blur(26px) saturate(1.35);
+  border-bottom:1px solid rgba(var(--ink-rgb),.12)}
+.home{display:inline-flex;align-items:center;text-decoration:none;color:var(--ink);line-height:1;
+  border:1px solid rgba(255,255,255,.38);border-radius:999px;
+  padding:clamp(.52rem,.86vw,.88rem) clamp(.8rem,1.1vw,1.15rem);
+  transform:scaleX(1.05) scaleY(.95);transform-origin:left center}
+:root[data-theme="light"] .home{border-color:rgba(10,13,18,.32)}
+.home-col{display:flex;flex-direction:column;gap:clamp(4px,.45vw,6px);width:clamp(146px,10.5vw,170px);container-type:inline-size}
+.home img{width:100%;height:auto;display:block}
+:root[data-theme="light"] .home img{filter:brightness(0) saturate(0)}
+.home-tag{font-weight:400;text-transform:uppercase;letter-spacing:.095em;line-height:1;white-space:nowrap;
+  color:rgba(255,255,255,.72);font-size:max(10px,6.2cqi)}
+:root[data-theme="light"] .home-tag{color:rgba(10,13,18,.72)}
+.bar-right{display:flex;align-items:center;gap:.9rem}
+.back{font-weight:600;font-size:.9rem;text-decoration:none;border:1px solid rgba(var(--ink-rgb),.24);border-radius:999px;
+  padding:.6rem 1.15rem;color:var(--ink);min-height:44px;display:inline-flex;align-items:center;transition:border-color .2s,color .2s}
+.back:hover{border-color:var(--accent);color:var(--accent)}
+.theme-switch{--sw-w:60px;--sw-h:31px;--sw-pad:3px;position:relative;flex-shrink:0;width:var(--sw-w);height:var(--sw-h);
+  padding:0;border-radius:999px;cursor:pointer;appearance:none;border:1px solid rgba(var(--ink-rgb),.22);
+  background:rgba(var(--ink-rgb),.10);box-shadow:inset 0 1px 3px rgba(0,0,0,.28);
+  transition:background 420ms cubic-bezier(.32,.72,0,1),border-color 420ms cubic-bezier(.32,.72,0,1)}
+.theme-switch::before{content:"";position:absolute;inset:-7px}
+.theme-switch-ico{position:absolute;top:0;bottom:0;width:calc(var(--sw-w)/2);z-index:2;display:grid;place-items:center;pointer-events:none;
+  transition:color 420ms cubic-bezier(.32,.72,0,1),opacity 420ms cubic-bezier(.32,.72,0,1)}
+.theme-switch-ico svg{width:calc(var(--sw-h)*.47);height:calc(var(--sw-h)*.47);display:block}
+.theme-switch-moon{left:0}.theme-switch-sun{right:0}
+:root:not([data-theme="light"]) .theme-switch-moon{color:#0A0D12;opacity:1}
+:root:not([data-theme="light"]) .theme-switch-sun{color:rgb(var(--ink-rgb));opacity:.42}
+:root[data-theme="light"] .theme-switch-sun{color:#fff;opacity:1}
+:root[data-theme="light"] .theme-switch-moon{color:rgb(var(--ink-rgb));opacity:.42}
+.theme-switch-knob{position:absolute;top:var(--sw-pad);left:var(--sw-pad);z-index:1;height:calc(var(--sw-h) - var(--sw-pad)*2 - 2px);
+  width:calc(var(--sw-w)/2 - var(--sw-pad));border-radius:999px;background:linear-gradient(180deg,#FFF 0%,#ECEEF1 100%);
+  box-shadow:0 2px 6px rgba(0,0,0,.34);transition:transform 460ms cubic-bezier(.32,.72,0,1),background 420ms cubic-bezier(.32,.72,0,1)}
+:root[data-theme="light"] .theme-switch-knob{transform:translateX(calc(var(--sw-w)/2));background:linear-gradient(180deg,#2B2F36 0%,#14171C 100%)}
+
+/* Type (DESIGN.md 3). */
+.crumbs{font-size:.86rem;margin:0 0 1.2rem;color:rgba(var(--ink-rgb),.68)}
+.crumbs a{color:rgba(var(--ink-rgb),.78);text-decoration:none}
+.crumbs a:hover{color:var(--accent);text-decoration:underline}
+.crumbs span{opacity:.6;padding:0 .45rem}
+.eyebrow{font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;color:var(--accent);margin:0 0 .8rem}
+h1{font-weight:600;font-size:clamp(2.2rem,5.4vw,3.9rem);line-height:1.04;letter-spacing:-.025em;margin:0 0 1.1rem;max-width:18ch}
+h2{font-weight:700;font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.2;letter-spacing:-.015em;margin:3.4rem 0 1rem}
+p{color:rgba(var(--ink-rgb),.82)}
+strong{color:var(--ink);font-weight:600}
+a{color:var(--accent);text-underline-offset:3px}
+.lede{font-size:clamp(1.05rem,1.5vw,1.22rem);line-height:1.62;color:rgba(var(--ink-rgb),.86);margin:0 0 1.2rem;max-width:62ch}
+.facts{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 2.2rem;padding:0;list-style:none}
+.facts li{display:inline-flex;align-items:center;gap:.45rem;font-size:.86rem;font-weight:500;
+  padding:.38rem .85rem;border-radius:999px;border:1px solid rgba(var(--ink-rgb),.18);color:rgba(var(--ink-rgb),.8)}
+.facts svg{width:15px;height:15px;flex-shrink:0;stroke:var(--accent)}
+
+/* ── Calculator ── */
+.calc{margin:0}
+.sources{display:grid;gap:20px;grid-template-columns:1fr 1fr}
+.source{border:1px solid rgba(var(--ink-rgb),.16);border-radius:24px;padding:1.3rem 1.4rem 1.4rem;
+  background:rgba(var(--fill-rgb),.05);display:flex;flex-direction:column;gap:.95rem;min-width:0}
+:root[data-theme="light"] .source{background:rgba(255,255,255,.7)}
+.source-head{display:flex;align-items:center;gap:.7rem}
+.tag{flex-shrink:0;display:grid;place-items:center;width:34px;height:34px;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid rgba(var(--ink-rgb),.28);color:var(--ink)}
+.source[data-src="1"] .tag{background:var(--ink);color:var(--page);border-color:var(--ink)}
+.name{flex:1;min-width:0;font:inherit;font-weight:700;font-size:1.12rem;color:var(--ink);background:transparent;
+  border:1px dashed transparent;border-radius:10px;padding:.35rem .55rem;min-height:44px;letter-spacing:-.01em}
+.name:hover{border-color:rgba(var(--ink-rgb),.3)}
+.name::placeholder{color:rgba(var(--ink-rgb),.6)}
+.field{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,9.5rem);gap:.25rem 1rem;align-items:center}
+.field label{font-weight:600;font-size:.95rem;color:var(--ink);line-height:1.3}
+.field small{grid-column:1;font-size:.8rem;line-height:1.4;color:rgba(var(--ink-rgb),.68)}
+.field .in{grid-column:2;grid-row:1 / span 2;position:relative}
+.field input{width:100%;font:inherit;font-weight:600;font-variant-numeric:tabular-nums;text-align:right;color:var(--ink);
+  padding:.7rem .85rem;min-height:48px;border-radius:10px;border:1px solid rgba(var(--ink-rgb),.24);
+  background:rgba(var(--fill-rgb),.06);transition:border-color .2s,background .2s;-moz-appearance:textfield}
+:root[data-theme="light"] .field input{background:#fff}
+.field input::-webkit-outer-spin-button,.field input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.field .in.money input{padding-left:1.8rem}
+.field .in.money::before{content:"₹";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  color:rgba(var(--ink-rgb),.68);font-weight:500;pointer-events:none}
+.field input:hover{border-color:rgba(var(--ink-rgb),.4)}
+.field input[aria-invalid="true"]{border-color:var(--warn)}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.step{height:1px;background:rgba(var(--ink-rgb),.1);margin:.1rem 0}
+
+/* Results */
+.results{margin-top:20px;border-radius:24px;border:1px solid rgba(var(--ink-rgb),.16);background:rgba(var(--fill-rgb),.05);overflow:hidden}
+:root[data-theme="light"] .results{background:rgba(255,255,255,.7)}
+.verdict{display:flex;gap:1rem;align-items:flex-start;padding:1.4rem 1.5rem;border-bottom:1px solid rgba(var(--ink-rgb),.12)}
+.verdict-ico{flex-shrink:0;width:40px;height:40px;border-radius:999px;display:grid;place-items:center;background:rgba(91,50,200,.14);color:var(--accent)}
+.verdict-ico svg{width:20px;height:20px}
+.verdict[data-state="warn"] .verdict-ico{background:rgba(179,38,30,.12);color:var(--warn)}
+.verdict-k{margin:0 0 .15rem;font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:rgba(var(--ink-rgb),.68)}
+#summary{display:block;font-size:clamp(1.15rem,2.2vw,1.45rem);font-weight:700;line-height:1.3;letter-spacing:-.01em;color:var(--ink)}
+#summary b{color:var(--accent);font-weight:700}
+.compare{width:100%;border-collapse:collapse;table-layout:fixed;font-variant-numeric:tabular-nums}
+.compare th,.compare td{padding:.85rem 1.5rem;border-bottom:1px solid rgba(var(--ink-rgb),.1);text-align:left;vertical-align:middle}
+.compare tbody tr:last-child th,.compare tbody tr:last-child td{border-bottom:0}
+.compare thead th{font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:rgba(var(--ink-rgb),.68);
+  padding-top:1rem;padding-bottom:.6rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.compare tbody th{font-weight:600;font-size:.95rem;color:var(--ink);width:34%}
+.compare tbody th small{display:block;font-weight:400;font-size:.8rem;color:rgba(var(--ink-rgb),.68);margin-top:.1rem}
+.compare tr.sub th,.compare tr.sub td{background:rgba(var(--ink-rgb),.025)}
+.val{display:flex;align-items:baseline;gap:.5rem;flex-wrap:wrap}
+.num{font-size:1.18rem;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+.sub .num{font-size:1rem;font-weight:600}
+.best{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#fff;background:var(--brand);
+  border-radius:999px;padding:.12rem .55rem;line-height:1.5}
+.best[hidden]{display:none}
+.meter:has(i[style*='--w: 0%']){visibility:hidden}
+.meter{height:6px;border-radius:999px;background:rgba(var(--ink-rgb),.1);margin-top:.5rem;overflow:hidden}
+.meter i{display:block;height:100%;width:var(--w,0%);border-radius:inherit;background:rgba(var(--ink-rgb),.38);
+  transition:width .2s ease,background .2s ease}
+td.win .meter i{background:var(--accent)}
+td.win .num{color:var(--accent)}
+
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:20px}
+.btn{font:inherit;font-weight:700;font-size:.98rem;min-height:52px;padding:0 1.6rem;border-radius:999px;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.55rem;transition:background .2s,border-color .2s,color .2s}
+.btn svg{width:18px;height:18px}
+.btn-primary{background:var(--brand);color:#fff;border:1px solid var(--brand)}
+.btn-primary:hover{background:var(--brand-hover);border-color:var(--brand-hover)}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid rgba(var(--ink-rgb),.3)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.note{font-size:.86rem;color:rgba(var(--ink-rgb),.68);margin:0 0 0 auto}
+
+/* Method */
+.method{display:grid;gap:20px;grid-template-columns:1fr 1fr}
+.method p{margin:0;padding:1.3rem 1.45rem;border-radius:24px;border:1px solid rgba(var(--ink-rgb),.14);background:rgba(var(--fill-rgb),.04);line-height:1.65}
+:root[data-theme="light"] .method p{background:rgba(255,255,255,.6)}
+
+.related{margin-top:3rem;padding-top:1.6rem;border-top:1px solid rgba(var(--ink-rgb),.14)}
+.related h2{margin-top:0}
+.related ul{list-style:none;padding:0;margin:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.related a{display:block;height:100%;padding:1rem 1.15rem;border-radius:20px;text-decoration:none;border:1px solid rgba(var(--ink-rgb),.16);
+  background:rgba(var(--fill-rgb),.04);color:var(--ink);font-weight:600;font-size:.96rem;line-height:1.4;transition:border-color .2s,color .2s}
+.related a:hover{border-color:var(--accent);color:var(--accent)}
+.related a small{display:block;font-weight:400;color:rgba(var(--ink-rgb),.68);font-size:.84rem;margin-top:.3rem}
+.cta-band{margin-top:3rem;padding:clamp(1.3rem,3vw,2rem);border-radius:24px;border:1px solid rgba(91,50,200,.4);background:rgba(91,50,200,.08)}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.25rem,2.2vw,1.6rem)}
+.cta-band p{margin:0 0 1.1rem}
+.cta-band a{display:inline-flex;align-items:center;gap:.5rem;min-height:52px;padding:0 1.6rem;border-radius:999px;text-decoration:none;
+  background:var(--brand);color:#fff;font-weight:700;transition:background .2s}
+.cta-band a:hover{background:var(--brand-hover)}
+
+.foot{margin-top:4rem;padding-top:1.8rem;border-top:1px solid rgba(var(--ink-rgb),.14);color:rgba(var(--ink-rgb),.68);font-size:.9rem}
+.foot nav{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;margin-bottom:1.1rem}
+.foot a{text-decoration:none;font-weight:500}
+.foot a:hover{text-decoration:underline}
+.cite{font-size:.82rem;color:rgba(var(--ink-rgb),.68)}
+
+@media (max-width:767px){
+  .home{padding:.36rem .7rem;transform:none}
+  .home-col{width:112px;gap:4px}
+  .sources,.method{grid-template-columns:1fr}
+  .bar{position:static}
+  body{font-size:16px}
+  .page{padding-left:8px;padding-right:8px}
+  .wrap{padding-left:16px;padding-right:16px}
+  .source{padding:1.1rem 1rem 1.2rem}
+  .compare th,.compare td{padding:.75rem .6rem}
+  .compare thead th{white-space:normal;letter-spacing:.03em}
+  .compare tbody th{width:36%;font-size:.88rem}
+  .num{font-size:1rem}
+  .verdict{padding:1.2rem 1rem}
+  .note{margin:0;flex-basis:100%}
+  .back{padding:.6rem .9rem}
+}
+@media (max-width:420px){
+  .field{grid-template-columns:1fr;gap:.2rem}
+  .field .in{grid-column:1;grid-row:auto;margin-top:.35rem}
+  /* Metric name on its own line, the two values side by side under it. */
+  .compare thead tr,.compare tbody tr{display:grid;grid-template-columns:1fr 1fr}
+  .compare thead th:first-child{display:none}
+  .compare tbody th{grid-column:1 / -1;width:auto;padding:.8rem .75rem 0;border-bottom:0}
+  .compare tbody th small{display:inline;margin-left:.35rem}
+  .compare td{padding:.35rem .75rem .85rem}
+  .compare thead th{padding:.9rem .75rem .5rem}
+  .num{overflow-wrap:anywhere;min-width:0}
+  .best{padding:.08rem .45rem}
+}
+@media (prefers-reduced-motion:reduce){.wall video{display:none}*{transition-duration:1ms!important}}
+@media print{
+  .wall,.bar,.actions,.related,.cta-band,.foot nav,.crumbs,.facts{display:none!important}
+  body{background:#fff;color:#000;font-size:11pt}
+  .wrap{border:0;background:#fff;padding:0;-webkit-backdrop-filter:none;backdrop-filter:none}
+  :root{--ink:#000;--ink-rgb:0,0,0;--page:#fff;--accent:#000}
+  .source,.results,.method p{background:#fff;break-inside:avoid}
+  .field input,.name{background:#fff;border-color:#999}
+  .best{background:#000}
+  h1{font-size:24pt}
+}
+</style>
+<style id="social-icons">
+/* Platform icons for the social links (Simple Icons, currentColor). 40px
+   round targets, 44px on touch screens; the label lives in aria-label. */
+.social-icons{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:.9rem 0 1.1rem}
+.foot .social-icons{gap:.5rem}
+.social-icons-lead{margin-right:.35rem;font-size:.82rem;color:rgba(var(--ink-rgb),.66)}
+.social-icon{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:999px;
+  border:1px solid rgba(var(--ink-rgb),.18);color:rgba(var(--ink-rgb),.8);
+  transition:color .2s,border-color .2s,background-color .2s,transform .2s}
+.foot a.social-icon:hover,.social-icon:hover{color:var(--accent);border-color:var(--accent);
+  background:rgba(var(--ink-rgb),.04);text-decoration:none;transform:translateY(-1px)}
+.social-icon:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.social-icon svg{width:18px;height:18px;fill:currentColor}
+@media (pointer:coarse){.social-icon{width:44px;height:44px}}
+@media (prefers-reduced-motion:reduce){.social-icon{transition:none}.social-icon:hover{transform:none}}
+</style>
+</head>
+<body>
+<div class="wall" aria-hidden="true"><video id="wall" muted playsinline loop preload="none"></video><div class="wash"></div></div>
+<div class="shell">
+  <header class="bar">
+    <a class="home" href="../"><span class="home-col"><img src="../brands/qdco.png" alt="QDnCo" width="170" height="34" decoding="async" /><span class="home-tag">The Next-Gen Brand Lab</span></span></a>
+    <div class="bar-right">
+      <button type="button" class="theme-switch" id="tt" role="switch" aria-label="Toggle colour theme">
+        <span class="theme-switch-ico theme-switch-moon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span>
+        <span class="theme-switch-ico theme-switch-sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.1M12 19.3v2.1M2.6 12h2.1M19.3 12h2.1M5.4 5.4l1.5 1.5M17.1 17.1l1.5 1.5M18.6 5.4l-1.5 1.5M6.9 17.1l-1.5 1.5"/></svg></span>
+        <span class="theme-switch-knob" aria-hidden="true"></span>
+      </button>
+      <a class="back" href="../">&larr; Back to site</a>
+    </div>
+  </header>
+  <div class="page"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a><span>/</span><a href="../guides/real-estate-leads-for-channel-partners.html">Channel partners</a><span>/</span>Lead source comparison</nav>
+<p class="eyebrow">Channel partner worksheet</p>
 <h1>Which source brings buyers to the site for less?</h1>
-<p>Compare two channels using the same project, dates, qualification rules and follow-up window. Replace the green cells with aggregate counts. The starting figures are fictional. Your figures stay in this browser. Print a copy to keep the comparison.</p>
-<noscript>Enable JavaScript for the calculator. For each source, divide spend by completed visits to compare costs.</noscript><form autocomplete="off" id="comparison"><section><table><thead><tr><th>Same cohort</th><th>Source A</th><th>Source B</th></tr></thead><tbody id="bodyRows"></tbody></table></section><output aria-live="polite" id="summary"></output><button type="reset">Reset example</button><button type="button" onclick="window.print()">Print or save PDF</button></form>
+<p class="lede">Compare two channels using the same project, dates, qualification rules and follow-up window. Replace the example figures with aggregate counts. The starting figures are fictional. Your figures stay in this browser. Print a copy to keep the comparison.</p>
+<ul class="facts">
+  <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Runs in your browser</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></svg>Enquiry → qualified → visit</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2M8 14h8v7H8z"/></svg>Print or save as PDF</li>
+</ul>
+
+<noscript><p>Enable JavaScript for the calculator. For each source, divide spend by completed visits to compare costs.</p></noscript>
+<form class="calc" autocomplete="off" id="comparison" novalidate>
+  <div class="sources" id="sources"></div>
+  <section class="results" aria-labelledby="results-k">
+    <div class="verdict" id="verdict">
+      <span class="verdict-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16M7 15l4-4 3 3 5-6"/></svg></span>
+      <div><p class="verdict-k" id="results-k">Same cohort result</p><output id="summary" aria-live="polite" for="sources"></output></div>
+    </div>
+    <table class="compare">
+      <thead><tr><th scope="col">Same cohort</th><th scope="col" id="hA">Source A</th><th scope="col" id="hB">Source B</th></tr></thead>
+      <tbody id="bodyRows"></tbody>
+    </table>
+  </section>
+  <div class="actions">
+    <button class="btn btn-primary" type="button" id="print"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2M8 14h8v7H8z"/></svg>Print or save PDF</button>
+    <button class="btn btn-ghost" type="reset"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg>Reset example</button>
+    <p class="note">A dash means the count at that stage is zero.</p>
+  </div>
+</form>
+
 <h2>Count once, then compare</h2>
+<div class="method">
 <p>Assign each enquiry to its first recorded source. Remove duplicates and tests. Count a buyer as qualified only after sales confirms budget, preferred location and purchase timeline. Count each qualified buyer’s first completed visit once. Keep pending reviews separate and allow both cohorts equal time to mature.</p>
 <p>Each cost divides spend by the count at that stage. A dash means the denominator is zero. For portals, allocate the subscription cost for the same period. Include the same cost categories on both sides. Check booking outcomes before reallocating spend.</p>
-<footer>Prepared by <a href="https://qdnco.com/">QDnCo</a> · <a href="https://qdnco.com/guides/real-estate-leads-for-channel-partners.html">Read the channel partner guide</a><br><small>Suggested citation — QDnCo, Real estate lead source comparison worksheet, December 2026. Illustrative arithmetic only.</small></footer>
+</div>
+
+<div class="related">
+  <h2>Related reading</h2>
+  <ul>
+    <li><a href="../guides/real-estate-leads-for-channel-partners.html">Read the channel partner guide<small>How brokers source, qualify and follow up enquiries.</small></a></li>
+    <li><a href="real-estate-lead-cost-calculator.html">Lead cost calculator<small>From cost per lead to cost per booking.</small></a></li>
+    <li><a href="../guides/what-counts-as-a-qualified-lead.html">What counts as a qualified lead<small>The definition to count against.</small></a></li>
+  </ul>
+</div>
+<div class="cta-band">
+  <h2>Want these numbers modelled on your project?</h2>
+  <p>Start with a free Phase 0 call. Month 1 research then maps your buyers, catchment and competing launches before any media is spent.</p>
+  <a href="../#contact">Book a Phase 0 call <span aria-hidden="true">&nearr;</span></a>
+</div>
+    <footer class="foot">
+      <nav aria-label="Sections"><a href="../guides/">All guides</a>
+        <a href="../work/">Work</a>
+        <a href="../answers/">Answers</a>
+        <a href="../data/">Research</a>
+        <a href="../compare/">Comparisons</a>
+        <a href="../areas/">Catchments</a>
+        <a href="../glossary/">Glossary</a>
+        <a href="../pricing/">Pricing</a>
+        <a href="../about/who-we-work-with.html">For developers</a>
+        <a href="../guides/real-estate-leads-for-channel-partners.html">For brokers</a>
+        <a href="../dubai/">Dubai</a>
+        <a href="../about/">About</a>
+        <a href="../legal/privacy.html">Privacy</a>
+        <a href="../legal/disclaimer.html">Disclaimer</a>
+      </nav>
+      <nav aria-label="Services"><a href="../services/"><strong>Services</strong></a><a href="../services/real-estate-marketing-agency-bangalore/">Real estate marketing agency in Bangalore</a><a href="../services/real-estate-lead-generation-agency/">Real estate lead generation</a><a href="../services/plotted-development-marketing-agency/">Plotted development marketing</a><a href="../services/nri-real-estate-marketing-agency/">NRI real estate marketing</a><a href="../services/luxury-real-estate-marketing-agency/">Luxury real estate marketing</a><a href="../services/real-estate-marketing-agency-chennai/">Real estate marketing in Chennai</a><a href="../services/meta-ads-real-estate-bangalore/">Meta ads for real estate</a><a href="../services/google-ads-real-estate/">Google Ads for real estate</a><a href="../services/real-estate-project-launch-marketing/">Project launch marketing</a></nav>
+      <p>QDnCo &middot; Bangalore, Karnataka, India &middot;
+         <a href="mailto:qdnco01@gmail.com">qdnco01@gmail.com</a> &middot; <a href="tel:+918861179992">+91 88611 79992</a></p>
+      <p>&copy; 2026 QDnCo. All rights reserved. Figures are past results, not forecasts &mdash;
+         see the <a href="../legal/disclaimer.html">disclaimer</a>.</p>
+      <nav class="social-icons" aria-label="QDnCo social profiles"><span class="social-icons-lead">Follow QDnCo</span><a class="social-icon" href="https://www.linkedin.com/company/qd-co/" rel="me noopener" aria-label="QDnCo on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a><a class="social-icon" href="https://www.instagram.com/qdnco.official/" rel="me noopener" aria-label="QDnCo on Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a><a class="social-icon" href="https://www.facebook.com/qdnco" rel="me noopener" aria-label="QDnCo on Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a><a class="social-icon" href="https://share.google/FodoeqQ5BsOYxikAz" rel="me noopener" aria-label="QDnCo Google reviews" title="Google reviews"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z"/></svg></a></nav>
+    <nav aria-label="QDnCo agency profiles"><a href="https://clutch.co/profile/qdnco" rel="me noopener">Clutch</a> · <a href="https://www.goodfirms.co/company/qdnco" rel="me noopener">GoodFirms</a> · <a href="https://www.designrush.com/agency/profile/qdnco" rel="me noopener">DesignRush</a> · <a href="https://www.trustpilot.com/review/qdnco.com" rel="me noopener">Trustpilot</a></nav>
+<p class="cite">Suggested citation — QDnCo, Real estate lead source comparison worksheet, December 2026. Illustrative arithmetic only.</p>
+</footer>
+  </div></div>
+</div>
 <script>
-const form=document.getElementById('comparison'),tbody=document.getElementById('bodyRows'),msg=document.getElementById('summary');
-const rows=['Spend (₹)','Unique enquiries','Qualified buyers','Completed visits','Cost per enquiry','Cost per qualified buyer','Cost per visit'];
+(function(){var r=document.documentElement,b=document.getElementById('tt');
+var sync=function(){b.setAttribute('aria-checked',r.dataset.theme==='light')};sync();
+b.addEventListener('click',function(){r.dataset.theme=r.dataset.theme==='light'?'dark':'light';
+try{localStorage.setItem('qd-theme',r.dataset.theme)}catch(e){}sync();});})();
+(function(){var v=document.getElementById('wall');
+if(!v||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var c=navigator.connection; if(c&&(c.saveData||/2g/.test(c.effectiveType||'')))return;
+var native=function(){if(!v.canPlayType('application/vnd.apple.mpegurl'))return;
+v.src='https://stream.mux.com/8wrHPCX2dC3msyYU9ObwqNdm00u3ViXvOSHUMRYSEe5Q.m3u8';v.play().catch(function(){})};
+var start=function(){var s=document.createElement('script');
+s.src='https://unpkg.com/hls.js@1/dist/hls.min.js';
+s.onload=function(){if(!window.Hls||!window.Hls.isSupported()){native();return}
+var h=new window.Hls({capLevelToPlayerSize:true});h.loadSource('https://stream.mux.com/8wrHPCX2dC3msyYU9ObwqNdm00u3ViXvOSHUMRYSEe5Q.m3u8');h.attachMedia(v);
+h.on(window.Hls.Events.MANIFEST_PARSED,function(){v.play().catch(function(){})});};
+s.onerror=native;document.head.appendChild(s)};
+var done=false,once=function(){if(done)return;done=true;start()};
+if('requestIdleCallback' in window)requestIdleCallback(once,{timeout:2000});
+setTimeout(once,2000);})();
+</script>
+<script>
+(function(){
+const form=document.getElementById('comparison'),wrap=document.getElementById('sources'),tbody=document.getElementById('bodyRows'),msg=document.getElementById('summary'),verdict=document.getElementById('verdict');
+const fields=[
+  ['Spend (₹)','Include the same cost categories on both sides','0.01',true],
+  ['Unique enquiries','First recorded source, duplicates and tests removed','1'],
+  ['Qualified buyers','Sales confirmed budget, location and timeline','1'],
+  ['Completed visits','Each qualified buyer’s first completed visit','1']];
 const examples=[[50000,60000],[200,150],[30,60],[6,15]];
-tbody.innerHTML=rows.map((label,i)=>'<tr><th scope="row">'+label+'</th>'+['A','B'].map((n,j)=>'<td>'+(i<4?'<input aria-label="'+label+' '+n+'" type="number" min="0" step="'+(i?'1':'0.01')+'" required value="'+examples[i][j]+'">':'—')+'</td>').join('')+'</tr>').join('');
+const metrics=[['Cost per enquiry','',1],['Cost per qualified buyer','',1],['Cost per visit','',1],['Enquiries that qualified','enquiry → qualified',0],['Qualified buyers who visited','qualified → visit',0]];
+wrap.innerHTML=['A','B'].map((n,j)=>'<div class="source" role="group" aria-label="Source '+n+'" data-src="'+j+'"><div class="source-head"><span class="tag" aria-hidden="true">'+n+'</span><input class="name" id="name'+n+'" maxlength="28" value="Source '+n+'" aria-label="Name for source '+n+'" title="Rename this source"></div>'+
+  fields.map(([label,hint,step,money],i)=>(i?'<div class="step" aria-hidden="true"></div>':'')+'<div class="field"><label for="f'+n+i+'">'+label+'</label><small id="h'+n+i+'">'+hint+'</small><span class="in'+(money?' money':'')+'"><input id="f'+n+i+'" data-src="'+j+'" data-i="'+i+'" aria-label="'+label+' '+n+'" aria-describedby="h'+n+i+'" type="number" inputmode="'+(money?'decimal':'numeric')+'" min="0" step="'+step+'" required value="'+examples[i][j]+'"></span></div>').join('')+'</div>').join('');
+tbody.innerHTML=metrics.map(([label,sub,isCost])=>'<tr'+(isCost?'':' class="sub"')+'><th scope="row">'+label+(sub?'<small>'+sub+'</small>':'')+'</th>'+[0,1].map(()=>'<td><div class="val"><span class="num">—</span>'+(isCost?'<span class="best" hidden>Lower</span>':'')+'</div>'+(isCost?'<div class="meter" aria-hidden="true"><i></i></div>':'')+'</td>').join('')+'</tr>').join('');
+const nums=[...form.querySelectorAll('input[type=number]')];
+const money=n=>n===null?'—':n.toLocaleString('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:2});
+const pct=(a,b)=>b?Math.round(a/b*1000)/10+'%':'—';
 function costs([s,e,q,v]){return [e,q,v].map(n=>n?s/n:null)}
+function label(j){const v=document.getElementById('name'+'AB'[j]).value.trim();return v||'Source '+'AB'[j]}
 function render(){
-const inputs=[...form.querySelectorAll('input')],data=[0,1].map(j=>inputs.filter((_,i)=>i%2===j).map(x=>x.valueAsNumber));
-const valid=inputs.every(x=>x.validity.valid && x.valueAsNumber<=Number.MAX_SAFE_INTEGER)&&data.every(([,e,q,v])=>e>=q&&q>=v);
-const results=data.map(costs),money=n=>n===null?'—':n.toLocaleString('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:2});
-results.forEach((r,j)=>r.forEach((v,i)=>tbody.rows[i+4].cells[j+1].textContent=valid?money(v):'—'));
-const [a,b]=results.map(r=>r[2]);
-msg.textContent=!valid?'Enter nonnegative spend and whole counts. Visits cannot exceed qualified buyers, and qualified buyers cannot exceed enquiries.':a===null||b===null?'A comparison needs at least one completed visit in each source.':a===b?'Cost per visit is equal.':'Source '+(a<b?'A':'B')+' costs '+money(Math.abs(a-b))+' less per completed visit.';
+  const data=[0,1].map(j=>nums.filter(x=>+x.dataset.src===j).map(x=>x.valueAsNumber));
+  nums.forEach(x=>x.removeAttribute('aria-invalid'));
+  const okField=nums.every(x=>x.validity.valid&&x.valueAsNumber<=Number.MAX_SAFE_INTEGER);
+  nums.forEach(x=>{if(!x.validity.valid||Number.isNaN(x.valueAsNumber))x.setAttribute('aria-invalid','true')});
+  const order=data.map(([,e,q,v])=>[e>=q,q>=v]);
+  order.forEach(([eq,qv],j)=>{if(!eq)nums[j*4+2].setAttribute('aria-invalid','true');if(!qv)nums[j*4+3].setAttribute('aria-invalid','true')});
+  const valid=okField&&order.every(([a,b])=>a&&b);
+  const names=[label(0),label(1)];
+  document.getElementById('hA').textContent=names[0];document.getElementById('hB').textContent=names[1];
+  const results=data.map(costs);
+  [0,1,2].forEach(i=>{
+    const pair=results.map(r=>valid?r[i]:null),max=Math.max(...pair.map(v=>v||0));
+    const both=pair[0]!==null&&pair[1]!==null&&pair[0]!==pair[1],low=both?(pair[0]<pair[1]?0:1):-1;
+    pair.forEach((v,j)=>{const td=tbody.rows[i].cells[j+1];
+      td.querySelector('.num').textContent=money(v);
+      td.querySelector('.best').hidden=low!==j;td.classList.toggle('win',low===j);
+      td.querySelector('.meter i').style.setProperty('--w',v===null||!max?'0%':Math.max(4,v/max*100)+'%');});
+  });
+  data.forEach(([,e,q,v],j)=>{tbody.rows[3].cells[j+1].querySelector('.num').textContent=valid?pct(q,e):'—';
+    tbody.rows[4].cells[j+1].querySelector('.num').textContent=valid?pct(v,q):'—';});
+  const [a,b]=results.map(r=>r[2]);
+  let state='ok';
+  if(!valid){state='warn';msg.textContent='Enter nonnegative spend and whole counts. Visits cannot exceed qualified buyers, and qualified buyers cannot exceed enquiries.';}
+  else if(a===null||b===null){state='warn';msg.textContent='A comparison needs at least one completed visit in each source.';}
+  else if(a===b){msg.textContent='Cost per visit is equal.';}
+  else{msg.textContent='';const w=a<b?0:1;msg.append(names[w]+' costs ');const s=document.createElement('b');s.textContent=money(Math.abs(a-b));msg.append(s,' less per completed visit.');}
+  verdict.dataset.state=state;
 }
-form.onsubmit=e=>e.preventDefault();
+form.addEventListener('submit',e=>e.preventDefault());
 form.addEventListener('input',()=>{if(window.QDAttribution?.allowed()) window.gtag?.('event','calculator_start',{calculator:'source_comparison'})},{once:true});
-form.oninput=render;form.onreset=()=>setTimeout(render,0);render();
-</script></body></html>
+form.addEventListener('input',render);
+form.addEventListener('reset',()=>setTimeout(render,0));
+nums.forEach(x=>x.addEventListener('focus',()=>x.select()));
+document.getElementById('print').addEventListener('click',()=>window.print());
+render();
+})();
+</script>
+</body></html>

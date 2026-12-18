@@ -135,7 +135,7 @@ try {
       if (p.includes('lead-source-comparison')) {
         const summary = () => page.$eval('#summary', el => el.textContent)
         assert.match(await summary(), /Source B costs ₹4,333.33 less/)
-        const change = value => page.$eval('#bodyRows input[aria-label="Completed visits A"]', (el, v) => {
+        const change = value => page.$eval('input[aria-label="Completed visits A"]', (el, v) => {
           el.value = v
           el.dispatchEvent(new Event('input', { bubbles:true }))
         }, value)
