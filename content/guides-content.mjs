@@ -167,9 +167,9 @@ export const GUIDES = [
         id: 'what-to-measure', h2: 'What to measure instead',
         html: OL([
           '<strong>Cost per qualified lead.</strong> Media spend divided by leads meeting the written definition, not by every enquiry that arrives (see <a href="../answers/difference-between-lead-and-enquiry.html">lead vs enquiry</a>). This is the number the weekly report should lead with.',
-          '<strong>Cost per site visit.</strong> The first point at which a lead has spent something of their own — time — and the strongest single predictor of a booking.',
+          '<strong>Cost per site visit.</strong> The first point at which a lead has spent something of their own — time — and the strongest single predictor of a booking. Track it with your <a href="../answers/what-is-a-good-site-visit-ratio.html">lead-to-site-visit ratio</a>.',
           '<strong>Cost per booking.</strong> The only number the finance team cares about. Lagging, but it is the one that closes the loop.',
-          '<strong>Sales-ready percentage, weekly.</strong> Not as a report card, as an early-warning system. When it falls, creative or targeting is drifting and you have about a week to catch it before the budget follows.',
+          '<strong><a href="../answers/what-is-sales-ready-percentage.html">Sales-ready percentage</a>, weekly.</strong> Not as a report card, as an early-warning system. When it falls, creative or targeting is drifting and you have about a week to catch it before the budget follows.',
         ]) + P(
           'Note what is missing: impressions, reach, click-through rate, cost per click. Those are diagnostics for the person running the account. They are not results, and an agency that leads a monthly report with them is managing your attention rather than your budget.'
         ) + P(

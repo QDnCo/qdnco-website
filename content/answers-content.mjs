@@ -156,21 +156,36 @@ export const ANSWERS = [
     topic: 'quality',
     q: 'What counts as a qualified lead?',
     short: 'The five-part written definition, and the replacement guarantee.',
-    a: 'A lead is qualified when it meets five written criteria: contactable within 48 hours across three attempts; budget inside the project price band; stated purchase intent within six months; located in a valid catchment for the project; and not already in the CRM within the previous 90 days. A lead that fails any one of the five is replaced free of charge if it is flagged within seven days.',
+    a: "Lead quality is assessed against agreed contactability, budget, purchase timeline, location fit and duplicate checks. Record these in the CRM and use sales feedback to improve targeting and follow-up. Qualification is a reporting measure, not a per-lead billing or replacement guarantee. Results and bookings are not guaranteed.",
     body: [
       {
-        h2: 'Why the definition is contractual rather than descriptive',
-        html: "A qualified-lead definition should give both parties the same testable criteria before delivery begins. Our ad snapshot does not establish how all agencies define qualification in their contracts.<br><br>Record the contact attempts, budget fit, purchase intent, catchment and duplicate check. Apply the agreed replacement window consistently, with an auditable reason for each rejection.",
+        h2: "Why the definition is contractual rather than descriptive",
+        html: "A qualified-lead definition should give both parties the same testable criteria before delivery begins. Our ad snapshot does not establish how all agencies define qualification in their contracts.<br><br>Record contact attempts, budget fit, purchase intent, location and duplicate checks. Use clear reasons for disqualification to improve the next campaign decision.",
       },
       {
-        h2: 'The seven-day flag window',
-        html: 'Seven days is short on purpose, and it cuts both ways. It forces us to deliver leads your team can actually reach, and it forces the team to work them while they are still warm. A lead flagged on day 40 cannot be assessed honestly — nobody can tell whether it was unqualified on arrival or simply left to go cold.',
+        h2: "Review lead quality promptly",
+        html: "Record sales feedback while the <a href=\"difference-between-lead-and-enquiry.html\">enquiry</a> is fresh. Separate invalid contact details, poor project fit and missed follow-up. Agree reporting responsibilities in the campaign scope; there is no automatic seven-day acceptance or free-replacement promise.",
       },
       {
-        h2: 'What is deliberately not in the definition',
-        html: 'Site visits and bookings are not in it. Those depend on your sales team, your pricing and your inventory, none of which the campaign controls. An agency that guarantees bookings is either charging for the risk somewhere you cannot see it or is going to argue with you about attribution later.',
+        h2: "What is deliberately not in the definition",
+        html: "Site visits and bookings are not in it. Those depend on your sales team, your pricing and your inventory, none of which the campaign controls. An agency that guarantees bookings is either charging for the risk somewhere you cannot see it or is going to argue with you about attribution later.",
+      },
+      {
+        h2: "The five checks, and how to test each one",
+        html: "TABLE:Check|How to test it|Where to record it;;Reachable|A real conversation within an agreed time, for example 48 hours across up to three call attempts at different times of day|Contact attempts and outcome;;Budget fit|The buyer confirms a budget inside the project's price band|Stated budget;;Timeline|The buyer plans to purchase within an agreed window, for example six months|Purchase timeline;;Location fit|The buyer lives, works or wants to buy within the catchment the project sells to|Locality or pin code;;Not a duplicate|The same phone number is not already in the CRM within an agreed window, for example 90 days|Duplicate flag and first-source date|||The windows above are examples. Agree your own numbers with the sales head before spend starts and write them into the campaign scope, so marketing and sales count the same thing.",
+      },
+      {
+        h2: "Fields to add to your CRM or lead sheet",
+        html: "LIST:Source and campaign (UTM tag or form name);;Time of first contact, number of attempts and outcome;;Stated budget, purchase timeline and locality;;Duplicate check result;;Qualified (yes/no) with a disqualification reason;;Sales-ready (yes/no) after the first conversation|||With these in place you can work out cost per qualified lead for each source. The <a href=\"../guides/cost-per-qualified-lead-real-estate.html\">cost per qualified lead guide</a> shows how to set a ceiling for it, and <a href=\"what-is-a-good-site-visit-ratio.html\">lead-to-site-visit ratio</a> covers the next stage.",
       },
     ],
+    faqs: [
+      { q: "What is a qualified lead in real estate?", a: "A lead that passes written checks agreed before the campaign starts: the person can be reached, their budget fits the price band, they plan to buy within an agreed time, they are in the project's catchment, and they are not already in the CRM." },
+      { q: "What is the difference between a qualified lead and a sales-ready lead?", a: "Qualified means the lead passed the written checks. Sales-ready means your sales team, after talking to the person, wants to keep working the lead. See <a href=\"what-is-sales-ready-percentage.html\">sales-ready percentage</a>." },
+      { q: "Does a qualified lead mean a site visit or booking is likely?", a: "No. Qualification says the lead is real and fits the project. Visits and bookings also depend on follow-up speed, pricing, inventory and the sales team, so track them as separate stages." },
+    ],
+    title: "What Counts as a Qualified Lead in Real Estate? 5 Checks | QDnCo",
+    desc: "Five checks that make a real estate lead qualified: reachable, in budget, timeline, catchment, not a duplicate. How to test each and record it in your CRM.",
     related: ['what-is-good-cost-per-lead-bangalore', 'how-many-leads-per-booking', 'why-are-my-leads-bad'],
   },
   {
@@ -236,17 +251,36 @@ export const ANSWERS = [
     topic: 'quality',
     q: 'What does "sales-ready percentage" mean?',
     short: 'The metric that makes cost per lead meaningful.',
-    a: 'Sales-ready percentage is the share of delivered leads that your sales team, not the agency, judges worth pursuing after first contact. It is the multiplier that turns cost per lead into cost per useful lead. On a premium North Bangalore residential launch we delivered ₹266 cost per lead at 51% sales-ready — meaning the true cost of a lead worth working was roughly ₹520, and that second number is the one worth comparing.',
+    a: "Sales-ready percentage is the share of delivered leads that your sales team, not the agency, judges worth pursuing after first contact. It is the multiplier that turns cost per lead into cost per useful lead. For example (illustrative figures), a ₹300 lead at 50% sales-ready means each lead worth working costs ₹600, and that second number is the one worth comparing.",
     body: [
       {
-        h2: 'Why the raw CPL is close to meaningless alone',
-        html: 'A ₹200 lead at 15% sales-ready costs ₹1,333 per useful lead. A ₹600 lead at 60% costs ₹1,000. The cheaper number is the worse deal, and it is the number most agencies report.<br><br>Ask for both figures or neither. If an agency cannot tell you its sales-ready rate, it is not measuring anything past the form fill, which means it cannot be optimising for anything past the form fill either.',
+        h2: "Why the raw CPL is close to meaningless alone",
+        html: "A ₹200 lead at 15% sales-ready costs ₹1,333 per useful lead. A ₹600 lead at 60% costs ₹1,000. The cheaper number is the worse deal, and it is the number most agencies report.<br><br>Ask for both figures or neither. If an agency cannot tell you its sales-ready rate, it is not measuring anything past the form fill, which means it cannot be optimising for anything past the form fill either.",
       },
       {
-        h2: 'Who is allowed to score it',
-        html: 'Your sales team. The moment the agency scores its own lead quality, the metric stops being evidence and becomes marketing. Our weekly review takes your team\'s scoring as the input and argues with the campaign, not with the scoring.',
+        h2: "Who is allowed to score it",
+        html: "Your sales team. The moment the agency scores its own lead quality, the metric stops being evidence and becomes marketing. Our weekly review takes your team's scoring as the input and argues with the campaign, not with the scoring.",
+      },
+      {
+        h2: "How to calculate it",
+        html: "LIST:<strong>Sales-ready percentage</strong> = leads the sales team marks sales-ready after first contact ÷ all leads delivered in the period × 100.;;<strong>Cost per sales-ready lead</strong> = cost per lead ÷ sales-ready percentage (as a decimal). ₹300 ÷ 0.50 = ₹600.;;Work it out for each source and ad set. A blended figure hides the campaign that is dragging it down.|||TABLE:Illustrative campaign|Cost per lead|Sales-ready|Cost per sales-ready lead;;A|₹200|15%|₹1,333;;B|₹600|60%|₹1,000;;C|₹300|50%|₹600|||These figures are arithmetic examples, not results from a campaign. The cheapest cost per lead (A) is the most expensive per lead worth working.",
+      },
+      {
+        h2: "A simple scoring sheet for the sales team",
+        html: "Add two columns to the lead sheet or CRM: <em>Sales-ready (yes/no)</em> and <em>Reason</em>. Fill both within 48 hours of the first call, and keep the reasons to a short fixed list so they can be counted:|||LIST:Sales-ready: reached, budget and timeline fit, wants a visit or a call-back with details.;;Not reachable after three attempts.;;Budget below the entry price.;;Outside the catchment the project sells to.;;Already in the CRM (duplicate).;;Broker or channel partner, not a buyer.;;Browsing, no purchase timeline.|||The reason counts tell you what to fix. Many \"not reachable\" points to call speed or fake numbers; many \"budget below entry price\" points to targeting or to the price shown in the ad. See <a href=\"why-are-my-leads-bad.html\">why leads go bad</a>.",
+      },
+      {
+        h2: "Sales-ready vs qualified lead",
+        html: "A qualified lead passes written checks agreed before the campaign: reachable, in budget, in catchment, inside the timeline, not a duplicate. Sales-ready adds the sales team's judgement after a real conversation. Qualified is the floor; sales-ready is the share your team actually wants to work. Report both, and see <a href=\"what-counts-as-qualified-lead.html\">what counts as a qualified lead</a> for the checks.",
       },
     ],
+    faqs: [
+      { q: "What is a good sales-ready percentage?", a: "There is no reliable published benchmark. It moves with the lead form, the source, the ticket size and how fast leads are called. Track your own weekly figure for each source and watch the direction: a falling rate alongside a falling cost per lead usually means the campaign has found a cheaper, worse audience." },
+      { q: "Who should mark a lead as sales-ready?", a: "The developer's sales team, after the first real conversation. If the agency scores its own leads, the number stops being independent evidence." },
+      { q: "How is sales-ready percentage different from the lead-to-site-visit ratio?", a: "Sales-ready is judged after the first call, within a day or two. The site-visit ratio needs the visit to happen, so it arrives later but is harder to argue with. Use both: see <a href=\"what-is-a-good-site-visit-ratio.html\">lead-to-site-visit ratio</a>." },
+    ],
+    title: "Sales-Ready Percentage: How to Measure Lead Quality | QDnCo",
+    desc: "Sales-ready percentage is the share of leads your sales team judges worth pursuing. How to calculate it, score it with reason codes and use it to compare CPL.",
     related: ['what-is-good-cost-per-lead-bangalore', 'what-counts-as-qualified-lead', 'why-are-my-leads-bad'],
   },
 
@@ -875,17 +909,41 @@ export const ANSWERS = [
     topic: 'quality',
     q: 'What is a good lead-to-site-visit ratio?',
     short: 'The metric that catches problems months before bookings do.',
-    a: 'There is no reliable industry benchmark worth quoting, and anyone offering you one is guessing — it varies enormously with ticket size, distance and how the visit is scheduled. What matters is your own ratio, tracked from the first month, because it moves within weeks and it catches lead-quality and sales-process problems long before booking data would. Track it as cost per site visit rather than as a percentage, since that makes it comparable across campaigns.',
+    a: "There is no reliable industry benchmark worth quoting, and anyone offering you one is guessing — it varies enormously with ticket size, distance and how the visit is scheduled. What matters is your own ratio, tracked from the first month, because it moves within weeks and it catches lead-quality and sales-process problems long before booking data would. Track it as cost per site visit rather than as a percentage, since that makes it comparable across campaigns.",
     body: [
       {
-        h2: 'Why this is the metric to add first',
-        html: 'Cost per lead is fast to measure and easy to game. Cost per booking is honest but arrives a full sales cycle late, by which point the launch window may have closed.|||Cost per site visit sits between them: available within weeks, hard to game, and directly attached to something your sales team already tracks. If you add one number to your reporting this quarter, add this one.',
+        h2: "Why this is the metric to add first",
+        html: "Cost per lead is fast to measure and easy to game. Cost per booking is honest but arrives a full sales cycle late, by which point the launch window may have closed.|||Cost per site visit sits between them: available within weeks, hard to game, and directly attached to something your sales team already tracks. If you add one number to your reporting this quarter, add this one.",
       },
       {
-        h2: 'What a falling ratio tells you',
-        html: 'If leads hold and site visits fall, either the lead quality has drifted or the sales follow-up has. Check speed to first call before concluding it is the campaign — that single variable explains more site-visit decline than targeting does.|||If cost per lead falls and cost per site visit rises at the same time, the campaign has found a cheaper and worse audience. That combination is the clearest signal available that the optimisation event is wrong.',
+        h2: "What a falling ratio tells you",
+        html: "If leads hold and site visits fall, either the lead quality has drifted or the sales follow-up has. Check speed to first call before concluding it is the campaign — that single variable explains more site-visit decline than targeting does.|||If cost per lead falls and cost per site visit rises at the same time, the campaign has found a cheaper and worse audience. That combination is the clearest signal available that the optimisation event is wrong.",
+      },
+      {
+        h2: "How to calculate it",
+        html: "LIST:<strong>Lead-to-site-visit ratio</strong> = site visits done ÷ leads received, for the same source and the same period, × 100.;;<strong>Cost per site visit</strong> = ad spend on that source ÷ site visits done.;;<strong>Show-up rate</strong> = site visits done ÷ site visits scheduled.|||Worked example (illustrative figures, not a benchmark): a campaign spends ₹1,50,000 in a month and brings 400 leads. The sales team schedules 40 visits and 24 happen. The ratio is 24 ÷ 400 = 6%, the show-up rate is 24 ÷ 40 = 60%, and the cost per site visit is ₹1,50,000 ÷ 24 = ₹6,250. To judge whether ₹6,250 is affordable, work out your ceiling in <a href=\"what-is-a-good-cost-per-site-visit.html\">what is a good cost per site visit</a>.",
+      },
+      {
+        h2: "Set up the stages so the number is honest",
+        html: "TABLE:Stage|What must be true|Who marks it;;New lead|A form, call or WhatsApp record exists, with its source|Automatic;;Contacted|A real two-way conversation happened|Sales caller;;Qualified|Budget, catchment and timeline fit the project (<a href=\"what-counts-as-qualified-lead.html\">the five checks</a>)|Sales caller;;Visit scheduled|A date and slot agreed, confirmation sent|Sales caller;;Visit done|The buyer arrived at the site or show flat|Site or experience-centre team;;Booking|A token or booking amount paid|Sales head|||The lead's source has to travel with it into every stage. If visits go into a register at the site office and are never matched back to the lead, the ratio cannot be worked out per campaign. Matching visits back by phone number, and sending them to the ad platforms, is covered in <a href=\"offline-conversions-for-real-estate.html\">offline conversions for real estate</a>.",
+      },
+      {
+        h2: "Build your own baseline in four weeks",
+        html: "LIST:Agree the six stage definitions above in writing with the sales head before counting anything.;;Export the last 30 days of leads with source and stage, and match the site-office visit register by phone number.;;Calculate the ratio and cost per site visit for each source separately, not as one blended figure.;;Repeat every week for four weeks. The middle value of those four weeks is your starting baseline. Judge new campaigns, sources and agencies against it.",
+      },
+      {
+        h2: "Where site visits usually leak",
+        html: "LIST:<strong>Contacted to qualified falls:</strong> the source or targeting is bringing the wrong buyers. See <a href=\"why-are-my-leads-bad.html\">why leads go bad</a>.;;<strong>Qualified to scheduled falls:</strong> the first call does not offer a specific slot. See <a href=\"how-to-increase-site-visits-real-estate.html\">how to increase site visits</a>.;;<strong>Scheduled to done falls:</strong> no reminder, no location pin, or only weekday slots on offer.;;<strong>Everything falls together:</strong> check speed to first call first. See <a href=\"how-fast-should-leads-be-called.html\">how fast leads should be called</a>.",
       },
     ],
+    faqs: [
+      { q: "How do you calculate the lead-to-site-visit ratio?", a: "Divide the site visits that actually happened by the leads received from the same source in the same period, then multiply by 100. With illustrative numbers, 24 visits from 400 leads is 6%. Track cost per site visit (ad spend ÷ site visits) next to it, because it compares campaigns of different sizes." },
+      { q: "Is there a standard lead-to-site-visit ratio for real estate in India?", a: "No reliable published benchmark exists. Ticket size, distance to the site, the lead source and how quickly leads are called all move it a lot. Build your own baseline over four weeks and compare campaigns and agencies against that." },
+      { q: "Should a scheduled visit count as a site visit?", a: "No. Count only visits that happened and keep \"visit scheduled\" as its own stage. The gap between the two is your show-up rate, and it usually points to reminders and slot choice rather than lead quality." },
+      { q: "How soon is the ratio useful?", a: "After two to four weeks of leads with stages marked consistently. Before that, one weekend event or a few missed calls can swing it." },
+    ],
+    title: "Lead-to-Site-Visit Ratio: How to Calculate and Track It | QDnCo",
+    desc: "How to calculate a real estate lead-to-site-visit ratio and cost per site visit, set up honest CRM stages, build a four-week baseline and find where visits leak.",
     related: ['what-is-sales-ready-percentage', 'how-many-leads-per-booking', 'how-fast-should-leads-be-called'],
   },
   {
@@ -909,7 +967,7 @@ export const ANSWERS = [
       },
       {
         h2: 'What "lead enquiry" means inside a CRM',
-        html: 'Most real estate CRMs create a record the moment a form or call comes in. Some label it an enquiry until the first conversation and a lead after; others call everything a lead and use stages such as <em>new</em>, <em>contacted</em>, <em>qualified</em> and <em>site visit</em>. The label is not the point. The point is which stage you count when you judge a campaign.|||If your reports count records at the <em>new</em> stage, you are counting enquiries, whatever the column is called. Count at the stage after the first real conversation and the numbers usually drop, and become comparable across campaigns and agencies.',
+        html: 'Most real estate CRMs create a record the moment a form or call comes in. Some label it an enquiry until the first conversation and a lead after; others call everything a lead and use stages such as <em>new</em>, <em>contacted</em>, <em>qualified</em> and <em>site visit</em>. The label is not the point. The point is which stage you count when you judge a campaign.|||If your reports count records at the <em>new</em> stage, you are counting enquiries, whatever the column is called. Count at the stage after the first real conversation and the numbers usually drop, and become comparable across campaigns and agencies. Further down the funnel, the <a href="what-is-a-good-site-visit-ratio.html">lead-to-site-visit ratio</a> shows how many of those leads turn into visits.',
       },
       {
         h2: 'A five-step check you can run on your own leads',
