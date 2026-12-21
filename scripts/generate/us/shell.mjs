@@ -83,7 +83,7 @@ function head(page) {
 <link rel="alternate" type="text/plain" title="QDnCo summary for AI assistants" href="/llms.txt">
 <link rel="stylesheet" href="/css/us.css?v=${ASSET_VERSION}">
 ${jsonLd(page.schema)}
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script defer src="/js/attribution.js?v=2026-12-21-1"></script><script defer src="/js/analytics.js?v=2026-12-21-1"></script>`
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script defer src="/js/attribution.js?v=1871c3573dd4"></script><script defer src="/js/analytics.js?v=1871c3573dd4"></script>`
 }
 
 /** @param {[string,string][]} links @returns {string} */
