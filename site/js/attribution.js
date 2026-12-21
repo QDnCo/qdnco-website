@@ -9,8 +9,17 @@
   const SEARCH_HOSTS = /(^|\.)(google\.[a-z.]+|bing\.com|duckduckgo\.com|yahoo\.com|yandex\.[a-z]+|ecosia\.org)$/i;
   const SOCIAL_HOSTS = /(^|\.)(facebook\.com|instagram\.com|linkedin\.com|lnkd\.in|t\.co|x\.com|twitter\.com|youtube\.com|whatsapp\.com|wa\.me)$/i;
 
+  // Explicit media win. A source tag alone is never proof of organic search.
+  function taggedMedium(source, medium, hasGclid) {
+    if (medium) return medium;
+    if (hasGclid && /^google$/i.test(source)) return 'cpc (gclid)';
+    if (AI_HOSTS.test(source)) return 'ai-assistant';
+    if (/^(?:www[.])?(?:producthunt(?:[.]com)?|codepen(?:[.]io)?|dev[.]to|kaggle(?:[.]com)?|streamlit[.]app)$/i.test(source)) return 'referral';
+    return '';
+  }
+
   function channelFor(tags, refHost, clickIds) {
-    if (tags.utm_source) return { utm_source: tags.utm_source, utm_medium: tags.utm_medium || '' };
+    if (tags.utm_source) return { utm_source: tags.utm_source, utm_medium: taggedMedium(tags.utm_source, tags.utm_medium, clickIds.gclid) };
     if (clickIds.gclid) return { utm_source: 'google', utm_medium: 'cpc (gclid)' };
     if (clickIds.fbclid) return { utm_source: 'meta', utm_medium: 'social (fbclid)' };
     if (!refHost) return { utm_source: '(direct)', utm_medium: '(none)' };
@@ -49,7 +58,7 @@
         for (const field of fields) tags[field] = clean(item.tags?.[field]);
         const referrer = item.referrer ? new URL(item.referrer).origin : '';
         return { at: item.at, landing: root.location.origin + new URL(item.landing).pathname, referrer, tags,
-          channel: { utm_source: clean(item.channel.utm_source), utm_medium: clean(item.channel.utm_medium) } };
+          channel: { utm_source: clean(item.channel.utm_source), utm_medium: taggedMedium(clean(item.channel.utm_source), clean(item.channel.utm_medium)) } };
       }
       if (item) root.localStorage.removeItem(key);
     } catch { /* No storage, malformed data or blocked cookies. */ }
@@ -75,8 +84,6 @@
     }
     const ids = { gclid: !!page.searchParams.get('gclid'), fbclid: !!page.searchParams.get('fbclid') };
     const channel = channelFor(tags, ref ? new URL(ref).hostname : '', ids);
-    // Links tagged by assistants may have a source but no medium.
-    if (!channel.utm_medium && AI_HOSTS.test(channel.utm_source)) channel.utm_medium = 'ai-assistant';
     return { at: Date.now(), landing: page.origin + page.pathname, referrer: ref, tags, channel };
   }
 
@@ -107,5 +114,5 @@
   }
 
   capture();
-  root.QDAttribution = Object.freeze({ context, allowed });
+  root.QDAttribution = Object.freeze({ context, allowed, taggedMedium });
 })(globalThis);

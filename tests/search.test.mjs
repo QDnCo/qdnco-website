@@ -168,3 +168,23 @@ test('legacy rendering preserves India scope and explicit exclusions', () => {
     if (files[key]) assert.match(files[key], /noindex, follow/)
   }
 })
+
+test('source-only placements keep their medium through to the form, including cached visits', () => {
+  const visit = journey()
+  const { data, memory } = visit('/tools/real-estate-lead-source-comparison.html?ref=producthunt&utm_source=producthunt')
+  assert.equal(data.first_medium, 'referral')
+  for (const [key, raw] of memory) {
+    const record = JSON.parse(raw)
+    record.channel.utm_medium = ''
+    memory.set(key, JSON.stringify(record))
+  }
+  const lead = visit('/#contact').data
+  assert.equal(lead.first_medium, 'referral')
+  assert.equal(lead.last_medium, 'referral')
+  assert.equal(lead.first_landing, '/tools/real-estate-lead-source-comparison.html')
+  assert.equal(lead.first_source, 'producthunt')
+  assert.equal(journey()('/?utm_source=producthunt&utm_medium=paid').data.first_medium, 'paid')
+  assert.equal(journey()('/?utm_source=google&gclid=secret').data.first_medium, 'cpc (gclid)')
+  assert.equal(journey()('/?utm_source=google').data.first_medium, '')
+  assert.equal(journey()('/?utm_source=producthunt.example').data.first_medium, '')
+})
