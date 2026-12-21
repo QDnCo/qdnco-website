@@ -135,6 +135,10 @@
       const tag = params.get('utm_' + f);
       if (tag && /^[\w .+-]{1,150}$/.test(tag)) data['campaign_' + (f === 'campaign' ? 'name' : f)] = tag;
     }
+    if (data.campaign_source && !params.has('utm_medium')) {
+      const medium = window.QDAttribution?.taggedMedium?.(data.campaign_source, '', !!params.get('gclid'));
+      if (medium === 'referral') data.campaign_medium = medium;
+    }
     return data;
   }
 
