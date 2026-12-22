@@ -1,0 +1,5 @@
+Campaign,Enquiry week,Visit window days,Spend INR,Unique enquiries,Qualified buyers,First visits,INR per enquiry,INR per qualified buyer,INR per visit,Bookings after follow-up,INR per booking
+Example A,1-7 Dec,14,60000,200,40,8,300,1500,7500,2,30000
+Example B,1-7 Dec,14,60000,100,40,16,600,1500,3750,1,60000
+Your campaign A,,,,,,,,,,,
+Your campaign B,,,,,,,,,,,
