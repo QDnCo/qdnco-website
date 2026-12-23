@@ -59,8 +59,8 @@ try {
     '/guides/how-much-should-a-developer-spend.html': '₹4,50,000',
   }
   const paths = [
-    ...Object.keys(worksheets),
     '/',
+    ...Object.keys(worksheets),
     '/dubai/',
     '/pricing/',
     '/about/',
