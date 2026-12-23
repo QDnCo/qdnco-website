@@ -7,6 +7,13 @@ Website source and landing-page tooling for [qdnco.com](https://qdnco.com).
 - [Compare two real estate lead sources](https://qdnco.com/tools/real-estate-lead-source-comparison.html) by cost per enquiry, qualified buyer and completed site visit. Use the same reporting period for both sources. Calculations run in your browser.
 - [Explore the India and UAE property advertising data](https://qdnco.com/data/india-dubai-buyer-acquisition-report.html) and download the September 2026 Meta Ad Library snapshots. To reproduce the payment-plan counts, filter each CSV to `relevant = 1`, then count rows with `payment_plan = 1`. These flags describe ad wording and do not measure sales.
 
+### Reproduce the campaign examples
+
+- **Bangalore supplier quotes.** In the [exclusive lead comparison](https://qdnco.com/guides/exclusive-real-estate-leads-bangalore.html), both sources spend ₹1,05,000. Divide spend by seven and ten completed first visits respectively. The two visit costs are ₹15,000 and ₹10,500. Check the input rows in `site/downloads/exclusive-lead-quote-check.csv`.
+- **Dubai consultations.** In the [India campaign budget worksheet](https://qdnco.com/dubai/dubai-property-lead-generation-india-cost/), multiply qualification, booking and attendance rates as fractions. Divide the target by that product and round up. At 40%, 50% and 60%, 24 consultations need 200 enquiries. The three scenarios are in `site/downloads/dubai-india-consultation-budget.csv`.
+
+Both examples use hypothetical inputs. To check the separate currency observation in the Dubai guide, filter the India ads CSV to rows where `relevant`, `price_inr` and `price_aed` all equal 1. The intersection is 12 rows out of 521 relevant ads.
+
 ## Local development
 
 Use Node.js 22.12+ and npm.
