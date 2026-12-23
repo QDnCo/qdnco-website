@@ -199,7 +199,10 @@ try {
             .querySelector('img[alt="Adarsh Jee Pandey"]')
             .scrollIntoView(),
         )
-        await new Promise((r) => setTimeout(r, 260))
+        await page.waitForFunction(() => {
+          const image = document.querySelector('img[alt="Adarsh Jee Pandey"]')
+          return image.complete && image.naturalWidth > 0
+        }, {timeout: 8000})
         const portrait = await page.evaluate(
           () =>
             document.querySelector('img[alt="Adarsh Jee Pandey"]').currentSrc,
