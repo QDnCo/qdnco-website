@@ -53,8 +53,14 @@ try {
       '--no-first-run',
     ],
   })
+  const worksheets = {
+    '/answers/what-is-cpl-in-real-estate.html': '₹2,000',
+    '/answers/what-is-a-good-site-visit-ratio.html': '₹6,250',
+    '/guides/how-much-should-a-developer-spend.html': '₹4,50,000',
+  }
   const paths = [
     '/',
+    ...Object.keys(worksheets),
     '/dubai/',
     '/pricing/',
     '/about/',
@@ -108,6 +114,30 @@ try {
       await new Promise((r) =>
         setTimeout(r, ['/', '/dubai/'].includes(p) ? 800 : 140),
       )
+      if (worksheets[p]) {
+        const ok = await page.evaluate(expected => {
+          const form = document.querySelector('[data-worksheet]')
+          const result = form.querySelector('output')
+          const link = form.querySelector('a')
+          const inputs = form.querySelectorAll('input')
+          if (form.hidden || !result.textContent.includes(expected) ||
+              !decodeURIComponent(link.href).includes(expected.slice(1).replaceAll(',', ''))) return false
+          const set = (i, value) => {
+            inputs[i].value = value
+            inputs[i].dispatchEvent(new Event('input', {bubbles:true}))
+          }
+          set(1, '')
+          if (!link.hidden || link.hasAttribute('href')) return false
+          set(1, 125)
+          if (form.dataset.worksheet === 'budget') return result.textContent.includes('₹5,37,500')
+          set(3, 126)
+          if (!link.hidden) return false
+          set(3, 0)
+          set(2, 0)
+          return result.textContent.includes('N/A') && !link.hidden && !/Infinity|NaN/.test(link.href)
+        }, worksheets[p])
+        assert.ok(ok, p)
+      }
       const info = await page.evaluate(() => ({
         h: document.querySelectorAll('h1').length,
         w: document.documentElement.scrollWidth,
@@ -169,7 +199,10 @@ try {
             .querySelector('img[alt="Adarsh Jee Pandey"]')
             .scrollIntoView(),
         )
-        await new Promise((r) => setTimeout(r, 260))
+        await page.waitForFunction(() => {
+          const image = document.querySelector('img[alt="Adarsh Jee Pandey"]')
+          return image.complete && image.naturalWidth > 0
+        }, {timeout: 8000})
         const portrait = await page.evaluate(
           () =>
             document.querySelector('img[alt="Adarsh Jee Pandey"]').currentSrc,
