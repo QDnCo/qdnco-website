@@ -1,0 +1,5 @@
+Source,Spend INR,Price per billed record INR,Billed records,New contacts,Qualified buyers,Completed first visits,Cost per qualified buyer INR,Cost per visit INR
+Shared example,105000,350,300,225,30,7,3500,15000
+Exclusive example,105000,750,140,126,28,10,3750,10500
+Your current source,,,,,,,,
+Your alternative source,,,,,,,,
