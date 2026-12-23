@@ -1,0 +1,5 @@
+Scenario,Attended calls target,Qualification percent,Booking percent of qualified,Attendance percent of booked,Required enquiries,Cost per enquiry AED,Media budget AED
+Base example,24,40,50,60,200,100,20000
+Higher lead cost,24,40,50,60,200,125,25000
+Lower attendance,24,40,50,40,300,100,30000
+Your project,,,,,,,
