@@ -764,9 +764,9 @@ const HERO_LIGHT_STATS = [
    nobody can rely on — so neither hero carries copy of its own. */
 const HERO_LIGHT_WORDS = ['Real Estate', 'Marketing Agency', 'In Bangalore'];
 const HERO_COPY = {
-  eyebrow: 'For property developers across India',
+  eyebrow: 'For Bangalore property developers',
   headline: HERO_LIGHT_WORDS.join(' '),
-  sub: 'Facebook, Instagram and Google ads for real estate developers, measured on the leads your sales team actually wants to call, not on form fills.',
+  sub: 'We run digital marketing for Bangalore real estate projects. See which campaigns bring qualified buyers to site visits, week by week.',
   primary: 'Get my free plan',
   secondary: 'See the work',
   secondaryHref: '#projects',
@@ -3871,7 +3871,8 @@ const SVC_DUBAI = false;
 const SVC_BRANCHES = [
   { name: 'Marketing', label: 'Generate leads', outcome: 'More enquiries from buyers who fit the project.', cta: 'Discuss your ad campaigns',
     links: [
-      { l: 'Real estate marketing agency in Bangalore', h: 'services/real-estate-marketing-agency-bangalore/' },
+      { l: 'Real estate digital marketing in India', h: 'services/' },
+      { l: 'Bangalore campaign fees and launch plan', h: 'services/real-estate-marketing-agency-bangalore/' },
       { l: 'Real estate lead generation', h: 'services/real-estate-lead-generation-agency/' },
       { l: 'Plotted development marketing', h: 'services/plotted-development-marketing-agency/' },
       { l: 'NRI real estate marketing', h: 'services/nri-real-estate-marketing-agency/' },
@@ -4169,7 +4170,7 @@ const FOOTER_NAV = [
   {
     h: 'Services',
     links: [
-      { l: 'Real estate marketing agency in Bangalore', h: 'services/real-estate-marketing-agency-bangalore/' },
+      { l: 'Bangalore campaign fees and launch plan', h: 'services/real-estate-marketing-agency-bangalore/' },
       { l: 'Real estate lead generation', h: 'services/real-estate-lead-generation-agency/' },
       { l: 'Plotted development marketing', h: 'services/plotted-development-marketing-agency/' },
       { l: 'NRI real estate marketing', h: 'services/nri-real-estate-marketing-agency/' },
@@ -4184,7 +4185,7 @@ const FOOTER_NAV = [
     h: 'The work',
     links: [
       { l: 'Services', h: '#services' },
-      { l: 'Service pages', h: 'services/' },
+      { l: 'Marketing across India', h: 'services/' },
       { l: 'Projects', h: '#projects' },
       { l: 'Ad creative', h: '#adreel' },
       { l: 'How we work together', h: '#roadmap' },
