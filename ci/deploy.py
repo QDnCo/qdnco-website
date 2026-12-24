@@ -292,6 +292,45 @@ def main(*, artifact='release', manifest='release-manifest.json', validator=None
             writer.promote(probe + '.tmp', probe, None, digest(payload))
             try:
                 url = 'https://qdnco.com/release-check-' + token + '.html?deploy=' + sha
+                import http.client
+                from urllib.parse import urlsplit
+                def compare_route(label, host, path):
+                    try:
+                        conn = http.client.HTTPSConnection(host, timeout=15)
+                        conn.request('GET', path, headers={'Cache-Control': 'no-cache'})
+                        res = conn.getresponse()
+                        data = res.read(2000000)
+                        print(f'{label}: status={res.status} type={res.getheader("Content-Type")} '
+                              f'cache={res.getheader("X-Hcdn-Cache-Status")} '
+                              f'probe_match={data == payload} homepage_match={digest(data) == actual.get("index.html")}',
+                              flush=True)
+                        conn.close()
+                    except OSError as error:
+                        print(f'{label}: {type(error).__name__}', flush=True)
+
+                probe_path = urlsplit(url).path
+                print('FTP root matches canonical path:', root == '/domains/qdnco.com/public_html', flush=True)
+                for host in ('qdnco.com', 'www.qdnco.com'):
+                    compare_route(host + ' homepage', host, '/')
+                    compare_route(host + ' exact file', host, probe_path)
+                print('Origin file still matches FTP:', digest(writer.get(probe, optional=False)) == digest(payload), flush=True)
+                import subprocess
+                import ipaddress
+                try:
+                    origin = ipaddress.ip_address(writer.ftp.sock.getpeername()[0])
+                    if origin.is_global and origin.version == 4:
+                        for route in ('/', probe_path):
+                            result = subprocess.run([
+                                'curl', '--silent', '--max-time', '15', '--noproxy', '*',
+                                '--resolve', f'qdnco.com:443:{origin}', '--write-out', '%{http_code}',
+                                'https://qdnco.com' + route], capture_output=True)
+                            body = result.stdout[:-3]
+                            print('FTP host HTTPS check', 'home' if route == '/' else 'probe',
+                                  'curl', result.returncode, 'status', result.stdout[-3:].decode('ascii', 'replace'),
+                                  'match', body == payload if route != '/' else digest(body) == actual['index.html'],
+                                  flush=True)
+                except OSError as exc:
+                    print('Origin check unavailable:', type(exc).__name__, flush=True)
                 verify_public(url, 'release probe', digest(payload), None,
                               lambda: writer.retry(lambda ftp: ftp.voidcmd('NOOP')))
                 print('Verified unique production file via HTTPS', flush=True)
