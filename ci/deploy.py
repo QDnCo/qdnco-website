@@ -53,6 +53,22 @@ def fetch_public(request, keepalive):
             time.sleep(wait)
 
 
+def verify_public(url, name, expected, previous, keepalive):
+    """Allow bounded propagation time only for the exact pre-deploy bytes."""
+    for attempt, wait in enumerate((5, 15, 30, 45, None)):
+        request = urllib.request.Request(url + f'&check={attempt}', headers={
+            'Cache-Control': 'no-cache', 'User-Agent': 'QDnCo-GitHub-Actions'})
+        observed = digest(fetch_public(request, keepalive))
+        if observed == expected:
+            return
+        if observed != previous or wait is None:
+            raise ValueError(f'Public HTTP verification failed: {name} '
+                             f'expected={expected} received={observed} previous={previous}')
+        print(f'{name} still serves the previous release. Rechecking in {wait}s', flush=True)
+        keepalive()
+        time.sleep(wait)
+
+
 class Reader:
     """Read-only session that reconnects and repeats the read if Hostinger drops it."""
 
@@ -281,9 +297,8 @@ def main(*, artifact='release', manifest='release-manifest.json', validator=None
         for name in (public_paths or ['index.html', 'dubai/index.html']):
             public_name = name if scope else ('' if name == 'index.html' else 'dubai/')
             url = 'https://qdnco.com/' + (scope + '/' if scope else '') + public_name + '?deploy=' + sha
-            request = urllib.request.Request(url, headers={'Cache-Control': 'no-cache', 'User-Agent': 'QDnCo-GitHub-Actions'})
-            if digest(fetch_public(request, lambda: writer.retry(lambda ftp: ftp.voidcmd('NOOP')))) != desired[name]:
-                raise ValueError('Public HTTP verification failed: ' + name)
+            verify_public(url, name, desired[name], actual.get(name),
+                          lambda: writer.retry(lambda ftp: ftp.voidcmd('NOOP')))
         new_state = json.dumps({'commit': sha, 'files': desired}, indent=2).encode()
         writer.stage(state_path + '.tmp', new_state)
         writer.promote(state_path + '.tmp', state_path, digest(old_state) if old_state else None, digest(new_state))

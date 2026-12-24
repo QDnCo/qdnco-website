@@ -238,3 +238,26 @@ class WriterRecovery(unittest.TestCase):
         with patch.object(deploy, 'get', side_effect=[TimeoutError(), b'new']) as reader:
             self.assertEqual(self.writer.get(self.target, optional=False), b'new')
             reader.assert_called_with(self.fresh, self.target, optional=False)
+
+
+class PropagationTests(unittest.TestCase):
+    def check_responses(self, pages):
+        import deploy
+        from unittest.mock import Mock, patch
+        ping = Mock()
+        with patch.object(deploy, 'fetch_public', side_effect=pages) as read, patch.object(deploy.time, 'sleep'):
+            deploy.verify_public('https://example.org/?deploy=a', 'index.html',
+                                 deploy.digest(b'new'), deploy.digest(b'old'), ping)
+        self.assertEqual(read.call_count, len(pages))
+        self.assertEqual(ping.call_count, len(pages) - 1)
+
+    def test_prior_release_can_propagate(self):
+        self.check_responses([b'old', b'old', b'new'])
+
+    def test_persistent_old_release_still_fails(self):
+        with self.assertRaisesRegex(ValueError, 'verification failed'):
+            self.check_responses([b'old'] * 5)
+
+    def test_unknown_content_fails_immediately(self):
+        with self.assertRaisesRegex(ValueError, 'verification failed'):
+            self.check_responses([b'other', b'new'])
