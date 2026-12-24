@@ -8,6 +8,7 @@ from pathlib import Path, PurePosixPath
 import ssl
 import sys
 import time
+import urllib.error
 import urllib.request
 from build import digest, validate
 
@@ -63,7 +64,15 @@ def verify_public(url, name, expected, previous, keepalive):
     for attempt, wait in enumerate((*PROPAGATION_WAITS, None)):
         request = urllib.request.Request(url + f'&check={attempt}', headers={
             'Cache-Control': 'no-cache', 'User-Agent': 'QDnCo-GitHub-Actions'})
-        observed = digest(fetch_public(request, keepalive))
+        try:
+            observed = digest(fetch_public(request, keepalive))
+        except urllib.error.HTTPError as exc:
+            if name != 'release probe' or exc.code != 404 or wait is None:
+                raise
+            print(f'Probe not visible yet, retrying in {wait}s', flush=True)
+            keepalive()
+            time.sleep(wait)
+            continue
         if observed == expected:
             return
         if observed != previous or wait is None:
@@ -282,7 +291,7 @@ def main(*, artifact='release', manifest='release-manifest.json', validator=None
             writer.stage(probe + '.tmp', payload)
             writer.promote(probe + '.tmp', probe, None, digest(payload))
             try:
-                url = 'https://qdnco.com/release-check-' + token + '.html'
+                url = 'https://qdnco.com/release-check-' + token + '.html?deploy=' + sha
                 verify_public(url, 'release probe', digest(payload), None,
                               lambda: writer.retry(lambda ftp: ftp.voidcmd('NOOP')))
                 print('Verified unique production file via HTTPS', flush=True)
