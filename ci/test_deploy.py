@@ -255,8 +255,13 @@ class PropagationTests(unittest.TestCase):
         self.check_responses([b'old', b'old', b'new'])
 
     def test_persistent_old_release_still_fails(self):
+        from deploy import PROPAGATION_WAITS
+        self.assertLessEqual(sum(PROPAGATION_WAITS), 900)
         with self.assertRaisesRegex(ValueError, 'verification failed'):
-            self.check_responses([b'old'] * 5)
+            self.check_responses([b'old'] * (len(PROPAGATION_WAITS) + 1))
+
+    def test_slow_propagation(self):
+        self.check_responses([b'old'] * 15 + [b'new'])
 
     def test_unknown_content_fails_immediately(self):
         with self.assertRaisesRegex(ValueError, 'verification failed'):
