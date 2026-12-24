@@ -53,9 +53,14 @@ def fetch_public(request, keepalive):
             time.sleep(wait)
 
 
+# When the old version is still served, allow up to 15 minutes for propagation.
+# Keep the FTPS session alive between checks so a rollback is still possible.
+PROPAGATION_WAITS = (5, 15, 30, *([30] * 28), 10)
+
+
 def verify_public(url, name, expected, previous, keepalive):
     """Allow bounded propagation time only for the exact pre-deploy bytes."""
-    for attempt, wait in enumerate((5, 15, 30, 45, None)):
+    for attempt, wait in enumerate((*PROPAGATION_WAITS, None)):
         request = urllib.request.Request(url + f'&check={attempt}', headers={
             'Cache-Control': 'no-cache', 'User-Agent': 'QDnCo-GitHub-Actions'})
         observed = digest(fetch_public(request, keepalive))
