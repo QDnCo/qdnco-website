@@ -283,7 +283,7 @@ def main(*, artifact='release', manifest='release-manifest.json', validator=None
     try:
         if '--dry-run' in sys.argv:
             return
-        if not scope and 'index.html' in changes:
+        if not scope and 'index.html' in changes and isinstance(writer.ftp, ftplib.FTP_TLS):
             import secrets
             token = secrets.token_hex(12)
             probe = root + '/release-check-' + token + '.html'
