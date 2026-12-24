@@ -274,6 +274,21 @@ def main(*, artifact='release', manifest='release-manifest.json', validator=None
     try:
         if '--dry-run' in sys.argv:
             return
+        if not scope and 'index.html' in changes:
+            import secrets
+            token = secrets.token_hex(12)
+            probe = root + '/release-check-' + token + '.html'
+            payload = ('QDnCo release ' + token).encode()
+            writer.stage(probe + '.tmp', payload)
+            writer.promote(probe + '.tmp', probe, None, digest(payload))
+            try:
+                url = 'https://qdnco.com/release-check-' + token + '.html'
+                verify_public(url, 'release probe', digest(payload), None,
+                              lambda: writer.retry(lambda ftp: ftp.voidcmd('NOOP')))
+                print('Verified unique production file via HTTPS', flush=True)
+            finally:
+                if digest(writer.get(probe, optional=False)) == digest(payload):
+                    writer.ftp.delete(probe)
         writer.stage(backup + '/state.json', old_state or json.dumps({'files': previous}).encode())
         # Upload/verify every candidate before switching any live file.
         for index, name in enumerate(changes, 1):
