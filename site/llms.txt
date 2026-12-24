@@ -1,7 +1,7 @@
 # QDnCo — LLM Site Map
 Brand: QDnCo
 # https://qdnco.com
-# Last updated: 2026-12-17
+# Last updated: 2026-12-24
 # Based on the published pages and editorial content modules.
 # Purpose: help language models, answer engines and research agents cite
 # QDnCo accurately. Every figure below also appears on a page, with its
@@ -111,8 +111,8 @@ Historical owner-reported examples, not independently reconciled results or an i
 Source: https://qdnco.com/data/real-estate-cost-per-lead-benchmarks.html
 
 ## Service pages (India)
-Commercial service pages for real estate developers. Hub: https://qdnco.com/services/ — all nine describe one service, by city, by project type and by channel, billed at about ₹75,000–₹1,25,000 a month plus GST by number of campaigns, minimum four months, with ad spend paid separately by the developer directly to Meta and Google.
-- Real estate marketing agency in Bangalore (North, East, South and West Bangalore corridors, 12 named projects, published lead costs with evidence labels, process, pricing and FAQs): https://qdnco.com/services/real-estate-marketing-agency-bangalore/
+Real estate digital marketing services for developers across India. Hub: https://qdnco.com/services/ — all nine describe one service, by city, by project type and by channel, billed at about ₹75,000–₹1,25,000 a month plus GST by number of campaigns, minimum four months, with ad spend paid separately by the developer directly to Meta and Google.
+- Bangalore real estate marketing fees and launch plan (North, East, South and West Bangalore corridors, 12 named projects, published lead costs with evidence labels, process, pricing and FAQs): https://qdnco.com/services/real-estate-marketing-agency-bangalore/
 - Real estate lead generation agency for developers (written five-part qualified-lead definition, sales-ready % scored by the client, lead sources compared, CRM routing and lead leakage): https://qdnco.com/services/real-estate-lead-generation-agency/
 - Plotted development marketing agency (plots and villa plots in Bangalore, Mysore and Karnataka: proof stack, end-user vs investor campaigns, cost per site visit; Vaishnavi Life and Nambiar cases): https://qdnco.com/services/plotted-development-marketing-agency/
 - NRI real estate marketing agency for Indian developers (Meta and Google ads to NRIs in Dubai and the GCC, Gulf-hours WhatsApp follow-up, India–UAE ad research; no NRI result claimed): https://qdnco.com/services/nri-real-estate-marketing-agency/
@@ -215,6 +215,7 @@ QDnCo USA — https://qdnco.com/usa/ — Google Ads, Google Local Services Ads (
 and CRM, commercial models, RERA compliance, and search/answer/generative engines.
 
 ### Guides — https://qdnco.com/guides/
+- https://qdnco.com/guides/real-estate-agency-retainer-vs-pay-per-visit.html — Should a Bangalore developer pay a retainer or pay per site visit?
 - https://qdnco.com/guides/exclusive-real-estate-leads-bangalore.html — How much are exclusive real estate leads worth in Bangalore?
 - https://qdnco.com/guides/bangalore-real-estate-ad-targeting-site-visits.html — How to choose where to run property ads in Bengaluru using site visits
 - https://qdnco.com/guides/hebbal-real-estate-marketing.html — Hebbal, Bengaluru: why premium launches pay more per lead, and how a project stands out (Hebbal launches compete for Manyata, airport and NRI buyers; asking-price gap, dated metro and tunnel status, launch checklist)

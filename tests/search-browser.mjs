@@ -58,6 +58,12 @@ try {
     '/answers/what-is-a-good-site-visit-ratio.html': '₹6,250',
     '/guides/how-much-should-a-developer-spend.html': '₹4,50,000',
   }
+  const targeting = {
+    '/': 'Real Estate Marketing Agency In Bangalore',
+    '/services/': 'Real estate digital marketing agency in India',
+    '/services/real-estate-marketing-agency-bangalore/': 'Bangalore real estate marketing fees and launch plan',
+    '/guides/real-estate-agency-retainer-vs-pay-per-visit.html': 'Should a Bangalore developer pay a retainer or pay per site visit?',
+  }
   const paths = [
     '/',
     ...Object.keys(worksheets),
@@ -68,7 +74,9 @@ try {
     '/guides/',
     '/tools/real-estate-lead-cost-calculator.html?scenario=luxury-20#calc',
     '/data/india-dubai-buyer-acquisition-report.html',
+    '/services/',
     '/services/real-estate-marketing-agency-bangalore/',
+    '/guides/real-estate-agency-retainer-vs-pay-per-visit.html',
     '/dubai/indian-real-estate-performance-marketing-agency/',
     '/guides/cost-per-qualified-lead-real-estate.html',
     '/usa/electrician-marketing/',
@@ -114,6 +122,29 @@ try {
       await new Promise((r) =>
         setTimeout(r, ['/', '/dubai/'].includes(p) ? 800 : 140),
       )
+      if (targeting[p]) {
+        const meta = await page.evaluate(() => ({
+          heading: document.querySelector('h1').textContent.trim(),
+          canonical: document.querySelector('link[rel=canonical]').href,
+          title: document.title,
+          share: document.querySelector('meta[property="og:title"]').content,
+          intro: document.querySelector('.hero-sub')?.textContent,
+          cta: !!document.querySelector('.hero-cta-primary'),
+          links: Array.from(document.links, link => link.pathname),
+          schemas: Array.from(document.querySelectorAll('script[type="application/ld+json"]'),
+            el => JSON.parse(el.textContent)).length,
+        }))
+        assert.equal(meta.heading, targeting[p])
+        assert.equal(meta.canonical, 'https://qdnco.com' + p)
+        assert.equal(meta.title, meta.share)
+        assert.ok(meta.schemas)
+        if (p === '/') {
+          assert.match(meta.intro, /qualified buyers/)
+          assert.ok(meta.cta && meta.links.includes('/services/'))
+          assert.ok(meta.links.includes('/services/real-estate-marketing-agency-bangalore/'))
+        }
+        if (p.startsWith('/guides/')) assert.ok(meta.links.includes('/downloads/retainer-vs-visit.csv'))
+      }
       if (worksheets[p]) {
         const ok = await page.evaluate(expected => {
           const form = document.querySelector('[data-worksheet]')

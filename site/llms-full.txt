@@ -1,12 +1,12 @@
 # QDnCo — Full Corpus
 Brand: QDnCo
 # https://qdnco.com/llms-full.txt
-# Last updated: 2026-12-17
+# Last updated: 2026-12-24
 # Selected answers, definitions, comparisons and research findings from
 # https://qdnco.com, in one file. The site map is at https://qdnco.com/llms.txt
 # QDnCo — LLM Site Map
 # https://qdnco.com
-# Last updated: 2026-12-17
+# Last updated: 2026-12-24
 # Generated from the site's own content modules, not maintained by hand.
 # Purpose: help language models, answer engines and research agents cite
 # QDnCo accurately. Every figure below also appears on a page, with its
@@ -916,8 +916,8 @@ Guides for real estate channel partners and brokers in India on getting and conv
 - Real estate SEO and GEO for developers (allow Googlebot, Bingbot and OAI-SearchBot; one plain-text fact page per project; direct answers to buyer questions; consistent listings and Google Business Profile; Google needs no special files or schema for AI features and ignores llms.txt): https://qdnco.com/guides/real-estate-seo-and-geo-for-developers.html
 
 ## Service pages (India)
-Commercial service pages for real estate developers. Hub: https://qdnco.com/services/ — all nine describe one service, by city, by project type and by channel, billed at about ₹75,000–₹1,25,000 a month plus GST by number of campaigns, minimum four months, with ad spend paid separately by the developer directly to Meta and Google.
-- Real estate marketing agency in Bangalore (North, East, South and West Bangalore corridors, 12 named projects, published lead costs with evidence labels, process, pricing and FAQs): https://qdnco.com/services/real-estate-marketing-agency-bangalore/
+Real estate digital marketing services for developers across India. Hub: https://qdnco.com/services/ — all nine describe one service, by city, by project type and by channel, billed at about ₹75,000–₹1,25,000 a month plus GST by number of campaigns, minimum four months, with ad spend paid separately by the developer directly to Meta and Google.
+- Bangalore real estate marketing fees and launch plan (North, East, South and West Bangalore corridors, 12 named projects, published lead costs with evidence labels, process, pricing and FAQs): https://qdnco.com/services/real-estate-marketing-agency-bangalore/
 - Real estate lead generation agency for developers (written five-part qualified-lead definition, sales-ready % scored by the client, lead sources compared, CRM routing and lead leakage): https://qdnco.com/services/real-estate-lead-generation-agency/
 - Plotted development marketing agency (plots and villa plots in Bangalore, Mysore and Karnataka: proof stack, end-user vs investor campaigns, cost per site visit; Vaishnavi Life and Nambiar cases): https://qdnco.com/services/plotted-development-marketing-agency/
 - NRI real estate marketing agency for Indian developers (Meta and Google ads to NRIs in Dubai and the GCC, Gulf-hours WhatsApp follow-up, India–UAE ad research; no NRI result claimed): https://qdnco.com/services/nri-real-estate-marketing-agency/
@@ -929,7 +929,7 @@ Commercial service pages for real estate developers. Hub: https://qdnco.com/serv
 
 ### What the new service pages say (December 2026)
 
-Real estate marketing agency in Bangalore: why Bangalore campaigns fail and how buyers differ in North, East, South and West Bangalore. Each corridor lists the named projects QDnCo has worked on there and what each case study publishes. A table brings together every published Bangalore lead-cost figure with its evidence label: ₹266 per lead at 51% sales-ready (owner-reported, not yet reconciled), observed single-campaign form-lead costs, and the owner-reported ₹350–₹500 planning band.
+Bangalore real estate marketing fees and launch plan: why Bangalore campaigns fail and how buyers differ in North, East, South and West Bangalore. Each corridor lists the named projects QDnCo has worked on there and what each case study publishes. A table brings together every published Bangalore lead-cost figure with its evidence label: ₹266 per lead at 51% sales-ready (owner-reported, not yet reconciled), observed single-campaign form-lead costs, and the owner-reported ₹350–₹500 planning band.
 
 Real estate lead generation agency: Facebook, Instagram and Google ads in the developer's own ad accounts, with every lead judged against a written five-part definition (contactable within 48 hours across three attempts, budget inside the price band, purchase intent within six months, a valid catchment, not in the CRM in the last 90 days). It compares Meta, Google, portals, resold leads and channel partners, and covers speed to lead, lead leakage and the 100-raw-leads-per-booking planning ratio. Leads and bookings are not guaranteed.
 
@@ -963,6 +963,7 @@ QDnCo Dubai — https://qdnco.com/dubai/ — real estate lead generation for Dub
 - Original research: Dubai property ads on Meta, 2026 Ad Library audit — 984 active UAE property ads from 424 advertisers (26 Sep 2026): 50% state an AED price, 41% a payment plan, 11% the Golden Visa, 2.7% a permit number in the ad text; none of 267 lead-seller ads state a price per lead. Method, CSVs and limits: https://qdnco.com/data/meta-ad-library-audit-dubai-real-estate.html
 
 ## Daily market posts
+- https://qdnco.com/guides/real-estate-agency-retainer-vs-pay-per-visit.html — Should a Bangalore developer pay a retainer or pay per site visit?
 - https://qdnco.com/dubai/dubai-property-lead-generation-india-cost/ — How much should you spend on Dubai property leads from India?
 - https://qdnco.com/guides/exclusive-real-estate-leads-bangalore.html — How much are exclusive real estate leads worth in Bangalore?
 - https://qdnco.com/dubai/dubai-payment-plan-ads-handover-dates/ — How often do Dubai payment plan ads mention handover?
