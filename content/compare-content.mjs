@@ -98,6 +98,11 @@ export const COMPARISONS = [
     },
     body: [
       {
+        id: 'retainer-or-per-lead', h2: 'Is a monthly retainer better than paying per lead?',
+        html: `<p>A monthly retainer is better when leads already arrive and get wasted: slow calls, no site-visit follow-up, or no record of what happened to them. Paying per lead is better when your sales team works every lead and simply needs more of them, provided "qualified" is defined in writing.</p>
+<p>To decide in a minute, take last month's leads and count how many were called the same day. If a large share were not, more leads will not fix it. If nearly all were called and the team still has free hours, buy volume.</p>`,
+      },
+      {
         id: 'failure-modes', h2: 'Each model has a characteristic failure',
         html: 'They are opposites, and knowing which one you are exposed to matters more than the price.|||<strong>Per-lead fails towards volume.</strong> If the unit is not defined tightly, the cheapest way to deliver more units is to loosen the targeting. The invoice goes up, the sales team gets busier, and nothing books. This is the single most common bad experience developers report in this category, and it is a definitional failure rather than a dishonesty one.|||<strong>Retainer fails towards activity.</strong> A fixed fee for a broad scope rewards visible effort — reports, meetings, decks — over outcomes nobody is measuring. It fails slowly and politely, which is why it can run for two quarters before anyone calls it.',
       },
