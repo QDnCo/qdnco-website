@@ -30,7 +30,7 @@ def src(k): u, t = S[k]; return f'<a href="{u}" rel="noopener">{E(t)}</a>'
 CTA = '''  <div class="cta-band">
     <h2>{h}</h2>
     <p>A Phase 0 call is a questionnaire, not a pitch. Email qdnco01@gmail.com or WhatsApp +91 88611 79992.</p>
-    <a href="../#contact">Book a Phase 0 call &nearr;</a>
+    <a href="../#contact">Get my free plan &nearr;</a> <a href="https://wa.me/918861179992?text=Hi%20QDnCo%2C%20I%20would%20like%20a%20marketing%20plan%20for%20my%20project." target="_blank" rel="noopener">Chat on WhatsApp</a>
   </div>
 '''
 def related(items):
@@ -432,7 +432,7 @@ hrep('<div class="related"><h2>Related</h2><ul>\n',
 hrep('<li><a href="../indian-buyers/">Selling Dubai property to Indian buyers<small>The India corridor.</small></a></li>\n',
      '<li><a href="../indian-buyers/">Selling Dubai property to Indian buyers<small>The India corridor.</small></a></li>\n'
      '<li><a href="../off-plan-launch-marketing/">Off-plan launch marketing in Dubai<small>Pre-launch, launch and sustain windows.</small></a></li>\n')
-hrep('<a href="../../index.html#contact">Book a Phase 0 call &nearr;</a>', '<a href="../#contact">Book a Phase 0 call &nearr;</a>')
+hrep('<a href="../../index.html#contact">Get my free plan &nearr;</a> <a href="https://wa.me/918861179992?text=Hi%20QDnCo%2C%20I%20would%20like%20a%20marketing%20plan%20for%20my%20project." target="_blank" rel="noopener">Chat on WhatsApp</a>', '<a href="../#contact">Get my free plan &nearr;</a> <a href="https://wa.me/918861179992?text=Hi%20QDnCo%2C%20I%20would%20like%20a%20marketing%20plan%20for%20my%20project." target="_blank" rel="noopener">Chat on WhatsApp</a>')
 h = re.sub(r'<h2>The India → Dubai corridor</h2>.*?</ul>\n', '', h, flags=re.S)   # strip any earlier corridor block, then insert the current one
 hrep('<h2>What the work is built on</h2>', '''<h2>The India → Dubai corridor</h2>
 <p>Indian nationals are the largest foreign buyer group in Dubai property. Our work for that corridor:</p>

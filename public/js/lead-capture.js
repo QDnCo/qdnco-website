@@ -123,6 +123,20 @@
     return { ...lead, catchment: market + ' | Email: ' + String(lead.email).slice(0, 100) };
   }
 
+  /* The Sheet is what sends the email alert. If the first try fails while Vyostra succeeds, the visitor
+     sees "received" and nobody is told (this hid enquiries from 18 Nov to 2 Dec 2026), so try again.
+     The backend ignores a repeated request_id, so a retry cannot create a second row. */
+  async function sendToSheetWithRetry(fetcher, endpoint, lead, timeoutMs, delays) {
+    for (let attempt = 0; ; attempt++) {
+      try {
+        return await sendToSheet(fetcher, endpoint, lead, timeoutMs);
+      } catch (error) {
+        if (attempt >= delays.length) throw error;
+        await new Promise((resolve) => setTimeout(resolve, delays[attempt]));
+      }
+    }
+  }
+
   function sendToSheet(fetcher, endpoint, lead, timeoutMs) {
     const init = { headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(sheetLead(lead)) };
     return post(fetcher, endpoint, init, timeoutMs, (receipt) => {
@@ -161,7 +175,7 @@
     const fetcher = settings.fetch || root.fetch.bind(root);
     const timeoutMs = settings.timeoutMs || 25000;
     const vyostra = settings.vyostra === undefined ? VYOSTRA : settings.vyostra;
-    const sends = [sendToSheet(fetcher, endpoint, lead, timeoutMs)];
+    const sends = [sendToSheetWithRetry(fetcher, endpoint, lead, timeoutMs, settings.retryDelays || [2000, 6000])];
     if (vyostra) sends.push(sendToVyostra(fetcher, vyostra, lead, timeoutMs));
     // Report which destination took the lead (GA4 'lead_delivery'), so a broken sheet or CRM path is
     // visible in analytics even while the visitor sees "received" from the other one (2 Dec 2026).

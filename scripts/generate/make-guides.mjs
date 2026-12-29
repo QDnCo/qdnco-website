@@ -65,7 +65,7 @@ document.documentElement.dataset.theme=t}catch(e){}})();
 </script>
 <style>${CSS}${GUIDE_CSS}</style>
 <script type="application/ld+json">${JSON.stringify(jsonld)}</script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script defer src="/js/attribution.js?v=2026-12-17-1"></script><script defer src="/js/analytics.js?v=2026-12-17-1"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script><script defer src="/js/attribution.js?v=2026-12-17-1"></script><script defer src="/js/analytics.js?v=2026-12-17-1"></script><script defer src="/js/page-enquiry.js?v=2026-12-29-1"></script>
 </head>
 <body>
 <div class="wall" aria-hidden="true"><video id="wall" muted playsinline loop preload="none"></video><div class="wash"></div></div>
@@ -157,7 +157,7 @@ const renderGuide = (g) => {
   <div class="cta-band">
     <h2>${esc(g.ctaH || 'Want this run on your project?')}</h2>
     <p>${g.ctaP || 'Your first call and estimate are free. Buyer and competitor research begins in Month 1 of the engagement, before ad spend.'}</p>
-    <a href="../index.html#contact">Book a Phase 0 call &nearr;</a>
+    <a href="../index.html#contact">Get my free plan &nearr;</a> <a href="https://wa.me/918861179992?text=Hi%20QDnCo%2C%20I%20would%20like%20a%20marketing%20plan%20for%20my%20project." target="_blank" rel="noopener">Chat on WhatsApp</a>
   </div>`
 
   /* Article + FAQPage + BreadcrumbList in one graph, so the crawler reads one
@@ -254,7 +254,7 @@ const renderIndex = () => {
     `<div class="guide-grid">${cards}</div>` +
     `<div class="cta-band"><h2>Start with the market, not the media plan</h2>
       <p>Your first call and estimate are free. Research begins in Month 1 of the engagement.</p>
-      <a href="../index.html#contact">Book a Phase 0 call &nearr;</a></div>` +
+      <a href="../index.html#contact">Get my free plan &nearr;</a> <a href="https://wa.me/918861179992?text=Hi%20QDnCo%2C%20I%20would%20like%20a%20marketing%20plan%20for%20my%20project." target="_blank" rel="noopener">Chat on WhatsApp</a></div>` +
     tail()
 }
 

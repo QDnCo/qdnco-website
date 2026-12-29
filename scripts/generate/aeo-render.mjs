@@ -76,7 +76,7 @@ const ctaBand = (h, p, depth = '..') => `
   <div class="cta-band">
     <h2>${esc(h)}</h2>
     <p>${p}</p>
-    <a href="${depth}/index.html#contact">Book a Phase 0 call &nearr;</a>
+    <a href="${depth}/index.html#contact">Get my free plan &nearr;</a> <a href="https://wa.me/918861179992?text=Hi%20QDnCo%2C%20I%20would%20like%20a%20marketing%20plan%20for%20my%20project." target="_blank" rel="noopener">Chat on WhatsApp</a>
   </div>`
 
 const FILES = {}

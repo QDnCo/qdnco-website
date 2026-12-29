@@ -140,6 +140,7 @@ test('live form can confirm through CRM alone, retaining both delivery statuses'
   ctx.gtag = (...args) => events.push(args)
   const lead = { ...data, name: 'Test', request_id: 'sample-123' }
   const reply = await ctx.QDLeadCapture.send('sheet', lead, {
+    retryDelays: [1, 1],
     fetch: async (url, opts) => {
       if (url === 'sheet') throw new Error('unavailable')
       const record = JSON.parse(opts.body)
@@ -153,7 +154,7 @@ test('live form can confirm through CRM alone, retaining both delivery statuses'
     },
   })
   assert.equal(reply.via, 'vyostra')
-  await new Promise((resolve) => setImmediate(resolve))
+  await new Promise((resolve) => setTimeout(resolve, 50))
   assert.equal(events[0][2].crm, 'ok')
   assert.equal(events[0][2].sheet, 'failed')
 })
