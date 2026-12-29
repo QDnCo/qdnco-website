@@ -1,11 +1,12 @@
 // @ts-check
 /**
- * Pricing section (owner, 2 Dec 2026): no gate. Two boxes side by side, India (₹) or Dubai (AED) from data-market.
+ * Pricing section. Name and phone are asked before the forecast is shown (owner, 29 Dec 2026; it was
+ * open from 2 Dec, and enquiries from the calculator dropped). Our fee stays visible. Two boxes side by side, India (₹) or Dubai (AED) from data-market.
  *   Left:  "What your ad spend can deliver": Meta and Google monthly spend and the average price per unit in,
  *          4-month projection out (leads, qualified leads, site visits, bookings), from js/forecast/engine.js.
  *   Right: "What we charge to deliver it": the retainer from js/estimate/catalog.js (one source of truth for
  *          prices), the 4-month revenue pipeline and ROAS on ad spend (retainer excluded),
- *          and an optional "send me this forecast" capture (name + WhatsApp) that goes through QDLeadCapture.
+ *          which appears with the forecast. The phone step goes through QDLeadCapture.
  * Mounts on every <div data-qd-forecast data-market="india|dubai">.
  */
 (function () {
@@ -32,7 +33,7 @@
         'ROAS = revenue pipeline ÷ the ad spend you entered. Our fee is never counted.',
         'Example at ₹1 lakh a month: ₹82,000 after GST → Month 4 ≈ 149 leads → 90 qualified → 9 site visits. Bookings: 1 in 4 months, in Month 4. Month 4’s site visits book after the 4 months and are not counted.',
       ],
-      foot: 'Ad spend is paid by you directly to Meta and Google, never through us. Fees exclude 18% GST. No call needed to see these numbers.',
+      foot: 'Ad spend is paid by you directly to Meta and Google, never through us. Fees exclude 18% GST.',
     },
     dubai: {
       cur: 'AED ', tax: 'VAT', taxPct: '5%', feeTax: '+ VAT',
@@ -49,7 +50,7 @@
         'Month 1 is mostly setup: about two weeks for the market research report, governance, creatives and your approvals, access to your assets and the marketing-to-sales pipeline. Ads run for about the last two weeks, so Month 1 targets leads and meetings, not deals.',
         'ROAS = revenue pipeline ÷ the ad spend you entered. Our fee is never counted.',
       ],
-      foot: 'Ad spend is paid by you directly to Meta and Google, never through us. Fees exclude 5% VAT. No call needed to see these numbers.',
+      foot: 'Ad spend is paid by you directly to Meta and Google, never through us. Fees exclude 5% VAT.',
     },
   };
 
@@ -109,7 +110,7 @@
     const left = h('section', { class: 'qdf-card qdf-left', 'aria-labelledby': 'qdf-h1-' + n });
     left.append(h('p', { class: 'qdf-eyebrow', text: 'Step 1 · your ad spend' }),
       h('h3', { id: 'qdf-h1-' + n, text: 'What your ad spend can deliver' }),
-      h('p', { class: 'qdf-lede', text: 'Put in what you plan to spend on Meta and Google each month, and what a unit sells for. See the leads, qualified leads, ' + C.visit.toLowerCase() + ' and ' + C.book.toLowerCase() + ' it can produce over four months.' }));
+      h('p', { class: 'qdf-lede', text: 'Put in what you plan to spend on Meta and Google each month, and what a unit sells for. Then see the leads, qualified leads, ' + C.visit.toLowerCase() + ' and ' + C.book.toLowerCase() + ' it can produce over four months.' }));
     const fm = field('qdf-meta-' + n, 'Meta ads', 'Facebook + Instagram', C.cur, 'a month');
     const fg = field('qdf-google-' + n, 'Google ads', 'Search + YouTube', C.cur, 'a month');
     const fp = field('qdf-price-' + n, 'Average price per unit', C.price.hint, C.cur, 'per unit');
@@ -135,11 +136,13 @@
         .map((t) => h('li', { text: t }))),
       h('p', { text: 'Ads run for about the last two weeks. Month 1 targets leads and ' + C.visit.toLowerCase() + ', not ' + C.book.toLowerCase() + '. ' + C.book + ' follow ' + C.visit.toLowerCase() + ' by about a month.' })]);
     const det = h('details', { class: 'qdf-details' }, [h('summary', { text: 'Month by month' }), setup, table]);
-    left.append(h('div', { class: 'qdf-fields' }, [fm.wrap, fg.wrap, fp.wrap]), chips, warn, tiles, det,
+    const results = h('div', { class: 'qdf-results', tabindex: '-1' }, [tiles, det]);
+    const gate = h('div', { class: 'qdf-gate' });
+    left.append(h('div', { class: 'qdf-fields' }, [fm.wrap, fg.wrap, fp.wrap]), chips, warn, gate, results,
       h('details', { class: 'qdf-details qdf-how' }, [h('summary', { text: 'How we calculate this' }), h('ul', {}, C.how.map((t) => h('li', { text: t })))]),
       h('p', { class: 'qdf-foot', text: 'Planning projections, not guarantees.' }));
 
-    // ---------- right: retainer, revenue, optional capture
+    // ---------- right: retainer and revenue
     const right = h('section', { class: 'qdf-card qdf-right', 'aria-labelledby': 'qdf-h2-' + n });
     right.append(h('p', { class: 'qdf-eyebrow', text: 'Step 2 · our fee' }), h('h3', { id: 'qdf-h2-' + n, text: 'What we charge to deliver it' }));
     const base = h('div', { class: 'qdf-fee' }, [
@@ -151,13 +154,18 @@
     const sums = h('dl', { class: 'qdf-sums' });
     const rev = h('div', { class: 'qdf-rev', 'aria-live': 'polite' });
 
-    // optional capture: the forecast on WhatsApp (two fields; never required to see the numbers)
+    // phone step: name and number, then the forecast opens. Asked once per browser.
     const cap = h('form', { class: 'qdf-capture', novalidate: 'true' });
     const cName = /** @type {HTMLInputElement} */ (h('input', { name: 'name', placeholder: 'Your name', autocomplete: 'name', maxlength: '120', 'aria-label': 'Your name' }));
     const cPhone = /** @type {HTMLInputElement} */ (h('input', { name: 'phone', type: 'tel', inputmode: 'tel', placeholder: market === 'dubai' ? '+971 50 000 0000' : '+91 98xxx xxxxx', autocomplete: 'tel', maxlength: '30', 'aria-label': 'WhatsApp number' }));
-    const cBtn = h('button', { type: 'submit', class: 'qdf-cta', text: 'Send me this forecast on WhatsApp ↗' });
+    const cBtn = h('button', { type: 'submit', class: 'qdf-cta', text: 'Show my forecast' });
     const cMsg = h('p', { class: 'qdf-cap-msg', role: 'status' });
-    cap.append(h('p', { class: 'qdf-cap-k', text: 'Want this as a written forecast for your project?' }), h('div', { class: 'qdf-cap-row' }, [cName, cPhone]), cBtn, cMsg);
+    cap.append(h('p', { class: 'qdf-cap-k', text: 'Your forecast is ready. Where should we send a copy?' }), h('div', { class: 'qdf-cap-row' }, [cName, cPhone]), cBtn,
+      h('p', { class: 'qdf-foot', text: 'We will contact you about this forecast. We use your details only to respond to this enquiry.' }), cMsg);
+    gate.append(cap);
+    const OPEN_KEY = 'qd_forecast_open';
+    const setOpen = (open) => { cap.hidden = open; cap.style.display = open ? 'none' : ''; for (const el of [results, rev]) el.style.display = open ? '' : 'none'; };
+    const remembered = () => { try { return localStorage.getItem(OPEN_KEY) === '1'; } catch (_) { return false; } };
     let sent = false;
     cap.addEventListener('submit', async (e) => {
       e.preventDefault();
@@ -171,21 +179,25 @@
       const lead = Object.assign({ name, phone, project: 'Pricing calculator forecast', catchment: C.endpointMarket, budget: f.short(meta + google) + ' / month', estimate: summary, source: market + ':pricing-forecast' },
         LC ? LC.context(location.href, document.referrer) : {});
       lead.request_id = LC ? LC.requestId() : String(Date.now()); lead.submitted = new Date().toISOString();
-      cBtn.setAttribute('disabled', 'true'); cMsg.textContent = 'Sending…';
+      cBtn.setAttribute('disabled', 'true');
+      // The visitor has done their part, so the forecast opens now and the enquiry is sent behind it.
+      gate.append(cMsg); setOpen(true); results.focus({ preventScroll: true });
+      cMsg.textContent = 'Here is your forecast. Sending your copy request…';
       try {
         if (!LC || !endpoint) throw new Error('unavailable');
         await LC.send(endpoint, lead);
-        sent = true; cMsg.textContent = 'Received. We’ll send your written forecast on WhatsApp.';
+        sent = true; cMsg.textContent = 'Here is your forecast. We have your number and will send you a copy.';
+        try { localStorage.setItem(OPEN_KEY, '1'); } catch (_) { /* private mode: asked again next visit */ }
         if (G.gtag) G.gtag('event', 'generate_lead', { form_name: 'pricing_forecast', site_region: market });
       } catch (err) {
         cBtn.removeAttribute('disabled');
         const wa = 'https://wa.me/918861179992?text=' + encodeURIComponent('Hi QDnCo, please send my forecast: ' + summary + '. Name: ' + name);
-        cMsg.replaceChildren(document.createTextNode('We could not confirm receipt. '), h('a', { href: wa, target: '_blank', rel: 'noopener', text: 'Send it on WhatsApp instead' }), document.createTextNode('.'));
+        cMsg.replaceChildren(document.createTextNode('Here is your forecast. We could not confirm that your details reached us. '), h('a', { href: wa, target: '_blank', rel: 'noopener', text: 'Send it on WhatsApp instead' }), document.createTextNode('.'));
       }
     });
     const call = h('button', { type: 'button', class: 'qdf-cta qdf-cta-ghost', text: 'Or book a call ↗' });
     call.addEventListener('click', () => { window.dispatchEvent(new CustomEvent('qd-open-lead', { detail: { source: 'pricing-forecast', meta, google } })); });
-    right.append(base, inc, other, sums, rev, cap, call, h('p', { class: 'qdf-foot', text: C.foot }));
+    right.append(base, inc, other, sums, rev, call, h('p', { class: 'qdf-foot', text: C.foot }));
 
     host.replaceChildren(h('div', { class: 'qdf-grid' }, [left, right]));
 
@@ -238,6 +250,7 @@
         ]),
         h('p', { class: 'qdf-foot', text: 'Pipeline influenced, not booked sales. ROAS = pipeline ÷ ad spend; our retainer is not included.' }));
     }
+    setOpen(remembered());
     sync();
   }
 
