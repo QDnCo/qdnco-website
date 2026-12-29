@@ -4999,7 +4999,7 @@ function PricingCalculator({ market }) {
     'data-qd-estimate': "", 'data-market': market, 'data-source': market === 'dubai' ? 'dubai:pricing' : 'home:pricing' });
 }
 
-/* Pricing (owner, 2 Dec 2026): no name/phone gate. The ad-spend forecast and the retainer sit side by side
+/* Pricing: the phone step is inside js/forecast/widget.js (owner, 29 Dec 2026). The ad-spend forecast and the retainer sit side by side
    (js/forecast/widget.js); the call is optional and opens the same enquiry dialog. */
 function PricingForecast({ market } = {}) {
   const host = React.useRef(null);
@@ -5029,7 +5029,7 @@ function PricingSection() {
           , React.createElement('h2', { className: "font-black uppercase" ,
               style: { color: 'var(--ink)', fontSize: 'clamp(2.3rem, 8.5vw, 118px)', lineHeight: 0.9 },}, "Pricing")
           , React.createElement('p', { className: "font-light max-w-2xl mx-auto mt-3"   ,
-             style: { color: 'rgba(var(--ink-rgb),0.92)', fontSize: 'var(--fs-text-lg)' },}, "Enter your monthly ad spend in AED. See the leads, meetings and deals it can deliver, and what we charge to deliver them. No form to fill."
+             style: { color: 'rgba(var(--ink-rgb),0.92)', fontSize: 'var(--fs-text-lg)' },}, "Enter your monthly ad spend in AED. See the leads, meetings and deals it can deliver, and what we charge to deliver them."
 
 
           )
