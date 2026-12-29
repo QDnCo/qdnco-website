@@ -183,3 +183,26 @@ test('an email address reaches the CRM as Email and the sheet and alert inside c
   assert.equal(h.rows[1][4], 'United States, Austin TX | Email: owner@example.com')
   assert.ok(h.emails[0].body.includes('owner@example.com'))
 })
+
+test('the Sheet is retried with the same receipt after a failed first try', async () => {
+  const ctx = vm.createContext({ AbortController, setTimeout, clearTimeout, URL, Promise, console, Date, JSON, Math })
+  vm.runInContext(fs.readFileSync(new URL('../site/js/lead-capture.js', import.meta.url), 'utf8'), ctx)
+  const seen = []
+  const fetcher = async (_url, init) => {
+    seen.push(JSON.parse(init.body).request_id)
+    if (seen.length < 3) return { ok: false, type: 'cors' }
+    return { ok: true, type: 'cors', json: async () => ({ ok: true, request_id: base.request_id }) }
+  }
+  const receipt = await ctx.QDLeadCapture.send('https://example.test', { ...base }, { fetch: fetcher, vyostra: null, retryDelays: [1, 1] })
+  assert.equal(receipt.ok, true)
+  assert.deepEqual(seen, [base.request_id, base.request_id, base.request_id])
+})
+
+test('every indexable page with a closing block can take an enquiry or a WhatsApp message', () => {
+  const root = new URL('../site/', import.meta.url)
+  for (const file of fs.readdirSync(root, { recursive: true }).filter(f => f.endsWith('.html'))) {
+    const html = fs.readFileSync(new URL(file, root), 'utf8')
+    if (html.includes('class="cta-band"')) assert.match(html, /page-enquiry\.js/, file)
+    assert.doesNotMatch(html, /#contact">Book a Phase 0 call/, file)
+  }
+})

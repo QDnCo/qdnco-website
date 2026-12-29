@@ -46,7 +46,7 @@ SRC = {
 def src(k): u, t = SRC[k]; return f'<a href="{u}" rel="noopener">{E(t)}</a>'
 def faq_html(faq, h='Questions'): return f'<h2 id="faq">{h}</h2>\n' + ''.join(f'<h3>{E(q)}</h3><p>{E(a)}</p>\n' for q, a in faq)
 def related(items): return '<div class="related"><h2>The India → Dubai cluster</h2><ul>' + ''.join(f'<li><a href="{h}">{E(t)}<small>{E(d)}</small></a></li>' for h, t, d in items) + '</ul></div>\n'
-def cta(h): return f'<div class="cta-band"><h2>{E(h)}</h2><p>A Phase 0 call is a questionnaire, not a pitch. Email qdnco01@gmail.com or WhatsApp +91 88611 79992.</p><a href="/dubai/#contact">Book a Phase 0 call &nearr;</a></div>\n'
+def cta(h): return f'<div class="cta-band"><h2>{E(h)}</h2><p>A Phase 0 call is a questionnaire, not a pitch. Email qdnco01@gmail.com or WhatsApp +91 88611 79992.</p><a href="/dubai/#contact">Get my free plan &nearr;</a> <a href="https://wa.me/918861179992?text=Hi%20QDnCo%2C%20I%20would%20like%20a%20marketing%20plan%20for%20my%20project." target="_blank" rel="noopener">Chat on WhatsApp</a></div>\n'
 CLUSTER = [
  (FLAG, 'Indian performance marketing for Dubai real estate', 'Who we are for, what we run, and the evidence.'),
  (REPORT, 'India → Dubai Buyer Acquisition Report 2026', f'{NC} Dubai property ads shown in India, and what Indians search.'),

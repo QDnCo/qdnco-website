@@ -94,7 +94,7 @@ ${related}
   <div class="cta-band">
     <h2>${esc(spec.cta)}</h2>
     <p>A Phase 0 call is a questionnaire about your project and market. ${contact}</p>
-    <a href="${up}#contact">Book a Phase 0 call &nearr;</a>
+    <a href="${up}#contact">Get my free plan &nearr;</a> <a href="https://wa.me/918861179992?text=Hi%20QDnCo%2C%20I%20would%20like%20a%20marketing%20plan%20for%20my%20project." target="_blank" rel="noopener">Chat on WhatsApp</a>
   </div>
 ${isIndia ? '' : '</main>\n'}`
   return isIndia ? `${crumbs}${body}` : `${crumbs}\n${body}`

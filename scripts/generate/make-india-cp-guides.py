@@ -28,7 +28,7 @@ def src(k): u, t = S[k]; return f'<a href="{u}" rel="noopener">{E(t)}</a>'
 CTA = '''  <div class="cta-band">
     <h2>{h}</h2>
     <p>A Phase 0 call is a questionnaire, not a pitch. You get the market read before anyone spends a rupee on advertising.</p>
-    <a href="../index.html#contact">Book a Phase 0 call &nearr;</a>
+    <a href="../index.html#contact">Get my free plan &nearr;</a> <a href="https://wa.me/918861179992?text=Hi%20QDnCo%2C%20I%20would%20like%20a%20marketing%20plan%20for%20my%20project." target="_blank" rel="noopener">Chat on WhatsApp</a>
   </div>
 '''
 def keyfacts(items): return '<div class="keyfacts">' + ''.join(f'<div class="keyfact"><b>{E(a)}</b><span>{E(b)}</span></div>' for a, b in items) + '</div>'
