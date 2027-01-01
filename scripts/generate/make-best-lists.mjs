@@ -37,7 +37,7 @@ function intro(page) {
   const stats = page.facts.map(([value, label]) => `<div class="city-stat"><b>${value}</b><span>${label}</span></div>`).join('')
   const answer = page.answer.replace(/<p>/g, '<p class="city-answer">')
   const jump = JUMP.map(([id, label]) => `<a href="#${id}">${label}</a>`).join('')
-  return `<section class="city-sec city-intro" aria-labelledby="answer"><div class="qd-svc-inner">${crumbs(page)}<div class="list-answer"><h2 class="hero-heading qd-process-title" id="answer">The short answer</h2>${answer}</div>${stats ? `<div class="city-stats">${stats}</div>` : ''}<nav class="city-jump" aria-label="On this page">${jump}</nav><p class="updated">Last updated ${page.updated} &middot; ${page.minutes} min read</p></div></section>`
+  return `<section class="city-sec city-intro" aria-labelledby="answer"><div class="qd-svc-inner">${crumbs(page)}<div class="list-answer"><h2 class="hero-heading qd-process-title" id="answer">The short answer</h2><div class="answer">${answer}</div></div>${stats ? `<div class="city-stats">${stats}</div>` : ''}<nav class="city-jump" aria-label="On this page">${jump}</nav><p class="updated">Last updated ${page.updated} &middot; ${page.minutes} min read</p></div></section>`
 }
 
 /** @param {BestList} page @returns {object} */
@@ -61,7 +61,7 @@ function render(page, shell, markets) {
     meta: { title: esc(page.title), desc: esc(page.description), url: SITE + page.path, type: 'article', image: page.ogImage },
     schema: schema(page), versions: shell.versions, parts, menu,
     main: [
-      hero(top, parts), intro(page) + showBlocks(lead), ...sections.map((s) => showSection(s)),
+      `${page.research ? `<!-- research: ${page.research} -->\n` : ''}${hero(top, parts)}`, intro(page) + showBlocks(lead), ...sections.map((s) => showSection(s)),
       questions('Questions people ask', page.faqs.map(([q, a]) => [esc(q), esc(a)])), relatedReading(page.related), ctaPanel(esc(page.cta), esc(page.ctaText)),
     ].join('\n'),
   })
