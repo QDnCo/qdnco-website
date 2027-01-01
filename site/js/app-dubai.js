@@ -482,7 +482,7 @@ function Navbar() {
                      participate in layout, so the nav either side of it does not
                      move. transformOrigin pins the left edge so it grows into the
                      space it already had. */
-                  transform: 'scaleX(1.05) scaleY(0.95)',
+                  transform: 'none',
                   transformOrigin: 'left center',
                   transition: 'border-color 260ms ease' },}
         /* The column's width is computed from the wordmark's own aspect ratio

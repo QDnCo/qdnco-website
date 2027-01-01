@@ -78,7 +78,7 @@ document.documentElement.dataset.theme=t}catch(e){}})();
         <span class="theme-switch-ico theme-switch-sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.1M12 19.3v2.1M2.6 12h2.1M19.3 12h2.1M5.4 5.4l1.5 1.5M17.1 17.1l1.5 1.5M18.6 5.4l-1.5 1.5M6.9 17.1l-1.5 1.5"/></svg></span>
         <span class="theme-switch-knob" aria-hidden="true"></span>
       </button>
-      <a class="back" href="../index.html">&larr; Back to site</a>
+      <a class="back" href="../index.html">&larr; Back<span class="back-more"> to site</span></a>
     </div>
   </header>
   <div class="page"><div class="wrap">`
