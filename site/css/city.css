@@ -557,6 +557,7 @@ html[data-theme="light"] .city .logo-ink-flip{filter:brightness(0) saturate(0)}
 .city-tag{display:block;white-space:nowrap;text-align:center;text-transform:uppercase;font-size:7.1cqi;line-height:1;color:rgba(var(--ink-rgb),.72)}
 .city nav a[aria-current="location"]{color:var(--page)!important;background:var(--ink)!important}
 @media (max-width:360px){.city nav span.flex-col{width:112px!important}}
+@media (max-width:345px){.city nav span.flex-col{width:96px!important}.city nav a:has(>span.flex-col){padding-inline:.55rem!important}}
 
 /* Hero: the homepage's split hero. The enquiry form sits in the section below it. */
 .city .hero-light-h1:is(.is-long,.is-longest){text-wrap:balance}
