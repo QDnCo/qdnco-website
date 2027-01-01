@@ -88,6 +88,6 @@ ${proof('Mumbai')}`,
     ['/services/nri-real-estate-marketing-agency/', 'NRI real estate marketing', 'Reaching buyers in the Gulf and beyond.'],
     ['/guides/rera-compliant-advertising.html', 'RERA-compliant advertising', 'What every property ad must show.'],
     ['/guides/how-much-should-a-developer-spend.html', 'How much should a developer spend?', 'Setting a launch budget.'],
-    ['/answers/how-to-choose-real-estate-agency.html', 'How to choose a real estate marketing agency', 'Questions to ask before you sign.'],
+    ['/guides/best-real-estate-marketing-agencies-in-mumbai.html', 'Best real estate marketing agencies in Mumbai', 'Nine agencies compared, including local ones.'],
   ],
 }

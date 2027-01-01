@@ -9,7 +9,7 @@ export const DELHI_NCR = {
   desc: 'Real estate marketing agency for Delhi NCR: Meta and Google ads for projects in Delhi, Noida, Ghaziabad and Faridabad, under three RERA rulebooks. From ₹75,000.',
   card: 'Meta and Google ads for projects in Delhi, Noida, Greater Noida, Ghaziabad and Faridabad, with each state’s RERA ad rules.',
   places: ['Delhi', 'Noida', 'Greater Noida', 'Ghaziabad', 'Faridabad', 'Gurugram'],
-  answer: 'QDnCo is a real estate marketing agency that runs Meta and Google ads for developers across Delhi NCR: Delhi, Noida, Greater Noida, Ghaziabad, Faridabad and Gurgaon. We treat each city as its own market with its own RERA rules, and report lead quality every week. The fee is <strong>₹75,000–₹1,25,000 a month</strong> plus GST. Ad spend is separate. We work from Bengaluru.',
+  answer: 'QDnCo is a real estate marketing agency that runs Meta and Google ads for developers in Delhi, Noida, Greater Noida, Ghaziabad, Faridabad and Gurgaon. We treat each city as its own market, with its own RERA rules, and report lead quality every week. The fee is <strong>₹75,000–₹1,25,000 a month</strong> plus GST. Ad spend is separate. We work from Bengaluru.',
   facts: [
     ['6 cities', 'with average prices from ₹8,370 to ₹26,027 per sq ft'],
     ['3 states', 'each with its own RERA authority and ad rules'],
@@ -28,18 +28,18 @@ ${table(['City', 'Share of sales', 'Share of launches', 'Homes sold a month', 'U
     row('Delhi', 2, 1, '3,128', '11.5', '₹26,027', '+18%'),
   ])}
 <p class="srcline">Source: ${cite(SOURCES.knightFrank)}. “Homes sold a month” is our calculation from its totals.</p>
-<p><strong>What stands out:</strong> Ghaziabad’s unsold stock fell 33% in a year and would now clear in about three quarters. Gurgaon has over half of NCR’s unsold homes, mostly above ₹2 crore, and has its own page: <a href="/services/real-estate-marketing-agency-gurgaon/">real estate marketing agency in Gurgaon</a>.</p>
+<p><strong>What stands out:</strong> Ghaziabad’s unsold stock fell 33% in a year and would now clear in about three quarters. Gurgaon has over half of NCR’s unsold homes, and nearly all its new launches are priced above ₹2 crore. It has its own page: <a href="/services/real-estate-marketing-agency-gurgaon/">real estate marketing agency in Gurgaon</a>.</p>
 <h2 id="noida">Real estate marketing in Noida and Greater Noida</h2>
 <p>Together, Noida and Greater Noida made up 35% of NCR sales in the first half of 2026. They are usually advertised as one place. They should not be.</p>
 <ul><li><strong>Noida and the Expressway sectors.</strong> Limited new supply, prices around ₹15,109 per sq ft, and buyers who work nearby or already live in Noida. Lead with the sector, the builder’s delivery record and the possession date.</li><li><strong>Greater Noida West.</strong> Families leaving rented flats in Noida, Delhi and Ghaziabad. Lead with total cost, move-in date and the daily commute. Many of these buyers have seen delayed projects, so construction proof comes before amenities.</li><li><strong>Greater Noida and Yamuna Expressway.</strong> Investment interest grew after <a href="https://en.wikipedia.org/wiki/Noida_International_Airport" rel="noopener">Noida International Airport</a> at Jewar began flights on 15 June 2026. The airport is real now. What buyers doubt is the distance, the services and the resale market, so answer those.</li></ul>
 <p>In all three, past delays shape the conversation. A dated photo of the site each month will often do more than a new render.</p>
 <h2 id="ghaziabad">Ghaziabad: sell time saved, with the train map</h2>
-<p>Ghaziabad is the fastest-moving large market in NCR by this measure. The <a href="https://en.wikipedia.org/wiki/Delhi%E2%80%93Meerut_Regional_Rapid_Transit_System" rel="noopener">Delhi–Meerut rapid rail</a>, fully open since February 2026, gives projects near its stations a claim that is easy to check. Name the station, the walk or drive to it, and the time to Sarai Kale Khan or New Ashok Nagar. Prices rose 15% in a year, so refresh the price in your ads whenever your sheet changes.</p>
+<p>Ghaziabad is the fastest-moving large market in NCR by this measure. The <a href="https://en.wikipedia.org/wiki/Delhi%E2%80%93Meerut_Regional_Rapid_Transit_System" rel="noopener">Delhi–Meerut rapid rail</a>, open end to end from Sarai Kale Khan to Modipuram since February 2026, gives projects near its stations a claim that is easy to check. Name the station, the walk or drive to it, and the time to Sarai Kale Khan or New Ashok Nagar. Prices rose 15% in a year, so refresh the price in your ads whenever your sheet changes.</p>
 <h2 id="delhi">Delhi: small projects, local buyers, builder floors</h2>
-<p>New supply inside Delhi is tiny: about 1% of NCR launches. Most of what sells is redevelopment, builder floors and a few larger projects. Buyers tend to come from the same colony or the next one. A tight radius, Google searches by colony name and a well-kept WhatsApp list usually beat city-wide campaigns.</p>
+<p>New supply inside Delhi is tiny: about 1% of NCR launches. Much of the work here is redevelopment and builder floors. Buyers often come from the same colony or the next one. A tight radius, Google searches by colony name and a well-kept WhatsApp list usually beat city-wide campaigns.</p>
 <p>Check registration early. Under the central RERA Act, a project on up to 500 square metres of land, or with up to eight apartments, may not need registration. Many builder floors fall in that group. If yours does, keep the written basis for the exemption ready, because serious buyers will ask.</p>
 <h2 id="faridabad">Faridabad: still the lowest average price of the six</h2>
-<p>Faridabad averaged ₹8,370 per sq ft, up 18% in a year, but its stock takes almost ten quarters to sell. Interest is rising faster than purchases. Ads should aim at people who already have a link to Faridabad or South Delhi, through work or family, and show why this home beats a smaller one in Delhi or Gurgaon at the same cost.</p>
+<p>Faridabad averaged ₹8,370 per sq ft, up 18% in a year, but its stock takes almost ten quarters to sell. Ads should aim at people who already have a link to Faridabad or South Delhi, through work or family, and show why this home beats a smaller one in Delhi or Gurgaon at the same cost.</p>
 <h2 id="rera">Three RERA authorities, three sets of ad rules</h2>
 <p>A developer with projects on both sides of the border cannot reuse one ad template. This is what we check before anything runs:</p>
 ${table(['Where the project is', 'Authority', 'What the ad must show', 'Worth knowing'], [
@@ -76,6 +76,6 @@ ${proof('Delhi NCR')}`,
     ['/services/google-ads-real-estate/', 'Real estate Google Ads', 'Catching people who are already searching.'],
     ['/answers/minimum-budget-real-estate-marketing.html', 'What is the minimum marketing budget?', 'How much is enough to learn something.'],
     ['/guides/rera-compliant-advertising.html', 'RERA-compliant advertising', 'What every property ad must show.'],
-    ['/answers/in-house-or-agency-real-estate-marketing.html', 'In-house team or agency?', 'When each one makes sense.'],
+    ['/guides/best-real-estate-marketing-agencies-in-delhi-ncr.html', 'Best real estate marketing agencies in Delhi NCR', 'Ten agencies compared, including local ones.'],
   ],
 }

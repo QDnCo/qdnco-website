@@ -9,7 +9,7 @@ export const PUNE = {
   desc: 'Real estate marketing agency for Pune and PCMC developers: Meta and Google ads planned by area and price band, MahaRERA-ready creatives. From ₹75,000 a month.',
   card: 'Meta and Google ads for Pune and PCMC projects, planned around which price bands and areas are selling and which are crowded.',
   places: ['Pune', 'Pimpri-Chinchwad'],
-  answer: 'QDnCo is a real estate marketing agency that runs Meta and Google ads for developers in Pune and Pimpri-Chinchwad. We study your area and price band, make the creatives, run the campaigns in your own ad accounts and check lead quality with your sales team every week. The fee is <strong>₹75,000–₹1,25,000 a month</strong> plus GST, with ad spend separate. We work from Bengaluru.',
+  answer: 'QDnCo is a real estate marketing agency that runs Meta and Google ads for developers in Pune and Pimpri-Chinchwad. We study your area and price band, make the creatives, run campaigns in your ad accounts and check lead quality every week. The fee is <strong>₹75,000–₹1,25,000 a month</strong> plus GST, with ad spend separate. We work from Bengaluru.',
   facts: [
     ['+54%', 'more unsold homes priced ₹1–2 crore than a year earlier'],
     ['1.9 quarters', 'to sell today’s stock of ₹50 lakh–₹1 crore homes'],
@@ -18,7 +18,7 @@ export const PUNE = {
   ],
   jump: [['price-band', 'Price bands'], ['areas', 'Areas'], ['hinjewadi', 'Hinjewadi & Wakad'], ['kharadi', 'Kharadi & Wagholi'], ['pcmc', 'PCMC'], ['maharera', 'MahaRERA'], ['pricing', 'Pricing'], ['faq', 'FAQ']],
   body: `<h2 id="price-band">In Pune, your price band decides how hard you have to work</h2>
-<p>Developers often ask us about the area first. In Pune, look at price first. Homes between ₹50 lakh and ₹1 crore are selling almost as fast as they launch. Homes between ₹1 crore and ₹2 crore have a growing queue of unsold stock behind them.</p>
+<p>Developers often ask us about the area first. In Pune, look at price first. Homes between ₹50 lakh and ₹1 crore would sell out in under two quarters at the current pace. Homes between ₹1 crore and ₹2 crore have a growing queue of unsold stock behind them.</p>
 ${table(['Price of home', 'Unsold homes', 'Change in a year', 'Quarters to sell', 'What it means for your campaign'], [
     ['Under ₹50 lakh', '18,999', '−15%', '5.3', 'Loan eligibility decides most sales. Check it on the first call.'],
     ['<strong>₹50 lakh–₹1 crore</strong>', '11,966', '+23%', '<strong>1.9</strong>', 'Strong demand. Speed of follow-up is the usual limit.'],
@@ -37,7 +37,7 @@ ${table(['Area', 'Share of sales', 'Share of launches', 'Homes sold a month', 'U
   ])}
 <p class="srcline">Source: Knight Frank, January–June 2026. “Homes sold a month” is our calculation from its totals.</p>
 <h3 id="hinjewadi">West: Hinjewadi, Wakad, Tathawade and Baner</h3>
-<p>This is Pune’s biggest market, and the story changed in November 2026 when <a href="https://en.wikipedia.org/wiki/Pink_Line_(Pune_Metro)" rel="noopener">Metro Line 3</a> opened between Maan, Hinjewadi and Shivajinagar, with 23 stations over 23.3 km. For years “metro coming soon” was in every ad. Now the buyer can check. Say which station, and how many minutes on foot.</p>
+<p>This is Pune’s biggest market, and the story changed in November 2026 when <a href="https://en.wikipedia.org/wiki/Pink_Line_(Pune_Metro)" rel="noopener">Metro Line 3</a> opened between Maan, Hinjewadi and District Court, Shivajinagar. The 23.3 km line has 23 stations, but a few, including Baner Gaon and Shivaji Nagar, are due only in 2027. For years “metro coming soon” was in every ad. Now the buyer can check. Name a station only if it is open, and say how many minutes it takes on foot.</p>
 <p>Price gaps are wide inside a few kilometres: about ₹11,140–₹11,309 per sq ft in Hinjewadi, ₹12,115–₹12,588 in Wakad and ₹16,418–₹16,987 in Baner. Wakad prices were flat over the year. A buyer shown a Baner price in a Hinjewadi search will leave, so each gets its own campaign.</p>
 <h3 id="kharadi">East: Kharadi, Wagholi and Hadapsar</h3>
 <p>East Pune had 29% of launches but 25% of sales, and its unsold stock grew 34% in a year. Kharadi (₹11,175–₹12,201 per sq ft) attracts people who work in its office parks. Wagholi (₹7,760–₹8,133) attracts people priced out of Kharadi. That makes Wagholi’s real competitor the smaller flat in Kharadi, not the next Wagholi tower, and the ads should make that comparison openly: extra room, lower EMI, and the honest drive time.</p>
@@ -79,6 +79,6 @@ ${proof('Pune')}`,
     ['/services/real-estate-lead-generation-agency/', 'Real estate lead generation', 'How we screen leads before your team calls.'],
     ['/answers/what-is-a-good-site-visit-ratio.html', 'What is a good site visit ratio?', 'Check last month’s numbers.'],
     ['/answers/why-are-my-leads-bad.html', 'Why are my leads bad?', 'Find the cause before changing agency.'],
-    ['/answers/meta-ads-vs-google-ads-real-estate.html', 'Meta ads or Google Ads?', 'Which to start with.'],
+    ['/guides/best-real-estate-marketing-agencies-in-pune.html', 'Best real estate marketing agencies in Pune', 'Nine agencies compared, including local ones.'],
   ],
 }

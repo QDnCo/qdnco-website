@@ -35,9 +35,9 @@ ${table(['Corridor', 'Who is usually looking', 'What to lead with', 'What to avo
   ])}
 <p>The sector ranges are approximate, and this table is our planning view, not survey data. We test it against your own enquiries in the first month.</p>
 <h3 id="dwarka-expressway">Dwarka Expressway: the road is open, so the story must move on</h3>
-<p>The <a href="https://en.wikipedia.org/wiki/Dwarka_Expressway" rel="noopener">Haryana stretch opened in March 2024 and the full expressway in mid-2025</a>. For ten years ads here sold the road that was coming. Buyers now drive on it and judge what is beside it. The stronger ads answer today’s doubts: which services are working, how many families have moved in and what the evening looks like.</p>
+<p>The <a href="https://en.wikipedia.org/wiki/Dwarka_Expressway" rel="noopener">Haryana stretch opened in March 2024 and the full expressway in mid-2025</a>. For years, ads here sold a road that was still being built. Buyers now drive on it and judge what is beside it. The stronger ads answer today’s doubts: which services are working, how many families have moved in and what the evening looks like.</p>
 <h3 id="metro">Use the metro carefully</h3>
-<p>The <a href="https://en.wikipedia.org/wiki/Gurugram_Metro" rel="noopener">28.5 km Gurugram Metro extension</a>, from Millennium City Centre to Cyber City with a spur to Dwarka Expressway, has been under construction since September 2025. It is fair to mention with that status. “Metro at your doorstep” is not true yet, and under RERA a buyer misled by an ad can claim compensation.</p>
+<p>The <a href="https://en.wikipedia.org/wiki/Gurugram_Metro" rel="noopener">28.5 km Gurugram Metro extension</a> is being built in phases. Work on Phase 1, from Millennium City Centre to Sector 9, began in September 2025. The section on to Cyber City is a later phase. Mention it only with that status, and only the phase that serves your project. “Metro at your doorstep” is not true yet, and under RERA a buyer misled by an ad can claim compensation.</p>
 <h2 id="high-value">How to generate leads for ₹2 crore-plus homes</h2>
 <p>Cheap leads are the warning sign at this price. The platform finds people who like filling in forms, and the sales team stops calling. We work the other way round:</p>
 <ul><li><strong>Put the starting price in the ad.</strong> You will get fewer enquiries, and more of them will be able to buy.</li><li><strong>Ask two or three questions that cost effort.</strong> Budget band, current home and when they plan to buy.</li><li><strong>Show what cannot be faked.</strong> Construction progress with dates, the actual floor plate, the developer’s finished buildings.</li><li><strong>Rotate creatives.</strong> A small audience gets tired of one film within weeks.</li><li><strong>Give the lead to a senior person.</strong> A scripted call centre loses this buyer in the first minute.</li></ul>
@@ -74,6 +74,6 @@ ${proof('Gurgaon')}`,
     ['/services/luxury-real-estate-marketing-agency/', 'Luxury real estate marketing', 'Selling to a small, careful audience.'],
     ['/guides/channel-partner-vs-direct-demand.html', 'Channel partners or direct demand?', 'How to run both without conflict.'],
     ['/answers/what-is-a-good-cost-per-site-visit.html', 'What is a good cost per site visit?', 'The number to watch for costly homes.'],
-    ['/guides/rera-compliant-advertising.html', 'RERA-compliant advertising', 'A checklist for every ad.'],
+    ['/guides/best-real-estate-marketing-agencies-in-delhi-ncr.html', 'Best real estate marketing agencies in Delhi NCR', 'Ten agencies compared, including local ones.'],
   ],
 }

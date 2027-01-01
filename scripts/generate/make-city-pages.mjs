@@ -49,6 +49,9 @@ function jsonLd(page, organization) {
   return JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })
 }
 
+/** Notes to ourselves (TODO comments) stay in content/cities/, not in the public page. @param {{ body: string }} page @returns {string} */
+const publicBody = (page) => page.body.replace(/<!--[\s\S]*?-->\n?/g, '')
+
 /** @param {object} page @returns {string} */
 function content(page) {
   const facts = page.facts.map(([value, label]) => `<div class="keyfact"><b>${value}</b><span>${label}</span></div>`).join('')
@@ -57,7 +60,7 @@ function content(page) {
   const related = page.related.map(([href, label, note]) => `<li><a href="${href}">${label}<small>${note}</small></a></li>`).join('')
   return `<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a><span>/</span><a href="../">Services</a><span>/</span>Real estate marketing in ${page.city}</nav><p class="eyebrow">Service · Real estate marketing · ${page.city}</p><h1>Real estate marketing agency in ${page.city}</h1><p class="updated">Last updated ${UPDATED}</p><div class="answer"><p>${page.answer}</p></div><div class="keyfacts">${facts}</div>
 <nav class="jump" aria-label="On this page">${jump}</nav>
-${page.body}
+${publicBody(page)}
 <h2 id="faq">Questions ${page.city} developers ask</h2><div class="faq">${faqs}</div>
 <div class="related"><h2>Related reading</h2><ul>${related}</ul></div>  <div class="cta-band">
     <h2>Marketing a project in ${page.city}?</h2>
