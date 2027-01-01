@@ -560,8 +560,8 @@ html[data-theme="light"] .city .logo-ink-flip{filter:brightness(0) saturate(0)}
 
 /* Hero: the homepage's split hero, with the enquiry form over the sculpture */
 .city .hero-light-h1{text-wrap:balance}
-.city .hero-light .hero-light-h1.is-long{font-size:clamp(1.85rem,3.25vw,3.5rem)!important;line-height:1.02!important}
-.city .hero-light .hero-light-h1.is-longest{font-size:clamp(1.7rem,2.7vw,2.9rem)!important}
+.city #top.hero-light .hero-light-copy .hero-light-h1.is-long{font-size:clamp(1.85rem,3.5vw,3.75rem)!important;line-height:1!important}
+.city #top.hero-light .hero-light-copy .hero-light-h1.is-longest{font-size:clamp(1.7rem,2.9vw,3.1rem)!important}
 .city .hero-light .city-form{position:relative;z-index:11}
 @media (min-width:1024px){
   .city #top.hero-light{min-height:max(100dvh,820px)!important} /* the form never meets the menu or the logos on short screens */
