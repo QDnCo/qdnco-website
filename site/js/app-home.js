@@ -4190,6 +4190,10 @@ const FOOTER_NAV = [
       { l: 'Real estate marketing in Hyderabad', h: 'services/real-estate-marketing-agency-hyderabad/' },
       { l: 'Real estate marketing in Gurgaon', h: 'services/real-estate-marketing-agency-gurgaon/' },
       { l: 'Real estate marketing in Delhi NCR', h: 'services/real-estate-marketing-agency-delhi-ncr/' },
+      { l: 'Real estate marketing in Kolkata', h: 'services/real-estate-marketing-agency-kolkata/' },
+      { l: 'Real estate marketing in Lucknow', h: 'services/real-estate-marketing-agency-lucknow/' },
+      { l: 'Real estate marketing in Jaipur', h: 'services/real-estate-marketing-agency-jaipur/' },
+      { l: 'Real estate marketing in Indore', h: 'services/real-estate-marketing-agency-indore/' },
     ],
   },
   {

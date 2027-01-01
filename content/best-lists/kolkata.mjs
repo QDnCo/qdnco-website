@@ -58,6 +58,7 @@ export default {
     [`Do Kolkata agencies publish their fees?`, `Mostly no. Digi Rathi showed SEO plans from ₹9,999 a month on 1 January 2027. The rest ask you to get in touch.`],
   ],
   related: [
+    [`/services/real-estate-marketing-agency-kolkata/`, `Real estate marketing in Kolkata`, `Our own service page for the city, with area data and RERA ad rules.`],
     [`/guides/best-real-estate-marketing-agencies-in-bhubaneswar.html`, `Agencies in Bhubaneswar`, `The nearest large eastern market.`],
     [`/guides/best-real-estate-marketing-agencies-in-patna.html`, `Agencies in Patna`, `For developers working across Bihar too.`],
     [`/guides/best-real-estate-marketing-agencies-in-india.html`, `Agencies across India`, `The national list and how we built it.`],

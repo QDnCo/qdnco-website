@@ -8,7 +8,7 @@ import { BEST_LISTS } from '../../content/best-lists/index.mjs'
 import { jsonLd } from '../content-engine/render-post.mjs'
 import { showBlocks, showSection, splitBlocks, toSections } from './city-blocks.mjs'
 import { homeFooter, homeMenu } from './city-home-parts.mjs'
-import { ctaPanel, hero, homeShell, htmlPage, questions, read, relatedReading, SITE, writeOrCheck } from './home-shell.mjs'
+import { ctaPanel, hero, homeShell, htmlPage, opening, questions, read, relatedReading, SITE, writeOrCheck } from './home-shell.mjs'
 
 /** @typedef {import('../../content/best-lists/index.mjs').BestList} BestList */
 
@@ -37,7 +37,12 @@ function intro(page) {
   const stats = page.facts.map(([value, label]) => `<div class="city-stat"><b>${value}</b><span>${label}</span></div>`).join('')
   const answer = page.answer.replace(/<p>/g, '<p class="city-answer">')
   const jump = JUMP.map(([id, label]) => `<a href="#${id}">${label}</a>`).join('')
-  return `<section class="city-sec city-intro" aria-labelledby="answer"><div class="qd-svc-inner">${crumbs(page)}<div class="list-answer"><h2 class="hero-heading qd-process-title" id="answer">The short answer</h2><div class="answer">${answer}</div></div>${stats ? `<div class="city-stats">${stats}</div>` : ''}<nav class="city-jump" aria-label="On this page">${jump}</nav><p class="updated">Last updated ${page.updated} &middot; ${page.minutes} min read</p></div></section>`
+  return opening({
+    label: 'aria-labelledby="answer"',
+    formSub: `For your ${page.project ? `${page.project} ` : ''}project. No commitment.`,
+    answer: `${crumbs(page)}<div class="list-answer"><h2 class="hero-heading qd-process-title" id="answer">The short answer</h2><div class="answer">${answer}</div></div>`,
+    rest: `${stats ? `<div class="city-stats">${stats}</div>` : ''}<nav class="city-jump" aria-label="On this page">${jump}</nav><p class="updated">Last updated ${page.updated} &middot; ${page.minutes} min read</p>`,
+  })
 }
 
 /** @param {BestList} page @returns {object} */
@@ -55,7 +60,7 @@ function render(page, shell, markets) {
   // The UK and US lists belong to neither side of the India/Dubai switch.
   const menu = page.lang === 'en' ? market.menu : market.menu.replace(/(hreflang="en-IN") aria-current="true"/g, '$1')
   const parts = { ...shell.parts, footer: market.footer }
-  const top = { eyebrow: page.eyebrow, h1: esc(page.headline), sub: esc(page.lede), second: ['#compare', 'See the list'], formSub: `For your ${page.project ? `${page.project} ` : ''}project. No commitment.` }
+  const top = { eyebrow: page.eyebrow, h1: esc(page.headline), sub: esc(page.lede), second: ['#compare', 'See the list'] }
   return htmlPage({
     lang: page.lang,
     meta: { title: esc(page.title), desc: esc(page.description), url: SITE + page.path, type: 'article', image: page.ogImage },

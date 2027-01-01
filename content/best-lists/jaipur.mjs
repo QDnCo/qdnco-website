@@ -60,6 +60,7 @@ export default {
     [`Is it better to hire a cheap local agency or a larger one?`, `Match the fee to the stock you have to sell. A ₹15,000 plan can suit twenty plots. A two-hundred-flat tower usually needs more creative, more testing and a caller.`],
   ],
   related: [
+    [`/services/real-estate-marketing-agency-jaipur/`, `Real estate marketing in Jaipur`, `Our own service page for the city, with area data and RERA ad rules.`],
     [`/guides/best-real-estate-marketing-agencies-in-delhi-ncr.html`, `Agencies in Delhi NCR`, `Many Jaipur investors also buy there.`],
     [`/guides/best-real-estate-marketing-agencies-in-indore.html`, `Agencies in Indore`, `A similar plot-led market.`],
     [`/guides/best-real-estate-marketing-agencies-in-india.html`, `Agencies across India`, `The national list and how we built it.`],

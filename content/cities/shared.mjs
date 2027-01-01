@@ -10,6 +10,18 @@ export const SOURCES = {
     name: 'Anarock, housing sales and launches in 2026',
     url: 'https://www.equitybulls.com/news/381288/housing-sales-up-1-y-o-y-new',
   },
+  crisil2026: {
+    name: 'Crisil Intelligence, Housing hotspots, July 2026',
+    url: 'https://www.crisil.com/content/dam/crisil-intelligence/what-we-think/reports/2026/07/housing-hotspots.pdf',
+  },
+  nhb2026: {
+    name: 'NHB RESIDEX bank valuations, June 2026',
+    url: 'https://paisareality.com/property-market',
+  },
+  propEquity2025: {
+    name: 'PropEquity, tier-2 housing sales in 2025',
+    url: 'https://businessnewsthisweek.com/news/housing-sales-in-15-tier-2-cities-dip-10-percent-in-2025-launches-decline-6-percent-propequity/',
+  },
 }
 
 /** @param {{ name: string, url: string }} source @param {string} [label] @returns {string} */
@@ -40,5 +52,5 @@ export function pricing(intro) {
 
 /** The delivered benchmark, always labelled as Bangalore work. @param {string} city @returns {string} */
 export function proof(city) {
-  return `<div class="guide-grid"><a class="guide-card" href="/work/indium-north-bangalore.html"><b>Indium Group · North Bangalore</b><span>Not a ${city} project. 150+ leads at about ₹266 each over fourteen days, with 51% scored sales-ready by the client. Owner-reported, not yet reconciled.</span><span class="chip chip-result">₹266 CPL · 51% sales-ready</span></a><a class="guide-card" href="/work/"><b>All case studies</b><span>Named projects for Brigade, Godrej, Kumar, Nambiar and others, mostly in Bangalore. Each one states our role and labels its figures.</span></a></div>`
+  return `<div class="guide-grid"><a class="guide-card" href="/work/indium-north-bangalore.html"><b>Indium Group · North Bangalore</b><span>Not ${/^[AEIOU]/.test(city) ? 'an' : 'a'} ${city} project. 150+ leads at about ₹266 each over fourteen days, with 51% scored sales-ready by the client. Owner-reported, not yet reconciled.</span><span class="chip chip-result">₹266 CPL · 51% sales-ready</span></a><a class="guide-card" href="/work/"><b>All case studies</b><span>Named projects for Brigade, Godrej, Kumar, Nambiar and others, mostly in Bangalore. Each one states our role and labels its figures.</span></a></div>`
 }
