@@ -29,7 +29,7 @@ ${table(['Area', 'Share of sales', 'Homes sold a month', 'Unsold homes', 'Quarte
     row('Central Mumbai', 'Worli, Lower Parel, Dadar', 2, '7,990', '16.2', 'Lower Parel ₹32,671–₹35,730'),
     row('South Mumbai', 'Malabar Hill, Colaba', 1, '4,750', '15.1', 'Tardeo ₹82,510–₹84,014'),
   ])}
-<p class="srcline">Source: ${cite(SOURCES.knightFrank)}. “Homes sold a month” is our calculation from its totals. “Quarters to sell” is how long today’s unsold homes would last at the recent sales pace.</p>
+<p class="srcline">Source: ${cite(SOURCES.knightFrank)}. “Homes sold a month” is our calculation from its totals. “Quarters to sell” is how long today’s unsold homes would last at the average sales pace of the last eight quarters, so it can differ from the January–June figure.</p>
 <p><strong>How to use it.</strong> Where stock clears in one or two quarters, buyers decide quickly and price leads the ad. Where it would take ten or more, your buyer is choosing between many similar projects, so the ad has to say what yours has that the next one does not.</p>
 <h3 id="western-suburbs">Western and Central Suburbs: compare with the building next door</h3>
 <p>From Andheri to Borivali and Chembur to Mulund, many buyers already live nearby and want a bigger or newer home. They know the area better than any ad does. We keep the targeting tight around the project, lead with the exact carpet area and the walk to the station or metro, and put the full cost in front of them early. Prices rose 7% in Borivali and 6% in Andheri in a year, so an old price sheet loses trust fast.</p>

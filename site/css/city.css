@@ -704,5 +704,8 @@ html[data-theme="dark"] .city-form>a[href*="wa.me"]{color:#5fd39b;border-color:r
 .city-related small{font-size:.9375rem;font-weight:400;line-height:1.5;color:rgba(var(--card-ink-rgb),.74)}
 .city-foot{position:relative;z-index:1;padding:clamp(24px,3vw,40px) clamp(16px,3vw,40px) 40px;background:var(--veil)}
 .city-foot .footer-cols{max-width:1240px;margin:0 auto;box-sizing:border-box;padding:clamp(24px,3vw,40px);border-radius:28px;background:rgba(var(--page-rgb),.78);border:1px solid rgba(var(--ink-rgb),.08)}
+.city-profiles{display:flex;flex-wrap:wrap;justify-content:center;gap:0 22px;margin-top:10px}
+.city-profiles a{display:inline-flex;align-items:center;min-height:44px;font-size:13px;color:rgba(var(--ink-rgb),.72);text-decoration:none}
+.city-profiles a:hover{text-decoration:underline}
 .city-foot>*:not(.footer-cols){max-width:1240px;margin-left:auto;margin-right:auto}
 @media (prefers-reduced-motion:reduce){.city .clients-track{animation:none}.city-faq summary::after,.city-work-card{transition:none}}

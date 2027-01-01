@@ -113,7 +113,7 @@ ${intro(page, lead)}
 ${main}
 ${closing(page)}
 </main>
-<footer class="city-foot">${parts.footer}</footer>
+<footer class="city-foot">${parts.footer}${profileRow()}</footer>
 </body>
 </html>
 `
@@ -129,6 +129,20 @@ function buildAll() {
   const files = new Map([['css/city.css', css]])
   for (const page of CITY_PAGES) files.set(`services/real-estate-marketing-agency-${page.slug}/index.html`, render(page, parts, versions))
   return files
+}
+
+/** @type {[string, string][]} the company's own social and review profiles, as in the other pages' footers */
+const PROFILES = [
+  ['LinkedIn', 'https://www.linkedin.com/company/qd-co/'], ['Instagram', 'https://www.instagram.com/qdnco.official/'],
+  ['Facebook', 'https://www.facebook.com/qdnco'], ['Google reviews', 'https://share.google/FodoeqQ5BsOYxikAz'],
+  ['Clutch', 'https://clutch.co/profile/qdnco'], ['GoodFirms', 'https://www.goodfirms.co/company/qdnco'],
+  ['DesignRush', 'https://www.designrush.com/agency/profile/qdnco'], ['Trustpilot', 'https://www.trustpilot.com/review/qdnco.com'],
+]
+
+/** @returns {string} */
+function profileRow() {
+  const links = PROFILES.map(([name, url]) => `<a href="${url}" rel="me noopener">${name}</a>`).join('')
+  return `<nav class="city-profiles" aria-label="QDnCo social and review profiles">${links}</nav>`
 }
 
 function main() {
