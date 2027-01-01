@@ -330,7 +330,7 @@ On `/dubai/` the map opens on Dubai: the globe faces the UAE and the close-up is
 
 ### 6.19 City pages (`/services/real-estate-marketing-agency-<city>/`)
 
-The seven city pages use the homepage's own design, not the secondary-page shell (owner, 1 Jan 2027: "design should be same as home page").
+The city pages (eleven as of 1 Jan 2027) use the homepage's own design, not the secondary-page shell (owner, 1 Jan 2027: "design should be same as home page").
 
 - **One template:** `scripts/generate/make-city-pages.mjs` reads the menu, hero video, developer logos, project cards, footer and styles from `site/index.html`, and the words from `content/cities/`. Run it after changing either; `--check` shows whether the pages are behind. Never edit the built pages or `site/css/city.css` by hand.
 - **Light by default**, like the homepage; a saved theme choice still wins.
