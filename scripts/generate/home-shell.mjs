@@ -14,7 +14,7 @@ const WHATSAPP = 'https://wa.me/918861179992?text=Hi%20QDnCo%2C%20I%20would%20li
 /** @type {[string, string][]} the company's own social and review profiles, as in the other pages' footers */
 const PROFILES = [
   ['LinkedIn', 'https://www.linkedin.com/company/qd-co/'], ['Instagram', 'https://www.instagram.com/qdnco.official/'],
-  ['Facebook', 'https://www.facebook.com/qdnco'], ['Google reviews', 'https://share.google/FodoeqQ5BsOYxikAz'],
+  ['Facebook', 'https://www.facebook.com/qdnco'], ['YouTube', 'https://www.youtube.com/@qdnco'], ['Google reviews', 'https://share.google/FodoeqQ5BsOYxikAz'],
   ['Clutch', 'https://clutch.co/profile/qdnco'], ['GoodFirms', 'https://www.goodfirms.co/company/qdnco'],
   ['DesignRush', 'https://www.designrush.com/agency/profile/qdnco'], ['Trustpilot', 'https://www.trustpilot.com/review/qdnco.com'],
 ]

@@ -41,6 +41,8 @@ const MECHANICAL_REWRITES = [
   [/<li><a href="\/usa\/#cost">Lead cost calculator<\/a><\/li>/g, ''],
   // 2027-01-01: the homepage footer's Cities column, and the Chennai link that moved into it.
   [/<div><p class="font-body font-semibold uppercase"[^>]*>Cities<\/p><ul[\s\S]*?<\/ul><\/div>/g, ''],
+  // 2027-01-01: the YouTube link added to every footer.
+  [/(?:<p>)?<a [^>]*href="https:\/\/www\.youtube\.com\/@qdnco"[^>]*>[\s\S]*?<\/a>(?:<\/p>)?/g, ''],
   [/<li><a href="services\/real-estate-marketing-agency-chennai\/" class="font-body font-light inline-flex[^>]*>[^<]*<\/a><\/li>/g, ''],
 ]
 /** Redesigns that kept a page's words, links and "Last updated" date: the commits of that day are not a content change. */

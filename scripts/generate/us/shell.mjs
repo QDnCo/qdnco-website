@@ -2,6 +2,7 @@
 
 export const ORIGIN = 'https://qdnco.com'
 export const EMAIL = 'qdnco01@gmail.com'
+const YOUTUBE = 'https://www.youtube.com/@qdnco'
 const ASSET_VERSION = '2027-01-01-1'
 const LEAD_VERSION = '2026-12-29-1'
 
@@ -117,7 +118,7 @@ function footer(path) {
   const { dateModified } = datesFor(path)
   return `<footer class="foot night"><div class="in">
 <div class="cols">
-<div class="plain"><img src="/brands/qdco.png" width="144" height="30" alt="QDnCo" loading="lazy"><p>Paid ads, local search and websites for service businesses in the USA. Run from Bengaluru, India.</p><p><a href="mailto:${EMAIL}">${EMAIL}</a></p></div>
+<div class="plain"><img src="/brands/qdco.png" width="144" height="30" alt="QDnCo" loading="lazy"><p>Paid ads, local search and websites for service businesses in the USA. Run from Bengaluru, India.</p><p><a href="mailto:${EMAIL}">${EMAIL}</a></p><p><a href="${YOUTUBE}" rel="me noopener">QDnCo on YouTube</a></p></div>
 <div><h2>Trades</h2>${linkList(TRADE_LINKS)}</div>
 <div><h2>Services</h2>${linkList(SERVICE_LINKS)}</div>
 <div><h2>Calculators</h2>${linkList(TOOL_LINKS)}</div>
