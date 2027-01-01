@@ -55,8 +55,8 @@ export const HOW = {
     heading: 'How the calculator works it out', lead: 'Four steps, with a published figure behind each one where there is one.',
     rows: [
       ['Budget to leads', 'Each budget is divided by the published cost per lead for your trade and that source. Searches for a company’s own name are left out where the source separates them, because those people already knew the company.'],
-      ['Leads to booked visits', 'Plumbing books 41.5% of search leads, electrical 41.2% and HVAC 36% in the same data. Local Services Ads have their own rates.'],
-      ['Booked visits to paid jobs', 'The slider starts at 42% for most trades, a search ads figure from the same report that we apply to both sources. Roofing starts at 31%, which we worked out from about 18 customers per 100 leads. Use your own records if you have them.'],
+      ['Leads to booked visits', 'In SearchLight’s January 2026 data, plumbing books 41.5% of search leads, electrical 41.2% and HVAC 36%. Local Services Ads have their own rates.'],
+      ['Booked visits to paid jobs', 'The slider starts at 42% for most trades. SearchLight’s January 2026 report on search ads uses that rate to turn a 38% booking rate into about 16 customers per 100 leads, and we apply it to both sources. Roofing starts at 31%, which we worked out from about 18 customers per 100 leads. Use your own records if you have them.'],
       ['Cost per job', 'Ad spend plus our $5,000 monthly fee, divided by paid jobs. Local Services jobs have their own, lower average value. Revenue counts the first job only, so repeat customers and quarterly plans come on top.'],
     ],
   },
