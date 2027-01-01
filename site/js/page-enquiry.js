@@ -103,7 +103,8 @@
       } finally { busy = false; }
     });
 
-    var first = band.querySelector('a');
+    // The first link that is a button of its own, not one inside a sentence: insertBefore needs a direct child.
+    var first = [].filter.call(band.children, function (c) { return c.tagName === 'A'; })[0] || null;
     band.insertBefore(form, first);
     band.querySelectorAll('a[href*="#contact"]').forEach(function (a) { a.hidden = true; a.style.display = 'none'; });
     if (!band.querySelector('a[href*="wa.me"]')) band.appendChild(el('a', { href: WA, target: '_blank', rel: 'noopener' }, 'Chat on WhatsApp'));
