@@ -5,7 +5,7 @@ export const HUB = {
   path: '/usa/tools/', crumb: 'Calculators',
   title: 'Free Marketing Calculators for USA Contractors | QDnCo',
   description: 'Free contractor marketing calculators: Google Ads leads and jobs, monthly marketing budget, cost per lead, and Local Services Ads compared with Google Ads.',
-  kicker: 'Home services marketing calculators', headline: 'Work out the numbers before you hire anyone.',
+  kicker: 'Contractor marketing calculators for home services', headline: 'Work out the numbers before you hire anyone.',
   lead: 'Four calculators for pest control, electrical, plumbing, HVAC and roofing companies in the USA. They start from published prices with the source named, and every starting figure can be replaced with yours.',
 }
 
