@@ -35,6 +35,9 @@ const MECHANICAL_REWRITES = [
   [/<nav aria-label="Services">[\s\S]*?<\/nav>/g, ''],
   // 2027-01-01: site-wide footer row linking the city pages.
   [/<nav aria-label="Cities">[\s\S]*?<\/nav>/g, ''],
+  // 2027-01-01: the homepage footer's Cities column, and the Chennai link that moved into it.
+  [/<div><p class="font-body font-semibold uppercase"[^>]*>Cities<\/p><ul[\s\S]*?<\/ul><\/div>/g, ''],
+  [/<li><a href="services\/real-estate-marketing-agency-chennai\/" class="font-body font-light inline-flex[^>]*>[^<]*<\/a><\/li>/g, ''],
 ]
 const SKIP_DIRS = new Set(['growth-status', 'creative-review', 'togethired', '.well-known', 'seo'])
 const HOME = 'https://qdnco.com/'
