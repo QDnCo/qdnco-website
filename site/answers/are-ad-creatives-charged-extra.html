@@ -355,6 +355,20 @@ h2,h3{letter-spacing:-.015em}
   box-shadow:0 30px 90px -50px rgba(0,0,0,.45)}
 :root[data-theme="light"] .wrap{background:rgba(255,255,255,.82)}
 </style>
+<style id="logo-fit">
+/* logo-fit 2027-01-01: the tagline always fits under the wordmark, the logo keeps its true
+   shape, and the phone header stays on one row. */
+.home{transform:none}
+.home-tag{font-size:7.1cqi;letter-spacing:0;text-align:center}
+@media (max-width:767px){
+  .home-col{width:128px}
+  .bar{gap:.6rem;flex-wrap:nowrap}
+  .bar-right{gap:.5rem}
+  .back{padding:.5rem .8rem;font-size:.85rem;white-space:nowrap}
+}
+@media (max-width:380px){ .back-more{display:none} }
+@media (max-width:340px){ .home-col{width:118px} .back{padding:.5rem .65rem} }
+</style>
 </head>
 <body>
 <div class="wall" aria-hidden="true"><video id="wall" muted playsinline loop preload="none"></video><div class="wash"></div></div>
@@ -367,7 +381,7 @@ h2,h3{letter-spacing:-.015em}
         <span class="theme-switch-ico theme-switch-sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.1M12 19.3v2.1M2.6 12h2.1M19.3 12h2.1M5.4 5.4l1.5 1.5M17.1 17.1l1.5 1.5M18.6 5.4l-1.5 1.5M6.9 17.1l-1.5 1.5"/></svg></span>
         <span class="theme-switch-knob" aria-hidden="true"></span>
       </button>
-      <a class="back" href="../">&larr; Back to site</a>
+      <a class="back" href="../">&larr; Back<span class="back-more"> to site</span></a>
     </div>
   </header>
   <div class="page"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a><span>/</span><a href="./">Answers</a><span>/</span>Pricing and commercials</nav><p class="eyebrow">Pricing and commercials</p><h1>Are ad creatives charged extra?</h1><p class="updated">Updated 13 October 2026</p><div class="answer"><p>Ad copy and unlimited ad creatives as required by the agreed campaign scope are included without per-creative charges. Shoots, drone footage and specialist production require a separate quote.</p></div><h2>Creative refresh follows campaign needs</h2><p>We review creative performance and prepare new variations where the campaign requires them. The quantity follows the agreed campaign requirements, with no additional per-creative charge.</p><h2>What is quoted separately?</h2><p>Specialist production such as shoots, drone footage or commissioned creators is scoped and approved separately before costs are incurred. Confirm the deliverables and approvals in writing.</p><div class="related"><h2>Related questions</h2><ul><li><a href="why-550-per-qualified-lead.html">How is QDnCo campaign pricing calculated?<small>How business type and campaign count shape the estimate.</small></a></li><li><a href="how-many-creatives-should-a-launch-test.html">How many ad creatives should a launch test?<small>Enough concepts to kill one without collapsing the test.</small></a></li><li><a href="rera-advertising-rules.html">What are the RERA rules for advertising a project?<small>Registration first, number displayed, and no depicting what is not approved.</small></a></li></ul></div>
