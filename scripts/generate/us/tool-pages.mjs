@@ -33,10 +33,10 @@ const TABLES = {
     heading: 'Ad budget for 10 extra jobs a month', lead: 'Before the agency fee. Search ads cost more per job but have more room to grow.',
     columns: ['Trade', 'Leads from Search', 'Google Search budget', 'Leads from Local Services', 'Local Services budget'],
     rows: perTrade((rate) => ['search', 'lsa'].flatMap((source) => {
-      const out = ENGINE.budget({ jobs: SAMPLE_JOBS, source, close: rate.close, job: 0, fee: 0 }, rate)
+      const out = ENGINE.budget({ jobs: SAMPLE_JOBS, source, close: rate.close, jobSearch: 0, jobLsa: 0, fee: 0 }, rate)
       return [whole(out.leads), money(out.spend)]
     })),
-    source: 'Worked out from published averages, rounded. Pest control uses the home services booking rate. Your own booking rate changes this more than anything else.',
+    source: 'Worked out from published averages, rounded. Pest control uses home services booking rates. Your own booking rate changes this more than anything else.',
   },
   'lead-cost': {
     heading: 'Average cost per lead by trade', lead: 'Published averages for the USA, to hold your own number against. They cover ad spend only, so leave your fees out when you compare.',
@@ -48,7 +48,7 @@ const TABLES = {
     heading: 'Local Services Ads and Google Ads, trade by trade', lead: 'Ad cost only. A booked visit is a lead that agreed to a time, which isn’t a sale yet.',
     columns: ['Trade', 'Search: per lead', 'Search: per booked visit', 'Local Services: per lead', 'Local Services: per booked visit'],
     rows: perTrade(({ search, lsa }) => [money(search.cpl), money(perBooked(search)), money(lsa.cpl), money(perBooked(lsa))]),
-    source: 'Worked out from published lead prices and booking rates. The two sources were measured in different months. Pest control uses the home services booking rate for both.',
+    source: 'Worked out from published lead prices and booking rates. The two sources were measured in different months. Pest control uses home services booking rates.',
   },
 }
 

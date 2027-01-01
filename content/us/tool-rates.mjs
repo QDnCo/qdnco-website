@@ -3,12 +3,15 @@
    12 December 2026 and again on 1 January 2027. Notes: docs/research/us/market.md and benchmarks.json.
    book  = % of leads that book a visit.
    close = % of booked visits that become paid jobs.
-   job   = average job value in dollars; null when no reliable figure is published. */
+   job   = average job value in dollars, per source; null when no reliable figure is published. */
 import { BENCHMARKS } from './benchmarks.mjs'
 
 const HOME_SERVICES_CLOSE = 42 // SearchLight, January 2026: a 38% booking rate and 42% match rate make about 16 customers per 100 leads
 
-const source = (trade, channel, book) => ({ cpl: BENCHMARKS[trade][channel].cpl, book })
+/** Averages across home services, for trades with no published booking rate. Search: January 2026, searches for the company's own name left out. LSA: October 2026. */
+const ALL_TRADES_BOOK = { search: 37.6, lsa: 42.1 }
+
+const source = (trade, channel, book, job) => ({ cpl: BENCHMARKS[trade][channel].cpl, book, job })
 
 export const TOOL_TRADES = [
   { id: 'pest', label: 'Pest control' }, { id: 'electrical', label: 'Electrical' }, { id: 'plumbing', label: 'Plumbing' },
@@ -17,24 +20,24 @@ export const TOOL_TRADES = [
 
 export const TOOL_RATES = {
   pest: {
-    search: source('pest', 'search', 42.1), lsa: source('pest', 'lsa', 42.1), close: HOME_SERVICES_CLOSE, job: null,
-    note: 'No booking rate or job value is published for pest control. The booking rate is the average across home services, so enter your own job value and check the result against your records.',
+    search: source('pest', 'search', ALL_TRADES_BOOK.search, null), lsa: source('pest', 'lsa', ALL_TRADES_BOOK.lsa, null), close: HOME_SERVICES_CLOSE,
+    note: 'No booking rate or job value is published for pest control. Booking rates are home services averages: 37.6% for search ads and 42.1% for Local Services Ads. Enter your own job values.',
   },
   electrical: {
-    search: source('electrical', 'search', 41.2), lsa: source('electrical', 'lsa', 38.9), close: HOME_SERVICES_CLOSE, job: 2491,
-    note: 'Job value is the published average for electrical customers from search ads, January 2026. The Local Services figures come from only 27 companies.',
+    search: source('electrical', 'search', 41.2, 2491), lsa: source('electrical', 'lsa', 38.9, 1434), close: HOME_SERVICES_CLOSE,
+    note: 'Job values are published averages for electrical customers, January and February 2026. Local Services lead prices come from only 27 companies.',
   },
   plumbing: {
-    search: source('plumbing', 'search', 41.5), lsa: source('plumbing', 'lsa', 44.5), close: HOME_SERVICES_CLOSE, job: 2208,
-    note: 'Job value is the published average for plumbing customers from search ads, January 2026.',
+    search: source('plumbing', 'search', 41.5, 2208), lsa: source('plumbing', 'lsa', 44.5, 1714), close: HOME_SERVICES_CLOSE,
+    note: 'Job values are published averages for plumbing customers, January and February 2026.',
   },
   hvac: {
-    search: { cpl: 198, book: 36 }, lsa: { cpl: 57.67, book: 41.8 }, close: HOME_SERVICES_CLOSE, job: 3102,
-    note: 'Job value is the published average for HVAC customers from search ads, January 2026. Repairs and replacements are mixed together.',
+    search: { cpl: 198, book: 36, job: 3102 }, lsa: { cpl: 57.67, book: 41.8, job: 2110 }, close: HOME_SERVICES_CLOSE,
+    note: 'Job values are published averages for HVAC customers, January and February 2026. Repairs and replacements are mixed together.',
   },
   roofing: {
-    search: source('roofing', 'search', 58.3), lsa: source('roofing', 'lsa', 38.5), close: 31, job: 7383,
-    note: 'Job value and booking rate come from 15 roofing accounts, September to November 2026. In that data about 18 of every 100 leads became customers.',
+    search: source('roofing', 'search', 58.3, 7383), lsa: source('roofing', 'lsa', 38.5, null), close: 31,
+    note: 'The search job value comes from 15 roofing accounts, September to November 2026. None is published for Local Services Ads, so enter your own.',
   },
 }
 
@@ -42,6 +45,7 @@ const link = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`
 export const LINKS = {
   searchlight: link('https://searchlightdigital.io/what-is-a-good-cost-per-lead-for-hvac-google-ads/', 'SearchLight, January 2026'),
   lsa: link('https://thedatadriventrades.substack.com/p/google-lsa-performance-october-2026', 'SearchLight, October 2026'),
+  lsaFeb: link('https://searchlightdigital.io/google-local-service-ads-cost-per-lead/', 'SearchLight, February 2026'),
   roofingSearch: link('https://roofingdata.substack.com/p/a-roofing-lead-costs-280-on-google', 'Roofing Data, September to November 2026'),
   roofingLsa: link('https://roofingdata.substack.com/p/it-cost-91-per-unique-roofing-lead', 'Roofing Data, June 2026'),
   roofing99: link('https://99calls.com/blog/google-ads-lead-costs-roofing-contractors', '99 Calls, 2026'),
@@ -59,5 +63,8 @@ export const RATE_SOURCES = [
   ['Roofing search ads: lead price', LINKS.roofing99],
   ['Roofing search ads: booking rate, job value', LINKS.roofingSearch],
   ['Roofing Local Services Ads', LINKS.roofingLsa],
+  ['Local Services Ads: job values', LINKS.lsaFeb],
   ['Pest control lead prices', LINKS.coalmarch],
+  ['Pest control booking rate, search ads (HVAC and plumbing average)', LINKS.searchlight],
+  ['Pest control booking rate, Local Services Ads (all trades)', LINKS.lsa],
 ]

@@ -285,6 +285,11 @@ This is revenue, not profit, and it counts first jobs only. It excludes LSA, whi
 
 Published norms for marketing as a share of revenue: 6.6% is the actual average in pest control (NPMA and PCO Bookkeepers). The SBA suggested 7 to 8% for firms under $5M, in [2012 guidance](https://webarchive.library.unt.edu/web/20120927044340/http://www.sba.gov/community/blogs/how-set-marketing-budget-fits-your-business-goals-and-provides-high-return-investmen). A speaker on the [HVAC trade body's blog](https://hvac-blog.acca.org/smart-spending-how-to-allocate-your-2026-marketing-budget-for-maximum-roi/) suggests 10% for growth.
 
+Added 1 January 2027, both pages opened that day. These are advice from firms that sell to contractors, not survey data:
+
+- [BDR, June 2026](https://www.bdrco.com/?p=38249), HVAC: 10 to 15% of revenue under $1M, 8 to 12% from $1M to $3M, 5 to 8% above $3M. The site refuses some automated requests, so check it in a browser.
+- [Hook Agency](https://hookagency.com/blog/plumbers-marketing-spend/), plumbing: 5 to 8% under $1M, 8 to 12% from $1M to $5M, 10 to 15% or more above that.
+
 | Retainer plus ads | Per year | Revenue needed at 10% | At 8% | At 6.6% |
 |---|---|---|---|---|
 | $10,000 a month | $120,000 | $1.2M | $1.5M | $1.8M |

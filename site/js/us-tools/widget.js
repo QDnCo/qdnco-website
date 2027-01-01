@@ -91,10 +91,11 @@
   /** Loads a trade's published starting values. @param {HTMLElement} box @param {Record<string, any>} rates @returns {void} */
   function applyTrade(box, rates) {
     const rate = rates[read(box).trade];
-    const job = /** @type {HTMLInputElement} */ (box.querySelector('[data-in=job]'));
+    for (const [field, value] of [['jobSearch', rate.search.job], ['jobLsa', rate.lsa.job]]) {
+      /** @type {HTMLInputElement} */ (box.querySelector('[data-in=' + field + ']')).value = value === null ? '' : String(value);
+    }
     const close = /** @type {HTMLInputElement} */ (box.querySelector('[data-in=close]'));
     const note = box.querySelector('[data-note]');
-    job.value = rate.job === null ? '' : String(rate.job);
     close.value = String(rate.close);
     if (note) note.textContent = rate.note;
   }
@@ -129,7 +130,7 @@
     const v = read(box);
     const r = T.estimate(v, rates[v.trade]);
     const trade = /** @type {HTMLSelectElement} */ (box.querySelector('[data-in=trade]')).selectedOptions[0].text;
-    const estimate = 'Search ' + dollars(v.search) + ' + LSA ' + dollars(v.lsa) + ' a month; average job ' + (v.job ? dollars(v.job) : 'not given') +
+    const estimate = 'Search ' + dollars(v.search) + ' + LSA ' + dollars(v.lsa) + ' a month; average job ' + (v.jobSearch ? dollars(v.jobSearch) : 'not given') + ' from Search, ' + (v.jobLsa ? dollars(v.jobLsa) : 'not given') + ' from LSA' +
       '; shown: ' + FORMATS.count(r.leads) + ' leads, ' + FORMATS.count(r.booked) + ' booked, ' + FORMATS.count(r.paid) + ' paid jobs';
     return { name, phone: phone.number, project: 'US: Google Ads calculator (' + trade + ')' + (phone.extension ? ', phone ext. ' + phone.extension : ''),
       catchment: 'United States', budget: 'Ad spend ' + dollars(r.spend) + ' per month', estimate, source: 'US page' };

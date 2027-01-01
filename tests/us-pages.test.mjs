@@ -186,23 +186,23 @@ test('sitemap and llms.txt list every US page', () => {
 })
 
 const near = (actual, expected) => assert.ok(Math.abs(actual - expected) < 1e-9, `${actual} is not ${expected}`)
-const EASY_RATES = { search: { cpl: 100, book: 50 }, lsa: { cpl: 50, book: 40 }, close: 50, job: 1000 }
+const EASY_RATES = { search: { cpl: 100, book: 50, job: 1000 }, lsa: { cpl: 50, book: 40, job: 500 }, close: 50 }
 
 test('the ad budget estimate adds up by hand', () => {
-  const out = ENGINE.estimate({ search: 4000, lsa: 1000, close: 50, job: 1000, fee: 5000 }, EASY_RATES)
+  const out = ENGINE.estimate({ search: 4000, lsa: 1000, close: 50, jobSearch: 1000, jobLsa: 500, fee: 5000 }, EASY_RATES)
   near(out.leads, 60); near(out.booked, 28); near(out.paid, 14)
-  near(out.perPaid, 10000 / 14); near(out.revenue, 14000); near(out.perDollar, 1.4)
+  near(out.perPaid, 10000 / 14); near(out.revenue, 10000 + 2000); near(out.perDollar, 1.2)
 })
 
 test('the budget calculator is the estimate run backward', () => {
-  const plan = ENGINE.budget({ jobs: 10, source: 'search', close: 50, job: 1000, fee: 5000 }, EASY_RATES)
+  const plan = ENGINE.budget({ jobs: 10, source: 'search', close: 50, jobSearch: 1000, jobLsa: 500, fee: 5000 }, EASY_RATES)
   near(plan.leads, 40); near(plan.spend, 4000); near(plan.share, 0.9)
-  near(ENGINE.estimate({ search: plan.spend, lsa: 0, close: 50, job: 0, fee: 0 }, EASY_RATES).paid, 10)
-  near(ENGINE.budget({ jobs: 10, source: 'both', close: 50, job: 0, fee: 0 }, EASY_RATES).spend, 2000 + 1250)
+  near(ENGINE.estimate({ search: plan.spend, lsa: 0, close: 50, jobSearch: 0, jobLsa: 0, fee: 0 }, EASY_RATES).paid, 10)
+  near(ENGINE.budget({ jobs: 10, source: 'both', close: 50, jobSearch: 0, jobLsa: 0, fee: 0 }, EASY_RATES).spend, 2000 + 1250)
 })
 
 test('calculators show a dash instead of dividing by zero', () => {
-  assert.equal(ENGINE.estimate({ search: 0, lsa: 0, close: 50, job: 1000, fee: 5000 }, EASY_RATES).perPaid, null)
+  assert.equal(ENGINE.estimate({ search: 0, lsa: 0, close: 50, jobSearch: 1000, jobLsa: 500, fee: 5000 }, EASY_RATES).perPaid, null)
   assert.deepEqual(ENGINE.sourceCosts({ spend: 500, leads: 5, booked: 0, paid: 0 }), { perLead: 100, perBooked: null, perPaid: null })
   assert.equal(ENGINE.leadCost({ spend: 100, fee: 0, leads: 0, good: 0, jobs: 0, profit: 0 }).breakEven, null)
 })
@@ -212,7 +212,26 @@ test('calculators and the lead price list use the same published prices', () => 
     assert.equal(TOOL_RATES[trade].search.cpl, search.cpl)
     assert.equal(TOOL_RATES[trade].lsa.cpl, lsa.cpl)
   }
-  assert.equal(TOOL_RATES.pest.job, null, 'no pest control job value is published')
+  assert.equal(TOOL_RATES.pest.search.job, null, 'no pest control job value is published')
+})
+
+test('calculator booking rates and job values match the research file', () => {
+  const rows = JSON.parse(readFileSync(new URL('../docs/research/us/benchmarks.json', import.meta.url), 'utf8'))
+  const published = (trade, channel, metric) => rows.find((row) => row.trade === trade && row.channel === channel && row.metric === metric)?.value
+  assert.equal(TOOL_RATES.pest.search.book, published('hvac_plumbing', 'google_search', 'book_rate_nonbranded'))
+  assert.equal(TOOL_RATES.roofing.search.book, published('roofing', 'google_search', 'book_rate_nonbranded'))
+  for (const trade of ['electrical', 'plumbing', 'hvac', 'roofing']) {
+    const { search, lsa } = TOOL_RATES[trade]
+    assert.equal(lsa.book, published(trade, 'google_lsa', 'book_rate'), trade)
+    assert.equal(search.job, published(trade, 'google_search', 'avg_ticket'), trade)
+    const lsaJob = published(trade, 'google_lsa', 'avg_ticket')
+    if (lsaJob) assert.equal(lsa.job, lsaJob, trade)
+  }
+})
+
+test('revenue is left out when a source brings jobs but has no job value', () => {
+  assert.equal(ENGINE.estimate({ search: 1000, lsa: 1000, close: 50, jobSearch: 1000, jobLsa: 0, fee: 0 }, EASY_RATES).revenue, null)
+  near(ENGINE.estimate({ search: 4000, lsa: 0, close: 50, jobSearch: 1000, jobLsa: 0, fee: 0 }, EASY_RATES).revenue, 10000)
 })
 
 test('the ad budget estimate asks for name and phone, and its results are not in the HTML', () => {

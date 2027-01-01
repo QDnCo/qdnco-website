@@ -6,7 +6,7 @@ import { esc } from './shell.mjs'
 import { money } from './calculator.mjs'
 
 export const ENGINE = globalThis.QDUsTools
-const TOOL_VERSION = '2027-01-01-1'
+const TOOL_VERSION = '2027-01-01-2'
 /** Scripts a page with a calculator needs. us.js comes first. */
 export const TOOL_SCRIPTS = ['engine', 'widget'].map((name) => `/js/us-tools/${name}.js?v=${TOOL_VERSION}`)
 const START = { trade: 'plumbing', search: 7000, lsa: 3000, jobs: 20 }
@@ -33,6 +33,14 @@ function slider(tool, { key, label, min, max, step, value, unit, hint }) {
 function numberField(tool, { key, label, value, dollars = false, max = 1000000, hint = '' }) {
   const id = `${tool}-${key}`
   return `<div class="ctl"><label for="${id}">${label}</label><span class="money">${dollars ? '$' : ''}<input id="${id}" data-in="${key}" type="number" inputmode="decimal" min="0" max="${max}" step="any" value="${value ?? ''}"></span>${hint ? `<p class="small">${hint}</p>` : ''}</div>`
+}
+
+/** Job value for each source: Local Services jobs average less. @param {string} tool @param {object} rate @returns {string[]} */
+function jobFields(tool, rate) {
+  return [
+    numberField(tool, { key: 'jobSearch', label: 'Average job from Google Search', value: rate.search.job, dollars: true }),
+    numberField(tool, { key: 'jobLsa', label: 'Average job from Local Services', value: rate.lsa.job, dollars: true, hint: `<span data-note>${rate.note}</span>` }),
+  ]
 }
 
 /** @param {[string,string,string,number|null,string?][]} rows [label, key, format, starting value, text when empty] @returns {string} */
@@ -70,13 +78,13 @@ export function estimateTool() {
     tradeSelect('estimate'),
     slider('estimate', { key: 'search', label: 'Google Search ads per month', min: 0, max: 50000, step: 500, value: START.search, unit: 'money' }),
     slider('estimate', { key: 'lsa', label: 'Local Services Ads per month', min: 0, max: 20000, step: 250, value: START.lsa, unit: 'money' }),
-    numberField('estimate', { key: 'job', label: 'Average job value', value: rate.job, dollars: true, hint: `<span data-note>${rate.note}</span>` }),
+    ...jobFields('estimate', rate),
     slider('estimate', { key: 'close', label: 'Booked visits that become paid jobs', min: 5, max: 100, step: 1, value: rate.close, unit: '%' }),
   ].join('\n')
   const results = `${gate()}
 <div data-results tabindex="-1" hidden>
 <p class="out-label">Paid jobs a month</p><p class="big out-big" data-out="paid" data-fmt="count">–</p>
-${resultRows([['Leads a month', 'leads', 'count', null], ['Booked visits', 'booked', 'count', null], [`Cost per paid job, our ${money(MONTHLY_FEE)} fee included`, 'perPaid', 'money', null], ['First-job revenue', 'revenue', 'money', null, 'Add a job value'], ['Revenue per $1 of ads and fee', 'perDollar', 'cents', null]])}
+${resultRows([['Leads a month', 'leads', 'count', null], ['Booked visits', 'booked', 'count', null], [`Cost per paid job, our ${money(MONTHLY_FEE)} fee included`, 'perPaid', 'money', null], ['First-job revenue', 'revenue', 'money', null, 'Add job values'], ['Revenue per $1 of ads and fee', 'perDollar', 'cents', null]])}
 <p class="small">Published averages and arithmetic. Your area, prices and phone answering will move it.</p>
 </div>
 <p class="small gate-status" data-gate-status role="status"></p>`
@@ -86,19 +94,19 @@ ${resultRows([['Leads a month', 'leads', 'count', null], ['Booked visits', 'book
 /** Jobs wanted in, ad budget out. @returns {string} */
 export function budgetTool() {
   const rate = TOOL_RATES[START.trade]
-  const out = ENGINE.budget({ jobs: START.jobs, source: 'both', close: rate.close, job: rate.job, fee: MONTHLY_FEE }, rate)
+  const out = ENGINE.budget({ jobs: START.jobs, source: 'both', close: rate.close, jobSearch: rate.search.job, jobLsa: rate.lsa.job, fee: MONTHLY_FEE }, rate)
   const sources = [['search', 'Google Search'], ['lsa', 'Local Services'], ['both', 'Half each']].map(([id, label]) =>
     `<label><input type="radio" name="budget-source" data-in="source" value="${id}"${id === 'both' ? ' checked' : ''}><span>${label}</span></label>`).join('')
   const fields = [
     tradeSelect('budget'),
     `<fieldset class="pick"><legend class="vh">Where the jobs come from</legend><div>${sources}</div></fieldset>`,
     slider('budget', { key: 'jobs', label: 'Extra paid jobs you want each month', min: 1, max: 100, step: 1, value: START.jobs, unit: '' }),
-    numberField('budget', { key: 'job', label: 'Average job value', value: rate.job, dollars: true, hint: `<span data-note>${rate.note}</span>` }),
+    ...jobFields('budget', rate),
     slider('budget', { key: 'close', label: 'Booked visits that become paid jobs', min: 5, max: 100, step: 1, value: rate.close, unit: '%' }),
     numberField('budget', { key: 'fee', label: 'Agency fee per month', value: MONTHLY_FEE, dollars: true, hint: 'Ours starts at $5,000. Put in any other quote, or 0 if you run the ads yourself.' }),
   ].join('\n')
   const results = `<p class="out-label">Ad budget you need each month</p><p class="big out-big" data-out="spend" data-fmt="money">${money(out.spend)}</p>
-${resultRows([['Leads that takes', 'leads', 'up', out.leads], ['Ads and fee together', 'total', 'money', out.total], ['Total cost per paid job', 'perPaid', 'money', out.perPaid], ['First-job revenue', 'revenue', 'money', out.revenue, 'Add a job value'], ['Marketing as a share of that revenue', 'share', 'pct', out.share]])}
+${resultRows([['Leads that takes', 'leads', 'up', out.leads], ['Ads and fee together', 'total', 'money', out.total], ['Total cost per paid job', 'perPaid', 'money', out.perPaid], ['First-job revenue', 'revenue', 'money', out.revenue, 'Add job values'], ['Marketing as a share of that revenue', 'share', 'pct', out.share]])}
 <p class="small">If that share is higher than your gross margin, ads alone won’t pay on the first job. Ask for fewer jobs, a better booking rate, or more repeat work.</p>`
   return toolBox('budget', fields, results)
 }
