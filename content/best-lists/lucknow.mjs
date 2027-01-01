@@ -60,6 +60,7 @@ export default {
     [`Can I run ads before registration?`, `No. The Act does not allow advertising or booking before the project is registered. Teasers that name the project are risky too.`],
   ],
   related: [
+    [`/services/real-estate-marketing-agency-lucknow/`, `Real estate marketing in Lucknow`, `Our own service page for the city, with area data and RERA ad rules.`],
     [`/guides/best-real-estate-marketing-agencies-in-delhi-ncr.html`, `Agencies in Delhi NCR`, `Several NCR developers now build in Lucknow.`],
     [`/guides/best-real-estate-marketing-agencies-in-patna.html`, `Agencies in Patna`, `The next large market to the east.`],
     [`/guides/best-real-estate-marketing-agencies-in-india.html`, `Agencies across India`, `The national list and how we built it.`],
