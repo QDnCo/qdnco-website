@@ -177,6 +177,7 @@ td{color:rgba(var(--ink-rgb),.78)}
   .bar-right{gap:.5rem}
   .back{padding:.5rem .8rem;font-size:.85rem;white-space:nowrap}
 }
+.back-more{white-space:pre}
 @media (max-width:380px){ .back-more{display:none} }
 @media (max-width:340px){ .home-col{width:118px} .back{padding:.5rem .65rem} }
 @media (max-width:560px){ body{font-size:16px} table{font-size:.88rem} .bar{position:static} }
