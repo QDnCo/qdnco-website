@@ -47,6 +47,12 @@ const FacebookIcon = ({ className, style }) => (
   )
 );
 
+const YouTubeIcon = ({ className, style }) => (
+  React.createElement('svg', { className: className, style: style, width: "24", height: "24", viewBox: "0 0 24 24", fill: "currentColor", 'aria-hidden': "true", focusable: "false",}
+    , React.createElement('path', { d: "M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z",})
+  )
+);
+
 const GoogleIcon = ({ className, style }) => (
   React.createElement('svg', { className: className, style: style, width: "24", height: "24", viewBox: "0 0 24 24", fill: "currentColor", 'aria-hidden': "true", focusable: "false",}
     , React.createElement('path', { d: "M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z",})
@@ -76,6 +82,7 @@ const SOCIAL_LINKS = [
   { title: 'LinkedIn', label: 'QDnCo on LinkedIn', href: 'https://www.linkedin.com/company/qd-co/', Icon: LinkedInIcon },
   { title: 'Instagram', label: 'QDnCo on Instagram', href: 'https://www.instagram.com/qdnco.official/', Icon: InstagramIcon },
   { title: 'Facebook', label: 'QDnCo on Facebook', href: 'https://www.facebook.com/qdnco', Icon: FacebookIcon },
+  { title: 'YouTube', label: 'QDnCo on YouTube', href: 'https://www.youtube.com/@qdnco', Icon: YouTubeIcon },
   { title: 'X', label: 'QDnCo on X', href: 'https://x.com/qdnco_official', Icon: XIcon },
   { title: 'Reddit', label: 'QDnCo on Reddit', href: 'https://www.reddit.com/user/qdnco/', Icon: RedditIcon },
   { title: 'Threads', label: 'QDnCo on Threads', href: 'https://www.threads.com/@qdnco.official', Icon: ThreadsIcon },
