@@ -115,3 +115,18 @@ test('estimate scripts type-check under TypeScript strict mode', () => {
   })
   assert.deepEqual(diagnostics, [])
 })
+test('the About starter hands over to a page that has the calculator which sends the lead', () => {
+  const site = new URL('../site/', import.meta.url)
+  for (const [market, path] of Object.entries(plain(catalog.pricingPath))) {
+    const { pathname } = new URL(path, 'https://qdnco.com')
+    const html = fs.readFileSync(new URL('.' + pathname, site), 'utf8')
+    assert.match(html, /<div[^>]*\sdata-qd-estimate(?!=)[^>]*>/, `${market}: ${pathname} has no calculator to send the lead`)
+    assert.match(html, /\/js\/estimate\/embed\.js/, `${market}: ${pathname} does not load the calculator`)
+  }
+})
+test('the forecast calculator refuses a phone number the lead backend would refuse', () => {
+  const widget = fs.readFileSync(new URL('../site/js/forecast/widget.js', import.meta.url), 'utf8')
+  const backend = fs.readFileSync(new URL('../apps-script/lead-backend.gs', import.meta.url), 'utf8')
+  const rule = '/^[+0-9\\s().-]+$/'
+  assert.ok(backend.includes(rule)); assert.ok(widget.includes(rule))
+})
