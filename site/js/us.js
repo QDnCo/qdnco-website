@@ -1,4 +1,5 @@
-/* QDnCo US pages: enquiry form, trade picker, lead cost calculator, region choice. */
+/* QDnCo US pages: enquiry form, trade picker, lead cost calculator, region choice.
+   Shares phone checking, lead sending and tracking with js/us-tools/widget.js as window.QDUsa. */
 (function () {
   'use strict';
 
@@ -92,6 +93,13 @@
     var signature = JSON.stringify(lead);
     if (last.signature !== signature) { last.signature = signature; last.id = window.QDLeadCapture.requestId(); }
     lead.request_id = last.id;
+  }
+
+  /** Sends a lead from a calculator to the same place as the form. @param {object} lead @returns {Promise<object>} */
+  function sendLead(lead) {
+    var full = Object.assign(lead, window.QDLeadCapture.context(location.href, document.referrer));
+    full.request_id = window.QDLeadCapture.requestId();
+    return window.QDLeadCapture.send(LEAD_ENDPOINT, full);
   }
 
   /** @param {HTMLFormElement} form @param {HTMLButtonElement} button @param {{signature:string, id:string}} last @returns {Promise<void>} */
@@ -260,6 +268,8 @@
       if (event.target.closest('a')) menu.open = false;
     });
   }
+
+  window.QDUsa = { parsePhone: parsePhone, sendLead: sendLead, track: track };
 
   var form = document.getElementById('lead-form');
   var calculator = document.getElementById('calc');
