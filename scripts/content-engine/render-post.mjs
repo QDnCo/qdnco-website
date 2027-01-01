@@ -14,7 +14,9 @@
    Spec fields (see docs/content-engine/post-spec.md):
    market, slug, title, description, headline, crumb, eyebrow, lede,
    answer_html, body_html, faq[[q,a]], related[[href,title,blurb]],
-   keyfacts[[big,small]] (India only), cta, date (YYYY-MM-DD), minutes, about[] */
+   keyfacts[[big,small]] (India only), cta, date (YYYY-MM-DD), minutes, about[]
+   Optional for guides written for other countries: lang (for example en-US) and
+   contact (replaces the sentence after "questionnaire about your project"). */
 import fs from 'node:fs'
 import path from 'node:path'
 
@@ -55,7 +57,7 @@ function jsonLd(spec, url) {
     '@graph': [
       {
         '@type': 'Article', '@id': `${url}#article`, headline: spec.headline, description: spec.description,
-        datePublished: spec.datePublished || spec.date, dateModified: spec.date, inLanguage: isIndia ? 'en-IN' : 'en-AE',
+        datePublished: spec.datePublished || spec.date, dateModified: spec.date, inLanguage: spec.lang || (isIndia ? 'en-IN' : 'en-AE'),
         author: { '@id': `${ORIGIN}/#organization` }, publisher: { '@id': `${ORIGIN}/#organization` }, mainEntityOfPage: url,
         about: (spec.about || []).map((name) => ({ '@type': 'Thing', name })),
         ...(spec.place ? { contentLocation: { '@type': 'Place', name: spec.place } } : {}),
@@ -78,7 +80,7 @@ function mainHtml(spec) {
     ? `<div class="faq">\n${spec.faq.map(([q, a]) => `    <details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n')}\n  </div>`
     : spec.faq.map(([q, a]) => `<h3>${esc(q)}</h3>\n<p>${esc(a)}</p>`).join('\n')
   const related = spec.related.map(([h, t, b]) => `      <li><a href="${h}">${esc(t)}<small>${esc(b)}</small></a></li>`).join('\n')
-  const contact = isIndia ? 'You get the market read before anyone spends a rupee on advertising.' : 'Email qdnco01@gmail.com or WhatsApp +91 88611 79992.'
+  const contact = spec.contact ? esc(spec.contact) : isIndia ? 'You get the market read before anyone spends a rupee on advertising.' : 'Email qdnco01@gmail.com or WhatsApp +91 88611 79992.'
   const body = `${isIndia ? '' : '<main>\n'}${spec.research ? `<!-- research: ${spec.research} -->\n` : ''}<p class="eyebrow">${spec.eyebrow}</p><h1>${esc(spec.headline)}</h1><p class="updated">Last updated ${spec.date} &middot; ${spec.minutes || 8} min read</p><p class="lede">${esc(spec.lede)}</p>
 ${keyfacts}<h2 id="answer">The short answer</h2>
 <div class="answer">${spec.answer_html}</div>
@@ -109,6 +111,7 @@ export function render(spec) {
   s = s.replace(/(<meta (?:name="description"|property="og:description") content=")[^"]*"/g, (_, a) => `${a}${esc(spec.description)}"`)
   s = s.replace(/(<meta property="og:title" content=")[^"]*"/, (_, a) => `${a}${esc(spec.title)}"`)
   s = s.split(shell.oldUrl).join(url)
+  if (spec.lang) s = s.replace(/<html lang="[^"]*"/, `<html lang="${esc(spec.lang)}"`)
   s = s.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, () => `<script type="application/ld+json">${JSON.stringify(jsonLd(spec, url))}</script>`)
   const a = s.indexOf('<nav class="crumbs"')
   const endIdx = s.indexOf(shell.end, a)

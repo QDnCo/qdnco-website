@@ -28,7 +28,7 @@ const UPDATED = {
   '/usa/': '2026-12-13',
   '/usa/pest-control-marketing/': '2026-12-17',
   '/usa/electrician-marketing/': '2026-12-17',
-  '/usa/real-estate-developer-marketing/': '2026-12-17',
+  '/usa/real-estate-developer-marketing/': '2027-01-01',
   '/usa/work/': '2026-12-17',
 }
 
