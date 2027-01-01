@@ -4175,10 +4175,21 @@ const FOOTER_NAV = [
       { l: 'Plotted development marketing', h: 'services/plotted-development-marketing-agency/' },
       { l: 'NRI real estate marketing', h: 'services/nri-real-estate-marketing-agency/' },
       { l: 'Luxury real estate marketing', h: 'services/luxury-real-estate-marketing-agency/' },
-      { l: 'Real estate marketing in Chennai', h: 'services/real-estate-marketing-agency-chennai/' },
       { l: 'Meta ads for real estate', h: 'services/meta-ads-real-estate-bangalore/' },
       { l: 'Google Ads for real estate', h: 'services/google-ads-real-estate/' },
       { l: 'Project launch marketing', h: 'services/real-estate-project-launch-marketing/' },
+    ],
+  },
+  {
+    h: 'Cities',
+    links: [
+      { l: 'Real estate marketing in Bangalore', h: 'services/real-estate-marketing-agency-bangalore/' },
+      { l: 'Real estate marketing in Chennai', h: 'services/real-estate-marketing-agency-chennai/' },
+      { l: 'Real estate marketing in Mumbai', h: 'services/real-estate-marketing-agency-mumbai/' },
+      { l: 'Real estate marketing in Pune', h: 'services/real-estate-marketing-agency-pune/' },
+      { l: 'Real estate marketing in Hyderabad', h: 'services/real-estate-marketing-agency-hyderabad/' },
+      { l: 'Real estate marketing in Gurgaon', h: 'services/real-estate-marketing-agency-gurgaon/' },
+      { l: 'Real estate marketing in Delhi NCR', h: 'services/real-estate-marketing-agency-delhi-ncr/' },
     ],
   },
   {
