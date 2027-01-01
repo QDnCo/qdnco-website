@@ -510,6 +510,7 @@ The US pages share the logo and brand violet with the rest of the site and nothi
 **Rules**
 
 - Every number is either in `content/us/benchmarks.mjs` with a source, linked to its source in the text, or labeled with the editorial policy's terms. `tests/us-pages.test.mjs` checks the labels.
-- The India and Dubai calculators ask for a name and phone before showing a price. The US page does not: the $5,000 fee is public and the calculator works out lead cost, not our quote. TODO(vinayak): confirm this exception.
+- The ad budget estimate (`/usa/#estimate` and `/usa/tools/google-ads-calculator/`) asks for a name and phone before showing results, like the India and Dubai forecast. The other USA calculators are open: the $5,000 fee is public and they work out lead cost, not our quote. TODO(vinayak): confirm this exception.
+- Calculators on `/usa/tools/` share one engine (`site/js/us-tools/engine.js`), which the page generator also loads. Starting values and sources live in `content/us/tool-rates.mjs`. A trade with no published job value starts empty.
 - US spelling, dollars, miles. No phone number and no link to Dubai. The India link stays small, in the footer.
 - Do not add badge strips, client counts, star ratings, stock photos of people in hard hats, or a US address.

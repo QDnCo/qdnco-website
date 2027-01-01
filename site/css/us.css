@@ -189,6 +189,18 @@ body:has([name=trade-pick][value=pest]:checked) .t-pest,body:has([name=trade-pic
 .src{margin-top:var(--s4);max-width:90ch}
 .sources{margin-top:var(--s3)}.sources summary{display:flex;align-items:center;gap:12px;width:fit-content;min-height:46px;padding:5px 6px 5px 18px;border:1.5px solid #cbbdf3;border-radius:999px;background:#fff;font-weight:600;font-size:1rem;color:var(--ink)}.sources summary:hover{border-color:var(--violet);color:var(--violet)}
 .sources ul,.sources table{margin-top:14px}.sources li{padding:5px 0}
+/* Calculators in js/us-tools/: the name and phone step, two sources side by side */
+.calc-gate{display:grid;gap:14px;margin-block:auto}.calc-gate label{display:block;font-weight:600;margin-bottom:6px}
+.calc-gate input{width:100%;min-height:50px;padding:11px 14px;border:0;border-radius:10px;background:#fff;color:var(--ink);font:inherit}
+.calc-gate .err{margin-top:5px;font-weight:600;font-size:.9375rem}.calc-gate .err:empty,.gate-status:empty{display:none}
+.calc-out a{color:#fff}.calc-out a:hover{color:#e9e1ff}.calc-out .btn-line{color:var(--ink);width:fit-content}
+.calc-out :focus-visible{outline-color:#fff}.calc-out [data-results]{display:flex;flex-direction:column;flex:1}.calc-out [data-results]:focus{outline:0}
+.gate-status{margin-top:var(--s2)}
+.side{display:grid;gap:12px}.side+.side{padding-top:22px;border-top:1px solid var(--line)}.side legend{font-weight:700;margin-bottom:12px}
+.duel{width:100%;border-collapse:collapse;margin:var(--s4) 0;font-variant-numeric:tabular-nums}
+.duel th,.duel td{padding:14px 0;border-top:1px solid rgba(255,255,255,.35);text-align:right;font-weight:700;font-size:1.25rem}
+.duel tbody th{text-align:left;font-weight:400;font-size:1rem}.duel thead th,.duel thead td{border-top:0;padding-top:0}
+.tool-hero{padding-bottom:0}.tool-hero h1{max-width:20ch}.tool-band{padding-top:clamp(32px,4vw,56px)}
 @media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}.calc-out{border-radius:0 0 9px 9px}}
 
 /* Comparison tables */
@@ -302,7 +314,7 @@ main select:not(.vh):hover,.dd-btn:hover{border-color:var(--violet)}
 
 /* Footer */
 .foot{background:var(--night);color:var(--on-night);padding:var(--s6) var(--gutter) var(--s5)}
-.foot .cols{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:var(--s5)}
+.foot .cols{display:grid;grid-template-columns:minmax(0,2fr) repeat(4,minmax(0,1fr));gap:var(--s5)}
 .foot .plain p{margin-top:16px;max-width:34ch}
 .foot h2{font-size:1rem;letter-spacing:0;font-stretch:100%;line-height:1.4;color:#fff;margin-bottom:8px}
 .foot li a,.foot .plain a{display:inline-block;padding:7px 0;color:var(--on-night);text-decoration:none}
