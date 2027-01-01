@@ -338,6 +338,15 @@ The seven city pages use the homepage's own design, not the secondary-page shell
 - **Sections:** each H2 is a section. Lists with bold openings become cards, H3 topics become cards, tables sit in a glass card, steps are numbered. Layout only: text, links, headings and ids never change.
 - **Menu links** go to sections on the page; the logo and Home go to `/`.
 
+### 6.20 "Best agencies" pages (`/guides/best-*-agencies-*.html`, `/dubai/best-*-agencies-*/`)
+
+The same page design as 6.19 (owner, 1 Jan 2027). Built by `scripts/generate/make-best-lists.mjs` from `content/best-lists/`; never edit the built pages by hand, and do not render them again with `render-post.mjs`, which uses the old design.
+
+- **It is a comparison, so it stays fair:** QDnCo's row is marked as the publisher, the "Please note" text sits beside the table heading, every company gets the same card, and our own project cards and ad creatives are left out.
+- **Order:** hero with the form, short answer, key facts, comparison table, one card per company, local advice, questions, related reading, closing panel. Notes about extra companies go under the cards, never inside another company's card.
+- **Menu:** Services, Projects, Pricing and Roadmap go to the homepage of that market (India or Dubai). UK and US lists highlight neither market.
+- **Headlines** over 55 and 75 characters step down in size.
+
 ### Secondary pages added
 
 - `/insights/` + six field guides and `worksheets.csv` (secondary-page shell, Article schema).

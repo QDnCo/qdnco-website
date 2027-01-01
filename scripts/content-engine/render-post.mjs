@@ -47,7 +47,7 @@ function required(spec) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(spec.date)) throw new Error('date must be YYYY-MM-DD')
 }
 
-function jsonLd(spec, url) {
+export function jsonLd(spec, url) {
   const isIndia = spec.market === 'india'
   const crumbs = isIndia
     ? [['Home', `${ORIGIN}/`], ['Guides', `${ORIGIN}/guides/`], [spec.crumb, url]]

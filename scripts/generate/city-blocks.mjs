@@ -79,16 +79,21 @@ export function showBlocks(blocks) {
   return html
 }
 
-/** Each h3 and what follows it becomes one card. @param {Block[]} blocks @returns {{ before: Block[], topics: Block[][] }} */
+/** A closing note about other companies: a bold label, then a link to one. It follows the last card's
+ * text but is not about that company, so it goes under the cards. @param {Block} block @returns {boolean} */
+const isAside = (block) => /^<p><strong>[^<]*<\/strong> <a href="https?:[^>]*nofollow/.test(block.html)
+
+/** Each h3 and what follows it becomes one card. @param {Block[]} blocks @returns {{ before: Block[], topics: Block[][], after: Block[] }} */
 function splitTopics(blocks) {
   const first = blocks.findIndex((b) => b.tag === 'h3')
-  if (first < 0) return { before: blocks, topics: [] }
+  if (first < 0) return { before: blocks, topics: [], after: [] }
   const topics = []
-  for (const block of blocks.slice(first)) {
+  const cards = blocks.slice(first).filter((b) => !isAside(b))
+  for (const block of cards) {
     if (block.tag === 'h3') topics.push([])
     topics.at(-1).push(block)
   }
-  return { before: blocks.slice(0, first), topics }
+  return { before: blocks.slice(0, first), topics, after: blocks.filter(isAside) }
 }
 
 /** @param {Block[]} topic @returns {string} */
@@ -99,8 +104,8 @@ function showTopic(topic) {
 
 /** @param {Section} section @returns {string} the part under the heading */
 function sectionBody(section) {
-  const { before, topics } = splitTopics(section.blocks)
-  return showBlocks(before) + (topics.length ? `<div class="city-topics${topics.some((t) => t.some((b) => b.html.includes('<table'))) ? ' has-wide' : ''}" data-n="${Math.min(topics.length, 4)}">${topics.map(showTopic).join('')}</div>` : '')
+  const { before, topics, after } = splitTopics(section.blocks)
+  return showBlocks(before) + (topics.length ? `<div class="city-topics${topics.some((t) => t.some((b) => b.html.includes('<table'))) ? ' has-wide' : ''}" data-n="${Math.min(topics.length, 4)}">${topics.map(showTopic).join('')}</div>` : '') + showBlocks(after)
 }
 
 /** @param {Section} section @param {string} [extra] shown after the text @returns {string} */

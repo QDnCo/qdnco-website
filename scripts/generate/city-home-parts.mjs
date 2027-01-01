@@ -7,8 +7,8 @@ const STYLE_IDS = [
   'ui-p0', 'qd-projects', 'type-unify', 'hero-copy', 'qd-process', 'ux-polish', 'qd-services', 'qd-proof', 'qd-res',
   'qd-cta', 'glass-cards', 'qd-light-panels', 'qd-mobile-hero', 'qd-fit-2026-12-01',
 ]
-/** Menu label -> section on the city page. Home goes back to the homepage. */
-const MENU = { '#top': '/', '#services': '#services', '#projects': '#work', '#pricing': '#pricing', '#roadmap': '#process', '#faq': '#faq', '#contact': '#contact' }
+/** Homepage menu link -> where it goes on a city page. Home goes back to the homepage. */
+export const CITY_MENU = { '#top': '/', '#services': '#services', '#projects': '#work', '#pricing': '#pricing', '#roadmap': '#process', '#faq': '#faq', '#contact': '#contact' }
 
 /** @param {string} text @param {RegExp} pattern @param {string} what @returns {string} */
 function need(text, pattern, what) {
@@ -33,21 +33,21 @@ export function homeStyles(home) {
   return [region.replaceAll('[aria-current="page"]', '[aria-current]'), ...blocks].join('\n')
 }
 
-/** @param {string} html @returns {string} */
-function menuLinks(html) {
+/** @param {string} html @param {Record<string, string>} menu @returns {string} */
+function menuLinks(html, menu) {
   return html
-    .replace(/href="(#[a-z]+)"/g, (whole, hash) => (MENU[hash] ? `href="${MENU[hash]}"` : whole))
+    .replace(/href="(#[a-z]+)"/g, (whole, hash) => (menu[hash] ? `href="${menu[hash]}"` : whole))
     .replace(/ aria-current="true"| data-on="[01]"(?= (?:aria|class="rounded))/g, '')
-    .replaceAll('hreflang="en-IN" aria-current="page"', 'hreflang="en-IN" aria-current="true"')
+    .replace(/hreflang="(en-IN|en-AE)" aria-current="page"/g, 'hreflang="$1" aria-current="true"')
 }
 
-/** @param {string} home @returns {string} */
-export function homeMenu(home) {
+/** @param {string} home @param {Record<string, string>} [menu] @returns {string} */
+export function homeMenu(home, menu = CITY_MENU) {
   const desktop = need(home, /<nav class="nav-desktop[\s\S]*?<\/nav>/, 'the desktop menu')
   const phone = need(home, /<nav class="nav-mobile[\s\S]*?<\/nav>/, 'the phone menu')
   // The homepage script fits the tagline to the logo; here the type scales with the logo in CSS.
   const fit = (html) => html.replace(/<span class="font-body font-normal uppercase" style="[^"]*">(The Next-Gen Brand Lab)<\/span>/, '<span class="city-tag">$1</span>')
-  return rooted(themed(menuLinks(fit(desktop) + fit(phone)))).replace('aria-label="Section navigation"', 'aria-label="Page sections"')
+  return rooted(themed(menuLinks(fit(desktop) + fit(phone), menu))).replace('aria-label="Section navigation"', 'aria-label="Page sections"')
 }
 
 /** One copy of the developer logos, without the homepage's links to each developer. @param {string} home @returns {string} */
@@ -69,14 +69,14 @@ export function homeProjects(home, names) {
   }).join('')
 }
 
-/** The link columns and the legal row under them. @param {string} home @returns {string} */
-export function homeFooter(home) {
+/** The link columns and the legal row under them. @param {string} home @param {string} [homePath] the page "#section" links belong to @returns {string} */
+export function homeFooter(home, homePath = '/') {
   const from = home.indexOf('<div class="grid gap-9 sm:gap-8 footer-cols"')
   if (from < 0) throw new Error('city-home-parts: the homepage no longer has the footer columns')
   const columnsEnd = from + closingIndex(home.slice(from), 'div')
   const legalEnd = columnsEnd + closingIndex(home.slice(columnsEnd), 'div')
   const html = home.slice(from, legalEnd).replace(/<!--[\s\S]*?-->/g, '')
-  return rooted(html.replace(/href="(#(?!top)[\w-]+)"/g, 'href="/$1"')).replace(/opacity: 0; transform: translateY\(\d+px\);?/g, '')
+  return rooted(html.replace(/href="(#(?!top)[\w-]+)"/g, `href="${homePath}$1"`)).replace(/opacity: 0; transform: translateY\(\d+px\);?/g, '')
 }
 
 /** @param {string} homeScript site/js/app-home.js @returns {{ hero: string, wall: string }} */
