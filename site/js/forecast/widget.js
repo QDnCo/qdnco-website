@@ -172,7 +172,8 @@
       if (sent) return;
       const name = cName.value.trim(), phone = cPhone.value.trim(), digits = phone.replace(/\D/g, '');
       if (!name) { cMsg.textContent = 'Please add your name.'; cName.focus(); return; }
-      if (digits.length < 8 || digits.length > 15) { cMsg.textContent = 'Please add a WhatsApp number with country code.'; cPhone.focus(); return; }
+      // Same rule as lead-backend.gs: a number it would refuse reaches the CRM but never the Sheet or the email alert.
+      if (digits.length < 8 || digits.length > 15 || !/^[+0-9\s().-]+$/.test(phone)) { cMsg.textContent = 'Please add one WhatsApp number with country code, using digits only.'; cPhone.focus(); return; }
       const r = F.forecast(meta, google, price, market).total;
       const summary = 'Meta ' + f.full(meta) + '/mo + Google ' + f.full(google) + '/mo; unit ' + f.full(price) + ' → ' + f.num(r.leads) + ' leads, ' + f.num(r.qualified) + ' qualified, ' + f.num(r.visits) + ' ' + C.visit.toLowerCase() + ', ' + f.num(r.bookings) + ' ' + C.book.toLowerCase() + ', pipeline ' + f.short(r.revenue) + ' (4 months)';
       const LC = G.QDLeadCapture, endpoint = cat && cat.endpoint;
