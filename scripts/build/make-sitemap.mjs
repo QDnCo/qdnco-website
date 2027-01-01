@@ -39,6 +39,11 @@ const MECHANICAL_REWRITES = [
   [/<div><p class="font-body font-semibold uppercase"[^>]*>Cities<\/p><ul[\s\S]*?<\/ul><\/div>/g, ''],
   [/<li><a href="services\/real-estate-marketing-agency-chennai\/" class="font-body font-light inline-flex[^>]*>[^<]*<\/a><\/li>/g, ''],
 ]
+/** Redesigns that kept a page's words, links and "Last updated" date: the commits of that day are not a content change. */
+const LAYOUT_ONLY = new Map([
+  ['services/real-estate-marketing-agency-bangalore/index.html', '2027-01-01'],
+  ['services/real-estate-marketing-agency-chennai/index.html', '2027-01-01'],
+])
 const SKIP_DIRS = new Set(['growth-status', 'creative-review', 'togethired', '.well-known', 'seo'])
 const HOME = 'https://qdnco.com/'
 
@@ -127,7 +132,8 @@ function textUnchanged(commit, file) {
 
 /** @param {string} file @returns {string} YYYY-MM-DD */
 function lastContentDate(file) {
-  const commits = fileHistory(file)
+  const layoutDay = LAYOUT_ONLY.get(path.relative(SITE_DIR, file))
+  const commits = fileHistory(file).filter((c) => c.date !== layoutDay)
   const real = commits.find((c) => !isMechanical(c.removed, c.added) && !textUnchanged(c, file))
   return (real ?? commits.at(-1))?.date ?? new Date().toISOString().slice(0, 10)
 }
