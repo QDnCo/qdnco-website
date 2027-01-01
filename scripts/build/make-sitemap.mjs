@@ -35,6 +35,10 @@ const MECHANICAL_REWRITES = [
   [/<nav aria-label="Services">[\s\S]*?<\/nav>/g, ''],
   // 2027-01-01: site-wide footer row linking the city pages.
   [/<nav aria-label="Cities">[\s\S]*?<\/nav>/g, ''],
+  // 2027-01-01: the calculators link in the USA header, and the USA footer's Calculators column.
+  [/<li><a href="\/usa\/tools\/">Calculators<\/a><\/li>/g, ''],
+  [/<div><h2>Calculators<\/h2><ul>[\s\S]*?<\/ul><\/div>/g, ''],
+  [/<li><a href="\/usa\/#cost">Lead cost calculator<\/a><\/li>/g, ''],
   // 2027-01-01: the homepage footer's Cities column, and the Chennai link that moved into it.
   [/<div><p class="font-body font-semibold uppercase"[^>]*>Cities<\/p><ul[\s\S]*?<\/ul><\/div>/g, ''],
   [/<li><a href="services\/real-estate-marketing-agency-chennai\/" class="font-body font-light inline-flex[^>]*>[^<]*<\/a><\/li>/g, ''],

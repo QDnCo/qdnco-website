@@ -80,6 +80,12 @@ try {
     '/dubai/indian-real-estate-performance-marketing-agency/',
     '/guides/cost-per-qualified-lead-real-estate.html',
     '/usa/electrician-marketing/',
+    '/usa/',
+    '/usa/tools/',
+    '/usa/tools/google-ads-calculator/',
+    '/usa/tools/marketing-budget-calculator/',
+    '/usa/tools/cost-per-lead-calculator/',
+    '/usa/tools/lsa-vs-google-ads-calculator/',
     '/tools/real-estate-lead-source-comparison.html',
     '/tools/marketing-cost-calculator.html',
     '/tools/real-estate-booking-forecast-calculator.html',
@@ -192,6 +198,32 @@ try {
           return document.querySelector('#o-cpql').textContent
         })
         if (!adjusted.includes('10,000')) issues.push(['adjusted', adjusted])
+      }
+      if (p === '/usa/tools/google-ads-calculator/') {
+        const visible = () => page.$eval('[data-results]', el => !el.hidden)
+        if (width === 390) {
+          assert.equal(await visible(), false)
+          await page.type('#est-name', 'Smoke Test')
+          await page.type('#est-phone', '12')
+          await page.click('[data-gate] button')
+          assert.equal(await visible(), false, 'a short phone number must not open the estimate')
+          await page.$eval('#est-phone', el => { el.value = '512 555 0123' })
+          await page.click('[data-gate] button')
+        } else {
+          await page.evaluate(() => localStorage.setItem('qd_us_estimate_open', '1'))
+          await page.reload({ waitUntil: 'load' })
+        }
+        assert.equal(await visible(), true)
+        assert.match(await page.$eval('[data-out=paid]', el => el.textContent), /^15$/)
+      }
+      if (p === '/usa/tools/cost-per-lead-calculator/') {
+        const perLead = await page.evaluate(() => {
+          const leads = document.querySelector('[data-in=leads]')
+          leads.value = '60'
+          leads.dispatchEvent(new Event('input', { bubbles: true }))
+          return document.querySelector('[data-out=perLead]').textContent
+        })
+        assert.equal(perLead, '$100')
       }
       if (p.includes('lead-source-comparison')) {
         const summary = () => page.$eval('#summary', el => el.textContent)
