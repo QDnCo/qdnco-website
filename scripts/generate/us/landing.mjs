@@ -6,6 +6,8 @@ import { ORIGIN, EMAIL, datesFor, leadForm } from './shell.mjs'
 import { renderScene } from './scene.mjs'
 import { calculatorSection, money } from './calculator.mjs'
 import { RETAINER_OFFER } from './blocks.mjs'
+import { landingEstimate } from './tool-pages.mjs'
+import { TOOL_SCRIPTS } from './tool-parts.mjs'
 import { tradePicker, leadSheet, checkList, faqList, faqSchema, planSection } from './parts.mjs'
 
 const DEFAULT_TRADE = 'electrical'
@@ -93,13 +95,13 @@ function schema() {
 
 /** @returns {object} page input for renderPage */
 export function landingPage() {
-  const body = [hero(), sheetSection(), calculatorSection(), servicesSection(), tradesSection(), pricingSection(), workSection(), peopleSection(),
+  const body = [hero(), sheetSection(), calculatorSection(), servicesSection(), tradesSection(), pricingSection(), landingEstimate(), workSection(), peopleSection(),
     `<section class="band mist" id="faq"><div class="in split"><div class="stick"><h2>Questions contractors ask</h2><p class="lead">Yours isn’t here? Email <a href="mailto:${EMAIL}">${EMAIL}</a>.</p></div>${faqList(FAQ)}</div></section>`,
     planSection(leadForm(TRADES)).replace('band mist', 'band')].join('\n')
   return {
     path: '/usa/',
     title: 'Home Services Marketing Agency for USA Contractors | QDnCo',
     description: 'Google, Local Services (LSA) and Meta ads for USA pest control, electrical, plumbing, HVAC and roofing firms from $5,000 a month. SEO and websites cost extra.',
-    schema: schema(), body,
+    schema: schema(), body, scripts: TOOL_SCRIPTS,
   }
 }

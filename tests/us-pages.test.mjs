@@ -9,6 +9,9 @@ import { calculate } from '../scripts/generate/us/calculator.mjs'
 import { BENCHMARKS, MONTHLY_FEE } from '../content/us/benchmarks.mjs'
 import { US_CASES } from '../content/us/work.mjs'
 import { TRADES } from '../content/us/trades.mjs'
+import { TOOL_RATES } from '../content/us/tool-rates.mjs'
+import { TOOLS } from '../content/us/tools.mjs'
+import { ENGINE } from '../scripts/generate/us/tool-parts.mjs'
 
 const SITE = fileURLToPath(new URL('../site', import.meta.url))
 const read = (path) => readFileSync(join(SITE, path), 'utf8')
@@ -179,5 +182,83 @@ test('sitemap and llms.txt list every US page', () => {
     assert.ok(read('sitemap.xml').includes(`<loc>https://qdnco.com${path}</loc>`), path)
     assert.ok(read('llms.txt').includes(`https://qdnco.com${path}`), path)
     assert.ok(read('llms-full.txt').includes(`https://qdnco.com${path}`), path)
+  }
+})
+
+const near = (actual, expected) => assert.ok(Math.abs(actual - expected) < 1e-9, `${actual} is not ${expected}`)
+const EASY_RATES = { search: { cpl: 100, book: 50, job: 1000 }, lsa: { cpl: 50, book: 40, job: 500 }, close: 50 }
+
+test('the ad budget estimate adds up by hand', () => {
+  const out = ENGINE.estimate({ search: 4000, lsa: 1000, close: 50, jobSearch: 1000, jobLsa: 500, fee: 5000 }, EASY_RATES)
+  near(out.leads, 60); near(out.booked, 28); near(out.paid, 14)
+  near(out.perPaid, 10000 / 14); near(out.revenue, 10000 + 2000); near(out.perDollar, 1.2)
+})
+
+test('the budget calculator is the estimate run backward', () => {
+  const plan = ENGINE.budget({ jobs: 10, source: 'search', close: 50, jobSearch: 1000, jobLsa: 500, fee: 5000 }, EASY_RATES)
+  near(plan.leads, 40); near(plan.spend, 4000); near(plan.share, 0.9)
+  near(ENGINE.estimate({ search: plan.spend, lsa: 0, close: 50, jobSearch: 0, jobLsa: 0, fee: 0 }, EASY_RATES).paid, 10)
+  near(ENGINE.budget({ jobs: 10, source: 'both', close: 50, jobSearch: 0, jobLsa: 0, fee: 0 }, EASY_RATES).spend, 2000 + 1250)
+})
+
+test('calculators show a dash instead of dividing by zero', () => {
+  assert.equal(ENGINE.estimate({ search: 0, lsa: 0, close: 50, jobSearch: 1000, jobLsa: 500, fee: 5000 }, EASY_RATES).perPaid, null)
+  assert.deepEqual(ENGINE.sourceCosts({ spend: 500, leads: 5, booked: 0, paid: 0 }), { perLead: 100, perBooked: null, perPaid: null })
+  assert.equal(ENGINE.leadCost({ spend: 100, fee: 0, leads: 0, good: 0, jobs: 0, profit: 0 }).breakEven, null)
+})
+
+test('calculators and the lead price list use the same published prices', () => {
+  for (const [trade, { search, lsa }] of Object.entries(BENCHMARKS)) {
+    assert.equal(TOOL_RATES[trade].search.cpl, search.cpl)
+    assert.equal(TOOL_RATES[trade].lsa.cpl, lsa.cpl)
+  }
+  assert.equal(TOOL_RATES.pest.search.job, null, 'we found no pest control job value')
+})
+
+test('calculator booking rates and job values match the research file', () => {
+  const rows = JSON.parse(readFileSync(new URL('../docs/research/us/benchmarks.json', import.meta.url), 'utf8'))
+  const published = (trade, channel, metric) => rows.find((row) => row.trade === trade && row.channel === channel && row.metric === metric)?.value
+  assert.equal(TOOL_RATES.pest.search.book, published('hvac_plumbing', 'google_search', 'book_rate_nonbranded'))
+  assert.equal(TOOL_RATES.roofing.search.book, published('roofing', 'google_search', 'book_rate_nonbranded'))
+  for (const trade of ['electrical', 'plumbing', 'hvac', 'roofing']) {
+    const { search, lsa } = TOOL_RATES[trade]
+    assert.equal(lsa.book, published(trade, 'google_lsa', 'book_rate'), trade)
+    assert.equal(search.job, published(trade, 'google_search', 'avg_ticket'), trade)
+    const lsaJob = published(trade, 'google_lsa', 'avg_ticket')
+    assert.ok(lsaJob, `${trade}: Local Services job value missing from the research file`)
+    // Roofing has only a 6-company sample, so the page says so and leaves the box empty.
+    if (trade === 'roofing') {
+      assert.equal(lsa.job, null)
+      assert.ok(TOOL_RATES.roofing.note.includes(`$${lsaJob.toLocaleString('en-US')} across 6 companies`))
+    } else assert.equal(lsa.job, lsaJob, trade)
+  }
+  for (const trade of ['electrical', 'plumbing', 'hvac']) assert.equal(TOOL_RATES[trade].search.book, published(trade, 'google_search', 'book_rate_nonbranded'), trade)
+  assert.equal(TOOL_RATES.pest.lsa.book, published('all_trades', 'google_lsa', 'book_rate'))
+})
+
+test('revenue is left out when a source brings jobs but has no job value', () => {
+  assert.equal(ENGINE.estimate({ search: 1000, lsa: 1000, close: 50, jobSearch: 1000, jobLsa: 0, fee: 0 }, EASY_RATES).revenue, null)
+  near(ENGINE.estimate({ search: 4000, lsa: 0, close: 50, jobSearch: 1000, jobLsa: 0, fee: 0 }, EASY_RATES).revenue, 10000)
+})
+
+test('the ad budget estimate asks for name and phone, and its results are not in the HTML', () => {
+  const pagesWithEstimate = built.filter(({ html }) => html.includes('data-us-tool="estimate"'))
+  assert.deepEqual(pagesWithEstimate.map(({ path }) => path).sort(), ['/usa/', '/usa/tools/google-ads-calculator/'])
+  for (const { path, html } of pagesWithEstimate) {
+    assert.match(html, /<form class="calc-gate" data-gate/, path)
+    const results = html.slice(html.indexOf('<div data-results'), html.indexOf('data-gate-status'))
+    assert.match(results, /^<div data-results tabindex="-1" hidden>/, path)
+    assert.doesNotMatch(results.replace(/<dt>[^<]*<\/dt>/g, '').replace(/<p class="small">[^<]*<\/p>/g, ''), />[^<]*\d[^<]*</, path)
+  }
+})
+
+test('every calculator has its own page, is linked from the hub and loads its scripts after us.js', () => {
+  const hub = built.find(({ path }) => path === '/usa/tools/')
+  for (const { id, path } of TOOLS) {
+    const { html } = built.find((page) => page.path === path)
+    assert.ok(hub.html.includes(`href="${path}"`), path)
+    assert.ok(html.includes(`data-us-tool="${id}"`), path)
+    assert.ok(html.indexOf('/js/us.js?') < html.indexOf('/js/us-tools/engine.js?') && html.indexOf('/js/us-tools/engine.js?') < html.indexOf('/js/us-tools/widget.js?'), path)
+    assert.ok(html.includes('"@type":"WebApplication"'), path)
   }
 })

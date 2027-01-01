@@ -1246,5 +1246,83 @@
     "sample": "\"Thousands\" of campaigns (Google and Microsoft Ads)",
     "published": "2026-05-26 (updated 2026-06-01)",
     "notes": "Context only. CPC $5.42, CVR 8.18%. Median. Covers Google and Microsoft Ads together. "
+  },
+  {
+    "trade": "electrical",
+    "channel": "google_search",
+    "metric": "book_rate_nonbranded",
+    "value": 41.2,
+    "unit": "percent",
+    "source": "SearchLight Digital, Google Ads cost per lead",
+    "url": "https://searchlightdigital.io/what-is-a-good-cost-per-lead-for-hvac-google-ads/",
+    "period": "2026-01-01 to 2026-01-31",
+    "sample": "816 HVAC and plumbing contractors, 8,077 campaigns, $14.88M spend, 143,008 leads",
+    "published": "2026-02-12 (updated 2026-03-27)",
+    "notes": "Electrical row, non-branded campaigns only."
+  },
+  {
+    "trade": "plumbing",
+    "channel": "google_search",
+    "metric": "book_rate_nonbranded",
+    "value": 41.5,
+    "unit": "percent",
+    "source": "SearchLight Digital, Google Ads cost per lead",
+    "url": "https://searchlightdigital.io/what-is-a-good-cost-per-lead-for-hvac-google-ads/",
+    "period": "2026-01-01 to 2026-01-31",
+    "sample": "816 HVAC and plumbing contractors, 8,077 campaigns, $14.88M spend, 143,008 leads",
+    "published": "2026-02-12 (updated 2026-03-27)",
+    "notes": "Plumbing row, non-branded campaigns only."
+  },
+  {
+    "trade": "hvac",
+    "channel": "google_search",
+    "metric": "book_rate_nonbranded",
+    "value": 36,
+    "unit": "percent",
+    "source": "SearchLight Digital, Google Ads cost per lead",
+    "url": "https://searchlightdigital.io/what-is-a-good-cost-per-lead-for-hvac-google-ads/",
+    "period": "2026-01-01 to 2026-01-31",
+    "sample": "816 HVAC and plumbing contractors, 8,077 campaigns, $14.88M spend, 143,008 leads",
+    "published": "2026-02-12 (updated 2026-03-27)",
+    "notes": "\"HVAC General\" row, non-branded campaigns only."
+  },
+  {
+    "trade": "electrical",
+    "channel": "google_lsa",
+    "metric": "avg_ticket",
+    "value": 1434,
+    "unit": "USD",
+    "source": "SearchLight Digital, Google Local Service Ads cost per lead",
+    "url": "https://searchlightdigital.io/google-local-service-ads-cost-per-lead/",
+    "period": "2026-02-01 to 2026-02-28",
+    "sample": "888 contractors, $6.72M spend, 126,650 leads",
+    "published": "2026-03-09",
+    "notes": "Average ticket from LSA customers."
+  },
+  {
+    "trade": "all_trades",
+    "channel": "google_lsa",
+    "metric": "book_rate",
+    "value": 42.1,
+    "unit": "percent",
+    "source": "SearchLight Digital, Google LSA performance, October 2026",
+    "url": "https://thedatadriventrades.substack.com/p/google-lsa-performance-october-2026",
+    "period": "2026-10",
+    "sample": "768 businesses",
+    "published": "2026-11-16",
+    "notes": "Booked customers divided by all LSA customers. Businesses with at least $1,000 spend and 10 leads."
+  },
+  {
+    "trade": "roofing",
+    "channel": "google_lsa",
+    "metric": "avg_ticket",
+    "value": 5747,
+    "unit": "USD",
+    "source": "SearchLight Digital (Roofing Data), It cost $91 per unique roofing lead",
+    "url": "https://roofingdata.substack.com/p/it-cost-91-per-unique-roofing-lead",
+    "period": "2026-06",
+    "sample": "6 standalone roofing businesses with complete closed-revenue data",
+    "published": "2026-07-02",
+    "notes": "Aggregate. Per-account mean $5,283, median $4,834. Small sample, so the calculators leave this value blank."
   }
 ]

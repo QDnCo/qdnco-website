@@ -2,12 +2,12 @@
 
 export const ORIGIN = 'https://qdnco.com'
 export const EMAIL = 'qdnco01@gmail.com'
-const ASSET_VERSION = '2026-12-17-1'
+const ASSET_VERSION = '2027-01-01-1'
 const LEAD_VERSION = '2026-12-29-1'
 
 const NAV = [
   ['/usa/#services', 'Services'], ['/usa/#trades', 'Trades'], ['/usa/#pricing', 'Pricing'],
-  ['/usa/work/', 'Work'], ['/usa/#faq', 'FAQ'],
+  ['/usa/tools/', 'Calculators'], ['/usa/work/', 'Work'], ['/usa/#faq', 'FAQ'],
 ]
 const TRADE_LINKS = [
   ['/usa/pest-control-marketing/', 'Pest control'], ['/usa/electrician-marketing/', 'Electrical'],
@@ -15,21 +15,31 @@ const TRADE_LINKS = [
   ['/usa/real-estate-developer-marketing/', 'Real estate developers'],
 ]
 const SERVICE_LINKS = [
-  ['/usa/#services', 'What we run'], ['/usa/#pricing', 'What $5,000 covers'], ['/usa/#cost', 'Lead cost calculator'],
+  ['/usa/#services', 'What we run'], ['/usa/#pricing', 'What $5,000 covers'],
   ['/usa/#sheet', 'The weekly lead sheet'], ['/usa/#faq', 'FAQ'],
+]
+const TOOL_LINKS = [
+  ['/usa/tools/google-ads-calculator/', 'Google Ads calculator'], ['/usa/tools/marketing-budget-calculator/', 'Marketing budget'],
+  ['/usa/tools/cost-per-lead-calculator/', 'Cost per lead'], ['/usa/tools/lsa-vs-google-ads-calculator/', 'LSA vs Google Ads'],
 ]
 const COMPANY_LINKS = [
   ['/usa/work/', 'Our work'], ['/about/', 'About the team'], ['/legal/privacy.html', 'Privacy'],
   ['/legal/terms.html', 'Terms'], ['/legal/disclaimer.html', 'Disclaimer'],
 ]
 const PUBLISHED = '2026-12-12'
+const TOOLS_PUBLISHED = '2027-01-01'
 /* The day the words or numbers on each page last really changed. */
 const UPDATED = {
-  '/usa/': '2026-12-13',
+  '/usa/': '2027-01-01',
   '/usa/pest-control-marketing/': '2026-12-17',
   '/usa/electrician-marketing/': '2026-12-17',
   '/usa/real-estate-developer-marketing/': '2027-01-01',
   '/usa/work/': '2026-12-17',
+  '/usa/tools/': '2027-01-01',
+  '/usa/tools/google-ads-calculator/': '2027-01-01',
+  '/usa/tools/marketing-budget-calculator/': '2027-01-01',
+  '/usa/tools/cost-per-lead-calculator/': '2027-01-01',
+  '/usa/tools/lsa-vs-google-ads-calculator/': '2027-01-01',
 }
 
 const SHARE_IMAGE = { src: '/og/og-us.jpg', alt: 'A street in the USA with an electrician’s van, and the line: See every lead, what it cost, and whether it was any good.' }
@@ -47,7 +57,7 @@ function longDate(isoDate) {
 /** @param {string} path @returns {{datePublished:string, dateModified:string}} */
 export function datesFor(path) {
   if (!UPDATED[path]) throw new Error(`shell.mjs: add ${path} to UPDATED`)
-  return { datePublished: PUBLISHED, dateModified: UPDATED[path] }
+  return { datePublished: path.startsWith('/usa/tools/') ? TOOLS_PUBLISHED : PUBLISHED, dateModified: UPDATED[path] }
 }
 
 /** @param {object} graph @returns {string} */
@@ -110,6 +120,7 @@ function footer(path) {
 <div class="plain"><img src="/brands/qdco.png" width="144" height="30" alt="QDnCo" loading="lazy"><p>Paid ads, local search and websites for service businesses in the USA. Run from Bengaluru, India.</p><p><a href="mailto:${EMAIL}">${EMAIL}</a></p></div>
 <div><h2>Trades</h2>${linkList(TRADE_LINKS)}</div>
 <div><h2>Services</h2>${linkList(SERVICE_LINKS)}</div>
+<div><h2>Calculators</h2>${linkList(TOOL_LINKS)}</div>
 <div><h2>Company</h2>${linkList(COMPANY_LINKS)}</div>
 </div>
 <div class="end"><span>© 2026 QDnCo. Results vary by market, budget and follow-up. Page updated <time datetime="${dateModified}">${longDate(dateModified)}</time>.</span><a href="/" data-region="in" hreflang="en-IN">QDnCo India</a></div>
@@ -139,7 +150,7 @@ ${field('spend', 'Monthly ad spend today', `<select id="f-spend" name="spend" ar
 }
 
 /**
- * @param {{title:string, description:string, path:string, schema:object[], body:string, ogType?:string}} page
+ * @param {{title:string, description:string, path:string, schema:object[], body:string, ogType?:string, scripts?:string[]}} page
  * @returns {string} full HTML document
  */
 export function renderPage(page) {
@@ -156,7 +167,7 @@ ${page.body}
 ${footer(page.path)}
 <script defer src="/js/lead-capture.js?v=${LEAD_VERSION}"></script>
 <script defer src="/js/us-select.js?v=${ASSET_VERSION}"></script>
-<script defer src="/js/us.js?v=${ASSET_VERSION}"></script>
+<script defer src="/js/us.js?v=${ASSET_VERSION}"></script>${(page.scripts ?? []).map((src) => `\n<script defer src="${src}"></script>`).join('')}
 </body>
 </html>
 `

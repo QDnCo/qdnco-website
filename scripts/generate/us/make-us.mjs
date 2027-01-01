@@ -7,12 +7,13 @@ import { renderPage } from './shell.mjs'
 import { landingPage } from './landing.mjs'
 import { tradePages } from './trade-pages.mjs'
 import { workPage } from './work-page.mjs'
+import { toolPages } from './tool-pages.mjs'
 
 const SITE = join(dirname(fileURLToPath(import.meta.url)), '../../../site')
 
 /** @returns {object[]} every US page, as input for renderPage */
 export function pages() {
-  return [landingPage(), ...tradePages(), workPage()]
+  return [landingPage(), ...tradePages(), ...toolPages(), workPage()]
 }
 
 /** @param {string} path site path ending in / @returns {string} file on disk */
