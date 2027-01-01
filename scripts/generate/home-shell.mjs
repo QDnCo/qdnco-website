@@ -22,7 +22,7 @@ const PROFILES = [
 /** @typedef {{ css: string, js: string }} Versions */
 /** @typedef {{ menu: string, logos: string, footer: string, heroVideo: string, wallVideo: string }} Parts */
 /** @typedef {{ title: string, desc: string, url: string, type: string, image: string }} Meta */
-/** @typedef {{ eyebrow: string, h1: string, sub: string, second: [string, string], formSub: string }} Hero */
+/** @typedef {{ eyebrow: string, h1: string, sub: string, second: [string, string] }} Hero */
 
 /** @param {string} file @returns {string} */
 export const read = (file) => fs.readFileSync(path.join(ROOT, file), 'utf8')
@@ -77,9 +77,16 @@ export function hero(text, parts) {
 <video data-src="${parts.heroVideo}" loop muted playsinline aria-hidden="true" class="absolute inset-0 w-full h-full object-cover z-0" style="pointer-events:none"></video>
 <div aria-hidden="true" class="absolute inset-0 z-[1] pointer-events-none" style="background:radial-gradient(ellipse 100% 80% at 50% 55%,rgba(255,255,255,.72) 0%,rgba(255,255,255,.46) 45%,rgba(255,255,255,.08) 82%)"></div>
 <div class="relative z-10 flex h-full min-h-0 flex-col"><div class="hero-light-copy flex-1 min-h-0 flex flex-col justify-end px-5 sm:px-8 md:px-12" style="padding-top:var(--chrome-clear);padding-bottom:1.25rem"><p class="hero-eyebrow">${text.eyebrow}</p><h1 class="font-semibold uppercase hero-light-h1${headlineSize(text.h1)}" style="color:#000">${text.h1}</h1><p class="hero-sub">${text.sub}</p><div class="hero-ctas"><a href="#contact" class="hero-cta hero-cta-primary">Get my free plan<span aria-hidden="true">↗</span></a><a href="${href}" class="hero-cta hero-cta-secondary">${label}<span aria-hidden="true">→</span></a></div></div>
-<div class="city-form cta-band" id="contact"><p class="city-form-title">Get a free marketing plan</p><p class="city-form-sub">${text.formSub}</p><a href="/#contact">Get my free plan</a><a href="${WHATSAPP}" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
 <div class="hero-brands relative shrink-0"><p class="city-logos-note">Developers whose projects are in our portfolio, mostly in Bangalore</p><div class="relative w-full overflow-hidden py-1"><div class="clients-track flex w-max items-center">${parts.logos}<div class="contents" aria-hidden="true" inert>${parts.logos.replace(/alt="[^"]*"/g, 'alt=""')}</div></div></div></div></div>
 </section>`
+}
+
+/** The first section under the hero: the answer, with the enquiry form beside it. The form stays out of the hero,
+ * so the hero looks like the homepage's. On phones the order is answer, form, then the rest.
+ * @param {{ label: string, answer: string, formSub: string, rest: string, below?: string }} text @returns {string} */
+export function opening({ label, answer, formSub, rest, below = '' }) {
+  const form = `<div class="city-form cta-band" id="contact"><p class="city-form-title">Get a free marketing plan</p><p class="city-form-sub">${formSub}</p><a href="/#contact">Get my free plan</a><a href="${WHATSAPP}" target="_blank" rel="noopener">Chat on WhatsApp</a></div>`
+  return `<section class="city-sec city-intro" ${label}><div class="qd-svc-inner"><div class="city-open"><div class="city-open-answer">${answer}</div>${form}<div class="city-open-rest">${rest}</div></div>${below}</div></section>`
 }
 
 /** @param {string} heading @param {[string, string][]} faqs @returns {string} */
