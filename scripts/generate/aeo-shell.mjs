@@ -142,7 +142,7 @@ document.documentElement.dataset.theme=t}catch(e){}})();
         <span class="theme-switch-ico theme-switch-sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.1M12 19.3v2.1M2.6 12h2.1M19.3 12h2.1M5.4 5.4l1.5 1.5M17.1 17.1l1.5 1.5M18.6 5.4l-1.5 1.5M6.9 17.1l-1.5 1.5"/></svg></span>
         <span class="theme-switch-knob" aria-hidden="true"></span>
       </button>
-      <a class="back" href="${depth}/index.html">&larr; Back to site</a>
+      <a class="back" href="${depth}/index.html">&larr; Back<span class="back-more"> to site</span></a>
     </div>
   </header>
   <div class="page"><div class="wrap">`
@@ -161,6 +161,7 @@ export const tail = (depth = '..') => `
         <a href="${depth}/legal/disclaimer.html">Disclaimer</a>
       </nav>
       <nav aria-label="Services"><a href="${depth}/services/"><strong>Services</strong></a><a href="${depth}/services/real-estate-marketing-agency-bangalore/">Real estate marketing agency in Bangalore</a><a href="${depth}/services/real-estate-lead-generation-agency/">Real estate lead generation</a><a href="${depth}/services/plotted-development-marketing-agency/">Plotted development marketing</a><a href="${depth}/services/nri-real-estate-marketing-agency/">NRI real estate marketing</a><a href="${depth}/services/luxury-real-estate-marketing-agency/">Luxury real estate marketing</a><a href="${depth}/services/real-estate-marketing-agency-chennai/">Real estate marketing in Chennai</a><a href="${depth}/services/meta-ads-real-estate-bangalore/">Meta ads for real estate</a><a href="${depth}/services/google-ads-real-estate/">Google Ads for real estate</a><a href="${depth}/services/real-estate-project-launch-marketing/">Project launch marketing</a></nav>
+      <nav aria-label="Cities"><strong>Real estate marketing by city</strong><a href="${depth}/services/real-estate-marketing-agency-bangalore/">Bangalore</a><a href="${depth}/services/real-estate-marketing-agency-chennai/">Chennai</a><a href="${depth}/services/real-estate-marketing-agency-mumbai/">Mumbai</a><a href="${depth}/services/real-estate-marketing-agency-pune/">Pune</a><a href="${depth}/services/real-estate-marketing-agency-hyderabad/">Hyderabad</a><a href="${depth}/services/real-estate-marketing-agency-gurgaon/">Gurgaon</a><a href="${depth}/services/real-estate-marketing-agency-delhi-ncr/">Delhi NCR</a></nav>
       <p>${BRAND} &middot; Bangalore, Karnataka, India &middot;
          <a href="mailto:${EMAIL}">${EMAIL}</a> &middot; <a href="tel:${TEL}">${PHONE}</a></p>
       <nav aria-label="QDnCo social profiles"><a href="https://www.facebook.com/profile.php?id=61583765303879" rel="me">Facebook</a><a href="https://www.instagram.com/qdnco.official/" rel="me">Instagram</a></nav>

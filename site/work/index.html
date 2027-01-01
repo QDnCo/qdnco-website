@@ -383,6 +383,21 @@ h2,h3{letter-spacing:-.015em}
   box-shadow:0 30px 90px -50px rgba(0,0,0,.45)}
 :root[data-theme="light"] .wrap{background:rgba(255,255,255,.82)}
 </style>
+<style id="logo-fit">
+/* logo-fit 2027-01-01: the tagline always fits under the wordmark, the logo keeps its true
+   shape, and the phone header stays on one row. */
+.home{transform:none}
+.home-tag{font-size:7.1cqi;letter-spacing:0;text-align:center}
+@media (max-width:767px){
+  .home-col{width:128px}
+  .bar{gap:.6rem;flex-wrap:nowrap}
+  .bar-right{gap:.5rem}
+  .back{padding:.5rem .8rem;font-size:.85rem;white-space:nowrap}
+}
+.back-more{white-space:pre}
+@media (max-width:380px){ .back-more{display:none} }
+@media (max-width:340px){ .home-col{width:118px} .back{padding:.5rem .65rem} }
+</style>
 </head>
 <body>
 <div aria-hidden="true" class="wall"><video id="wall" loop="" muted="" playsinline="" preload="none"></video><div class="wash"></div></div>
@@ -395,7 +410,7 @@ h2,h3{letter-spacing:-.015em}
 <span aria-hidden="true" class="theme-switch-ico theme-switch-sun"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.6v2.1M12 19.3v2.1M2.6 12h2.1M19.3 12h2.1M5.4 5.4l1.5 1.5M17.1 17.1l1.5 1.5M18.6 5.4l-1.5 1.5M6.9 17.1l-1.5 1.5"></path></svg></span>
 <span aria-hidden="true" class="theme-switch-knob"></span>
 </button>
-<a class="back" href="../">← Back to site</a>
+<a class="back" href="../">← Back<span class="back-more"> to site</span></a>
 </div>
 </header>
 <div class="page"><div class="wrap wrap-wide"><nav aria-label="Breadcrumb" class="crumbs"><a href="../">Home</a><span>/</span>Work</nav><p class="eyebrow">QDnCo · Work</p><h1>Real estate project portfolio</h1><p class="updated">Last updated 2026-09-23 · 14 detailed project profiles</p><p class="lede">Residential, plotted and villa developments, including execution through client and agency accounts. View the homepage portfolio for the latest campaign snapshot and Brigade Sylvana. Project scale is distinct from marketing outcomes; logos do not imply direct developer appointment.</p><p>For how we market projects like these, see our <a href="../services/real-estate-marketing-agency-bangalore/">real estate marketing agency in Bangalore</a> page, or <a href="../services/">all our services</a>.</p><div class="jump"><a href="#launch">Residential launches</a><a href="#plotted">Plotted, villa and township</a><a href="#enterprise">Enterprise portfolio</a></div><p class="topic-head" id="launch">Residential launches · 8</p><div class="guide-grid"><a class="guide-card wc" href="indium-north-bangalore.html"><span class="wc-media"><img class="wc-shot" src="../shots/indium.webp" alt="" loading="lazy" decoding="async"/><span class="wc-logo"><img src="../brands/indium.png" alt="" loading="lazy" decoding="async"/></span></span><span class="wc-body"><b>Indium Group</b>
@@ -451,6 +466,7 @@ h2,h3{letter-spacing:-.015em}
 <a href="../legal/disclaimer.html">Disclaimer</a>
 </nav>
       <nav aria-label="Services"><a href="../services/"><strong>Services</strong></a><a href="../services/real-estate-marketing-agency-bangalore/">Real estate marketing agency in Bangalore</a><a href="../services/real-estate-lead-generation-agency/">Real estate lead generation</a><a href="../services/plotted-development-marketing-agency/">Plotted development marketing</a><a href="../services/nri-real-estate-marketing-agency/">NRI real estate marketing</a><a href="../services/luxury-real-estate-marketing-agency/">Luxury real estate marketing</a><a href="../services/real-estate-marketing-agency-chennai/">Real estate marketing in Chennai</a><a href="../services/meta-ads-real-estate-bangalore/">Meta ads for real estate</a><a href="../services/google-ads-real-estate/">Google Ads for real estate</a><a href="../services/real-estate-project-launch-marketing/">Project launch marketing</a></nav>
+      <nav aria-label="Cities"><strong>Real estate marketing by city</strong><a href="../services/real-estate-marketing-agency-bangalore/">Bangalore</a><a href="../services/real-estate-marketing-agency-chennai/">Chennai</a><a href="../services/real-estate-marketing-agency-mumbai/">Mumbai</a><a href="../services/real-estate-marketing-agency-pune/">Pune</a><a href="../services/real-estate-marketing-agency-hyderabad/">Hyderabad</a><a href="../services/real-estate-marketing-agency-gurgaon/">Gurgaon</a><a href="../services/real-estate-marketing-agency-delhi-ncr/">Delhi NCR</a></nav>
 <p>QDnCo · Bangalore, Karnataka, India ·
          <a href="mailto:qdnco01@gmail.com">qdnco01@gmail.com</a> · <a href="tel:+918861179992">+91 88611 79992</a></p>
 <p>© 2026 QDnCo. All rights reserved. Reported results and illustrative models are labelled separately; outcomes vary —

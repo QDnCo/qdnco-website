@@ -247,6 +247,21 @@ h2,h3{letter-spacing:-.015em}
   box-shadow:0 30px 90px -50px rgba(0,0,0,.45)}
 :root[data-theme="light"] .wrap{background:rgba(255,255,255,.82)}
 </style>
+<style id="logo-fit">
+/* logo-fit 2027-01-01: the tagline always fits under the wordmark, the logo keeps its true
+   shape, and the phone header stays on one row. */
+.home{transform:none}
+.home-tag{font-size:7.1cqi;letter-spacing:0;text-align:center}
+@media (max-width:767px){
+  .home-col{width:128px}
+  .bar{gap:.6rem;flex-wrap:nowrap}
+  .bar-right{gap:.5rem}
+  .back{padding:.5rem .8rem;font-size:.85rem;white-space:nowrap}
+}
+.back-more{white-space:pre}
+@media (max-width:380px){ .back-more{display:none} }
+@media (max-width:340px){ .home-col{width:118px} .back{padding:.5rem .65rem} }
+</style>
 </head>
 <body>
 
@@ -268,7 +283,7 @@ h2,h3{letter-spacing:-.015em}
         </span>
         <span class="theme-switch-knob" aria-hidden="true"></span>
       </button>
-      <a class="back" href="../">&larr; Back to site</a>
+      <a class="back" href="../">&larr; Back<span class="back-more"> to site</span></a>
     </div>
   </header>
 

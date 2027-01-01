@@ -313,6 +313,21 @@ h2,h3{letter-spacing:-.015em}
   box-shadow:0 30px 90px -50px rgba(0,0,0,.45)}
 :root[data-theme="light"] .wrap{background:rgba(255,255,255,.82)}
 </style>
+<style id="logo-fit">
+/* logo-fit 2027-01-01: the tagline always fits under the wordmark, the logo keeps its true
+   shape, and the phone header stays on one row. */
+.home{transform:none}
+.home-tag{font-size:7.1cqi;letter-spacing:0;text-align:center}
+@media (max-width:767px){
+  .home-col{width:128px}
+  .bar{gap:.6rem;flex-wrap:nowrap}
+  .bar-right{gap:.5rem}
+  .back{padding:.5rem .8rem;font-size:.85rem;white-space:nowrap}
+}
+.back-more{white-space:pre}
+@media (max-width:380px){ .back-more{display:none} }
+@media (max-width:340px){ .home-col{width:118px} .back{padding:.5rem .65rem} }
+</style>
 </head>
 <body>
 <div class="wall" aria-hidden="true"><video id="wall" muted playsinline loop preload="none"></video><div class="wash"></div></div>
@@ -325,7 +340,7 @@ h2,h3{letter-spacing:-.015em}
         <span class="theme-switch-ico theme-switch-sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.1M12 19.3v2.1M2.6 12h2.1M19.3 12h2.1M5.4 5.4l1.5 1.5M17.1 17.1l1.5 1.5M18.6 5.4l-1.5 1.5M6.9 17.1l-1.5 1.5"/></svg></span>
         <span class="theme-switch-knob" aria-hidden="true"></span>
       </button>
-      <a class="back" href="../">&larr; Back to site</a>
+      <a class="back" href="../">&larr; Back<span class="back-more"> to site</span></a>
     </div>
   </header>
   <div class="page"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a><span>/</span><a href="./">Guides</a><span>/</span>Best real estate marketing agencies in Pune</nav><!-- research: docs/research/india/india-best-agencies-pune.md -->
@@ -338,7 +353,7 @@ h2,h3{letter-spacing:-.015em}
 <div class="tablewrap" style="overflow-x:auto" tabindex="0" role="region" aria-label="Comparison table"><table><thead><tr><th>Company</th><th>Base</th><th>Consider it for</th><th>Fee shown on its site</th></tr></thead><tbody><tr><td><a href="../about/">QDnCo</a> (publisher)</td><td>Bengaluru</td><td>Meta and Google campaigns</td><td>₹75,000 to ₹1,25,000 a month</td></tr><tr><td><a href="https://awrange.com/" rel="nofollow noopener">Awrange</a></td><td>Aundh</td><td>A general digital agency with builder work</td><td>None found</td></tr><tr><td><a href="https://www.gtftechnologies.com/" rel="nofollow noopener">GTF Technologies</a></td><td>Noida, with a Baner office</td><td>Branding and digital from a property-only firm</td><td>None found</td></tr><tr><td><a href="https://insomniacs.in/" rel="nofollow noopener">Insomniacs</a></td><td>Mumbai, with a Baner office</td><td>Large Pune developers</td><td>None found</td></tr><tr><td><a href="https://www.oyemarketor.com/" rel="nofollow noopener">OyeMarketor</a></td><td>Baner</td><td>A Pune team focused on builders</td><td>None found</td></tr><tr><td><a href="https://realatte.com/" rel="nofollow noopener">Realatte</a></td><td>Mumbai, with a Baner office</td><td>Performance marketing at scale</td><td>None found</td></tr><tr><td><a href="https://softexmedia.com/real-estate-digital-marketing-agency-pune/" rel="nofollow noopener">Softex Media</a></td><td>Pimpri Chinchwad</td><td>PCMC developers who want visit reporting</td><td>None found</td></tr><tr><td><a href="https://www.srvmedia.com/real-estate/" rel="nofollow noopener">SRV Media</a></td><td>Baner</td><td>Search, social and PR for a wider brand</td><td>None found</td></tr><tr><td><a href="https://yashus.in/domain-expertise/real-estate-digital-marketing-agency/" rel="nofollow noopener">Yashus</a></td><td>Pune</td><td>Lead generation with SEO alongside</td><td>None found</td></tr></tbody></table></div>
 <h2 id="agencies">What each company offers</h2>
 <h3>QDnCo (our own entry)</h3>
-<p>We do not have a desk in Pune. One of the developer brands named on our site, Kumar, is well known here, but do not read that as local coverage. Hire us if you want paid campaigns with a published fee and a weekly report on which leads were useful. One campaign costs ₹78,000 a month plus GST. Hire one of the local teams if you need site branding, hoardings or partner meets as well.</p>
+<p>We do not have a desk in Pune. One of the developer brands named on our site, Kumar, is well known here, but do not read that as local coverage. Hire us if you want paid campaigns with a published fee and a weekly report on which leads were useful. One campaign costs ₹78,000 a month plus GST. Hire one of the local teams if you need site branding, hoardings or partner meets as well. Our <a href="../services/real-estate-marketing-agency-pune/">Pune real estate marketing page</a> shows the local sales data and RERA ad rules we plan with.</p>
 <h3>Awrange</h3>
 <p>Offers websites, search, social media and influencer campaigns, and reports more than nine years in business. One case covers a residential builder in Ravet, where it says an influencer and paid campaign over two months brought 1,300 qualified leads. Ask how it defined qualified.</p>
 <h3>GTF Technologies</h3>
@@ -410,6 +425,7 @@ h2,h3{letter-spacing:-.015em}
         <a href="../legal/disclaimer.html">Disclaimer</a>
       </nav>
       <nav aria-label="Services"><a href="../services/"><strong>Services</strong></a><a href="../services/real-estate-marketing-agency-bangalore/">Real estate marketing agency in Bangalore</a><a href="../services/real-estate-lead-generation-agency/">Real estate lead generation</a><a href="../services/plotted-development-marketing-agency/">Plotted development marketing</a><a href="../services/nri-real-estate-marketing-agency/">NRI real estate marketing</a><a href="../services/luxury-real-estate-marketing-agency/">Luxury real estate marketing</a><a href="../services/real-estate-marketing-agency-chennai/">Real estate marketing in Chennai</a><a href="../services/meta-ads-real-estate-bangalore/">Meta ads for real estate</a><a href="../services/google-ads-real-estate/">Google Ads for real estate</a><a href="../services/real-estate-project-launch-marketing/">Project launch marketing</a></nav>
+      <nav aria-label="Cities"><strong>Real estate marketing by city</strong><a href="../services/real-estate-marketing-agency-bangalore/">Bangalore</a><a href="../services/real-estate-marketing-agency-chennai/">Chennai</a><a href="../services/real-estate-marketing-agency-mumbai/">Mumbai</a><a href="../services/real-estate-marketing-agency-pune/">Pune</a><a href="../services/real-estate-marketing-agency-hyderabad/">Hyderabad</a><a href="../services/real-estate-marketing-agency-gurgaon/">Gurgaon</a><a href="../services/real-estate-marketing-agency-delhi-ncr/">Delhi NCR</a></nav>
       <p>QDnCo &middot; Bangalore, Karnataka, India &middot;
          <a href="mailto:qdnco01@gmail.com">qdnco01@gmail.com</a> &middot; <a href="tel:+918861179992">+91 88611 79992</a></p>
       <p>&copy; 2026 QDnCo. All rights reserved. Figures are past results, not forecasts &mdash;

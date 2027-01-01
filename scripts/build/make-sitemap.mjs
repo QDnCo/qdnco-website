@@ -33,7 +33,17 @@ const MECHANICAL_REWRITES = [
   [/(\/(?:js|css)\/[\w./-]+\.(?:js|css)\?v=)[\w-]+/g, '$1v'],
   // 2026-12-16: site-wide footer row linking the service pages (boilerplate, not page content).
   [/<nav aria-label="Services">[\s\S]*?<\/nav>/g, ''],
+  // 2027-01-01: site-wide footer row linking the city pages.
+  [/<nav aria-label="Cities">[\s\S]*?<\/nav>/g, ''],
+  // 2027-01-01: the homepage footer's Cities column, and the Chennai link that moved into it.
+  [/<div><p class="font-body font-semibold uppercase"[^>]*>Cities<\/p><ul[\s\S]*?<\/ul><\/div>/g, ''],
+  [/<li><a href="services\/real-estate-marketing-agency-chennai\/" class="font-body font-light inline-flex[^>]*>[^<]*<\/a><\/li>/g, ''],
 ]
+/** Redesigns that kept a page's words, links and "Last updated" date: the commits of that day are not a content change. */
+const LAYOUT_ONLY = new Map([
+  ['services/real-estate-marketing-agency-bangalore/index.html', '2027-01-01'],
+  ['services/real-estate-marketing-agency-chennai/index.html', '2027-01-01'],
+])
 const SKIP_DIRS = new Set(['growth-status', 'creative-review', 'togethired', '.well-known', 'seo'])
 const HOME = 'https://qdnco.com/'
 
@@ -122,7 +132,8 @@ function textUnchanged(commit, file) {
 
 /** @param {string} file @returns {string} YYYY-MM-DD */
 function lastContentDate(file) {
-  const commits = fileHistory(file)
+  const layoutDay = LAYOUT_ONLY.get(path.relative(SITE_DIR, file))
+  const commits = fileHistory(file).filter((c) => c.date !== layoutDay)
   const real = commits.find((c) => !isMechanical(c.removed, c.added) && !textUnchanged(c, file))
   return (real ?? commits.at(-1))?.date ?? new Date().toISOString().slice(0, 10)
 }

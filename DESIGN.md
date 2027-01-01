@@ -328,6 +328,16 @@ On `/dubai/` the map opens on Dubai: the globe faces the UAE and the close-up is
 - **Location default:** an inline script in `<head>` sends a visitor arriving from outside the site to the matching homepage by device time zone (`Asia/Dubai` → `/dubai/`, `Asia/Kolkata`/`Asia/Calcutta` → `/`). It runs once per session, never for crawlers or after an internal link, and never after the visitor picks a side (`sessionStorage` `qd-estimate-market`, shared with the calculator).
 - `scripts/generate/make-dubai-home.py` and `scripts/patches/patch-india-for-dubai.py` still describe the old badge; `site/` is the source of truth.
 
+### 6.19 City pages (`/services/real-estate-marketing-agency-<city>/`)
+
+The seven city pages use the homepage's own design, not the secondary-page shell (owner, 1 Jan 2027: "design should be same as home page").
+
+- **One template:** `scripts/generate/make-city-pages.mjs` reads the menu, hero video, developer logos, project cards, footer and styles from `site/index.html`, and the words from `content/cities/`. Run it after changing either; `--check` shows whether the pages are behind. Never edit the built pages or `site/css/city.css` by hand.
+- **Light by default**, like the homepage; a saved theme choice still wins.
+- **Hero:** homepage split hero, plus the short enquiry form over the sculpture (an exception to 6.5, for visitors arriving from search). The logo strip says the work is mostly in Bangalore.
+- **Sections:** each H2 is a section. Lists with bold openings become cards, H3 topics become cards, tables sit in a glass card, steps are numbered. Layout only: text, links, headings and ids never change.
+- **Menu links** go to sections on the page; the logo and Home go to `/`.
+
 ### Secondary pages added
 
 - `/insights/` + six field guides and `worksheets.csv` (secondary-page shell, Article schema).

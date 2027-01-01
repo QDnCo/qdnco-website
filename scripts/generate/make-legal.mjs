@@ -461,7 +461,7 @@ document.documentElement.dataset.theme=t}catch(e){document.documentElement.datas
         </span>
         <span class="theme-switch-knob" aria-hidden="true"></span>
       </button>
-      <a class="back" href="../index.html">&larr; Back to site</a>
+      <a class="back" href="../index.html">&larr; Back<span class="back-more"> to site</span></a>
     </div>
   </header>
 

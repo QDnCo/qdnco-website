@@ -74,7 +74,6 @@ body{
   display:inline-flex;align-items:center;text-decoration:none;color:var(--ink);line-height:1;
   border:1px solid rgba(255,255,255,.38);border-radius:999px;
   padding:clamp(.52rem,.86vw,.88rem) clamp(.8rem,1.1vw,1.15rem);
-  transform:scaleX(1.05) scaleY(.95);transform-origin:left center;
   transition:border-color 260ms ease;
 }
 :root[data-theme="light"] .home{border-color:rgba(10,13,18,.32)}
@@ -165,10 +164,22 @@ td{color:rgba(var(--ink-rgb),.78)}
 .foot [aria-current]{color:var(--ink);font-weight:600}
 
 @media (max-width:767px){
-  .home{padding:.36rem .7rem;transform:none}
-  .home-col{width:112px;gap:4px}
-  .home-tag{letter-spacing:.065em;font-size:max(8px,6.2cqi)}
+  .home{padding:.36rem .7rem}
+  .home-col{gap:4px}
 }
+/* logo-fit 2027-01-01: the tagline always fits under the wordmark, the logo keeps its true
+   shape, and the phone header stays on one row. */
+.home{transform:none}
+.home-tag{font-size:7.1cqi;letter-spacing:0;text-align:center}
+@media (max-width:767px){
+  .home-col{width:128px}
+  .bar{gap:.6rem;flex-wrap:nowrap}
+  .bar-right{gap:.5rem}
+  .back{padding:.5rem .8rem;font-size:.85rem;white-space:nowrap}
+}
+.back-more{white-space:pre}
+@media (max-width:380px){ .back-more{display:none} }
+@media (max-width:340px){ .home-col{width:118px} .back{padding:.5rem .65rem} }
 @media (max-width:560px){ body{font-size:16px} table{font-size:.88rem} .bar{position:static} }
 @media (prefers-reduced-motion: reduce){ .wall video{display:none} .theme-switch,.theme-switch-knob{transition-duration:1ms} }
 `

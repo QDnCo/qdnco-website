@@ -355,6 +355,21 @@ h2,h3{letter-spacing:-.015em}
   box-shadow:0 30px 90px -50px rgba(0,0,0,.45)}
 :root[data-theme="light"] .wrap{background:rgba(255,255,255,.82)}
 </style>
+<style id="logo-fit">
+/* logo-fit 2027-01-01: the tagline always fits under the wordmark, the logo keeps its true
+   shape, and the phone header stays on one row. */
+.home{transform:none}
+.home-tag{font-size:7.1cqi;letter-spacing:0;text-align:center}
+@media (max-width:767px){
+  .home-col{width:128px}
+  .bar{gap:.6rem;flex-wrap:nowrap}
+  .bar-right{gap:.5rem}
+  .back{padding:.5rem .8rem;font-size:.85rem;white-space:nowrap}
+}
+.back-more{white-space:pre}
+@media (max-width:380px){ .back-more{display:none} }
+@media (max-width:340px){ .home-col{width:118px} .back{padding:.5rem .65rem} }
+</style>
 </head>
 <body>
 <div class="wall" aria-hidden="true"><video id="wall" muted playsinline loop preload="none"></video><div class="wash"></div></div>
@@ -367,7 +382,7 @@ h2,h3{letter-spacing:-.015em}
         <span class="theme-switch-ico theme-switch-sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.1M12 19.3v2.1M2.6 12h2.1M19.3 12h2.1M5.4 5.4l1.5 1.5M17.1 17.1l1.5 1.5M18.6 5.4l-1.5 1.5M6.9 17.1l-1.5 1.5"/></svg></span>
         <span class="theme-switch-knob" aria-hidden="true"></span>
       </button>
-      <a class="back" href="../">&larr; Back to site</a>
+      <a class="back" href="../">&larr; Back<span class="back-more"> to site</span></a>
     </div>
   </header>
   <div class="page"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a><span>/</span><a href="./">Research</a><span>/</span>Bengaluru developer marketing: a transparent sizing scenario</nav><p class="eyebrow">Planning scenario</p><h1>Bengaluru developer marketing: a transparent sizing scenario</h1><p class="updated">Published 2026-08-11 &middot; updated 2026-09-19 &middot; 6 min read</p><p class="lede">ANAROCK reports 24,400 Bengaluru residential launches in Q1 2026. We use that quarterly input to demonstrate a market-sizing method. Every subsequent step is an assumption or calculation; the output is neither observed agency demand nor a forecast.</p><div class="keyfacts"><div class="keyfact"><b>24,400</b><span>Q1 2026 launches, ANAROCK-reported</span></div><div class="keyfact"><b>97,600</b><span>units in a four-quarter run-rate scenario</span></div><div class="keyfact"><b>~325</b><span>project equivalents at an assumed 300 units</span></div><div class="keyfact"><b>₹39.04 Cr</b><span>conditional annual fee pool before selection</span></div></div>
@@ -417,6 +432,7 @@ h2,h3{letter-spacing:-.015em}
         <a href="../legal/disclaimer.html">Disclaimer</a>
       </nav>
       <nav aria-label="Services"><a href="../services/"><strong>Services</strong></a><a href="../services/real-estate-marketing-agency-bangalore/">Real estate marketing agency in Bangalore</a><a href="../services/real-estate-lead-generation-agency/">Real estate lead generation</a><a href="../services/plotted-development-marketing-agency/">Plotted development marketing</a><a href="../services/nri-real-estate-marketing-agency/">NRI real estate marketing</a><a href="../services/luxury-real-estate-marketing-agency/">Luxury real estate marketing</a><a href="../services/real-estate-marketing-agency-chennai/">Real estate marketing in Chennai</a><a href="../services/meta-ads-real-estate-bangalore/">Meta ads for real estate</a><a href="../services/google-ads-real-estate/">Google Ads for real estate</a><a href="../services/real-estate-project-launch-marketing/">Project launch marketing</a></nav>
+      <nav aria-label="Cities"><strong>Real estate marketing by city</strong><a href="../services/real-estate-marketing-agency-bangalore/">Bangalore</a><a href="../services/real-estate-marketing-agency-chennai/">Chennai</a><a href="../services/real-estate-marketing-agency-mumbai/">Mumbai</a><a href="../services/real-estate-marketing-agency-pune/">Pune</a><a href="../services/real-estate-marketing-agency-hyderabad/">Hyderabad</a><a href="../services/real-estate-marketing-agency-gurgaon/">Gurgaon</a><a href="../services/real-estate-marketing-agency-delhi-ncr/">Delhi NCR</a></nav>
       <p>QDnCo &middot; Bangalore, Karnataka, India &middot;
          <a href="mailto:qdnco01@gmail.com">qdnco01@gmail.com</a> &middot; <a href="tel:+918861179992">+91 88611 79992</a></p>
       <p>&copy; 2026 QDnCo. All rights reserved. Reported results and illustrative models are labelled separately; outcomes vary &mdash;

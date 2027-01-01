@@ -1,0 +1,3 @@
+# Reviewed 2027-01-01: not a credential. Compact JSON-LD puts the site address right before the public
+# contact email, and the two read together like a URL with a password.
+https://qdnco.com","email":"qdnco01@gmail.com","telephone":"+918861179992","foundingLocation":{"@type":"Place","name":"Bangalore,
