@@ -212,7 +212,7 @@ test('calculators and the lead price list use the same published prices', () => 
     assert.equal(TOOL_RATES[trade].search.cpl, search.cpl)
     assert.equal(TOOL_RATES[trade].lsa.cpl, lsa.cpl)
   }
-  assert.equal(TOOL_RATES.pest.search.job, null, 'no pest control job value is published')
+  assert.equal(TOOL_RATES.pest.search.job, null, 'we found no pest control job value')
 })
 
 test('calculator booking rates and job values match the research file', () => {
@@ -225,8 +225,15 @@ test('calculator booking rates and job values match the research file', () => {
     assert.equal(lsa.book, published(trade, 'google_lsa', 'book_rate'), trade)
     assert.equal(search.job, published(trade, 'google_search', 'avg_ticket'), trade)
     const lsaJob = published(trade, 'google_lsa', 'avg_ticket')
-    if (lsaJob) assert.equal(lsa.job, lsaJob, trade)
+    assert.ok(lsaJob, `${trade}: Local Services job value missing from the research file`)
+    // Roofing has only a 6-company sample, so the page says so and leaves the box empty.
+    if (trade === 'roofing') {
+      assert.equal(lsa.job, null)
+      assert.ok(TOOL_RATES.roofing.note.includes(`$${lsaJob.toLocaleString('en-US')} across 6 companies`))
+    } else assert.equal(lsa.job, lsaJob, trade)
   }
+  for (const trade of ['electrical', 'plumbing', 'hvac']) assert.equal(TOOL_RATES[trade].search.book, published(trade, 'google_search', 'book_rate_nonbranded'), trade)
+  assert.equal(TOOL_RATES.pest.lsa.book, published('all_trades', 'google_lsa', 'book_rate'))
 })
 
 test('revenue is left out when a source brings jobs but has no job value', () => {

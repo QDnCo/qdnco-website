@@ -41,7 +41,8 @@ Sources: pest from [Coalmarch](https://coalmarch.com/public_files/coalmarch-2025
 - **Do not show false precision.** Round to the nearest $5 or show the range.
 - **Date-stamp it.** Say "published US benchmarks, 2024 to 2026", and refresh LSA values every quarter.
 - **Keep the Meta figure out of any booked-job estimate.** Only 16% of form leads from social were bookable, against about half from search ([SearchLight, Sept 2026, 89 contractors](https://thedatadriventrades.substack.com/p/it-takes-79-website-visitors-to-book)).
-- **If the calculator estimates booked jobs**, use 37.6% for search leads in HVAC, plumbing and electrical, and the trade's own LSA rate: plumbing 44.5%, HVAC 41.8%, electrical 38.9%, roofing 38.5%. No published rate was found for pest control or real estate, so leave those blank.
+- **If the calculator estimates booked jobs**, use the trade's own rate. Search, non-branded: plumbing 41.5%, electrical 41.2%, HVAC 36.0% ([SearchLight, January 2026](https://searchlightdigital.io/what-is-a-good-cost-per-lead-for-hvac-google-ads/)), roofing 58.3%. LSA: plumbing 44.5%, HVAC 41.8%, electrical 38.9%, roofing 38.5%. No published rate was found for pest control, so the calculators borrow 37.6% (HVAC and plumbing, search) and 42.1% (all trades, LSA, October 2026) and say so on the page. Leave real estate blank.
+- **Booked to paid: 42%.** The same SearchLight page multiplies a 38% book rate by a 42% match rate to get roughly 16% of leads becoming customers. It also defines match rate as a share of leads, and its own $149 per lead and $804 per customer imply about 18.5%, so 42% is a cautious starting value (checked 1 January 2027).
 - **"Booked" is not "sold".** In roofing, 38.5% of LSA leads booked but 14.0% became paying customers ([Roofing Data, June 2026](https://roofingdata.substack.com/p/it-cost-91-per-unique-roofing-lead)).
 
 ### 2.3 Where sources conflict
@@ -137,6 +138,7 @@ IBISWorld counts are higher because its definition is wider: [112,814 roofing bu
 | Plumbing | $2,208 search, $1,714 LSA | SearchLight, Jan and Feb 2026 |
 | HVAC | $3,102 search, $2,110 LSA | SearchLight, Jan and Feb 2026 |
 | Roofing | $7,383 unbranded search | 15 accounts, Sep to Nov 2026 |
+| Roofing, LSA | $5,747 in aggregate (per-account mean $5,283, median $4,834) | 6 businesses, [Roofing Data, June 2026](https://roofingdata.substack.com/p/it-cost-91-per-unique-roofing-lead). Too small to use as a default |
 | Roof replacement | $6,885 to $23,993 for a 2,000 sq ft home | [This Old House](https://www.thisoldhouse.com/roofing/shingle-roof-cost) |
 | Real estate agent | 9 transaction sides, $2.7M volume a year (medians) | [NAR Member Profile 2026](https://www.nar.realtor/newsroom/experienced-realtors-anchor-the-industry-as-housing-affordability-remains-top-hurdle-new-nar-report) |
 
