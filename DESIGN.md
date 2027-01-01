@@ -330,11 +330,11 @@ On `/dubai/` the map opens on Dubai: the globe faces the UAE and the close-up is
 
 ### 6.19 City pages (`/services/real-estate-marketing-agency-<city>/`)
 
-The seven city pages use the homepage's own design, not the secondary-page shell (owner, 1 Jan 2027: "design should be same as home page").
+The city pages (eleven as of 1 Jan 2027) use the homepage's own design, not the secondary-page shell (owner, 1 Jan 2027: "design should be same as home page").
 
 - **One template:** `scripts/generate/make-city-pages.mjs` reads the menu, hero video, developer logos, project cards, footer and styles from `site/index.html`, and the words from `content/cities/`. Run it after changing either; `--check` shows whether the pages are behind. Never edit the built pages or `site/css/city.css` by hand.
 - **Light by default**, like the homepage; a saved theme choice still wins.
-- **Hero:** homepage split hero, plus the short enquiry form over the sculpture (an exception to 6.5, for visitors arriving from search). The logo strip says the work is mostly in Bangalore.
+- **Hero:** the homepage split hero with nothing over the sculpture (owner, 1 Jan 2027). The short enquiry form sits in the next section, beside the answer on desktop and after it on phones. The logo strip says the work is mostly in Bangalore.
 - **Sections:** each H2 is a section. Lists with bold openings become cards, H3 topics become cards, tables sit in a glass card, steps are numbered. Layout only: text, links, headings and ids never change.
 - **Menu links** go to sections on the page; the logo and Home go to `/`.
 
@@ -343,7 +343,7 @@ The seven city pages use the homepage's own design, not the secondary-page shell
 The same page design as 6.19 (owner, 1 Jan 2027). Built by `scripts/generate/make-best-lists.mjs` from `content/best-lists/`; never edit the built pages by hand, and do not render them again with `render-post.mjs`, which uses the old design.
 
 - **It is a comparison, so it stays fair:** QDnCo's row is marked as the publisher, the "Please note" text sits beside the table heading, every company gets the same card, and our own project cards and ad creatives are left out.
-- **Order:** hero with the form, short answer, key facts, comparison table, one card per company, local advice, questions, related reading, closing panel. Notes about extra companies go under the cards, never inside another company's card.
+- **Order:** hero, short answer with the form beside it, key facts, comparison table, one card per company, local advice, questions, related reading, closing panel. Notes about extra companies go under the cards, never inside another company's card.
 - **Menu:** Services, Projects, Pricing and Roadmap go to the homepage of that market (India or Dubai). UK and US lists highlight neither market.
 - **Headlines** over 55 and 75 characters step down in size.
 

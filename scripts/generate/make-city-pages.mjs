@@ -10,7 +10,7 @@ import { CITY_PAGES } from '../../content/cities/index.mjs'
 import { citySchema } from './city-schema.mjs'
 import { showBlocks, showSection, splitBlocks, toSections } from './city-blocks.mjs'
 import { homeProjects } from './city-home-parts.mjs'
-import { ctaPanel, hero, homeShell, htmlPage, questions, relatedReading, SITE, writeOrCheck } from './home-shell.mjs'
+import { ctaPanel, hero, homeShell, htmlPage, opening, questions, relatedReading, SITE, writeOrCheck } from './home-shell.mjs'
 
 const UPDATED = '2027-01-01'
 const PROJECTS = ['Indium Group', 'Brigade Granada', 'Kumar Platina', 'Nikoo Homes 9', 'Vaishnavi Life', 'Godrej Woodscapes']
@@ -20,7 +20,13 @@ const ADS = ['01', '02', '03', '04', '05', '06', '07', '08']
 function intro(page, lead) {
   const stats = page.facts.map(([value, label]) => `<div class="city-stat"><b>${value}</b><span>${label}</span></div>`).join('')
   const jump = page.jump.map(([id, label]) => `<a href="#${id}">${label}</a>`).join('')
-  return `<section class="city-sec city-intro" aria-label="Summary"><div class="qd-svc-inner"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/services/">Services</a><span>/</span>${page.crumb ?? `Real estate marketing in ${page.city}`}</nav><p class="city-answer">${page.answer}</p><div class="city-stats">${stats}</div>${jump ? `<nav class="city-jump" aria-label="On this page">${jump}</nav>` : ''}${showBlocks(lead)}<p class="updated">Last updated ${page.updated ?? UPDATED}</p></div></section>`
+  return opening({
+    label: 'aria-label="Summary"',
+    formSub: `For your ${page.city} project. No commitment.`,
+    answer: `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/services/">Services</a><span>/</span>${page.crumb ?? `Real estate marketing in ${page.city}`}</nav><p class="city-answer">${page.answer}</p>`,
+    rest: `<div class="city-stats">${stats}</div>${jump ? `<nav class="city-jump" aria-label="On this page">${jump}</nav>` : ''}<p class="updated">Last updated ${page.updated ?? UPDATED}</p>`,
+    below: showBlocks(lead),
+  })
 }
 
 /** The homepage's project cards and ad creatives, under the page's own account of its work.
@@ -43,7 +49,6 @@ const heroText = (page) => ({
   h1: page.h1 ?? `Real estate marketing agency in ${page.city}`,
   sub: `We run digital marketing for ${page.city} real estate projects. See which campaigns bring qualified buyers to site visits, week by week.`,
   second: ['#work', 'See the work'],
-  formSub: `For your ${page.city} project. No commitment.`,
 })
 
 /** @param {object} page @param {object} parts @param {{ css: string, js: string }} versions @returns {string} */

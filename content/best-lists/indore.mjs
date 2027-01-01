@@ -58,6 +58,7 @@ export default {
     [`Should I use a sales mandate firm or an agency?`, `Use a mandate firm if you have no sales team. Use an agency if your team sells well but lacks enquiries. Some builders use both, with clear rules on lead ownership.`],
   ],
   related: [
+    [`/services/real-estate-marketing-agency-indore/`, `Real estate marketing in Indore`, `Our own service page for the city, with area data and RERA ad rules.`],
     [`/guides/best-real-estate-marketing-agencies-in-bhopal.html`, `Agencies in Bhopal`, `The state capital, with a calmer market.`],
     [`/guides/best-real-estate-marketing-agencies-in-ahmedabad.html`, `Agencies in Ahmedabad`, `Gujarat investors buy in both cities.`],
     [`/guides/best-real-estate-marketing-agencies-in-india.html`, `Agencies across India`, `The national list and how we built it.`],
