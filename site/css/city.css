@@ -624,7 +624,8 @@ html[data-theme="dark"] .city-form>a[href*="wa.me"]{color:#5fd39b;border-color:r
 .city-ticks>li{position:relative;padding-left:26px;line-height:1.55;color:rgba(var(--ink-rgb),.8)}
 .city-ticks>li::before{content:"";position:absolute;left:2px;top:.45em;width:11px;height:6px;border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg)}
 @media (min-width:768px){.city-sec>.qd-svc-inner>.city-ticks{grid-template-columns:1fr 1fr}}
-.city-topics{display:grid;gap:16px;margin-top:24px}
+.city-topics{display:grid;gap:16px;margin-top:24px;grid-template-columns:minmax(0,1fr)}
+.city-topic{min-width:0} /* a table scrolls inside its card and never widens it */
 @media (min-width:768px){.city-topics:not([data-n="1"]){grid-template-columns:1fr 1fr}.city-topic.is-wide{grid-column:1/-1}}
 @media (min-width:1100px){.city-topics[data-n="3"]:not(.has-wide){grid-template-columns:repeat(3,1fr)}}
 .city-topic{padding:clamp(22px,2.6vw,32px)}
