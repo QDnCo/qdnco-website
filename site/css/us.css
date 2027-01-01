@@ -173,7 +173,7 @@ body:has([name=trade-pick][value=pest]:checked) .t-pest,body:has([name=trade-pic
 .out-big{font-size:clamp(3.6rem,8vw,6.5rem);line-height:1;margin-top:6px;font-variant-numeric:tabular-nums}
 .calc-out dl{margin:auto 0 var(--s4);padding-top:var(--s4)}
 .calc-out dl div{display:flex;justify-content:space-between;gap:var(--s3);padding:12px 0;border-top:1px solid rgba(255,255,255,.35)}
-.calc-out dd{font-weight:700;font-size:1.25rem;font-variant-numeric:tabular-nums}
+.calc-out dd{flex:none;font-weight:700;font-size:1.25rem;font-variant-numeric:tabular-nums}
 .ctl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center}
 .ctl label{font-weight:600}.ctl output{font-weight:700;font-variant-numeric:tabular-nums}
 .ctl input[type=range],.ctl .small{grid-column:1/-1}
