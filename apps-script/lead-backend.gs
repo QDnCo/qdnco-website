@@ -7,7 +7,7 @@
  * Verify the deployed version using GET, then a labelled owner test enquiry.
  * Never place account passwords or private API credentials in this file.
  */
-var NOTIFY_EMAIL = 'qdnco01@gmail.com';
+var NOTIFY_EMAIL = 'support@qdnco.com';
 var SHEET_NAME = 'Leads';
 var SHEET_ID = PropertiesService.getScriptProperties().getProperty('SHEET_ID');
 var LEAD_VERSION = '2026-12-17-attribution-v1';

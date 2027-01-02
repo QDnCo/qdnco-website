@@ -25,7 +25,7 @@
     // ([data-qd-estimate], not the starter): that page sends the lead. The homepage stopped having one
     // on 2 Dec 2026 and the About enquiries were lost until this was changed (1 Jan 2027).
     pricingPath: { india: '/tools/marketing-cost-calculator.html#calculator', dubai: '/tools/marketing-cost-calculator.html?market=dubai#calculator' },
-    contactEmail: 'qdnco01@gmail.com',
+    contactEmail: 'support@qdnco.com',
     whatsapp: '918861179992',
     budgetLabel: 'Discuss on call',
     maxCount: 5,

@@ -13,7 +13,7 @@
 (function (root) {
   'use strict';
 
-  const VERSION = '2027-01-01-1';
+  const VERSION = '2027-01-02-1';
   const BASE = '/js/estimate/';
   const CSS = '/css/estimate.css';
   /** @type {Array<[string, string]>} script URL, global it defines */

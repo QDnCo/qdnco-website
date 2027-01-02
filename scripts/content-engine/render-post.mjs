@@ -80,7 +80,7 @@ function mainHtml(spec) {
     ? `<div class="faq">\n${spec.faq.map(([q, a]) => `    <details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n')}\n  </div>`
     : spec.faq.map(([q, a]) => `<h3>${esc(q)}</h3>\n<p>${esc(a)}</p>`).join('\n')
   const related = spec.related.map(([h, t, b]) => `      <li><a href="${h}">${esc(t)}<small>${esc(b)}</small></a></li>`).join('\n')
-  const contact = spec.contact ? esc(spec.contact) : isIndia ? 'You get the market read before anyone spends a rupee on advertising.' : 'Email qdnco01@gmail.com or WhatsApp +91 88611 79992.'
+  const contact = spec.contact ? esc(spec.contact) : isIndia ? 'You get the market read before anyone spends a rupee on advertising.' : 'Email support@qdnco.com or WhatsApp +91 88611 79992.'
   const body = `${isIndia ? '' : '<main>\n'}${spec.research ? `<!-- research: ${spec.research} -->\n` : ''}<p class="eyebrow">${spec.eyebrow}</p><h1>${esc(spec.headline)}</h1><p class="updated">Last updated ${spec.date} &middot; ${spec.minutes || 8} min read</p><p class="lede">${esc(spec.lede)}</p>
 ${keyfacts}<h2 id="answer">The short answer</h2>
 <div class="answer">${spec.answer_html}</div>

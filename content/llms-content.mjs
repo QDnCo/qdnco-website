@@ -25,7 +25,7 @@ export const FACTS = {
   brand: 'QDnCo',
   founder: 'V. Sai Kavshik',
   phone: '+91 88611 79992',
-  email: 'qdnco01@gmail.com',
+  email: 'support@qdnco.com',
   location: 'Bangalore, Karnataka, India',
   site: 'https://qdnco.com',
   markets: 'Bangalore, Mysore, Karnataka Tier-2',

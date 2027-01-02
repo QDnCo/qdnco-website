@@ -18,7 +18,7 @@ const SITE_FACTS = {
   llpin: 'ACO-7601',
   founder: 'V. Sai Kavshik',
   phone: '+91 88611 79992',
-  email: 'qdnco01@gmail.com',
+  email: 'support@qdnco.com',
   geography: ['Bangalore', 'Mysore', 'Karnataka Tier-2'],
   idealClients: ['Real estate developers', 'Builders', 'Channel partners'],
   capabilities: [

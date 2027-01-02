@@ -116,7 +116,7 @@
     } catch (error) {
       console.error('lead_send_failed', error);
       track('lead_form_error', { form_name: 'us_plan', site_region: 'us' });
-      status.textContent = 'We could not confirm that your details arrived. They are still in the form, so please try again, or email qdnco01@gmail.com.';
+      status.textContent = 'We could not confirm that your details arrived. They are still in the form, so please try again, or email support@qdnco.com.';
     } finally {
       setBusy(button, false);
     }

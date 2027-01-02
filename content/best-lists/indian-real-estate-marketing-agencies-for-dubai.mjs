@@ -65,5 +65,5 @@ export default {
     [`/dubai/madhmoun-permit-guide/`, `Madhmoun permit guide`, `The Abu Dhabi version.`],
   ],
   cta: `Selling Dubai property to Indian buyers?`,
-  ctaText: `A Phase 0 call is a questionnaire about your project and market. Email qdnco01@gmail.com or WhatsApp +91 88611 79992.`,
+  ctaText: `A Phase 0 call is a questionnaire about your project and market. Email support@qdnco.com or WhatsApp +91 88611 79992.`,
 }
