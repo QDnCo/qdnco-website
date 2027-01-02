@@ -266,3 +266,62 @@ class PropagationTests(unittest.TestCase):
     def test_unknown_content_fails_immediately(self):
         with self.assertRaisesRegex(ValueError, 'verification failed'):
             self.check_responses([b'other', b'new'])
+
+
+class ParallelStaging(unittest.TestCase):
+    """Uploads may overlap; the switch must still wait for all of them."""
+    def setUp(self):
+        from unittest.mock import Mock
+        self.writer = Mock(name='main')
+        self.names = [f'page-{i}.html' for i in range(40)]
+
+    def run_staging(self, stage_one, helpers):
+        import deploy
+        from unittest.mock import patch
+        with patch.object(deploy, 'Writer', side_effect=helpers) as opened, patch('builtins.print'):
+            deploy.stage_all(self.writer, self.names, stage_one)
+        return opened
+
+    def test_every_file_is_staged_once_over_three_sessions(self):
+        from unittest.mock import Mock
+        import threading
+        helpers, staged, used = [Mock(), Mock()], [], []
+        together = threading.Barrier(3, timeout=5)
+        def stage_one(session, name):
+            if session not in used:
+                used.append(session)
+                together.wait()  # passes only if three sessions really work at once
+            staged.append(name)
+        self.run_staging(stage_one, helpers)
+        self.assertEqual(sorted(staged), sorted(self.names))
+        for helper in helpers: helper.quit.assert_called_once()
+        self.writer.quit.assert_not_called()
+
+    def test_one_failure_stops_the_rest_and_is_raised(self):
+        from unittest.mock import Mock
+        import time
+        helpers, staged = [Mock(), Mock()], []
+        def stage_one(session, name):
+            if name == 'page-3.html': raise ValueError('Upload verification failed')
+            time.sleep(.01); staged.append(name)
+        with self.assertRaisesRegex(ValueError, 'Upload verification failed'):
+            self.run_staging(stage_one, helpers)
+        self.assertLess(len(staged), 10)
+        for helper in helpers: helper.quit.assert_called_once()
+
+    def test_refused_extra_sessions_leave_the_work_to_the_main_one(self):
+        from ftplib import error_perm
+        staged = []
+        self.run_staging(lambda session, name: staged.append((session, name)),
+                         [error_perm('530 too many connections'), TimeoutError()])
+        self.assertEqual(staged, [(self.writer, name) for name in self.names])
+
+    def test_bad_certificate_on_an_extra_session_aborts(self):
+        import ssl
+        import time
+        with self.assertRaises(ssl.SSLCertVerificationError):
+            self.run_staging(lambda session, name: time.sleep(.001), [ssl.SSLCertVerificationError()] * 2)
+
+    def test_a_single_file_opens_no_extra_session(self):
+        self.names = ['index.html']
+        self.assertEqual(self.run_staging(lambda session, name: None, []).call_count, 0)

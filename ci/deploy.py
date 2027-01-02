@@ -1,4 +1,5 @@
 """Verified, non-deleting FTPS deployment with drift protection and rollback."""
+from collections import deque
 from concurrent.futures import ThreadPoolExecutor
 import ftplib
 import io
@@ -7,6 +8,7 @@ import os
 from pathlib import Path, PurePosixPath
 import ssl
 import sys
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -114,7 +116,7 @@ class Reader:
 
 
 class Writer(Reader):
-    """One serial writer, with bounded retries on staging and verification."""
+    """One FTPS session that writes, with bounded retries on staging and verification."""
 
     def __init__(self):
         super().__init__()
@@ -210,6 +212,70 @@ def put_verified(ftp, path, data):
         raise ValueError('Upload verification failed: ' + path)
 
 
+# The drift check already holds three sessions at once on this host.
+STAGING_SESSIONS = 3
+
+
+def open_helper():
+    """An extra staging session, or None if the host refuses one: the main session can do all the work."""
+    try:
+        return Writer()
+    except ssl.SSLCertVerificationError:
+        raise
+    except ftplib.all_errors as exc:
+        print(f'Extra upload session unavailable ({type(exc).__name__}); continuing with fewer', flush=True)
+        return None
+
+
+def stage_all(writer, names, stage_one, sessions=STAGING_SESSIONS):
+    """Run stage_one(writer, name) for every name over a few sessions. Never touches a live file.
+
+    Returns only when every file is staged and verified. The first failure stops the
+    other sessions after their current file and is raised, so nothing gets switched.
+    """
+    waiting, lock, stop = deque(names), threading.Lock(), threading.Event()
+    done = 0
+
+    def work(session):
+        nonlocal done
+        try:
+            while not stop.is_set():
+                try:
+                    name = waiting.popleft()
+                except IndexError:
+                    return
+                stage_one(session, name)
+                with lock:
+                    done += 1
+                    if done % 25 == 0:
+                        print(f'Staged and verified {done}/{len(names)} files', flush=True)
+        except BaseException:
+            stop.set()
+            raise
+
+    def help_out():
+        try:
+            helper = open_helper()
+        except BaseException:
+            stop.set()
+            raise
+        if helper is None:
+            return
+        try:
+            work(helper)
+        finally:
+            helper.quit()
+
+    # The main session works too, so it is not idle (and dropped) before the switch.
+    with ThreadPoolExecutor(max_workers=sessions) as pool:
+        jobs = [pool.submit(work, writer)]
+        jobs += [pool.submit(help_out) for _ in range(min(sessions, len(names)) - 1)]
+    for job in jobs:
+        job.result()
+    if done != len(names):
+        raise ValueError(f'Only {done} of {len(names)} files were staged')
+
+
 def load_removals(path='ci/removals.json'):
     """Paths a rollback may delete: the explicit migration plan() asks for."""
     p = Path(path)
@@ -267,7 +333,7 @@ def main(*, artifact='release', manifest='release-manifest.json', validator=None
         finally:
             reader.quit()
         return results
-    # Three independent read-only sessions bound round-trip latency. Writes stay serial.
+    # Three independent read-only sessions bound round-trip latency.
     with ThreadPoolExecutor(max_workers=3) as pool:
         for results in pool.map(inspect_shard, [names[i::3] for i in range(3)]):
             for name, value, data in results:
@@ -339,12 +405,12 @@ def main(*, artifact='release', manifest='release-manifest.json', validator=None
                     writer.ftp.delete(probe)
         writer.stage(backup + '/state.json', old_state or json.dumps({'files': previous}).encode())
         # Upload/verify every candidate before switching any live file.
-        for index, name in enumerate(changes, 1):
+        def stage_one(session, name):
             if originals[name] is not None:
-                writer.stage(backup + '/' + name, originals[name])
-            writer.stage(root + '/' + name + '.qdnco-upload', (Path(artifact) / name).read_bytes())
-            if index % 25 == 0:
-                print(f'Staged and verified {index}/{len(changes)} files', flush=True)
+                session.stage(backup + '/' + name, originals[name])
+            session.stage(root + '/' + name + '.qdnco-upload', (Path(artifact) / name).read_bytes())
+        stage_all(writer, changes, stage_one)
+        # Live files are switched one at a time, in order, over the main session only.
         order = sorted(changes, key=lambda n: (n == 'index.html', n.endswith('.html'), n))
         for index, name in enumerate(order, 1):
             # Refuse edits made while staging this deployment.
