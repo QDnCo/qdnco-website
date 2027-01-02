@@ -18,7 +18,7 @@
     "gaps": "node scripts/audit/audit-gaps.mjs",
     "fit": "node scripts/audit/audit-fit.mjs",
     "guides": "node scripts/generate/make-guides.mjs",
-    "test": "node --test tests/lead-capture.test.mjs tests/estimate.test.mjs tests/booking-forecast.test.mjs tests/content-engine.test.mjs tests/us-pages.test.mjs tests/geo-rule.test.mjs tests/search.test.mjs",
+    "test": "node --test tests/lead-capture.test.mjs tests/estimate.test.mjs tests/booking-forecast.test.mjs tests/content-engine.test.mjs tests/us-pages.test.mjs tests/geo-rule.test.mjs tests/search.test.mjs tests/footer-links.test.mjs",
     "site:legacy": "node scripts/build/sync-faq-schema.mjs && node scripts/generate/make-legal.mjs && node scripts/generate/make-guides.mjs && node scripts/build/build-dist.mjs && node scripts/build/prerender.mjs",
     "seo:legacy": "node scripts/audit/audit-seo.mjs",
     "test:browser": "node tests/search-browser.mjs"
