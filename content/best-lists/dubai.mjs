@@ -75,5 +75,5 @@ export default {
     [`/guides/best-real-estate-marketing-agencies-in-india.html`, `Agencies in India`, `For developers selling in both markets.`],
   ],
   cta: `Need Indian buyers for a Dubai project?`,
-  ctaText: `A Phase 0 call is a questionnaire about your project and market. Email qdnco01@gmail.com or WhatsApp +91 88611 79992.`,
+  ctaText: `A Phase 0 call is a questionnaire about your project and market. Email support@qdnco.com or WhatsApp +91 88611 79992.`,
 }

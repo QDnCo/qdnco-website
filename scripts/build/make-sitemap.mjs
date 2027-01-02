@@ -25,6 +25,8 @@ const SITE_DIR = path.join(ROOT, 'site')
 const OUT_FILE = path.join(SITE_DIR, 'sitemap.xml')
 /** Site-wide rewrites that change no reader-visible content. Add one per mechanical sweep. */
 const MECHANICAL_REWRITES = [
+  // 2027-01-02: contact email moved from the Gmail address to support@qdnco.com on every page.
+  [/qdnco01@gmail\.com/g, 'support@qdnco.com'],
   // 2026-11-28: hub URLs moved from /x/index.html to /x/.
   [/(?<![\w-])(pricing|work|guides|answers|data|compare|areas|glossary)\/index\.html/g, '$1/'],
   // 2026-11-28: images re-encoded as WebP (same picture, new file format).

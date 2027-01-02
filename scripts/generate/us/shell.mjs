@@ -1,9 +1,9 @@
 /* Head, header, footer and enquiry form shared by every /usa/ page. */
 
 export const ORIGIN = 'https://qdnco.com'
-export const EMAIL = 'qdnco01@gmail.com'
+export const EMAIL = 'support@qdnco.com'
 const YOUTUBE = 'https://www.youtube.com/@qdnco'
-const ASSET_VERSION = '2027-01-01-1'
+const ASSET_VERSION = '2027-01-02-1'
 const LEAD_VERSION = '2026-12-29-1'
 
 const NAV = [

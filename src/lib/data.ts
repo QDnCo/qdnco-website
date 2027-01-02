@@ -10,7 +10,7 @@ export const IDENTITY = {
   disciplines: 'Performance Marketing · GTM Strategy · CRM & AI Automation',
   firm: 'QD & Co.',
   city: 'Bangalore',
-  email: 'qdnco01@gmail.com',
+  email: 'support@qdnco.com',
   phone: '+91 88611 79992',
   linkedin: 'https://www.linkedin.com/in/v-s-kavshik',
   thesis: 'Built businesses before advising them. Operator first, consultant second.',

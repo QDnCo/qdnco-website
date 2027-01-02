@@ -51,7 +51,7 @@ ABOUT = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">
 <p>India developer and mandate campaign fees depend on campaign count, with a four-month minimum. The first call and estimate are free. Research begins in Month 1. See <a href="/pricing/">India pricing</a>, <a href="/dubai/#pricing">Dubai pricing</a> or <a href="/usa/#pricing">USA pricing</a>.</p>
 
 <h2 id="contact">Contact and profiles</h2>
-<p>15A, 4th Cross, Varanasi Main Road, Bell Town Layout, Jinkethimmanahalli, Ramamurthy Nagar, Bengaluru, Karnataka 560036, India · <a href="tel:+918861179992">+91 88611 79992</a> · <a href="mailto:qdnco01@gmail.com">qdnco01@gmail.com</a></p>
+<p>15A, 4th Cross, Varanasi Main Road, Bell Town Layout, Jinkethimmanahalli, Ramamurthy Nagar, Bengaluru, Karnataka 560036, India · <a href="tel:+918861179992">+91 88611 79992</a> · <a href="mailto:support@qdnco.com">support@qdnco.com</a></p>
 <p>{" · ".join(f'<a href="{u}" rel="noopener me">{E(k)}</a>' for k, u in PROFILES)}</p>
 <div class="cta-band"><h2>Start with a free Phase 0 call</h2><p>A Phase 0 call is a questionnaire, not a pitch.</p><a href="../index.html#contact">Get my free plan &nearr;</a> <a href="https://wa.me/918861179992?text=Hi%20QDnCo%2C%20I%20would%20like%20a%20marketing%20plan%20for%20my%20project." target="_blank" rel="noopener">Chat on WhatsApp</a></div>
 '''
@@ -81,7 +81,7 @@ POLICY = f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"
 </ul>
 
 <h2 id="corrections">Corrections</h2>
-<p>If a figure or statement on this site is wrong, email <a href="mailto:qdnco01@gmail.com">qdnco01@gmail.com</a> with the page and the source. We correct confirmed errors, date the change and, where a published claim was withdrawn, say so on the page, as we did on our Bangalore Meta audit.</p>
+<p>If a figure or statement on this site is wrong, email <a href="mailto:support@qdnco.com">support@qdnco.com</a> with the page and the source. We correct confirmed errors, date the change and, where a published claim was withdrawn, say so on the page, as we did on our Bangalore Meta audit.</p>
 <div class="related"><h2>See it applied</h2><ul>
 <li><a href="../work/">Case studies<small>Each with an evidence ledger.</small></a></li>
 <li><a href="../data/">Research<small>Methods, samples, limits and downloads.</small></a></li>

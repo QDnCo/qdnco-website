@@ -87,7 +87,7 @@ const IN_RETAINER = new Set(['Google Ads', 'Google Local Services Ads (LSA)', 'M
 function schema() {
   return [
     { '@type': 'WebPage', '@id': `${URL}#webpage`, url: URL, name: 'Home services marketing agency for contractors in the USA', inLanguage: 'en-US', ...datesFor('/usa/'), about: { '@id': ORG }, publisher: { '@id': ORG } },
-    { '@type': 'Organization', '@id': ORG, name: 'QDnCo', url: `${ORIGIN}/`, logo: `${ORIGIN}/brands/qdco-logo.jpg`, email: 'qdnco01@gmail.com', address: { '@type': 'PostalAddress', addressLocality: 'Bengaluru', addressCountry: 'IN' } },
+    { '@type': 'Organization', '@id': ORG, name: 'QDnCo', url: `${ORIGIN}/`, logo: `${ORIGIN}/brands/qdco-logo.jpg`, email: 'support@qdnco.com', address: { '@type': 'PostalAddress', addressLocality: 'Bengaluru', addressCountry: 'IN' } },
     ...SERVICES.map(([name, text]) => ({ '@type': 'Service', name: `${name} for service businesses in the USA`, serviceType: name, description: text, provider: { '@id': ORG }, areaServed: { '@type': 'Country', name: 'United States' }, ...(IN_RETAINER.has(name) ? { offers: RETAINER_OFFER } : {}) })),
     faqSchema(FAQ, URL),
   ]

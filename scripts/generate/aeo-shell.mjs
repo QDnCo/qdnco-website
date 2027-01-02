@@ -29,7 +29,7 @@ import { robotsFor } from '../../content/noindex-pages.mjs'
 export const SITE = 'https://qdnco.com'
 export const BRAND = 'QDnCo'
 export const LEGAL = 'QDnCo'
-export const EMAIL = 'qdnco01@gmail.com'
+export const EMAIL = 'support@qdnco.com'
 export const PHONE = '+91 88611 79992'
 export const TEL = '+918861179992'
 /* Guarded because this module also runs under JavaScriptCore, which has no

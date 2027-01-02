@@ -29,7 +29,7 @@ S = {
 def src(k): u, t = S[k]; return f'<a href="{u}" rel="noopener">{E(t)}</a>'
 CTA = '''  <div class="cta-band">
     <h2>{h}</h2>
-    <p>A Phase 0 call is a questionnaire, not a pitch. Email qdnco01@gmail.com or WhatsApp +91 88611 79992.</p>
+    <p>A Phase 0 call is a questionnaire, not a pitch. Email support@qdnco.com or WhatsApp +91 88611 79992.</p>
     <a href="../#contact">Get my free plan &nearr;</a> <a href="https://wa.me/918861179992?text=Hi%20QDnCo%2C%20I%20would%20like%20a%20marketing%20plan%20for%20my%20project." target="_blank" rel="noopener">Chat on WhatsApp</a>
   </div>
 '''

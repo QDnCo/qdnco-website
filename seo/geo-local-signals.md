@@ -5,7 +5,7 @@ Updated: 2026-09-13.
 Business name: QD & Co.
 Business location: Bangalore, Karnataka, India
 Phone: +91 88611 79992
-Email: qdnco01@gmail.com
+Email: support@qdnco.com
 Website: https://qdnco.com
 
 The location above is the stated business locality. Catchment articles are editorial service-area references, not evidence of an office in every area. Do not use generic city coordinates as an office location or infer Business Profile eligibility from these articles.

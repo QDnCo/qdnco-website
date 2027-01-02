@@ -37,7 +37,7 @@ const ENTITY = {
 
 const BRAND = ENTITY.brand
 const LEGAL = ENTITY.legal
-const EMAIL = 'qdnco01@gmail.com'
+const EMAIL = 'support@qdnco.com'
 const PHONE = '+91 88611 79992'
 const TEL = '+918861179992'
 const CITY = 'Bangalore, Karnataka, India'
