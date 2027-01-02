@@ -4328,7 +4328,7 @@ function CtaFooter() {
               , React.createElement('a', { className: "footer-chip", href: "https://wa.me/918861179992", target: "_blank", rel: "noreferrer noopener" ,}
                 , React.createElement(WhatsAppIcon, { className: "h-4 w-4" , style: { color: '#25D366' },} ), " WhatsApp"
               )
-              , React.createElement('a', { className: "footer-chip", href: "mailto:qdnco01@gmail.com",}
+              , React.createElement('a', { className: "footer-chip", href: "mailto:support@qdnco.com",}
                 , React.createElement(Mail, { className: "h-4 w-4" ,} ), " Email"
               )
             )
@@ -4377,9 +4377,9 @@ function CtaFooter() {
                    style: { color: 'rgba(var(--ink-rgb),0.86)', textDecoration: 'none', fontSize: 'var(--fs-caption)', minHeight: 28 },}
                   , React.createElement(WhatsAppIcon, { className: "h-3.5 w-3.5 shrink-0"  , style: { color: '#25D366' },} ), " WhatsApp"
                 )
-                , React.createElement('a', { href: "mailto:qdnco01@gmail.com", className: "font-body inline-flex items-center gap-2 w-fit"    ,
+                , React.createElement('a', { href: "mailto:support@qdnco.com", className: "font-body inline-flex items-center gap-2 w-fit"    ,
                    style: { color: 'rgba(var(--ink-rgb),0.86)', textDecoration: 'none', fontSize: 'var(--fs-caption)', minHeight: 28, wordBreak: 'break-all' },}
-                  , React.createElement(Mail, { className: "h-3.5 w-3.5 shrink-0"  ,} ), " qdnco01@gmail.com"
+                  , React.createElement(Mail, { className: "h-3.5 w-3.5 shrink-0"  ,} ), " support@qdnco.com"
                 )
                 , React.createElement('a', { href: "https://www.linkedin.com/in/v-s-kavshik", target: "_blank", rel: "noreferrer noopener" ,
                    className: "footer-chip footer-chip-icon", 'aria-label': "V. Sai Kavshik on LinkedIn", title: "LinkedIn",}
@@ -4427,7 +4427,7 @@ function CtaFooter() {
                      , React.createElement('br', null )
               , React.createElement('span', null, "Bangalore, Karnataka, India · Grievance officer:"
                      , ' '
-                , React.createElement('a', { href: "mailto:qdnco01@gmail.com",
+                , React.createElement('a', { href: "mailto:support@qdnco.com",
                    style: { color: 'inherit', textDecoration: 'underline' },}, "V. Sai Kavshik"  )
               )
             )
@@ -5140,7 +5140,7 @@ function LeadFormCore({ onClose, embedded = false, firstRef }) {
 
     if (!LEAD_ENDPOINT) {
       const body = Object.entries(lead).map(([k, v]) => `${k}: ${v}`).join('\n');
-      window.location.href = `mailto:qdnco01@gmail.com?subject=${encodeURIComponent('Dubai website enquiry — ' + (lead.project || lead.name))}&body=${encodeURIComponent(body)}`;
+      window.location.href = `mailto:support@qdnco.com?subject=${encodeURIComponent('Dubai website enquiry — ' + (lead.project || lead.name))}&body=${encodeURIComponent(body)}`;
       setState('email');
       return;
     }
@@ -5210,7 +5210,7 @@ function LeadFormCore({ onClose, embedded = false, firstRef }) {
               )
             )
 
-            , state === 'error' && React.createElement('p', { className: "lead-error", role: "alert",}, err, " " , React.createElement('a', { href: waLink(lastLead.current), target: "_blank", rel: "noreferrer noopener",}, "Send on WhatsApp"), " · ", React.createElement('a', { href: "mailto:qdnco01@gmail.com",}, "Email qdnco01@gmail.com" ), ".")
+            , state === 'error' && React.createElement('p', { className: "lead-error", role: "alert",}, err, " " , React.createElement('a', { href: waLink(lastLead.current), target: "_blank", rel: "noreferrer noopener",}, "Send on WhatsApp"), " · ", React.createElement('a', { href: "mailto:support@qdnco.com",}, "Email support@qdnco.com" ), ".")
 
             , React.createElement('button', { type: "submit", className: "lead-submit", disabled: state === 'sending',}
               , state === 'sending' ? 'Sending…' : 'Get my free plan'
