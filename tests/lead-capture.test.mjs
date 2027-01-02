@@ -44,7 +44,7 @@ test('a valid enquiry is recorded once and emailed to the website business addre
   const h = harness(); const result = h.submit({ ...base, submitted: '1900-01-01', utm_source: 'instagram', referrer: 'https://instagram.com/account?token=private' })
   assert.equal(result.ok, true); assert.equal(result.notification_sent, true)
   assert.equal(h.rows.length, 2); assert.equal(h.emails.length, 1)
-  assert.equal(h.emails[0].to, 'qdnco01@gmail.com')
+  assert.equal(h.emails[0].to, 'support@qdnco.com')
   assert.equal(h.rows[1][6], 'https://qdnco.com/'); assert.equal(h.rows[1][8], 'instagram')
   assert.equal(h.rows[1][13], 'https://instagram.com'); assert.equal(h.rows[1][14], 'sent')
   assert.notEqual(h.rows[1][0], '1900-01-01'); assert.equal(h.released(), 1)
